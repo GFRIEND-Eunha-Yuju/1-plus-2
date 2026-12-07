@@ -5,6 +5,8 @@
     "complete_cells_added": 0
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/coarse-g3-actual24-small01/reports/PASS.json",
@@ -19,6 +21,6 @@
       "role": "controller_verification"
     }
   ],
-  "archived_unique_sources": 5,
+  "archived_unique_sources": 4,
   "necessary_import_sources_complete": false
 }

@@ -11,6 +11,10 @@
     ]
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [
+    "Conditional principal consumer: explicit principal premise remains; not a complete source cell. Current rehash required, including Compare source declared by attempt08 pins."
+  ],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/PASS.json",
@@ -19,6 +23,6 @@
       "role": "controller_verification"
     }
   ],
-  "archived_unique_sources": 0,
+  "archived_unique_sources": 4,
   "necessary_import_sources_complete": false
 }

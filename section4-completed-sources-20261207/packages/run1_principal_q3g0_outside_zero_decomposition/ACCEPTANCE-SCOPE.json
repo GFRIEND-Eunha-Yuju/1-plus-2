@@ -6,6 +6,8 @@
     "scope": "Original cell1, quarter3/group0: 23 outside columns vanish, and 112 terms split into 18 in-slice, 71 outside nonzero and 23 zero terms. The same divisor case is retained. A numerical bound for the 71 outside nonzero terms is still a premise. No complete cell is added."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v31-20261205T160322968018Z/run1-socrates-outside-zero-review/reports/CONTROLLER-VERIFICATION.json",

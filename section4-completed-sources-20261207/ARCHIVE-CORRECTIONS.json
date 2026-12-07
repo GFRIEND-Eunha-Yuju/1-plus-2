@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-07",
+  "prior_commit": "8789876c4bc58b60fa39449f3f2edcb922d535e5",
+  "new_per_package_source_files": 153,
+  "non_selected_historical_source_files_removed_from_current_archive": 10,
+  "history_rewritten": false,
+  "proof_acceptance_changed": false,
+  "accepted_checkpoint_changed": false,
+  "source_byte_contents_edited": false,
+  "source_corrections": [
+    {
+      "package": "run_one_actual_principal_group3",
+      "sha256": "6aa418d6a1d636bbceea70aa40680bbfeacf18cafea98f3663e850db25b1928d",
+      "removed_archive_paths": [
+        "packages/run_one_actual_principal_group3/sources/6aa418d6a1d636bb/TripleRun1CoarseG3Actual435.lean"
+      ],
+      "original_logical_paths": [
+        "g3-actual/g3-actual-delivery25/provenance/acceptance/coarse-g3-actual02/source/TripleRun1CoarseG3Actual435.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/coarse-g3-actual24-small01/reports/PASS.json#/artifacts-and-final_verifier",
+      "selection_origin_sha256": "18f06e332ab7e893a244e9a8b5d7ce27370768c8f60513c9702a68927e5056b1"
+    },
+    {
+      "package": "source_four_family_full_signed_production",
+      "sha256": "75efac0fdbf300185f4b4618b185537371e81bed41d053e8f0afb644a30a4d91",
+      "removed_archive_paths": [
+        "packages/source_four_family_full_signed_production/sources/75efac0fdbf30018/audit01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production/reports/audit01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+    },
+    {
+      "package": "source_four_family_full_signed_production",
+      "sha256": "cd4ba552a15871a10b143dc5b9235b74552a5e31b8f3a18b156a71800517adc9",
+      "removed_archive_paths": [
+        "packages/source_four_family_full_signed_production/sources/cd4ba552a15871a1/base01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production/source/base01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+    },
+    {
+      "package": "source_signed_production_complete_characters",
+      "sha256": "2cbe0249aca4b4b7710de2cf56fb87ce1d3a40bd824806b5aabe7b1c2e88408a",
+      "removed_archive_paths": [
+        "packages/source_signed_production_complete_characters/sources/2cbe0249aca4b4b7/audit01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production-characters01/reports/audit01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "2bb07d69e623b36ffef1f3a901e29d259973a918f487063a94b74083e85dd842"
+    },
+    {
+      "package": "source_signed_production_complete_characters",
+      "sha256": "89745998f405db553b480205d00044641c142946da5a67f3bc3baec7c071b42d",
+      "removed_archive_paths": [
+        "packages/source_signed_production_complete_characters/sources/89745998f405db55/imports01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production-characters01/reports/imports01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "2bb07d69e623b36ffef1f3a901e29d259973a918f487063a94b74083e85dd842"
+    },
+    {
+      "package": "source_signed_production_exact_boundary",
+      "sha256": "d3632442009ae3e36f00821d289de1f3bab97d2379ad62ffa12874486b6765fa",
+      "removed_archive_paths": [
+        "packages/source_signed_production_exact_boundary/sources/d3632442009ae3e3/audit01.source.lean"
+      ],
+      "original_logical_paths": [
+        "boundary/reports/audit01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819"
+    },
+    {
+      "package": "source_signed_production_exact_boundary",
+      "sha256": "dd15e3b2c696203335fdf73b5a78ed74e49b4aec24db60efffb19059a4813ce5",
+      "removed_archive_paths": [
+        "packages/source_signed_production_exact_boundary/sources/dd15e3b2c6962033/main01.source.lean"
+      ],
+      "original_logical_paths": [
+        "boundary/reports/main01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "sha256": "a16f9469975e20b9c337b5ed22b6e9cd26c39a99529c6901efbfeff7cd194ef0",
+      "removed_archive_paths": [
+        "packages/source_signed_production_q_only_gate/sources/a16f9469975e20b9/main02.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production-prime-gate01/reports/main02.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "15d5ac155d14ddc4b1573459dae6af1d7a1d51363e65d4be5314583cf00e6e7e"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "sha256": "a51d2bf5efc17d6270d092660b0a042fea7e66fe134c807fb25cd96dc2277486",
+      "removed_archive_paths": [
+        "packages/source_signed_production_q_only_gate/sources/a51d2bf5efc17d62/audit01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production-prime-gate01/reports/audit01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "15d5ac155d14ddc4b1573459dae6af1d7a1d51363e65d4be5314583cf00e6e7e"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "sha256": "e1afca7d827a09396632f0e838a43a2b562e89cea22fd5f62affff6d4ca4fe4f",
+      "removed_archive_paths": [
+        "packages/source_signed_production_q_only_gate/sources/e1afca7d827a0939/main01.source.lean"
+      ],
+      "original_logical_paths": [
+        "signed-production-prime-gate01/reports/main01.source.lean"
+      ],
+      "reason": "Historical failed, exploratory or superseded source outside the exact accepted source allowlist. Not a newly invalidated proof.",
+      "selection_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256",
+      "selection_origin_sha256": "15d5ac155d14ddc4b1573459dae6af1d7a1d51363e65d4be5314583cf00e6e7e"
+    }
+  ],
+  "scope": "Archive selection correction only. Some earlier mixed snapshots included failed attempt or exploratory source bytes. Current selection uses exact receipt-bound source allowlists for those components. The prior Git commits remain in repository history."
+}

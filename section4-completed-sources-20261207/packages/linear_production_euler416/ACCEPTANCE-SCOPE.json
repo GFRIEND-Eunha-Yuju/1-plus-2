@@ -7,6 +7,8 @@
     "proof_boundary": "Fixed top416 Euler and true source-mass lower bounds, rational scale enclosure, and actual normalized all-N main lowerFee <=184550 times the genuine mainScaledCount2173 on logN in [4350,4400]. The scaled-count integer bound and all middle/square/additive budget obligations remain. Four formal phases, 14 stages, 45 owned declarations audited and six targets independently replayed; the controller only verifies existing bytes/logs and current remote hashes, not another Lean run or full dependency-closure rescan."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/production-euler416-review/LOCAL-VERIFICATION.json",

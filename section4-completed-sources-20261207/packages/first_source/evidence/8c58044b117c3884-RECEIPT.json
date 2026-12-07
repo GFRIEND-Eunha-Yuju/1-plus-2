@@ -1,0 +1,136 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "8c58044b117c3884dad7e9671af99f50648ee936c5a7e4ab4bcada2c35805d86",
+  "original_bytes": 6257,
+  "original_role": "previously_omitted_supplement_receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-ordinary-source-reconciled/accepted/supplement/reports/acceptance01/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "artifacts": {
+      "lib/AuditInspectFirstCellOrdinarySource.olean": {
+        "bytes": 2864,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/lib/AuditInspectFirstCellOrdinarySource.olean",
+        "sha256": "974f52b97b4b96476e3de963a46fb3e731298e85527d2b9188cb43d4e786dabf"
+      },
+      "lib/InspectFirstCellOrdinarySource.olean": {
+        "bytes": 3160,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/lib/InspectFirstCellOrdinarySource.olean",
+        "sha256": "4b746912a8112863b283c9e591ae3ad1f6124e20cbe5326d2772d03bd6224a12"
+      }
+    },
+    "audit_scope": "Full non-exporting owning-module scan of both frozen main and audit, including stored private/generated; recursive collectAxioms; separate inspection of new inspector and audit current declarations",
+    "checked_at": "2026-12-04T20:27:57.103258+00:00",
+    "dependencies_stable": true,
+    "dependency_manifest_sha256": "d5cd1cc2b6d7ee48dbd19d0739add3e1cfae3f6878c22f904dc31a96b6f994f0",
+    "elapsed_seconds": 397.27,
+    "formal_attempt": "acceptance01",
+    "imported_declarations": [
+      {
+        "axioms": "[propext,",
+        "module": "Section4Integration.FirstCellOrdinarySource",
+        "name": "Section4Integration.FirstCellOrdinarySource.firstCell_source_ordinary_lower"
+      }
+    ],
+    "imported_owned_counts": {
+      "AuditFirstCellOrdinarySource": 0,
+      "Section4Integration.FirstCellOrdinarySource": 1
+    },
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/lib",
+    "limitations": "Provenance/audit supplement only. Does not establish a new inequality or new paper-cell result. Zero stored audit declarations is reported literally, not as separately replayed anonymous examples.",
+    "new_inspector_owned_counts": {
+      "AuditInspectFirstCellOrdinarySource": 0,
+      "InspectFirstCellOrdinarySource": 0
+    },
+    "overlay_sha256": "58f4e0269101c216370d6c88bc153234d9c94ecac7e1198b3e85596e833e8c15",
+    "parent": {
+      "conflicts": 0,
+      "parent": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-ordinary-source/attempt01",
+      "parent_audit_sha256": "19d9f783f504d541843bcf055864b52af489c4064b19cd1549c3eb1684c405bd",
+      "parent_dependency_records": 474431,
+      "parent_main_sha256": "30d19e2cdb646fe2e6798e3ef2d81b5d6e012bb029097e2e89869d2d18ac5a62",
+      "parent_receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-ordinary-source/attempt01/reports/RECEIPT.json",
+      "parent_receipt_sha256": "e245816ad982bbb697578f3b58d04510bc188c782a71ffd70382356ac84c62f0",
+      "pinned_records": 584369,
+      "scope": "Read-only imported-owned supplement, no parent compile/replay; exact per-file overlay",
+      "selected_files": 109920,
+      "unique_resolved_files": 110124
+    },
+    "parent_rebuilt": false,
+    "parent_receipt_source_artifacts_stable": true,
+    "parent_replayed": false,
+    "phase_exit_codes": {
+      "audit_compile": 0,
+      "audit_replay": 0,
+      "main_compile": 0,
+      "main_replay": 0
+    },
+    "resources": {
+      "address_space_kib": 16777216,
+      "cpu": "40-43",
+      "data_kib": 16777216,
+      "lean_heap_mib": 12288,
+      "minimum_required_mem_available_kib": 318767104,
+      "threads": 2,
+      "timeout_seconds": 600
+    },
+    "selected_dependency_records": 584369,
+    "source_pins_sha256": "54142c7e58f079f0d64821a7b78e198bbbe84ab50306b67ff5931f7711c7695c",
+    "source_stable": true,
+    "stages": [
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/logs/acceptance01/00-verify-parent-and-prepare-overlay.log",
+        "maximum_rss_kib": 1528996,
+        "minimum_mem_available_kib": 1249117492,
+        "seconds": 239.111,
+        "sha256": "81b7e90eb051f6b4c48819d601819a1a54a1d1da0ac9af9ca9b99217cbd00639",
+        "stage": "00-verify-parent-and-prepare-overlay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/logs/acceptance01/01-compile-imported-owned-inspector.log",
+        "maximum_rss_kib": 8771992,
+        "minimum_mem_available_kib": 1252686144,
+        "seconds": 6.505,
+        "sha256": "45fdeaa2d31bea275eb23f52c8c2a6dd1fe38ad5355ef389a1c2b2b2cb2e875b",
+        "stage": "01-compile-imported-owned-inspector"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/logs/acceptance01/02-compile-new-inspector-audit.log",
+        "maximum_rss_kib": 8752884,
+        "minimum_mem_available_kib": 1252901380,
+        "seconds": 5.506,
+        "sha256": "6922615f08c1aa83bc204c372e40c3ed144b9992a63e7724e51dfb9988404ed4",
+        "stage": "02-compile-new-inspector-audit"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/logs/acceptance01/03-replay-new-inspector.log",
+        "maximum_rss_kib": 8078072,
+        "minimum_mem_available_kib": 1251977868,
+        "seconds": 9.008,
+        "sha256": "8a038df25685311b04303406e3ac287ded3760931b1f35703d5d249d7663d5be",
+        "stage": "03-replay-new-inspector"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/firstcell-ordinary-source-import-audit/attempt01/logs/acceptance01/04-replay-new-inspector-audit.log",
+        "maximum_rss_kib": 8081500,
+        "minimum_mem_available_kib": 1252396320,
+        "seconds": 8.508,
+        "sha256": "331cc014a5a2eba780bac4e6d89a18b98c2a7c3e0f0d8af995b36cf25261c9aa",
+        "stage": "04-replay-new-inspector-audit"
+      }
+    ],
+    "status": "PASS",
+    "unique_resolved_files_checked": 110124,
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  }
+}

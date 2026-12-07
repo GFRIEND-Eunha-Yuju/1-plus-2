@@ -35,6 +35,8 @@
     "proof_boundary": "Exact original paperCells 102..129 ordinary side only, original source cutoffs and printed budget. All 92 new main/audit modules compiled and exactly replayed; 91 mathematics modules recursively audited. Frozen external dependency closure not independently replayed. The 68MiB dependency metadata remains remote and was hash-checked at collection. Historical parent AS48GiB; current formal run AS16GiB."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/plain-ordinary102-transport01/accepted/LOCAL-VERIFICATION.json",

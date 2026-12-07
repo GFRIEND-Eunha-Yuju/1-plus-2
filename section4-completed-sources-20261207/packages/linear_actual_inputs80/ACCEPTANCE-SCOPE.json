@@ -6,6 +6,8 @@
     "proof_boundary": "Pinned local small evidence and all 201 current owned artifact/source records plus 196 stage logs rehashed. Full 47057-record inherited dependency manifest NOT rescanned; no new Lean replay; no complete original source-cell budget."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/actual-input80-review/LOCAL-VERIFICATION.json",

@@ -73,6 +73,8 @@
     "control_telemetry_note": "Review launcher applied nice(10) before main applied another nice(10); nominal nice10 in the review means minimum10, not a sampled exact niceness. Final niceness/PID were not sampled by that launcher. AS/DATA1GiB and no Lean apply to this review."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v58-20261206T150442277952Z/triples-index1/reports/CONTROLLER-VERIFICATION.json",

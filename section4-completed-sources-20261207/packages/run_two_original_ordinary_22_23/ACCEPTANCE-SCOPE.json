@@ -11,6 +11,8 @@
     "note": "No new GRH hypothesis or assertion added here; previously accepted CheckedGRH contract unchanged."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-22-23-20261205T142113731783Z/packet/reports/RECEIPT.json",

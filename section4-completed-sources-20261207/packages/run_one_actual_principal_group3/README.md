@@ -2,6 +2,6 @@
 
 Historical status: `PASS_RECORDED_ACTUAL_G3_EVIDENCE_ONLY`.
 
-5 unique Lean source bytes archived. See `ACCEPTANCE-SCOPE.json` for the precise scope.
+4 unique Lean source bytes archived. See `ACCEPTANCE-SCOPE.json` for the precise scope.
 
 No new proof run was performed. Conditional hypotheses and historical exceptions remain.

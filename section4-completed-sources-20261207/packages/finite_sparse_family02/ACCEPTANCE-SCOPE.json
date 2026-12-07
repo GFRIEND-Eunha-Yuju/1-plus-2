@@ -171,6 +171,8 @@
     "cardinality_numeral_accepted": false
   },
   "archive_caveat": "Sparse represented family only; no continuous coverage and no external |P|² claim.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/finite-family02-review01/reports/ACCEPTED.json",

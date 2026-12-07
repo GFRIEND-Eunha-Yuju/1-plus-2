@@ -8,5 +8,10 @@
     "archive_path": "packages/first_source/evidence/e245816ad982bbb6-RECEIPT.json",
     "original_sha256": "e245816ad982bbb697578f3b58d04510bc188c782a71ffd70382356ac84c62f0",
     "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/first_source/evidence/8c58044b117c3884-RECEIPT.json",
+    "original_sha256": "8c58044b117c3884dad7e9671af99f50648ee936c5a7e4ab4bcada2c35805d86",
+    "original_role": "previously_omitted_supplement_receipt"
   }
 ]

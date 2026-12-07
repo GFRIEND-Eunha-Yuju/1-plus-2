@@ -6,6 +6,8 @@
     "scope": "Fixed top416 count and actual main fee only. Candidate original cell2014; adds zero ordinary source cells and zero complete cells."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/count416-review01/reports/CONTROLLER-VERIFICATION.json",

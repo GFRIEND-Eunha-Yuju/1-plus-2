@@ -12,6 +12,8 @@
     "legacy_resource_note": "This frozen acceptance used Lean -M16384, AS/DATA <=16GiB. New attempts must use -M12288; existing evidence is preserved without rerunning."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/run2-r-all-review/accepted/CONTROLLER-VERIFICATION.json",
@@ -20,6 +22,6 @@
       "role": "local_verification"
     }
   ],
-  "archived_unique_sources": 0,
+  "archived_unique_sources": 10,
   "necessary_import_sources_complete": false
 }

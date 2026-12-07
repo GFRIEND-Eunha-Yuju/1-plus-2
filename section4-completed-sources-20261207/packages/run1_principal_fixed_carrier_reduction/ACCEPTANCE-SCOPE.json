@@ -10,6 +10,8 @@
     "proof_boundary": "Exact retained-mass and fixed-carrier reduction component only. Four finite numerical principal inequalities are still unproved. Current owned/source/log hashes and parent receipts verified; the full inherited closure was not rehashed by this collector and no Lean replay was repeated. Historical resource guard setting is reported separately from observed memory headroom."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/run1-principal-mass-review/accepted/CONTROLLER-VERIFICATION.json",

@@ -6,6 +6,8 @@
     "proof_boundary": "New literal prime intervals and exact reciprocal/count moments only. No endpoint-floor binding, source interval, or original-cell numeric budget; adds zero cells."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/run-one-tail1115/words-formal01/accepted/LOCAL-VERIFICATION.json",

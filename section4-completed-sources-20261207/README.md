@@ -5,8 +5,8 @@
 ## Snapshot
 
 - Date: 2026-12-07 (Asia/Shanghai).
-- 1405 unique per-package Lean files; 1401 distinct source SHA256 values.
-- Source bytes collected for 62/151 accepted component entries. A package count is not a count of completed mathematical cells.
+- 1548 unique per-package Lean files; 1544 distinct source SHA256 values.
+- Source bytes collected for 79/151 accepted component entries. A package count is not a count of completed mathematical cells.
 - Every included Lean file was compared byte-for-byte by SHA256 with an existing source pin.
 - Accepted checkpoint SHA256: `02d8064400f2a9ef0c2f7bedf6369d9cd575ae9dd18e43787fadd809a30dd3c1`.
 - Missing routes and excluded drafts/failures are listed in `MISSING-SOURCES.json`. **The complete import closure has not been assembled or independently built.**
@@ -41,3 +41,9 @@ The original root ZIP in this repository is preserved unchanged. Toolchains, `.o
 `packages/*/evidence/` contains path-minimized copies of historical acceptance JSON. Each copy identifies the hash of the original record; that original hash is **not** claimed to be the hash of the transformed copy. Published file hashes are in `SHA256SUMS`.
 
 `verify_archive.py` checks the delivered file hashes without running Lean. `SOURCE-IMPORT-INDEX.json` is a text-level navigation aid, not an import-closure or build certificate.
+
+## Archive selection correction (2026-12-07)
+
+The first upload included 10 historical failed, exploratory or superseded source variants from mixed component snapshots. They have been removed from the current archive using exact receipt-bound source allowlists; prior Git commits are not rewritten. This correction does not change the accepted mathematical checkpoint or any original source bytes. `ARCHIVE-CORRECTIONS.json` records the removed hashes and selection evidence.
+
+The supplement adds 153 distinct per-component source files from 157 exact routes. Duplicate content is stored once per component. It also recovers 29 previously unavailable local routes via matching remote bytes and adds the previously omitted `first_source` supplemental receipt. There are still 72 component entries without collected sources, and dependency closure remains incomplete. Zero unavailable routes among the selected pins is **not** a claim that all completed work has been collected.

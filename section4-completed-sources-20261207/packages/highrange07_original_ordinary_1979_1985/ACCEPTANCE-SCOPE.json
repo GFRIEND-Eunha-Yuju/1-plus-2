@@ -15,6 +15,8 @@
     "api": "Section4Integration.HighRange07.original_cells1979_1985_ordinary"
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/highrange07/RECEIPT.json",

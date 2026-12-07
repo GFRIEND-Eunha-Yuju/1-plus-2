@@ -179,6 +179,80 @@
       "package": "cubic_source_triples"
     },
     {
+      "archive_path": "packages/finite_high4096/sources/06138e4ed7b75189/Top4096.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "FinitePrefix435.PilotPrimeProductBasis",
+        "Section4.FiniteCertificateImport"
+      ],
+      "sha256": "06138e4ed7b7518930edc6f82b4e398cd562a6ee675cb60ebc60e01eae9b87dd",
+      "package": "finite_high4096"
+    },
+    {
+      "archive_path": "packages/finite_high4096/sources/2fc4a991f1912cbb/Top4096Raw.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "HighWindow01.Top4096",
+        "Lean",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "2fc4a991f1912cbba73203117132049ae73be3d4d0bf202ba7024813894e5d7c",
+      "package": "finite_high4096"
+    },
+    {
+      "archive_path": "packages/finite_high4194304/sources/6df407445e882e63/ProductTile.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "FinitePrefix435.PilotPrimeProductBasis",
+        "Section4.FiniteCertificateImport"
+      ],
+      "sha256": "6df407445e882e6394eed69ef1624d7152bd9e94717cc9db9be501f9374f6148",
+      "package": "finite_high4194304"
+    },
+    {
+      "archive_path": "packages/finite_high4194304/sources/9b7333a89fcde310/High4194304.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Compression01.ProductTile",
+        "FinitePrefix435.WideSource22"
+      ],
+      "sha256": "9b7333a89fcde310ea6d5c5448dfc78fc476447b354eaee2dcdeddee3caa523f",
+      "package": "finite_high4194304"
+    },
+    {
+      "archive_path": "packages/finite_high4194304/sources/de428389127cd44d/High4194304Raw.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Compression01.High4194304",
+        "Lean",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "de428389127cd44d18f9feab95dc8777467950aa5cec7c0dc5f297e85b11df65",
+      "package": "finite_high4194304"
+    },
+    {
+      "archive_path": "packages/finite_prefix_splice/sources/79036a2acfec01a4/ProductPrefix564394714112Raw.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "FinitePrefix435.ProductPrefix564394714112",
+        "Lean",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "79036a2acfec01a49fd2979988a15be6f58d70d563f3286689711898907308e1",
+      "package": "finite_prefix_splice"
+    },
+    {
+      "archive_path": "packages/finite_prefix_splice/sources/ca53360b89595508/ProductPrefix564394714112.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "FinitePrefix435.ProductNext564386325506",
+        "FinitePrefix435.ProductPrefix564386325504",
+        "Section4.FiniteCover"
+      ],
+      "sha256": "ca53360b8959550879feb09571febbd68b47fc0afeff583325d5f2ea4b5be1cd",
+      "package": "finite_prefix_splice"
+    },
+    {
       "archive_path": "packages/finite_sparse_family02/sources/34b6fbd0e67ec09e/Affine.lean",
       "original_module_name_candidates": [
         "CompressionFamily02.Affine"
@@ -260,6 +334,16 @@
       ],
       "sha256": "b74f214df3a28364e1304d1c4c218fe36c252c57b7c3156cb9fe382669562b1f",
       "package": "first_cell_complete_triples"
+    },
+    {
+      "archive_path": "packages/first_cell_d15_strict_supplement/sources/5d43cfce695b187e/InspectD15ImportedOwned435.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditTripleFirstD15Joint435",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "5d43cfce695b187e399545f1e6e225a6c785e55c8352127b95a3757ea8828613",
+      "package": "first_cell_d15_strict_supplement"
     },
     {
       "archive_path": "packages/first_cell_principal_reduction/sources/3a94da1dd5524183/InspectOwnedFirstCellPrincipalWindowReduction.lean",
@@ -3134,6 +3218,36 @@
       ],
       "sha256": "ed4849f85d0190abb11d52ecfe98a60ba8536eebd516ada95018d7339923af5a",
       "package": "highrange10_original_ordinary_1968_1974"
+    },
+    {
+      "archive_path": "packages/linear_effective_column/sources/0c30fde013f3e7ac/TripleLinearEffectiveColumn435.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Section4Integration.LinearWstarIntegralBounds",
+        "Section4Integration.SourceWeightDoubleRamp"
+      ],
+      "sha256": "0c30fde013f3e7ac1de184a6d763fe03b620818e18c009a3101ea8616e834534",
+      "package": "linear_effective_column"
+    },
+    {
+      "archive_path": "packages/linear_effective_column/sources/b5360de25fe54ec7/AuditTripleLinearEffectiveColumn435.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "TripleLinearEffectiveColumn435"
+      ],
+      "sha256": "b5360de25fe54ec7a5ade396d9e039c5bf3f002ce04ea0439b7577cb0abb706d",
+      "package": "linear_effective_column"
+    },
+    {
+      "archive_path": "packages/linear_effective_column/sources/b8d2e16911f72ad5/InspectTripleLinearEffectiveColumn435.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditTripleLinearEffectiveColumn435",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "b8d2e16911f72ad5bbf9c8c5a0b46c6e2b1636a20362a418aff105e15096d5b8",
+      "package": "linear_effective_column"
     },
     {
       "archive_path": "packages/linear_production_gap_prefix128/sources/02856fb1c1c126ed/LinearIndependentTransition098.lean",
@@ -12662,6 +12776,1065 @@
       "package": "plain_original_ordinary_431_575"
     },
     {
+      "archive_path": "packages/run1_character_prefactors01/sources/279e3729395e323e/Run1CharacterPrefactors.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1CharacterPrefactors"
+      ],
+      "imports": [
+        "Mathlib.Analysis.Complex.ExponentialBounds",
+        "Mathlib.Analysis.Real.Pi.Bounds",
+        "Section4Integration.Run1MeanEulerNormalization"
+      ],
+      "sha256": "279e3729395e323ea620ccf6444a2986c00f2feaf8846ab966f2e63fc919185c",
+      "package": "run1_character_prefactors01"
+    },
+    {
+      "archive_path": "packages/run1_character_prefactors01/sources/2818f50e253f8271/AuditRun1CharacterPrefactors.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1CharacterPrefactors"
+      ],
+      "sha256": "2818f50e253f82710d8bc99e536d522478a9969de5bc5894cffd5f423b77f131",
+      "package": "run1_character_prefactors01"
+    },
+    {
+      "archive_path": "packages/run1_character_prefactors01/sources/5b22d181c4848cf9/InspectRun1CharacterPrefactors.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1CharacterPrefactors",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1CharacterPrefactors"
+      ],
+      "sha256": "5b22d181c4848cf92c03ae64424f0f7f8c9d45e13d0305a7d78fcaf7e9a1c057",
+      "package": "run1_character_prefactors01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/23c0ac96a0bfbbb2/InspectRun1Q0SquareGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1Q0SquareGroup",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1FeeRational",
+        "Section4Integration.Run1Q0ConductorRational",
+        "Section4Integration.Run1Q0SquareBudget",
+        "Section4Integration.Run1Q0SquareRows",
+        "Section4Integration.Run1Q0SquareRows00",
+        "Section4Integration.Run1Q0SquareRows01",
+        "Section4Integration.Run1Q0SquareRows02",
+        "Section4Integration.Run1Q0SquareRows03",
+        "Section4Integration.Run1Q0SquareRows04",
+        "Section4Integration.Run1Q0SquareRows05",
+        "Section4Integration.Run1Q0SquareRows06",
+        "Section4Integration.Run1Q0SquareRows07",
+        "Section4Integration.Run1Q0SquareRows08",
+        "Section4Integration.Run1Q0SquareRows09",
+        "Section4Integration.Run1Q0SquareRows10",
+        "Section4Integration.Run1Q0SquareTotal",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "23c0ac96a0bfbbb253b9231e376606e1271688684fca9c01b8c5549131c09c71",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/24170924b12bb9e5/Run1Q0SquareRows02.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows02"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "24170924b12bb9e5c3a824e5802cf81ca8a5a0eecd44023c15ec5d56427033a7",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/4db5f9ec657ed884/Run1Q0SquareRows06.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows06"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "4db5f9ec657ed884b5c552607ce71ee8bd403be9621dab972a42caa8e0619ae0",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/5459a419070c157f/Run1Q0SquareRows00.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows00"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "5459a419070c157f7c2d5b98f5a12b95b1900ac55b5962a83ac0159bb5ebd21e",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/57fa6032608b8a39/Run1Q0SquareBudget.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareBudget"
+      ],
+      "imports": [
+        "Section4Integration.Run1CharacterPrefactors",
+        "Section4Integration.Run1Q0SquareTotal"
+      ],
+      "sha256": "57fa6032608b8a39ffee6c12eec77aee262c94741db187630ad02d02733a51a8",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/5cdacbcf56bfd032/Run1Q0ConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0ConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.FirstCellPrimeLogRational",
+        "Section4Integration.Run1Q0MomentRational",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "5cdacbcf56bfd032ca60283f02913f81886740d37f08e82c59ffa2a87a19eb6f",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/5e8bcc15b48d9c34/Run1Q0SquareRows.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "imports": [
+        "Mathlib.Data.Rat.BigOperators",
+        "Section4Integration.Run1Q0ConductorRational",
+        "Section4Integration.Run1RowReduction",
+        "Section4Integration.Run1ShiftedEnvelope.Average"
+      ],
+      "sha256": "5e8bcc15b48d9c3485ce6e9b26e5a71a01b4a112c69e115eaab3c0d0d5cfc298",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/7bbe9eb1c186b918/Run1Q0SquareRows01.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows01"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "7bbe9eb1c186b918bd30c94b9c3ccf9ed675ba9db5e5b414a37490a0c62a26dd",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/8ad62cde5c2ecc07/Run1SquareFeeRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1FeeRational"
+      ],
+      "sha256": "8ad62cde5c2ecc07ea3b7d1cd42ef027ec05feed6dc9ea495b6c6f2f181067db",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/b59e2e7dadcba57e/AuditRun1Q0SquareGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1FeeRational",
+        "Section4Integration.Run1Q0ConductorRational",
+        "Section4Integration.Run1Q0SquareBudget",
+        "Section4Integration.Run1Q0SquareRows",
+        "Section4Integration.Run1Q0SquareRows00",
+        "Section4Integration.Run1Q0SquareRows01",
+        "Section4Integration.Run1Q0SquareRows02",
+        "Section4Integration.Run1Q0SquareRows03",
+        "Section4Integration.Run1Q0SquareRows04",
+        "Section4Integration.Run1Q0SquareRows05",
+        "Section4Integration.Run1Q0SquareRows06",
+        "Section4Integration.Run1Q0SquareRows07",
+        "Section4Integration.Run1Q0SquareRows08",
+        "Section4Integration.Run1Q0SquareRows09",
+        "Section4Integration.Run1Q0SquareRows10",
+        "Section4Integration.Run1Q0SquareTotal",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "b59e2e7dadcba57e11da93c4aa739aaf89f6fc49cc556c967818ba76fda38dff",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/c91945e3b4864afe/Run1Q0SquareRows10.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows10"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "c91945e3b4864afe14206eeebfc2151db07245ff7fa0cac6471c43aedc20f12d",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/ccea61c894f9aaaf/Run1Q0SquareRows09.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows09"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "ccea61c894f9aaaffb53de4a6b36b3640a0b27ad371ca93e2ffa84bde7b5cfe5",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/df37b800b8b6b230/Run1FeeRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1FeeRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1MeanLedger"
+      ],
+      "sha256": "df37b800b8b6b230f92b4e9197b780579bb821bf16f96e7e8b513a3fb49a87f0",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/e12c3b8fca9bc0db/Run1Q0SquareRows04.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows04"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "e12c3b8fca9bc0db660c66f78adb556a3905a7339a870c4d696a870e0cb6f1d3",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/f1bdff3d1e85300b/Run1Q0SquareRows08.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows08"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "f1bdff3d1e85300bd1d6dbc042843f594dedda8bb409579daffdcb1127b66e15",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/f4870c7882ac7929/Run1Q0SquareRows07.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows07"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "f4870c7882ac792985d5bdcf02b1833c2c9eb1f083aac8b84abd8aeafc10fd35",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/f654cc8f1251dc0c/Run1Q0SquareRows03.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows03"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "f654cc8f1251dc0c73ea1b662c4f8e0123f07f4598f87ec202ac84cfeef7780f",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/fd73de5be5b8227e/Run1Q0SquareRows05.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareRows05"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows"
+      ],
+      "sha256": "fd73de5be5b8227ef0b5795086bdff9f4368888b06eb5f3f5a9bf8a251967884",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_fee_rational01/sources/fe88aa286bb713a3/Run1Q0SquareTotal.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q0SquareTotal"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0SquareRows00",
+        "Section4Integration.Run1Q0SquareRows01",
+        "Section4Integration.Run1Q0SquareRows02",
+        "Section4Integration.Run1Q0SquareRows03",
+        "Section4Integration.Run1Q0SquareRows04",
+        "Section4Integration.Run1Q0SquareRows05",
+        "Section4Integration.Run1Q0SquareRows06",
+        "Section4Integration.Run1Q0SquareRows07",
+        "Section4Integration.Run1Q0SquareRows08",
+        "Section4Integration.Run1Q0SquareRows09",
+        "Section4Integration.Run1Q0SquareRows10"
+      ],
+      "sha256": "fe88aa286bb713a327ea0f66ff493318b829fabbf2fa1e6c00194cf541e9ab5c",
+      "package": "run1_fee_rational01"
+    },
+    {
+      "archive_path": "packages/run1_mean_euler01/sources/248557b0a315d2d9/Run1MeanEulerNormalization.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1MeanEulerNormalization"
+      ],
+      "imports": [
+        "Section4Integration.Run1MeanLedger",
+        "Section4Integration.SelectedSurvival"
+      ],
+      "sha256": "248557b0a315d2d98260b26163f43a7811d3f67bfb39415e0be61fb0f78ed623",
+      "package": "run1_mean_euler01"
+    },
+    {
+      "archive_path": "packages/run1_mean_euler01/sources/2ec00a8dd5ca1c95/AuditRun1MeanEuler.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1MeanEulerNormalization"
+      ],
+      "sha256": "2ec00a8dd5ca1c95be095fadfb5ba7ab052a0eebec4779c08cf0cfd4d9cc8664",
+      "package": "run1_mean_euler01"
+    },
+    {
+      "archive_path": "packages/run1_mean_euler01/sources/e00da04d486c08b5/InspectRun1MeanEuler.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1MeanEuler",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1MeanEulerNormalization"
+      ],
+      "sha256": "e00da04d486c08b527b4586ba678d47805277a4dc43eca4f0b6503659c3552a2",
+      "package": "run1_mean_euler01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/0299372d1b447011/Run1Pair2Rows07.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows07"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "0299372d1b4470110d5d79f6c18d6b17140655002e61b61eff898d3142f5c423",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/034027fd5e7d01dd/Run1Pair4Rows00.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows00"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "034027fd5e7d01ddfe3f6e86db1fe09e6eec55b8de3d079b743a4f1155254c4d",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/0f469aef0d7b9226/Run1Pair1Rows03.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows03"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "0f469aef0d7b922685f0bcbe4a1abd281d5405a8d59d8872fdc0a336a18e2f35",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/119913438fd258d4/InspectRun1PairSquareGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1PairSquareGroup",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1Pair1CandidateParams",
+        "Section4Integration.Run1Pair1Rows00",
+        "Section4Integration.Run1Pair1Rows01",
+        "Section4Integration.Run1Pair1Rows02",
+        "Section4Integration.Run1Pair1Rows03",
+        "Section4Integration.Run1Pair1Rows04",
+        "Section4Integration.Run1Pair1Rows05",
+        "Section4Integration.Run1Pair1Rows06",
+        "Section4Integration.Run1Pair1Rows07",
+        "Section4Integration.Run1Pair1Rows08",
+        "Section4Integration.Run1Pair1Rows09",
+        "Section4Integration.Run1Pair1Rows10",
+        "Section4Integration.Run1Pair1Total",
+        "Section4Integration.Run1Pair2CandidateParams",
+        "Section4Integration.Run1Pair2Rows00",
+        "Section4Integration.Run1Pair2Rows01",
+        "Section4Integration.Run1Pair2Rows02",
+        "Section4Integration.Run1Pair2Rows03",
+        "Section4Integration.Run1Pair2Rows04",
+        "Section4Integration.Run1Pair2Rows05",
+        "Section4Integration.Run1Pair2Rows06",
+        "Section4Integration.Run1Pair2Rows07",
+        "Section4Integration.Run1Pair2Rows08",
+        "Section4Integration.Run1Pair2Total",
+        "Section4Integration.Run1Pair3CandidateParams",
+        "Section4Integration.Run1Pair3Rows00",
+        "Section4Integration.Run1Pair3Rows01",
+        "Section4Integration.Run1Pair3Rows02",
+        "Section4Integration.Run1Pair3Rows03",
+        "Section4Integration.Run1Pair3Rows04",
+        "Section4Integration.Run1Pair3Rows05",
+        "Section4Integration.Run1Pair3Rows06",
+        "Section4Integration.Run1Pair3Rows07",
+        "Section4Integration.Run1Pair3Rows08",
+        "Section4Integration.Run1Pair3Total",
+        "Section4Integration.Run1Pair4CandidateParams",
+        "Section4Integration.Run1Pair4Rows00",
+        "Section4Integration.Run1Pair4Rows01",
+        "Section4Integration.Run1Pair4Rows02",
+        "Section4Integration.Run1Pair4Rows03",
+        "Section4Integration.Run1Pair4Rows04",
+        "Section4Integration.Run1Pair4Rows05",
+        "Section4Integration.Run1Pair4Rows06",
+        "Section4Integration.Run1Pair4Rows07",
+        "Section4Integration.Run1Pair4Rows08",
+        "Section4Integration.Run1Pair4Total",
+        "Section4Integration.Run1PairSquareBudget",
+        "Section4Integration.Run1PairSquareRows",
+        "Section4Integration.Run1Q1ConductorRational",
+        "Section4Integration.Run1Q2ConductorRational",
+        "Section4Integration.Run1Q3ConductorRational",
+        "Section4Integration.Run1Q4ConductorRational",
+        "Section4Integration.Run1QRestSquareRows",
+        "Section4Integration.Run1RConductorRational"
+      ],
+      "sha256": "119913438fd258d48ae9580883aff1704c75165e6c88b4a52aa9955ea35feaa7",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/17eff92c5d2b0e92/Run1Pair4Total.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Total"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4Rows00",
+        "Section4Integration.Run1Pair4Rows01",
+        "Section4Integration.Run1Pair4Rows02",
+        "Section4Integration.Run1Pair4Rows03",
+        "Section4Integration.Run1Pair4Rows04",
+        "Section4Integration.Run1Pair4Rows05",
+        "Section4Integration.Run1Pair4Rows06",
+        "Section4Integration.Run1Pair4Rows07",
+        "Section4Integration.Run1Pair4Rows08"
+      ],
+      "sha256": "17eff92c5d2b0e921124bc1725af414d53ab614ca615bb976c20245ff8d4164c",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/220e1fd85bc93864/Run1Pair4Rows04.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows04"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "220e1fd85bc938641f6cc1ab68e2a2336cc9b69d70c23e95bbfd39b62ddfa426",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/244d2866234cb4c7/Run1Pair1Rows02.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows02"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "244d2866234cb4c7da4c2d728aa776fa40107fe574cde22ed6d8324bc99b237b",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/27cfe973e255cbe9/Run1Pair1Rows07.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows07"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "27cfe973e255cbe90ff9084933aab713366e4dc5c009f5fe1166e101e4aa5fe1",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/32464c2969c7048f/Run1Pair3Rows02.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows02"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "32464c2969c7048fe9abfe9dcde93e377aee8fd34920678bed2240110754b75b",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/35877eccc46823c8/Run1Pair3Rows05.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows05"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "35877eccc46823c860ca6b91d580c556dc4b68058c4af6850008c1a3a4b8d43a",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/3903bd6ed0d1989f/Run1Pair1Total.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Total"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1Rows00",
+        "Section4Integration.Run1Pair1Rows01",
+        "Section4Integration.Run1Pair1Rows02",
+        "Section4Integration.Run1Pair1Rows03",
+        "Section4Integration.Run1Pair1Rows04",
+        "Section4Integration.Run1Pair1Rows05",
+        "Section4Integration.Run1Pair1Rows06",
+        "Section4Integration.Run1Pair1Rows07",
+        "Section4Integration.Run1Pair1Rows08",
+        "Section4Integration.Run1Pair1Rows09",
+        "Section4Integration.Run1Pair1Rows10"
+      ],
+      "sha256": "3903bd6ed0d1989f1b00b5aa76a37806432639eabeb0d0f66f302c99ddb88e5e",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/3f8380118712f36c/Run1Pair4Rows01.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows01"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "3f8380118712f36cbcc81a80b43a04c0a04fa1872aa36bf563a2f17a70fd2568",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/4a1f7c553e0cb035/Run1Pair2Total.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Total"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2Rows00",
+        "Section4Integration.Run1Pair2Rows01",
+        "Section4Integration.Run1Pair2Rows02",
+        "Section4Integration.Run1Pair2Rows03",
+        "Section4Integration.Run1Pair2Rows04",
+        "Section4Integration.Run1Pair2Rows05",
+        "Section4Integration.Run1Pair2Rows06",
+        "Section4Integration.Run1Pair2Rows07",
+        "Section4Integration.Run1Pair2Rows08"
+      ],
+      "sha256": "4a1f7c553e0cb035288b4ef014a6f2fa1e80959f6ec204569271562be587a63b",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/5020483a4444a556/Run1Pair1Rows05.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows05"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "5020483a4444a55634bf2875792aa1589ba6b71cd28ff5b43a6dd6e905a178b2",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/50b02002fc6ea8a3/Run1Pair4Rows07.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows07"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "50b02002fc6ea8a3efa5d686fbfc99341d036cb70f5a0370c27fef0b332ec3bf",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/52e212b09d0dd01d/Run1Pair2Rows01.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows01"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "52e212b09d0dd01dfa0afa9047dbca27215cd46be7615cd3500199ef5d0343e0",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/58d9db9afe6e22bd/Run1Pair2Rows04.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows04"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "58d9db9afe6e22bde326cce372b159e0a3b6defb2fbca6ea60447c5fcab1e844",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/5acfdd0ca91254c6/AuditRun1PairSquareGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1Pair1CandidateParams",
+        "Section4Integration.Run1Pair1Rows00",
+        "Section4Integration.Run1Pair1Rows01",
+        "Section4Integration.Run1Pair1Rows02",
+        "Section4Integration.Run1Pair1Rows03",
+        "Section4Integration.Run1Pair1Rows04",
+        "Section4Integration.Run1Pair1Rows05",
+        "Section4Integration.Run1Pair1Rows06",
+        "Section4Integration.Run1Pair1Rows07",
+        "Section4Integration.Run1Pair1Rows08",
+        "Section4Integration.Run1Pair1Rows09",
+        "Section4Integration.Run1Pair1Rows10",
+        "Section4Integration.Run1Pair1Total",
+        "Section4Integration.Run1Pair2CandidateParams",
+        "Section4Integration.Run1Pair2Rows00",
+        "Section4Integration.Run1Pair2Rows01",
+        "Section4Integration.Run1Pair2Rows02",
+        "Section4Integration.Run1Pair2Rows03",
+        "Section4Integration.Run1Pair2Rows04",
+        "Section4Integration.Run1Pair2Rows05",
+        "Section4Integration.Run1Pair2Rows06",
+        "Section4Integration.Run1Pair2Rows07",
+        "Section4Integration.Run1Pair2Rows08",
+        "Section4Integration.Run1Pair2Total",
+        "Section4Integration.Run1Pair3CandidateParams",
+        "Section4Integration.Run1Pair3Rows00",
+        "Section4Integration.Run1Pair3Rows01",
+        "Section4Integration.Run1Pair3Rows02",
+        "Section4Integration.Run1Pair3Rows03",
+        "Section4Integration.Run1Pair3Rows04",
+        "Section4Integration.Run1Pair3Rows05",
+        "Section4Integration.Run1Pair3Rows06",
+        "Section4Integration.Run1Pair3Rows07",
+        "Section4Integration.Run1Pair3Rows08",
+        "Section4Integration.Run1Pair3Total",
+        "Section4Integration.Run1Pair4CandidateParams",
+        "Section4Integration.Run1Pair4Rows00",
+        "Section4Integration.Run1Pair4Rows01",
+        "Section4Integration.Run1Pair4Rows02",
+        "Section4Integration.Run1Pair4Rows03",
+        "Section4Integration.Run1Pair4Rows04",
+        "Section4Integration.Run1Pair4Rows05",
+        "Section4Integration.Run1Pair4Rows06",
+        "Section4Integration.Run1Pair4Rows07",
+        "Section4Integration.Run1Pair4Rows08",
+        "Section4Integration.Run1Pair4Total",
+        "Section4Integration.Run1PairSquareBudget",
+        "Section4Integration.Run1PairSquareRows",
+        "Section4Integration.Run1Q1ConductorRational",
+        "Section4Integration.Run1Q2ConductorRational",
+        "Section4Integration.Run1Q3ConductorRational",
+        "Section4Integration.Run1Q4ConductorRational",
+        "Section4Integration.Run1QRestSquareRows",
+        "Section4Integration.Run1RConductorRational"
+      ],
+      "sha256": "5acfdd0ca91254c6822bf1bd9db070bb112ec23e2320445cb7d740ece6fd0dcf",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/5eb2fed34b0b33c1/Run1Pair3Rows01.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows01"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "5eb2fed34b0b33c170749d2bf31be52e5eb221b15bfa15ae5a4ecc6ec3799fd7",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/6aa51c98b2450cde/Run1Pair1Rows00.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows00"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "6aa51c98b2450cdeba5bffa77cf709bb1f56e1db6082bfe8ad98029c98e91824",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/73d28410acf4eb46/Run1Pair1Rows08.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows08"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "73d28410acf4eb46e3adb05c2909fcf3118f0d76765d3c0f98bf80e52df917c1",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/768132d851166062/Run1Pair2Rows02.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows02"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "768132d851166062a8244a80d58f44b183525872fcd5d4285386d646ccbf0c6b",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/76a36f13b3086a73/Run1Pair1Rows10.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows10"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "76a36f13b3086a73fd102d080870393f34e99ea933147a026febb7ef1cea935b",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/7a6aa1085e51db6a/Run1Pair1Rows09.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows09"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "7a6aa1085e51db6a98b7873b910b8ce50b7491c6038a1432d8c997e7840cbe9c",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/7d58ffbba6b28427/Run1Pair1Rows04.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows04"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "7d58ffbba6b28427b78ce885f8fa90fbe85c0905ddcd47e785fbe29e17c764ea",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/8a60e670f8bba15e/Run1Q2ConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q2ConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.FirstCellPrimeLogRational",
+        "Section4Integration.Run1Q2MomentRational",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "8a60e670f8bba15e83402b5c5f2c848cbc017dc276638cb070d606b48b6a0c41",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/910550dcf1bf93f5/Run1PairSquareBudget.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1PairSquareBudget"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1Total",
+        "Section4Integration.Run1Pair2Total",
+        "Section4Integration.Run1Pair3Total",
+        "Section4Integration.Run1Pair4Total",
+        "Section4Integration.Run1Q0SquareBudget"
+      ],
+      "sha256": "910550dcf1bf93f50184d25e47ab97a8c9845d8abf166687c96904d6992e50e1",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/99855217890d4884/Run1QRestSquareRows.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1QRestSquareRows"
+      ],
+      "imports": [
+        "Mathlib.Data.Rat.BigOperators",
+        "Section4Integration.Run1Q0ConductorRational",
+        "Section4Integration.Run1Q1ConductorRational",
+        "Section4Integration.Run1Q2ConductorRational",
+        "Section4Integration.Run1Q3ConductorRational",
+        "Section4Integration.Run1Q4ConductorRational",
+        "Section4Integration.Run1RowReduction"
+      ],
+      "sha256": "99855217890d488400ec4687a9c78a710392d767e5b02802aa1c9227aa1815b7",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/9fbdaa274791f241/Run1Pair3Rows07.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows07"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "9fbdaa274791f241ef3ac5e93729bcce4d4223f27bf024366888512edc3a86c3",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/a07c3a8575db632c/Run1Pair3Rows03.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows03"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "a07c3a8575db632c9925239ac625aa946f0d81f2416aa784f97e8f84c5224ceb",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/a1ab593d41bf2367/Run1Pair1Rows06.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows06"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "a1ab593d41bf2367c5d3888449504033700f4295b1cc3bdf7e2146894e837768",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/a1bdcbb7a0e13e9c/Run1Pair2Rows05.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows05"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "a1bdcbb7a0e13e9c14718c49d0aacfd4cdbda3da084977a278b95ead852eeb11",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/bfb4ff7ef6e0901f/Run1Pair3Rows06.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows06"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "bfb4ff7ef6e0901f893225d61a8a3cb05d9937019d2a8832ca6a2cc3c8a14f16",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/c05e986ab42fba7f/Run1Pair4Rows02.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows02"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "c05e986ab42fba7f0128cb2f24f2a423e637e5717751ad6ee02fb3049830c663",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/c2cf230a21fbc675/Run1Q3ConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q3ConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.FirstCellPrimeLogRational",
+        "Section4Integration.Run1Q3MomentRational",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "c2cf230a21fbc6759da56ec5609529d17fdd43c79797a112ffbaf35e21241b49",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/c500cd53a65b3281/Run1Pair3Rows00.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows00"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "c500cd53a65b328112d36a36c1daa4357a56d895412bf6731a6a61227d1c7d69",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/c706048e12f91196/Run1Pair2Rows00.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows00"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "c706048e12f911960cbdeb17eee99e69cf158690dab83a5bfa7e4a68a140a6a7",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/d4245c644a108ddf/Run1Pair3Rows04.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows04"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "d4245c644a108ddf3ecaaa4ddac3c811b20f6c0288f98977194168bf7e73ec70",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/da4c25319523ff20/Run1Pair4Rows08.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows08"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "da4c25319523ff206b3b40c3dce4d1ca65be5e69b70ddebb9f68ba17a2964a15",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/db18bf0d2819cad6/Run1Pair2Rows08.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows08"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "db18bf0d2819cad60dd7bf8bc222f222d8f34232bfbc619b4dd4eda05f924214",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e1538cd01d2fc655/Run1Pair3Rows08.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Rows08"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3CandidateParams"
+      ],
+      "sha256": "e1538cd01d2fc655163d274ddbe1f529ad3717d6dca5fb2ac94fbc821ece1a1a",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e1fc01565705d6df/Run1Pair4Rows03.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows03"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "e1fc01565705d6df3f240df02a0a1d0734379d0844296e5c559d8341849e9416",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e26e27d72bfbe00f/Run1Pair1Rows01.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair1Rows01"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair1CandidateParams"
+      ],
+      "sha256": "e26e27d72bfbe00fb85933c90bc7dfc30e042eeb6d536d5c40d10fb6a53085c5",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e28aa871ac123a3d/Run1PairSquareRows.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1PairSquareRows"
+      ],
+      "imports": [
+        "Section4Integration.Run1QRestSquareRows",
+        "Section4Integration.Run1RConductorRational"
+      ],
+      "sha256": "e28aa871ac123a3d7e3f87f5f750cd6fd8405bda08a51a0aef5a6e5dc00db916",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e33220266d27ad76/Run1RConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1RConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.Run1RMomentRational"
+      ],
+      "sha256": "e33220266d27ad7610f92aa5de71167e5bc91e845f7449d13c1870a2f0707fb3",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e55a5156c00cdba8/Run1Pair4Rows06.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows06"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "e55a5156c00cdba8d9cd3c41b0600efedd30f5edf9a9f9f31b4e65ec6ed412c1",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/e902015e52739902/Run1Pair2Rows06.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows06"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "e902015e5273990247d7a9bfd5b78171de428acb25c5bb19132287befca9dc3a",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/ec423dbb5edb6304/Run1Pair2Rows03.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair2Rows03"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair2CandidateParams"
+      ],
+      "sha256": "ec423dbb5edb63046b0f0223044ee25fec458f95724151b2570fb8f2ad5fa84a",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/ec4af7a58bbd868b/Run1Q1ConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q1ConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.FirstCellPrimeLogRational",
+        "Section4Integration.Run1Q1MomentRational",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "ec4af7a58bbd868b6d9b69106608b3e7b65b9089d2d1616e5d853e792380c7b3",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/f5c648ad9982b540/Run1Q4ConductorRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q4ConductorRational"
+      ],
+      "imports": [
+        "Section4Integration.FirstCellConductorProducts",
+        "Section4Integration.FirstCellPrimeLogRational",
+        "Section4Integration.Run1Q4MomentRational",
+        "Section4Integration.Run1SquareFeeRational"
+      ],
+      "sha256": "f5c648ad9982b540117e106ba5d6f9469ed13419cb59cd8a59d10252af3dc8e4",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/fb5e803a63a4ae0a/Run1Pair4Rows05.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair4Rows05"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair4CandidateParams"
+      ],
+      "sha256": "fb5e803a63a4ae0a92d3c02e24d50ba53e9b322f67564b5ed50d0becc9a552be",
+      "package": "run1_pair_square01"
+    },
+    {
+      "archive_path": "packages/run1_pair_square01/sources/ffe41c91aa7f1c2c/Run1Pair3Total.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Pair3Total"
+      ],
+      "imports": [
+        "Section4Integration.Run1Pair3Rows00",
+        "Section4Integration.Run1Pair3Rows01",
+        "Section4Integration.Run1Pair3Rows02",
+        "Section4Integration.Run1Pair3Rows03",
+        "Section4Integration.Run1Pair3Rows04",
+        "Section4Integration.Run1Pair3Rows05",
+        "Section4Integration.Run1Pair3Rows06",
+        "Section4Integration.Run1Pair3Rows07",
+        "Section4Integration.Run1Pair3Rows08"
+      ],
+      "sha256": "ffe41c91aa7f1c2cd0a7c4a62d7c7f06007c4ef30528e41b99f2e1e0c48235c5",
+      "package": "run1_pair_square01"
+    },
+    {
       "archive_path": "packages/run1_principal_actual_column_low012_g1_bin1/sources/27cae7a9cef37e4c/TripleRun1SieveMassGroup1435Data.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -12681,6 +13854,780 @@
       "package": "run1_principal_numerical_q3_g0_bin66_wrapper08"
     },
     {
+      "archive_path": "packages/run1_q_rest01/sources/356df58fcfa9cf1f/Run1QMomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1QMomentRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1Q0MomentRational",
+        "Section4Integration.Run1Q1MomentRational",
+        "Section4Integration.Run1Q2MomentRational",
+        "Section4Integration.Run1Q3MomentRational",
+        "Section4Integration.Run1Q4MomentRational"
+      ],
+      "sha256": "356df58fcfa9cf1fc94882d6769d36471e73a40c55e184b9168ec75026c0b123",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/40a0aa4b1929cdbb/AuditRun1QRest.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1Q1MomentRational",
+        "Section4Integration.Run1Q2MomentRational",
+        "Section4Integration.Run1Q3MomentRational",
+        "Section4Integration.Run1Q4MomentRational",
+        "Section4Integration.Run1QMomentRational",
+        "Section4Integration.Run1QTail408"
+      ],
+      "sha256": "40a0aa4b1929cdbb3e2a3ee28ce26fdf708501bdd096f0e8c4813ca7bc27e135",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/45edefadc6ae30c2/InspectRun1QRest.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1QRest",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1Q1MomentRational",
+        "Section4Integration.Run1Q2MomentRational",
+        "Section4Integration.Run1Q3MomentRational",
+        "Section4Integration.Run1Q4MomentRational",
+        "Section4Integration.Run1QMomentRational",
+        "Section4Integration.Run1QTail408"
+      ],
+      "sha256": "45edefadc6ae30c2925cab4b54bb5d40cbaa782db38f6bda824b3f91b185d4a2",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/554902bb67b5b3d2/Run1Q4MomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q4MomentRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1FiniteMeans",
+        "Section4Integration.Run1QTail408",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "554902bb67b5b3d22f7c52110df97e0848676c4f814e5dcd5bd20fc3d74e2c73",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/5add5d11d72adcee/Run1QTail408.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1QTail408"
+      ],
+      "imports": [
+        "FirstCellQMomentCertificates",
+        "TripleRun1QTail435"
+      ],
+      "sha256": "5add5d11d72adcee935d6d2171a5b43aaeea9afa636541addcdad6921c030ebc",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/75d3287763df9719/Run1Q2MomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q2MomentRational"
+      ],
+      "imports": [
+        "FirstCellQMomentCertificates",
+        "Section4Integration.Run1FiniteMeans",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "75d3287763df97192e4a22ab0b4394f6331a2b2ae1c7a3103958634dc671d583",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/a9f2e606a6a2d7a6/Run1Q3MomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q3MomentRational"
+      ],
+      "imports": [
+        "FirstCellQMomentCertificates",
+        "Section4Integration.Run1FiniteMeans",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "a9f2e606a6a2d7a607eb60fb9bbc997fa49936a54f682494697cfab5c8ee9653",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_q_rest01/sources/dc8e2ef004a9c21a/Run1Q1MomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1Q1MomentRational"
+      ],
+      "imports": [
+        "FirstCellQMomentCertificates",
+        "Section4Integration.Run1FiniteMeans",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "dc8e2ef004a9c21a1ffc9249f7d0eb7d67bc6d72776633ddbfd98f0d325279a3",
+      "package": "run1_q_rest01"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/2f7cfc4a78a72e0a/InspectRun1R.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1R",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1R0MomentRational",
+        "Section4Integration.Run1R0ScalarCertificates",
+        "Section4Integration.Run1RMomentCertificates",
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "2f7cfc4a78a72e0a9b31b0d1a53c0c51a77408dd0f7da20d2560a5e643526bd0",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/6b6819609a3952fb/Run1RScalarExpressions.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "imports": [
+        "Section4Integration.Run1RMomentCertificates",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "6b6819609a3952fbe98f626b9d93eb1553578a7f1d966f44c638922e3bd1984d",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/6f215d3f04cbf9a0/Run1R0MomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R0MomentRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1R0ScalarCertificates"
+      ],
+      "sha256": "6f215d3f04cbf9a0202350cf67f5c23920ab244a95af812eaa70b046abdb6132",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/84045b05909e38fd/Run1RMomentCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1RMomentCertificates"
+      ],
+      "imports": [
+        "FirstCellRMomentCertificates",
+        "Section4Integration.Run1FiniteMeans"
+      ],
+      "sha256": "84045b05909e38fd5711ac29103bc6d693e66990081fc3b08023b0fb9e5134a7",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/bc8fd76e4be06904/AuditRun1R.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1R0MomentRational",
+        "Section4Integration.Run1R0ScalarCertificates",
+        "Section4Integration.Run1RMomentCertificates",
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "bc8fd76e4be069048236a9a8641c99e24a1350fed86e24390e886f565bb482ca",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r0_review/sources/e798dbaab8640814/Run1R0ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R0ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "e798dbaab864081447dc3137d936ec7c8127a8d07d24f690d8725521b0a23728",
+      "package": "run1_r0_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/0c1f7895e0c5d836/InspectRun1RRest.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1RRest",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1R1ScalarCertificates",
+        "Section4Integration.Run1R2ScalarCertificates",
+        "Section4Integration.Run1R3ScalarCertificates",
+        "Section4Integration.Run1R4ScalarCertificates",
+        "Section4Integration.Run1RMomentRational"
+      ],
+      "sha256": "0c1f7895e0c5d836d03e50b45c495fbb7ae03a19d4d8a06fec9cf54f577ee1ba",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/2bdc9860f43b2132/Run1R1ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R1ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "2bdc9860f43b2132698255b926ba3a74e83dfad1f16e30d7f85cc3ff85b6a7e9",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/51ddca24304f742b/Run1R4ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R4ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "51ddca24304f742bd63d41e850c8968e54646bc98274435ddb536fffc0017d2f",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/9c1de5e3c1e720d2/Run1R3ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R3ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "9c1de5e3c1e720d20d938074e08cb6da4f7b1af4f7b302de6ce921f3fcad2871",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/b55f8e240203af6d/Run1RMomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1RMomentRational"
+      ],
+      "imports": [
+        "Section4Integration.Run1R0MomentRational",
+        "Section4Integration.Run1R1ScalarCertificates",
+        "Section4Integration.Run1R2ScalarCertificates",
+        "Section4Integration.Run1R3ScalarCertificates",
+        "Section4Integration.Run1R4ScalarCertificates"
+      ],
+      "sha256": "b55f8e240203af6d3c20fcee8c362a9e99f75987734c5da07119143c0c12611c",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/be8cea2ca7eb5771/AuditRun1RRest.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1R1ScalarCertificates",
+        "Section4Integration.Run1R2ScalarCertificates",
+        "Section4Integration.Run1R3ScalarCertificates",
+        "Section4Integration.Run1R4ScalarCertificates",
+        "Section4Integration.Run1RMomentRational"
+      ],
+      "sha256": "be8cea2ca7eb5771712377cd3976df2087db203c9f8df32e6a08175aea79701c",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_r_rest_review/sources/f87a5e66e4672398/Run1R2ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1R2ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run1RScalarExpressions"
+      ],
+      "sha256": "f87a5e66e46723989ca39428bd2231fa62825c14b97561aedd6124a8847b1771",
+      "package": "run1_r_rest_review"
+    },
+    {
+      "archive_path": "packages/run1_row_reduction01/sources/3223d7c21fb1f15a/AuditRun1RowReductionGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1ExceptionalSupport",
+        "Section4Integration.Run1RowReduction"
+      ],
+      "sha256": "3223d7c21fb1f15ac0a0b36dc6463886f6f3b4a473dfa3c54029ca4d8a4b0cb5",
+      "package": "run1_row_reduction01"
+    },
+    {
+      "archive_path": "packages/run1_row_reduction01/sources/369f2a1622a35345/Run1ExceptionalSupport.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1ExceptionalSupport"
+      ],
+      "imports": [
+        "Section4.PrunedFirstCellLogs",
+        "Section4Integration.Run1MeanLedger"
+      ],
+      "sha256": "369f2a1622a35345d23c5c64586670194ca6d871ac9553145df836ff0ff3551c",
+      "package": "run1_row_reduction01"
+    },
+    {
+      "archive_path": "packages/run1_row_reduction01/sources/a7703fc687cf1446/InspectRun1RowReductionGroup.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1RowReductionGroup",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1ExceptionalSupport",
+        "Section4Integration.Run1RowReduction"
+      ],
+      "sha256": "a7703fc687cf1446e66fa130811448abb9e9480b0ce0c01bd46611dda207ed81",
+      "package": "run1_row_reduction01"
+    },
+    {
+      "archive_path": "packages/run1_row_reduction01/sources/f0901d879dd545a0/Run1RowReduction.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1RowReduction"
+      ],
+      "imports": [
+        "Section4Integration.Run1ExceptionalSupport"
+      ],
+      "sha256": "f0901d879dd545a0439965d85444923bcc110fe3d2283de7a0435ba48be04ba9",
+      "package": "run1_row_reduction01"
+    },
+    {
+      "archive_path": "packages/run1_source_normalization01/sources/66ab4b82cf22bad4/InspectRun1SourceNormalization.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun1SourceNormalization",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1SourceNormalization"
+      ],
+      "sha256": "66ab4b82cf22bad4ba0a5f136d8111eb478c2d51060f433b6a4dec230e8a458b",
+      "package": "run1_source_normalization01"
+    },
+    {
+      "archive_path": "packages/run1_source_normalization01/sources/709edd831769df53/AuditRun1SourceNormalization.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run1SourceNormalization"
+      ],
+      "sha256": "709edd831769df53b837db8f6ea95cd19477025d0fe1d14e05a7b28a5b35ca5b",
+      "package": "run1_source_normalization01"
+    },
+    {
+      "archive_path": "packages/run1_source_normalization01/sources/e27bc838579dac93/Run1SourceNormalization.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run1SourceNormalization"
+      ],
+      "imports": [
+        "Section4Integration.PaperEndpoint",
+        "Section4Integration.Run1GroupedSource",
+        "Section4Integration.Run1MeanEulerNormalization"
+      ],
+      "sha256": "e27bc838579dac93ee4f502e6584da92f3ab8fb7d73dfeea44455b0a7b7d6cc0",
+      "package": "run1_source_normalization01"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/0176e0ce32c6d345/PrincipalCell2G2ColumnBlock0000.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G2ColumnData"
+      ],
+      "sha256": "0176e0ce32c6d345f4f43541054f43a8f1d956f9276afd0d7a808cf9b4940689",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/098e7049f3c42da1/PrincipalCell2G2ColumnBlock0096.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G2ColumnData"
+      ],
+      "sha256": "098e7049f3c42da193d46e183e08dbffeda64e2364c9a49bf10e1ba01e8d4751",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/0e3664542551f62b/PrincipalCell2G3ColumnBlock0096.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "0e3664542551f62be31c1d4631d5c0a5146c07bd60a5da9c5c44928adae02aea",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/45bd71c5e771d142/PrincipalCell2Contract.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "TripleRun1AllMassTable435"
+      ],
+      "sha256": "45bd71c5e771d142b818f801a295ed4837140f2ac4463df2c0c41caf8a9d8226",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/4b9bed6b5cb699df/PrincipalCell2G2ColumnBlock0064.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G2ColumnData"
+      ],
+      "sha256": "4b9bed6b5cb699df1f646f9d59031748b11c23ba08efc36ba14cf0c04e717ddc",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/4d064279701d7927/PrincipalCell2G2Actual.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2Contract",
+        "PrincipalCell2G2Column"
+      ],
+      "sha256": "4d064279701d79277b5d4d6c5b8078a6a9b2e99f62d7340a0c1f50de03046348",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/529424e7d07ccd48/PrincipalCell2G3ColumnBlock0032.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "529424e7d07ccd48b23579a4ee2719b1da5a99d39b1878eeda5a28f9e0cdc107",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/5c8e6ec0ff4018a0/PrincipalCell2G3ColumnData.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "TripleRun1ThinKernel435"
+      ],
+      "sha256": "5c8e6ec0ff4018a0a5959d824b05d33cb82d559d3836ca1c147319ef31255933",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/5d8a236570cf6afc/PrincipalCell2G3Actual.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2Contract",
+        "PrincipalCell2G3Column"
+      ],
+      "sha256": "5d8a236570cf6afc79ab4ffbd798f6c8cbbc8ca7c0bd832abb1c8d516198fb0a",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/5f53c565f6180e7c/PrincipalCell2G3ColumnBlock0000.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "5f53c565f6180e7c190344275ca032fc67efd36ee8e026382bdedb30424dcf8a",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/768186cc3675e08d/PrincipalCell2G2ColumnData.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "TripleRun1ThinKernel435"
+      ],
+      "sha256": "768186cc3675e08d6e77fc3c66e0ac8eab1b089f9a70ab6a2d5e9c8955b01169",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/7ab7ccb50581cc91/VerifyPrincipalCell2G23.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "InspectPrincipalCell2G23",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "7ab7ccb50581cc914ca95949d8fa925281a71238d2bb2de550a4f3a4fc3da619",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/7fafa5e0f1ce0ae1/InspectPrincipalCell2G23.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditPrincipalCell2G23",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "7fafa5e0f1ce0ae188a1bc2fee7af8aa49f72aaac0554ec62a0fa0195660eb7d",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/8422b771c052322b/AuditPrincipalCell2G23.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "PrincipalCell2Continuation",
+        "PrincipalCell2G2Actual",
+        "PrincipalCell2G2Column",
+        "PrincipalCell2G2ColumnBlock0000",
+        "PrincipalCell2G2ColumnBlock0032",
+        "PrincipalCell2G2ColumnBlock0064",
+        "PrincipalCell2G2ColumnBlock0096",
+        "PrincipalCell2G2ColumnBlock0128",
+        "PrincipalCell2G2ColumnData",
+        "PrincipalCell2G3Actual",
+        "PrincipalCell2G3Column",
+        "PrincipalCell2G3ColumnBlock0000",
+        "PrincipalCell2G3ColumnBlock0032",
+        "PrincipalCell2G3ColumnBlock0064",
+        "PrincipalCell2G3ColumnBlock0096",
+        "PrincipalCell2G3ColumnBlock0128",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "8422b771c052322b0c58c23cd0bdbfe4ab0f8f91bfaba9d8fcc921c8a11f4a51",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/8876364be2a14a77/PrincipalCell2API.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2G4Actual"
+      ],
+      "sha256": "8876364be2a14a778cec2e06b841583b99f63e7b5c83aa951a9d1ecf8277b11a",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/8d92c7b0880a22c6/PrincipalCell2G3ColumnBlock0064.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "8d92c7b0880a22c6d2e6b4d2df8cf0fb583809e72c506ab3685997d400088a9e",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/91775d09d601491c/PrincipalCell2G3ColumnBlock0128.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G3ColumnData"
+      ],
+      "sha256": "91775d09d601491cf068a02877476766718cb420074610bd8d3707929dab8c8e",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/a7b5ed6b32eedd16/PrincipalCell2G2ColumnBlock0128.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G2ColumnData"
+      ],
+      "sha256": "a7b5ed6b32eedd16cc3aff8d2169088522ffaf7c8f78823752b6e12394734f1b",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/ab4b4de0609ebfb4/PrincipalCell2G3Column.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2G3ColumnBlock0000",
+        "PrincipalCell2G3ColumnBlock0032",
+        "PrincipalCell2G3ColumnBlock0064",
+        "PrincipalCell2G3ColumnBlock0096",
+        "PrincipalCell2G3ColumnBlock0128",
+        "TripleRun1ThinBridge435"
+      ],
+      "sha256": "ab4b4de0609ebfb449aa03a26eeb42ea7571173763efb39c70fa8a6589a3308d",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/cc5b93ef3aef7e21/PrincipalCell2G2Column.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2G2ColumnBlock0000",
+        "PrincipalCell2G2ColumnBlock0032",
+        "PrincipalCell2G2ColumnBlock0064",
+        "PrincipalCell2G2ColumnBlock0096",
+        "PrincipalCell2G2ColumnBlock0128",
+        "TripleRun1ThinBridge435"
+      ],
+      "sha256": "cc5b93ef3aef7e21c3c2108fe66cec084d0ef8680b4c3164d7e3477d720c68d6",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/da184bad7c556719/PrincipalCell2G4Actual.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2Contract",
+        "PrincipalCell2G4Column"
+      ],
+      "sha256": "da184bad7c556719b118550702f03c509ff1578c5ad15285be6883ae6ef70195",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/de3fcd5e9ba0e62d/PrincipalCell2Continuation.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "PrincipalCell2G2Actual",
+        "PrincipalCell2G3Actual",
+        "PrincipalCell2G4Actual"
+      ],
+      "sha256": "de3fcd5e9ba0e62d6477f3ed26c375b0be271aa4b1fe698adb0770180ccad989",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_actual_principal_groups2_3/sources/f1ee58256c6b2449/PrincipalCell2G2ColumnBlock0032.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Mathlib.Tactic.IntervalCases",
+        "PrincipalCell2G2ColumnData"
+      ],
+      "sha256": "f1ee58256c6b24494d44c0bfb1934793d5dd68d38a58b4a04ad0974d02e29534",
+      "package": "run2_actual_principal_groups2_3"
+    },
+    {
+      "archive_path": "packages/run2_conditional_principal_consumer/sources/3098ae89e4d2e3f1/AuditRun2PrincipalConclusion.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run2PrincipalConclusion"
+      ],
+      "sha256": "3098ae89e4d2e3f113f39eb560c200eac4de08c913ef9c813256269fb40e12ba",
+      "package": "run2_conditional_principal_consumer"
+    },
+    {
+      "archive_path": "packages/run2_conditional_principal_consumer/sources/c62a403878978886/VerifyRun2PrincipalConclusion.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun2PrincipalConclusion",
+        "Lean.Util.CollectAxioms"
+      ],
+      "sha256": "c62a403878978886db894e190cf6fd9e6dbd9882b53dacc554c9caa28607de59",
+      "package": "run2_conditional_principal_consumer"
+    },
+    {
+      "archive_path": "packages/run2_conditional_principal_consumer/sources/ca9215a4ccdec06c/CompareRun2QuadraticBridge.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean"
+      ],
+      "sha256": "ca9215a4ccdec06c07fae2017f150885de0cd52c3394b45fbc409d1b00e1bd64",
+      "package": "run2_conditional_principal_consumer"
+    },
+    {
+      "archive_path": "packages/run2_conditional_principal_consumer/sources/cb1c8c3a1483033b/Run2PrincipalConclusion.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2PrincipalConclusion"
+      ],
+      "imports": [
+        "PrincipalCell2Contract",
+        "Section4Integration.Run1SourceNormalization",
+        "Section4Integration.Run2CharacterTotal",
+        "Section4Integration.ThirdCellOrdinarySource"
+      ],
+      "sha256": "cb1c8c3a1483033bc913811e99aa2e56e3c4ccea62c76753aa515a46aff773f1",
+      "package": "run2_conditional_principal_consumer"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/1a8e8e5f53767de0/Run2R4ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2R4ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "1a8e8e5f53767de0e30fa30a0f75346bd87f1448a649d9ad984430c276477056",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/2d956d3ae978cba3/Run2R3ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2R3ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "2d956d3ae978cba3d9f158f627fa34d9b9b9de0d2d42bff8715e8b3b70e42cbc",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/388f8383b0155291/InspectRun2R.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "AuditRun2R",
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run2R0ScalarCertificates",
+        "Section4Integration.Run2R1ScalarCertificates",
+        "Section4Integration.Run2R2ScalarCertificates",
+        "Section4Integration.Run2R3ScalarCertificates",
+        "Section4Integration.Run2R4ScalarCertificates",
+        "Section4Integration.Run2RMomentCertificates",
+        "Section4Integration.Run2RMomentRational",
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "388f8383b015529188c09f0b87c0bfa11247b16b8a65c17bd54a2b0c2681d1f8",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/3cf71734220cdb88/AuditRun2R.lean",
+      "original_module_name_candidates": [],
+      "imports": [
+        "Lean.Util.CollectAxioms",
+        "Section4Integration.Run2R0ScalarCertificates",
+        "Section4Integration.Run2R1ScalarCertificates",
+        "Section4Integration.Run2R2ScalarCertificates",
+        "Section4Integration.Run2R3ScalarCertificates",
+        "Section4Integration.Run2R4ScalarCertificates",
+        "Section4Integration.Run2RMomentCertificates",
+        "Section4Integration.Run2RMomentRational",
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "3cf71734220cdb88086efdea3b361c188741cf621d61c6f0c79bc3eea0715da9",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/644df700d87e2cbd/Run2RMomentRational.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2RMomentRational"
+      ],
+      "imports": [
+        "Section4Integration.Run2R0ScalarCertificates",
+        "Section4Integration.Run2R1ScalarCertificates",
+        "Section4Integration.Run2R2ScalarCertificates",
+        "Section4Integration.Run2R3ScalarCertificates",
+        "Section4Integration.Run2R4ScalarCertificates"
+      ],
+      "sha256": "644df700d87e2cbd084f28f7a3e7144ff42d186fe82fe1f4ebb3db1c11709943",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/7384d13d5f03db97/Run2R2ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2R2ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "7384d13d5f03db9707525ea36354cfc108ed36284c6aea3dd2068cced900486e",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/9d11ab5be48cb696/Run2RScalarExpressions.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "imports": [
+        "Section4Integration.Run2RMomentCertificates",
+        "TripleScalarExpr435"
+      ],
+      "sha256": "9d11ab5be48cb696c88125b2fb19ecac9fd6cac6020b21f253dc07e3cd2bc887",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/a91b44b64d82afa7/Run2RMomentCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2RMomentCertificates"
+      ],
+      "imports": [
+        "FirstCellRMomentCertificates",
+        "Section4Integration.Run1FiniteMeans"
+      ],
+      "sha256": "a91b44b64d82afa7a6ad764a72156cd7690d6bb694eb8a5cff089275505b8668",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/d65491dfef3bcf61/Run2R0ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2R0ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "d65491dfef3bcf61ab2686d3519c70787fd4f46291e04bcbc088c70c809519f6",
+      "package": "run2_r_all_review"
+    },
+    {
+      "archive_path": "packages/run2_r_all_review/sources/e993a1cb69aab715/Run2R1ScalarCertificates.lean",
+      "original_module_name_candidates": [
+        "Section4Integration.Run2R1ScalarCertificates"
+      ],
+      "imports": [
+        "Section4Integration.Run2RScalarExpressions"
+      ],
+      "sha256": "e993a1cb69aab715bbf718f14821bd44bbb0f26dfe966e8e734de8a74861e373",
+      "package": "run2_r_all_review"
+    },
+    {
       "archive_path": "packages/run_one_actual_principal_group3/sources/3af1954acf2b6762/VerifyRun1CoarseG3Actual24435.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -12688,43 +14635,6 @@
         "Lean.Util.CollectAxioms"
       ],
       "sha256": "3af1954acf2b6762e235903fb127bd415832d4d8fdff8c769d3119a7de2ac663",
-      "package": "run_one_actual_principal_group3"
-    },
-    {
-      "archive_path": "packages/run_one_actual_principal_group3/sources/6aa418d6a1d636bb/TripleRun1CoarseG3Actual435.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "TripleRun1AllMassTable435",
-        "TripleRun1CoarseG3FullM28N512K001435",
-        "TripleRun1CoarseG3FullM28N512K002435",
-        "TripleRun1CoarseG3FullM28N512K003435",
-        "TripleRun1CoarseG3FullM28N512K004435",
-        "TripleRun1CoarseG3FullM28N512K005435",
-        "TripleRun1CoarseG3FullM28N512K006435",
-        "TripleRun1CoarseG3FullM28N512K007435",
-        "TripleRun1CoarseG3FullM28N512K008435",
-        "TripleRun1CoarseG3FullM28N512K009435",
-        "TripleRun1CoarseG3FullM28N512K010435",
-        "TripleRun1CoarseG3FullM28N512K011435",
-        "TripleRun1CoarseG3FullM28N512K012435",
-        "TripleRun1CoarseG3FullM28N512K013435",
-        "TripleRun1CoarseG3FullM28N512K014435",
-        "TripleRun1CoarseG3FullM28N512K015435",
-        "TripleRun1CoarseG3FullM28N512K016435",
-        "TripleRun1CoarseG3FullM28N512K017435",
-        "TripleRun1CoarseG3FullM28N512K018435",
-        "TripleRun1CoarseG3FullM28N512K019435",
-        "TripleRun1CoarseG3FullM28N512K020435",
-        "TripleRun1CoarseG3FullM28N512K021435",
-        "TripleRun1CoarseG3FullM28N512K022435",
-        "TripleRun1CoarseG3FullM28N512K023435",
-        "TripleRun1CoarseG3FullM28N512K024435",
-        "TripleRun1CoarseG3FullM28N512K025435",
-        "TripleRun1CoarseG3FullM28N512K026435",
-        "TripleRun1CoarseG3FullM28N512K027435",
-        "TripleRun1CoarseG3FullM28N512K028435"
-      ],
-      "sha256": "6aa418d6a1d636bbceea70aa40680bbfeacf18cafea98f3663e850db25b1928d",
       "package": "run_one_actual_principal_group3"
     },
     {
@@ -18003,16 +19913,6 @@
       "package": "source_four_family_full_signed_production"
     },
     {
-      "archive_path": "packages/source_four_family_full_signed_production/sources/75efac0fdbf30018/audit01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "Lean.Util.CollectAxioms",
-        "SignedProductionRegrouping"
-      ],
-      "sha256": "75efac0fdbf300185f4b4618b185537371e81bed41d053e8f0afb644a30a4d91",
-      "package": "source_four_family_full_signed_production"
-    },
-    {
       "archive_path": "packages/source_four_family_full_signed_production/sources/8ee7b13d0e6c1ac9/InspectSignedProductionRegrouping.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -18020,15 +19920,6 @@
         "Lean.Util.CollectAxioms"
       ],
       "sha256": "8ee7b13d0e6c1ac9bb8943e21ade2584cd78f14d8f86b9a9d57947b2610b0a9f",
-      "package": "source_four_family_full_signed_production"
-    },
-    {
-      "archive_path": "packages/source_four_family_full_signed_production/sources/cd4ba552a15871a1/base01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "Section4Integration.SourceWeightDoubleRamp"
-      ],
-      "sha256": "cd4ba552a15871a10b143dc5b9235b74552a5e31b8f3a18b156a71800517adc9",
       "package": "source_four_family_full_signed_production"
     },
     {
@@ -18052,16 +19943,6 @@
       "package": "source_signed_production_complete_characters"
     },
     {
-      "archive_path": "packages/source_signed_production_complete_characters/sources/2cbe0249aca4b4b7/audit01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "Lean.Util.CollectAxioms",
-        "SignedProductionCharacters"
-      ],
-      "sha256": "2cbe0249aca4b4b7710de2cf56fb87ce1d3a40bd824806b5aabe7b1c2e88408a",
-      "package": "source_signed_production_complete_characters"
-    },
-    {
       "archive_path": "packages/source_signed_production_complete_characters/sources/3a64183748a4ff81/SignedProductionCharacters.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -18069,15 +19950,6 @@
         "SignedProductionBoundary"
       ],
       "sha256": "3a64183748a4ff811305cccdc38fca25b64e699797875fc2ff35917ac5307b41",
-      "package": "source_signed_production_complete_characters"
-    },
-    {
-      "archive_path": "packages/source_signed_production_complete_characters/sources/89745998f405db55/imports01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "SignedProductionBoundary"
-      ],
-      "sha256": "89745998f405db553b480205d00044641c142946da5a67f3bc3baec7c071b42d",
       "package": "source_signed_production_complete_characters"
     },
     {
@@ -18110,25 +19982,6 @@
       "package": "source_signed_production_exact_boundary"
     },
     {
-      "archive_path": "packages/source_signed_production_exact_boundary/sources/d3632442009ae3e3/audit01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "Lean.Util.CollectAxioms",
-        "SignedProductionBoundary"
-      ],
-      "sha256": "d3632442009ae3e36f00821d289de1f3bab97d2379ad62ffa12874486b6765fa",
-      "package": "source_signed_production_exact_boundary"
-    },
-    {
-      "archive_path": "packages/source_signed_production_exact_boundary/sources/dd15e3b2c6962033/main01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "SignedProductionRegrouping"
-      ],
-      "sha256": "dd15e3b2c696203335fdf73b5a78ed74e49b4aec24db60efffb19059a4813ce5",
-      "package": "source_signed_production_exact_boundary"
-    },
-    {
       "archive_path": "packages/source_signed_production_exact_boundary/sources/ff4e6ebf3a7e296d/InspectSignedProductionBoundary.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -18158,25 +20011,6 @@
       "package": "source_signed_production_q_only_gate"
     },
     {
-      "archive_path": "packages/source_signed_production_q_only_gate/sources/a16f9469975e20b9/main02.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "SignedProductionCharacters"
-      ],
-      "sha256": "a16f9469975e20b9c337b5ed22b6e9cd26c39a99529c6901efbfeff7cd194ef0",
-      "package": "source_signed_production_q_only_gate"
-    },
-    {
-      "archive_path": "packages/source_signed_production_q_only_gate/sources/a51d2bf5efc17d62/audit01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "Lean.Util.CollectAxioms",
-        "SignedProductionPrimeGate"
-      ],
-      "sha256": "a51d2bf5efc17d6270d092660b0a042fea7e66fe134c807fb25cd96dc2277486",
-      "package": "source_signed_production_q_only_gate"
-    },
-    {
       "archive_path": "packages/source_signed_production_q_only_gate/sources/db50796789a13645/InspectSignedProductionPrimeGate.lean",
       "original_module_name_candidates": [],
       "imports": [
@@ -18184,15 +20018,6 @@
         "Lean.Util.CollectAxioms"
       ],
       "sha256": "db50796789a1364574ea9fabb6100faf8e9bbb56a6a9f45dbe929c2466e7580c",
-      "package": "source_signed_production_q_only_gate"
-    },
-    {
-      "archive_path": "packages/source_signed_production_q_only_gate/sources/e1afca7d827a0939/main01.source.lean",
-      "original_module_name_candidates": [],
-      "imports": [
-        "SignedProductionCharacters"
-      ],
-      "sha256": "e1afca7d827a09396632f0e838a43a2b562e89cea22fd5f62affff6d4ca4fe4f",
       "package": "source_signed_production_q_only_gate"
     },
     {

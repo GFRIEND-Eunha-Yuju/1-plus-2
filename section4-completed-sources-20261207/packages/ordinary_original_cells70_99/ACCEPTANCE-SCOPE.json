@@ -38,6 +38,8 @@
     "api": "Section4.Tail44.paper_slice_ordinary_lower"
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/ordinary70-99/reports/verification01/RECEIPT.json",

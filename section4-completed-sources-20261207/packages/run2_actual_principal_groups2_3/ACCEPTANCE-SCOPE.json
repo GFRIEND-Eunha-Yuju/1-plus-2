@@ -91,6 +91,10 @@
     "metadata_caveat": "Final verifier resource hash was pinned after execution; other 38 stage resource hashes were recorded at execution."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [
+    "G2/G3 bounds only; G0/G1 not closed. PrincipalCell2SourceLink excluded: recorded import-resolution failure."
+  ],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/CONTROLLER-VERIFICATION.json",
@@ -99,6 +103,6 @@
       "role": "controller_verification"
     }
   ],
-  "archived_unique_sources": 0,
+  "archived_unique_sources": 23,
   "necessary_import_sources_complete": false
 }

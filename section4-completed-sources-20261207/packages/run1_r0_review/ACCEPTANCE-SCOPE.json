@@ -6,6 +6,8 @@
     "proof_boundary": "Pinned small sources/logs/receipts and current owned artifacts verified. No new Lean replay and no rehash of full inherited closure by this collector. No full source-cell budget proven."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/run1-r0-review/accepted/CONTROLLER-VERIFICATION.json",
@@ -20,6 +22,6 @@
       "role": "receipt"
     }
   ],
-  "archived_unique_sources": 0,
+  "archived_unique_sources": 6,
   "necessary_import_sources_complete": false
 }

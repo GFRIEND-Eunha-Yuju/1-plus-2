@@ -7,6 +7,8 @@
     "scope": "Review the two supplied small manifests, fixed receipts, original source/compile/replay/audit evidence and 2202 exact current paths before/after. Do not run Lean or recursively enumerate/hash/replay any frozen parent tree."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/run34-character-receive01/reports/CONTROLLER-VERIFICATION.json",

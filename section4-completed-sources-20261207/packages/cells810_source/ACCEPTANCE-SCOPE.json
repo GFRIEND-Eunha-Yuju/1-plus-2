@@ -10,6 +10,8 @@
     "proof_boundary": "Exact original ordinary source ratios for cells8-10, with the original printed budgets and no free budget hypothesis. Does not certify triples."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/cells810-ordinary-source/accepted/LOCAL-VERIFICATION.json",

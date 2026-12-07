@@ -8,6 +8,8 @@
     "proof_boundary": "Exact original paper cell19 ordinary lower bound only. Ten local payloads checked; current 30 source/control files, 29 owned objects, 58 stage logs, three pinned parent receipts and 3594 recursive owned axiom records independently rechecked. Each of the 27 mathematical and both audit/inspector replay target names checked. No new Lean replay or full transitive dependency-closure rescan. No triples or complete cell added."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/cell19-review/LOCAL-VERIFICATION.json",

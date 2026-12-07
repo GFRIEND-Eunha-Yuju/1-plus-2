@@ -12,6 +12,8 @@
     "proof_boundary": "Original eighteen-prime cutoff and full prime67 slice; all divisor branches and corrections retained. No free numerical premise. Not a triples certificate."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/run-one-tail1115/z68-transport01/accepted/LOCAL-VERIFICATION.json",

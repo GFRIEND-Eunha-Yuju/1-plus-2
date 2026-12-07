@@ -5,6 +5,8 @@
     "proof_boundary": "First original cell only. Main, audit and two source-bridge root modules replayed in selected environment; not full upstream closure replay. Explicit LowerCounting proof-body substitution with unchanged theorem types/non-theorems and absent external references to omitted helpers."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/firstcell-conclusion01/accepted/LOCAL-VERIFICATION.json",

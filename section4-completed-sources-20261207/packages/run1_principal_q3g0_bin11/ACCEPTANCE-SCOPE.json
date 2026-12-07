@@ -6,6 +6,8 @@
     "scope": "One original signed/support-masked Abel column and actual retained contribution, with the two divisor cases separate. No full slice, total principal budget, or complete cell follows."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v28-20261205T150203708452Z/run1-socrates-bin011-review/packet/bin011/PASS.json",

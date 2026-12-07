@@ -6,8 +6,6 @@
     "character_conductor_products",
     "unified_wstar",
     "paper_wstar_qr_mesh",
-    "linear_effective_column",
-    "first_cell_d15_strict_supplement",
     "first_cell_character_cover",
     "wstar_numeric_consumer_strict",
     "prime_words252254",
@@ -16,16 +14,6 @@
     "z68_original_ordinary_11_15",
     "plain_original_ordinary_102_129",
     "run_two_original_ordinary16",
-    "run1_mean_euler01",
-    "run1_character_prefactors01",
-    "run1_row_reduction01",
-    "run1_q_rest01",
-    "run1_r0_review",
-    "run1_r_rest_review",
-    "run1_fee_rational01",
-    "run1_pair_square01",
-    "run1_source_normalization01",
-    "run2_r_all_review",
     "linear_actual_inputs80",
     "run_two_original_ordinary_17_18",
     "run1_shifted_actual_group0",
@@ -69,8 +57,6 @@
     "run1_principal_local_components_batch14",
     "run1_principal_local_components_batch15q3",
     "highrange06_original_ordinary_1986_1989",
-    "run2_conditional_principal_consumer",
-    "run2_actual_principal_groups2_3",
     "highrange07_original_ordinary_1979_1985",
     "ordinary69_source_sifted_formal14",
     "run1_actual_columns_delivery38",
@@ -86,12 +72,10 @@
     "rawls_original_ordinary_718_784",
     "archimedes_original_ordinary_036_039",
     "archimedes_original_ordinary_040",
-    "rawls_original_ordinary_785_822",
-    "finite_prefix_splice",
-    "finite_high4096",
-    "finite_high4194304"
+    "rawls_original_ordinary_785_822"
   ],
-  "unavailable_pinned_sources": [
+  "unavailable_pinned_sources": [],
+  "recovered_alternative_routes": [
     {
       "package": "run2_conditional_principal_consumer",
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/Section4Integration/Run2PrincipalConclusion.lean",
@@ -104,7 +88,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/Section4Integration/Run2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/Section4Integration/Run2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/cb1c8c3a1483033b/Run2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/Section4Integration/Run2PrincipalConclusion.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -118,7 +105,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/AuditRun2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/AuditRun2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/3098ae89e4d2e3f1/AuditRun2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/AuditRun2PrincipalConclusion.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -132,7 +122,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/VerifyRun2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/VerifyRun2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/c62a403878978886/VerifyRun2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/VerifyRun2PrincipalConclusion.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -146,7 +139,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/CompareRun2QuadraticBridge.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt07/source/CompareRun2QuadraticBridge.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/ca9215a4ccdec06c/CompareRun2QuadraticBridge.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/CompareRun2QuadraticBridge.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -160,7 +156,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/AuditRun2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/AuditRun2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/3098ae89e4d2e3f1/AuditRun2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/AuditRun2PrincipalConclusion.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -174,7 +173,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/CompareRun2QuadraticBridge.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/CompareRun2QuadraticBridge.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/ca9215a4ccdec06c/CompareRun2QuadraticBridge.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/CompareRun2QuadraticBridge.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -188,7 +190,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/Section4Integration/Run2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/Section4Integration/Run2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/cb1c8c3a1483033b/Run2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/Section4Integration/Run2PrincipalConclusion.lean"
     },
     {
       "package": "run2_conditional_principal_consumer",
@@ -202,7 +207,10 @@
       "manifest_sha256": "4d546decaafcbce726253fc7d9cb7fdfb9e2ccac49a68771782cf0a6aeed2f61",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/VerifyRun2PrincipalConclusion.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/attempt08/source/VerifyRun2PrincipalConclusion.lean'",
+      "recovered_archive_path": "packages/run2_conditional_principal_consumer/sources/c62a403878978886/VerifyRun2PrincipalConclusion.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run2-principal-conclusion01/attempt08/source/VerifyRun2PrincipalConclusion.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -216,7 +224,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/parents/PrincipalCell2G4Actual.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/parents/PrincipalCell2G4Actual.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/da184bad7c556719/PrincipalCell2G4Actual.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/source/PrincipalCell2G4Actual.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -230,7 +241,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/AuditPrincipalCell2G23.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/AuditPrincipalCell2G23.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/8422b771c052322b/AuditPrincipalCell2G23.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/AuditPrincipalCell2G23.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -244,7 +258,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/InspectPrincipalCell2G23.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/InspectPrincipalCell2G23.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/7fafa5e0f1ce0ae1/InspectPrincipalCell2G23.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/InspectPrincipalCell2G23.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -258,7 +275,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2Continuation.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2Continuation.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/de3fcd5e9ba0e62d/PrincipalCell2Continuation.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2Continuation.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -272,7 +292,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2Actual.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2Actual.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/4d064279701d7927/PrincipalCell2G2Actual.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2Actual.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -286,7 +309,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2Column.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2Column.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/cc5b93ef3aef7e21/PrincipalCell2G2Column.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2Column.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -300,7 +326,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0000.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0000.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/0176e0ce32c6d345/PrincipalCell2G2ColumnBlock0000.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnBlock0000.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -314,7 +343,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0032.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0032.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/f1ee58256c6b2449/PrincipalCell2G2ColumnBlock0032.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnBlock0032.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -328,7 +360,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0064.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0064.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/4b9bed6b5cb699df/PrincipalCell2G2ColumnBlock0064.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnBlock0064.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -342,7 +377,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0096.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0096.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/098e7049f3c42da1/PrincipalCell2G2ColumnBlock0096.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnBlock0096.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -356,7 +394,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0128.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnBlock0128.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/a7b5ed6b32eedd16/PrincipalCell2G2ColumnBlock0128.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnBlock0128.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -370,7 +411,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnData.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G2ColumnData.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/768186cc3675e08d/PrincipalCell2G2ColumnData.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G2ColumnData.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -384,7 +428,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3Actual.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3Actual.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/5d8a236570cf6afc/PrincipalCell2G3Actual.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3Actual.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -398,7 +445,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3Column.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3Column.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/ab4b4de0609ebfb4/PrincipalCell2G3Column.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3Column.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -412,7 +462,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0000.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0000.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/5f53c565f6180e7c/PrincipalCell2G3ColumnBlock0000.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnBlock0000.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -426,7 +479,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0032.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0032.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/529424e7d07ccd48/PrincipalCell2G3ColumnBlock0032.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnBlock0032.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -440,7 +496,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0064.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0064.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/8d92c7b0880a22c6/PrincipalCell2G3ColumnBlock0064.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnBlock0064.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -454,7 +513,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0096.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0096.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/0e3664542551f62b/PrincipalCell2G3ColumnBlock0096.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnBlock0096.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -468,7 +530,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0128.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnBlock0128.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/91775d09d601491c/PrincipalCell2G3ColumnBlock0128.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnBlock0128.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -482,21 +547,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnData.lean'"
-    },
-    {
-      "package": "run2_actual_principal_groups2_3",
-      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2SourceLink.lean",
-      "host": "local",
-      "sha256": "4bb122f75ccee728ee4771041223854a5a60066fb8cd7de6b1d67c255ce64d1c",
-      "bytes": 2127,
-      "logical_path": "source/PrincipalCell2SourceLink.lean",
-      "origin": "accepted_component_manifest",
-      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/MANIFEST.json",
-      "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
-      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
-      "kind": "source_or_dependency",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2SourceLink.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2G3ColumnData.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/5c8e6ec0ff4018a0/PrincipalCell2G3ColumnData.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/PrincipalCell2G3ColumnData.lean"
     },
     {
       "package": "run2_actual_principal_groups2_3",
@@ -510,7 +564,10 @@
       "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
       "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
       "kind": "audit",
-      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/VerifyPrincipalCell2G23.lean'"
+      "error": "[Errno 2] No such file or directory: 'local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/VerifyPrincipalCell2G23.lean'",
+      "recovered_archive_path": "packages/run2_actual_principal_groups2_3/sources/7ab7ccb50581cc91/VerifyPrincipalCell2G23.lean",
+      "recovered_via_host": "dot3",
+      "recovered_via_path": "dot3://home/section4_zenodo_24603388_20261204/work/principal-cell2-agent/continuation-g0g3-01/source/VerifyPrincipalCell2G23.lean"
     }
   ],
   "filtered_sources": [
@@ -10923,6 +10980,231 @@
       "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/ordinary431-575-review/packet/source/Section4/Next431Tails.lean",
       "sha256": "cc9e6d272c17578559d20472c481f1dcde850bad1af33adec3b23d7aadc599f9",
       "reason": "different_component_in_shared_snapshot"
+    },
+    {
+      "package": "source_four_family_full_signed_production",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/source/base01.source.lean",
+      "host": "local",
+      "sha256": "cd4ba552a15871a10b143dc5b9235b74552a5e31b8f3a18b156a71800517adc9",
+      "bytes": 6681,
+      "logical_path": "signed-production/source/base01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/COPIED-FILES.json",
+      "manifest_sha256": "e1155d3b859dca966386ad3f407b3c3ecc08ff5daa0a9945523a4d4ff7e5cfdf",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_four_family_full_signed_production",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/audit01.source.lean",
+      "host": "local",
+      "sha256": "75efac0fdbf300185f4b4618b185537371e81bed41d053e8f0afb644a30a4d91",
+      "bytes": 6123,
+      "logical_path": "signed-production/reports/audit01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/COPIED-FILES.json",
+      "manifest_sha256": "e1155d3b859dca966386ad3f407b3c3ecc08ff5daa0a9945523a4d4ff7e5cfdf",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "audit",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_exact_boundary",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/audit01.source.lean",
+      "host": "local",
+      "sha256": "d3632442009ae3e36f00821d289de1f3bab97d2379ad62ffa12874486b6765fa",
+      "bytes": 6946,
+      "logical_path": "boundary/reports/audit01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/COPIED-FILES.json",
+      "manifest_sha256": "3ced246cef7c9f499c4153e11611fa861e959512a19d7c4985296da403fefdf4",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "audit",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_exact_boundary",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/main01.source.lean",
+      "host": "local",
+      "sha256": "dd15e3b2c696203335fdf73b5a78ed74e49b4aec24db60efffb19059a4813ce5",
+      "bytes": 6834,
+      "logical_path": "boundary/reports/main01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/COPIED-FILES.json",
+      "manifest_sha256": "3ced246cef7c9f499c4153e11611fa861e959512a19d7c4985296da403fefdf4",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_complete_characters",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/audit01.source.lean",
+      "host": "local",
+      "sha256": "2cbe0249aca4b4b7710de2cf56fb87ce1d3a40bd824806b5aabe7b1c2e88408a",
+      "bytes": 7281,
+      "logical_path": "signed-production-characters01/reports/audit01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/COPIED-FILES.json",
+      "manifest_sha256": "edc720648e831da71b30d2393e7bfc9769d1ba5b6922752e11d50917759e0e1c",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "audit",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_complete_characters",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/imports01.source.lean",
+      "host": "local",
+      "sha256": "89745998f405db553b480205d00044641c142946da5a67f3bc3baec7c071b42d",
+      "bytes": 222,
+      "logical_path": "signed-production-characters01/reports/imports01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/COPIED-FILES.json",
+      "manifest_sha256": "edc720648e831da71b30d2393e7bfc9769d1ba5b6922752e11d50917759e0e1c",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/audit01.source.lean",
+      "host": "local",
+      "sha256": "a51d2bf5efc17d6270d092660b0a042fea7e66fe134c807fb25cd96dc2277486",
+      "bytes": 7582,
+      "logical_path": "signed-production-prime-gate01/reports/audit01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/COPIED-FILES.json",
+      "manifest_sha256": "edc720648e831da71b30d2393e7bfc9769d1ba5b6922752e11d50917759e0e1c",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "audit",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/main01.source.lean",
+      "host": "local",
+      "sha256": "e1afca7d827a09396632f0e838a43a2b562e89cea22fd5f62affff6d4ca4fe4f",
+      "bytes": 8134,
+      "logical_path": "signed-production-prime-gate01/reports/main01.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/COPIED-FILES.json",
+      "manifest_sha256": "edc720648e831da71b30d2393e7bfc9769d1ba5b6922752e11d50917759e0e1c",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "source_signed_production_q_only_gate",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/main02.source.lean",
+      "host": "local",
+      "sha256": "a16f9469975e20b9c337b5ed22b6e9cd26c39a99529c6901efbfeff7cd194ef0",
+      "bytes": 8257,
+      "logical_path": "signed-production-prime-gate01/reports/main02.source.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/COPIED-FILES.json",
+      "manifest_sha256": "edc720648e831da71b30d2393e7bfc9769d1ba5b6922752e11d50917759e0e1c",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json#/source_sha256"
+    },
+    {
+      "package": "run_one_actual_principal_group3",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/g3-actual-delivery25/provenance/acceptance/coarse-g3-actual02/source/TripleRun1CoarseG3Actual435.lean",
+      "host": "local",
+      "sha256": "6aa418d6a1d636bbceea70aa40680bbfeacf18cafea98f3663e850db25b1928d",
+      "bytes": 45557,
+      "logical_path": "g3-actual/g3-actual-delivery25/provenance/acceptance/coarse-g3-actual02/source/TripleRun1CoarseG3Actual435.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/COPIED-FILES.json",
+      "manifest_sha256": "a2086b7fb885086b42304adc99a5406c69ae6fd3075b2bcfba6a9fb0e755a48d",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "not_in_accepted_component_source_allowlist",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/coarse-g3-actual24-small01/reports/PASS.json#/artifacts-and-final_verifier"
+    },
+    {
+      "package": "run2_actual_principal_groups2_3",
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/source/PrincipalCell2SourceLink.lean",
+      "host": "local",
+      "sha256": "4bb122f75ccee728ee4771041223854a5a60066fb8cd7de6b1d67c255ce64d1c",
+      "bytes": 2127,
+      "logical_path": "source/PrincipalCell2SourceLink.lean",
+      "origin": "accepted_component_manifest",
+      "manifest": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/MANIFEST.json",
+      "manifest_sha256": "0e4d428e308f89c81c3fddaae3176923c5579df368a69c73110dea953514437d",
+      "acceptance_binding": "located with accepted evidence; explicit acceptance-to-manifest hash not recovered",
+      "kind": "source_or_dependency",
+      "reason": "explicitly_excluded_failed_source_link_in_accepted_receipt",
+      "exclusion_origin": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/CONTROLLER-VERIFICATION.json#/excluded_source_link"
+    },
+    {
+      "package": "run1_pair_square01",
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01/project/Section4Integration/Run1Pair1CandidateParams.lean",
+      "host": "dot3",
+      "sha256": "d268c3495fd359583c8642c12252d562fe29428396d2e1b91ee6004b66154ee8",
+      "logical_path": "project/Section4Integration/Run1Pair1CandidateParams.lean",
+      "bytes": 745,
+      "kind": "owned",
+      "origin": "local://section4-workspace/work/controller/run1-pair-square01/accepted/CONTROLLER-VERIFICATION.json#/files_verified/project/Section4Integration/Run1Pair1CandidateParams.lean",
+      "origin_evidence_sha256": "7d871382c420543b3cdd938b787dfe723b636e88eb2963f113acf85abef19839",
+      "selection_basis": "exact accepted modules, or directly verified audit/inspect sources",
+      "source_hash_status": "declared_in_accepted_evidence; current source bytes must be rehashed by staging",
+      "source_base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01",
+      "reason": "historical_failure_or_unaccepted_path"
+    },
+    {
+      "package": "run1_pair_square01",
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01/project/Section4Integration/Run1Pair2CandidateParams.lean",
+      "host": "dot3",
+      "sha256": "66988b342033b7e73ca688e34d3540b1eaeac023ada7dc4165b2ce1aef2d10ba",
+      "logical_path": "project/Section4Integration/Run1Pair2CandidateParams.lean",
+      "bytes": 742,
+      "kind": "owned",
+      "origin": "local://section4-workspace/work/controller/run1-pair-square01/accepted/CONTROLLER-VERIFICATION.json#/files_verified/project/Section4Integration/Run1Pair2CandidateParams.lean",
+      "origin_evidence_sha256": "7d871382c420543b3cdd938b787dfe723b636e88eb2963f113acf85abef19839",
+      "selection_basis": "exact accepted modules, or directly verified audit/inspect sources",
+      "source_hash_status": "declared_in_accepted_evidence; current source bytes must be rehashed by staging",
+      "source_base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01",
+      "reason": "historical_failure_or_unaccepted_path"
+    },
+    {
+      "package": "run1_pair_square01",
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01/project/Section4Integration/Run1Pair3CandidateParams.lean",
+      "host": "dot3",
+      "sha256": "7d1c24c52620e06fce8f760f5c1c7c1411c2b8002b8ed202cd56df018cca2ab7",
+      "logical_path": "project/Section4Integration/Run1Pair3CandidateParams.lean",
+      "bytes": 741,
+      "kind": "owned",
+      "origin": "local://section4-workspace/work/controller/run1-pair-square01/accepted/CONTROLLER-VERIFICATION.json#/files_verified/project/Section4Integration/Run1Pair3CandidateParams.lean",
+      "origin_evidence_sha256": "7d871382c420543b3cdd938b787dfe723b636e88eb2963f113acf85abef19839",
+      "selection_basis": "exact accepted modules, or directly verified audit/inspect sources",
+      "source_hash_status": "declared_in_accepted_evidence; current source bytes must be rehashed by staging",
+      "source_base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01",
+      "reason": "historical_failure_or_unaccepted_path"
+    },
+    {
+      "package": "run1_pair_square01",
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01/project/Section4Integration/Run1Pair4CandidateParams.lean",
+      "host": "dot3",
+      "sha256": "4f1a6200c8047c622b70ac72df0a74ea2b975c40eacfc62e9989d06ee218663f",
+      "logical_path": "project/Section4Integration/Run1Pair4CandidateParams.lean",
+      "bytes": 745,
+      "kind": "owned",
+      "origin": "local://section4-workspace/work/controller/run1-pair-square01/accepted/CONTROLLER-VERIFICATION.json#/files_verified/project/Section4Integration/Run1Pair4CandidateParams.lean",
+      "origin_evidence_sha256": "7d871382c420543b3cdd938b787dfe723b636e88eb2963f113acf85abef19839",
+      "selection_basis": "exact accepted modules, or directly verified audit/inspect sources",
+      "source_hash_status": "declared_in_accepted_evidence; current source bytes must be rehashed by staging",
+      "source_base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01",
+      "reason": "historical_failure_or_unaccepted_path"
     }
   ]
 }

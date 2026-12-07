@@ -18,6 +18,8 @@
     "proof_boundary": "Exact original paperCells 211..221 ordinary side only, with actual support extension166..167 and all added window costs. Ten formal main/audit compile/replay stages and all 29 main-owned declarations verified from pinned evidence; current remote sources, own olean artifacts, logs, receipt and dependency-manifest bytes rehashed. CheckedGRH dependency reached. No new Lean replay and no independent replay or full rehash of the external closure. Complete cells added: zero."
   },
   "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "supplement_archival_notes": [],
+  "source_collection_complete": false,
   "evidence": [
     {
       "path": "local://section4-workspace/work/controller/plain-ordinary211-221-transport01/reports/CONTROLLER-VERIFICATION.json",

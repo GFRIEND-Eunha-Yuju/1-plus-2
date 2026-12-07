@@ -1,15 +1,29 @@
 {
   "date": "2026-12-07",
   "timezone": "Asia/Shanghai",
-  "package_lean_files": 1405,
-  "unique_package_source_hashes": 1401,
+  "package_lean_files": 1548,
+  "unique_package_source_hashes": 1544,
   "additional_numeric_baseline_lean_files": 16,
-  "total_lean_files": 1421,
-  "packages_with_some_sources": 62,
+  "total_lean_files": 1564,
+  "packages_with_some_sources": 79,
   "packages_total": 151,
+  "packages_without_sources": 72,
+  "unavailable_pinned_source_routes": 0,
+  "recovered_alternative_source_routes": 29,
   "source_collection_complete": false,
   "standalone_build_verified": false,
   "section4_complete": false,
-  "evidence_original_records_sha256_verified": 240,
-  "removed_obsolete_generated_paths": []
+  "evidence_original_records_sha256_verified": 241,
+  "removed_obsolete_generated_paths": [
+    "packages/source_signed_production_complete_characters/sources/89745998f405db55/imports01.source.lean",
+    "packages/source_signed_production_complete_characters/sources/2cbe0249aca4b4b7/audit01.source.lean",
+    "packages/source_signed_production_q_only_gate/sources/a51d2bf5efc17d62/audit01.source.lean",
+    "packages/source_signed_production_q_only_gate/sources/e1afca7d827a0939/main01.source.lean",
+    "packages/source_signed_production_q_only_gate/sources/a16f9469975e20b9/main02.source.lean",
+    "packages/source_four_family_full_signed_production/sources/75efac0fdbf30018/audit01.source.lean",
+    "packages/source_four_family_full_signed_production/sources/cd4ba552a15871a1/base01.source.lean",
+    "packages/run_one_actual_principal_group3/sources/6aa418d6a1d636bb/TripleRun1CoarseG3Actual435.lean",
+    "packages/source_signed_production_exact_boundary/sources/dd15e3b2c6962033/main01.source.lean",
+    "packages/source_signed_production_exact_boundary/sources/d3632442009ae3e3/audit01.source.lean"
+  ]
 }
