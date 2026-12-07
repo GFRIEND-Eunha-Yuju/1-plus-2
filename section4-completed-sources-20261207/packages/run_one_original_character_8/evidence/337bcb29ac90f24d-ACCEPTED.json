@@ -1,0 +1,808 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "337bcb29ac90f24d0aab079c0d35698bb70756e364f77490327b859263d392a1",
+  "original_bytes": 24954,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_INDEX8_CHARACTER",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v60-20261207T034710764135Z/character8/reports/ACCEPTED.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_INDEX8_CHARACTER",
+    "producer_receipt": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/reports/formal35/packet/RECEIPT.json",
+      "bytes": 4147,
+      "sha256": "b8acfd62cc752c5927849cefa61fb150ea43beac3f7be45ab964517a1fc7a7e8"
+    },
+    "producer_manifest": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/reports/formal35/packet/MANIFEST.json",
+      "bytes": 5065481,
+      "sha256": "a92552486aebde99ff0d1314e1aa3b0e800af99695f041e86b93ff887218fb7c"
+    },
+    "explicit_packet_files": 26837,
+    "packet_bytes": 528845879,
+    "compile_records": 1509,
+    "replay_records": 1509,
+    "owned": 32879,
+    "logical_owned": 32877,
+    "compiler_auxiliaries_excluded": [
+      "Section4Integration.Run8FullCumulativeData.sumData._unsafe_rec",
+      "Section4Integration.Run8FullDataSegments.segmentData._unsafe_rec"
+    ],
+    "per_root_source": {
+      "total": 2251,
+      "canonical": 12,
+      "pure_zero_grh": 2239
+    },
+    "original_cell": [
+      11264,
+      11296,
+      191257336,
+      172088537,
+      11590740,
+      1
+    ],
+    "exact_type": "∀ {N : ℕ}, InCell (cell 8) N → (Real.log (N:ℝ) / Section4Integration.Run1MeanEulerNormalization.sourceMass N 8) * (∑ j : Fin 5, ‖groupNonprincipal N 8 j‖) ≤ (11590740:ℝ)/10^9",
+    "source": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/project/Section4Integration/Run8FullCharacterTotal.lean",
+      "bytes": 3521,
+      "sha256": "330b708b7c46f967a7520d2697c0a183f831aab736dfa584bc3a324c0a8a3b71"
+    },
+    "object": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/lib/Section4Integration/Run8FullCharacterTotal.olean",
+      "bytes": 280136,
+      "sha256": "6ee7c681b3305ebc7a274735c2dcb50bdd867ce249ff7c22b043eabcfaa0434b"
+    },
+    "claims": {
+      "1": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/reports/CLAIMS-1.json",
+        "bytes": 1504028,
+        "sha256": "677b704e19fa03e8d800a183abe1fc7b1a29954208aad37006969dabcf3d0aba"
+      },
+      "3": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/reports/CLAIMS-3.json",
+        "bytes": 4218636,
+        "sha256": "adf806749ac54ae9358ad8d9d6ae1a83c2a2416f2a79a51f26af567e2086e44d"
+      }
+    },
+    "resource_record_count": 3024,
+    "history": {
+      "schema": "run8-original-exits-v1",
+      "classification": "ORIGINAL_CONTROLLER_INCOMPLETE_WHILE_EXTRA_IN_FLIGHT;ORIGINAL_FINAL05_FAIL_CLOSED_UNCHANGED",
+      "extra_claim_count": 647,
+      "files": {
+        "controller_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-parallel04/controller.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "controller_log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-parallel04/controller.log",
+          "sha256": "1790c83152d40eb29ca30dd85522a852d8c13383b17fa3c639715cc50fe11a70"
+        },
+        "finish_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/finish.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "finish_log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/finish.log",
+          "sha256": "27fe4c69173c64b745f917ca8b421d60a64c313d6b7b63ccc4ccc6bf6b7564ca"
+        },
+        "pipeline_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/pipeline.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        }
+      },
+      "original_statuses_rewritten": false,
+      "controller_acceptance_is_final_acceptance": false
+    },
+    "scope": "New owned modules and named direct parameter parents only; frozen inherited validation levels not upgraded; no transitive closed-view claim.",
+    "new_Lean_runs": 0,
+    "new_replays": 0,
+    "coverage_delta": {
+      "character_indices": [
+        8
+      ],
+      "ordinary": 0,
+      "triples": 0,
+      "complete": 0
+    },
+    "consumer": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/scripts/review.py",
+      "bytes": 22616,
+      "sha256": "6b6f018bb2ea6baba62da0f7dfb044644400bf89677b9d3eceeb20ce3eb20428"
+    },
+    "memory": [
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090285850624,
+        "time_utc": "2026-12-07T03:41:36.260438+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090284736512,
+        "time_utc": "2026-12-07T03:41:36.310488+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090284736512,
+        "time_utc": "2026-12-07T03:41:36.310582+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090278047744,
+        "time_utc": "2026-12-07T03:41:36.337964+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090278047744,
+        "time_utc": "2026-12-07T03:41:36.338047+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090280448000,
+        "time_utc": "2026-12-07T03:41:36.348668+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090289553408,
+        "time_utc": "2026-12-07T03:41:36.359327+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090289553408,
+        "time_utc": "2026-12-07T03:41:36.359409+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090281287680,
+        "time_utc": "2026-12-07T03:41:36.370020+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090264256512,
+        "time_utc": "2026-12-07T03:41:36.380541+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090264256512,
+        "time_utc": "2026-12-07T03:41:36.380627+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090264518656,
+        "time_utc": "2026-12-07T03:41:36.391260+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090243874816,
+        "time_utc": "2026-12-07T03:41:36.401794+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090243874816,
+        "time_utc": "2026-12-07T03:41:36.401870+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090243874816,
+        "time_utc": "2026-12-07T03:41:36.412498+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090247380992,
+        "time_utc": "2026-12-07T03:41:36.441860+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090247380992,
+        "time_utc": "2026-12-07T03:41:36.441939+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090257989632,
+        "time_utc": "2026-12-07T03:41:36.452454+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090257539072,
+        "time_utc": "2026-12-07T03:41:36.463051+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090255474688,
+        "time_utc": "2026-12-07T03:41:36.463125+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090243862528,
+        "time_utc": "2026-12-07T03:41:36.473684+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249281536,
+        "time_utc": "2026-12-07T03:41:36.484212+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249281536,
+        "time_utc": "2026-12-07T03:41:36.484287+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090258104320,
+        "time_utc": "2026-12-07T03:41:36.494969+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090260729856,
+        "time_utc": "2026-12-07T03:41:36.506336+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090260729856,
+        "time_utc": "2026-12-07T03:41:36.506410+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090267594752,
+        "time_utc": "2026-12-07T03:41:36.533930+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090260701184,
+        "time_utc": "2026-12-07T03:41:36.587147+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090260701184,
+        "time_utc": "2026-12-07T03:41:36.597889+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090260701184,
+        "time_utc": "2026-12-07T03:41:36.608614+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090270969856,
+        "time_utc": "2026-12-07T03:41:36.635111+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249109504,
+        "time_utc": "2026-12-07T03:41:36.655520+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249924608,
+        "time_utc": "2026-12-07T03:41:36.666645+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249924608,
+        "time_utc": "2026-12-07T03:41:36.666722+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090262056960,
+        "time_utc": "2026-12-07T03:41:36.677915+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090247614464,
+        "time_utc": "2026-12-07T03:41:36.689196+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249515008,
+        "time_utc": "2026-12-07T03:41:36.700701+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090249515008,
+        "time_utc": "2026-12-07T03:41:36.700775+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090233667584,
+        "time_utc": "2026-12-07T03:41:36.733787+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090226401280,
+        "time_utc": "2026-12-07T03:41:36.763935+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090227027968,
+        "time_utc": "2026-12-07T03:41:36.775180+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090229313536,
+        "time_utc": "2026-12-07T03:41:36.785836+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090205184000,
+        "time_utc": "2026-12-07T03:41:36.801853+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090216931328,
+        "time_utc": "2026-12-07T03:41:36.815132+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090219401216,
+        "time_utc": "2026-12-07T03:41:36.845404+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090219401216,
+        "time_utc": "2026-12-07T03:41:36.845492+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090221457408,
+        "time_utc": "2026-12-07T03:41:36.861617+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090222129152,
+        "time_utc": "2026-12-07T03:41:36.877729+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090222129152,
+        "time_utc": "2026-12-07T03:41:36.877809+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090206752768,
+        "time_utc": "2026-12-07T03:41:36.894009+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090207539200,
+        "time_utc": "2026-12-07T03:41:36.910061+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090207539200,
+        "time_utc": "2026-12-07T03:41:36.910143+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090203471872,
+        "time_utc": "2026-12-07T03:41:36.944196+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090206674944,
+        "time_utc": "2026-12-07T03:41:36.964491+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090206932992,
+        "time_utc": "2026-12-07T03:41:36.996715+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090203947008,
+        "time_utc": "2026-12-07T03:41:37.040701+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090192207872,
+        "time_utc": "2026-12-07T03:41:37.056714+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090192207872,
+        "time_utc": "2026-12-07T03:41:37.056798+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090210582528,
+        "time_utc": "2026-12-07T03:41:37.072994+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090188939264,
+        "time_utc": "2026-12-07T03:41:37.089244+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090228011008,
+        "time_utc": "2026-12-07T03:41:37.136951+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090198327296,
+        "time_utc": "2026-12-07T03:41:37.153165+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090177720320,
+        "time_utc": "2026-12-07T03:41:37.163546+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090157543424,
+        "time_utc": "2026-12-07T03:41:37.173999+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090168856576,
+        "time_utc": "2026-12-07T03:41:37.184722+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090169860096,
+        "time_utc": "2026-12-07T03:41:37.195114+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090171473920,
+        "time_utc": "2026-12-07T03:41:37.205821+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090178260992,
+        "time_utc": "2026-12-07T03:41:37.245872+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090183421952,
+        "time_utc": "2026-12-07T03:41:37.260398+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090167255040,
+        "time_utc": "2026-12-07T03:41:37.270754+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090167771136,
+        "time_utc": "2026-12-07T03:41:37.281134+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090169282560,
+        "time_utc": "2026-12-07T03:41:37.291433+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090171031552,
+        "time_utc": "2026-12-07T03:41:37.301797+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090171031552,
+        "time_utc": "2026-12-07T03:41:37.312173+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090170941440,
+        "time_utc": "2026-12-07T03:41:37.337181+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090171015168,
+        "time_utc": "2026-12-07T03:41:37.347528+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090171514880,
+        "time_utc": "2026-12-07T03:41:37.357888+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090189017088,
+        "time_utc": "2026-12-07T03:41:37.369560+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090167373824,
+        "time_utc": "2026-12-07T03:41:37.380955+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090167373824,
+        "time_utc": "2026-12-07T03:41:37.381029+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090154295296,
+        "time_utc": "2026-12-07T03:41:37.392616+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090158112768,
+        "time_utc": "2026-12-07T03:41:37.412360+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090155765760,
+        "time_utc": "2026-12-07T03:41:37.461098+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090155765760,
+        "time_utc": "2026-12-07T03:41:37.461182+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090172862464,
+        "time_utc": "2026-12-07T03:41:37.493633+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090179907584,
+        "time_utc": "2026-12-07T03:41:37.547013+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090204172288,
+        "time_utc": "2026-12-07T03:41:37.579399+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090205720576,
+        "time_utc": "2026-12-07T03:41:37.579481+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090209411072,
+        "time_utc": "2026-12-07T03:41:37.611818+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090214322176,
+        "time_utc": "2026-12-07T03:41:37.660787+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090149801984,
+        "time_utc": "2026-12-07T03:41:37.686383+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090129895424,
+        "time_utc": "2026-12-07T03:41:37.699661+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090125766656,
+        "time_utc": "2026-12-07T03:41:37.699741+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090107961344,
+        "time_utc": "2026-12-07T03:41:37.749155+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090114179072,
+        "time_utc": "2026-12-07T03:41:37.789466+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1089862610944,
+        "time_utc": "2026-12-07T03:41:38.994719+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090483847168,
+        "time_utc": "2026-12-07T03:41:39.070546+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090767966208,
+        "time_utc": "2026-12-07T03:41:39.148511+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090730659840,
+        "time_utc": "2026-12-07T03:41:39.208336+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090770583552,
+        "time_utc": "2026-12-07T03:41:39.285160+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090749837312,
+        "time_utc": "2026-12-07T03:41:39.366261+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090765451264,
+        "time_utc": "2026-12-07T03:41:39.442542+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090778468352,
+        "time_utc": "2026-12-07T03:41:39.502162+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090813538304,
+        "time_utc": "2026-12-07T03:41:39.689172+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090822516736,
+        "time_utc": "2026-12-07T03:41:40.580248+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090970779648,
+        "time_utc": "2026-12-07T03:41:41.478199+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090727972864,
+        "time_utc": "2026-12-07T03:41:42.281861+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090602864640,
+        "time_utc": "2026-12-07T03:41:43.074121+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090726662144,
+        "time_utc": "2026-12-07T03:41:43.880249+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090710794240,
+        "time_utc": "2026-12-07T03:41:44.633590+00:00",
+        "floor": 274877906944
+      },
+      {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1090753044480,
+        "time_utc": "2026-12-07T03:41:45.213595+00:00",
+        "floor": 274877906944
+      }
+    ],
+    "current_identity_reports": {
+      "1": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/reports/CURRENT-1.json",
+        "bytes": 8048,
+        "sha256": "2619f01ce489468b3ecd57680c9943e7f68f3044b1c1b306b705a94fda24f17f"
+      },
+      "3": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/reports/CURRENT-3.json",
+        "bytes": 23441,
+        "sha256": "ecf7dc3fd062168f8f310ce8e1331380f3ca8de3e667315b7387d9846469cea5"
+      }
+    },
+    "current_identity_count": 17984,
+    "tests": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/character-index8-review01/reports/TESTS04.json",
+      "bytes": 1847,
+      "sha256": "783184b002dd184f6e8fb1940dd151cdc966612222353f4357c84374ad81c453"
+    },
+    "time_utc": "2026-12-07T03:42:23.233095+00:00",
+    "historical_caveats": [
+      "Two exact compiler recursion companions excluded only after recorded safe-original/same-signature/module/unreachability checks; not counted as safe logical declarations.",
+      "Historical resource authorization and failed/incomplete phases retained, including successor31 post-audit MemoryError; no retroactive 1200-second assertion.",
+      "Frozen index5/6/7/Run34/Numeric inherited evidence not upgraded."
+    ],
+    "parent_parameter_receipt_sha256": "c147be4243bf8d45cf6e48104086ead1c76198dbb1c9a4a42cb4a228cdc36013",
+    "parent_parameter_inputs_sha256": "38e9afd6b0a972e4ef8cd9bec82ae8f0304c62cb6d887d5e935013efe2efae59"
+  }
+}

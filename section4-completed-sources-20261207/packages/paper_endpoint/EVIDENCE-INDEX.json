@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/paper_endpoint/evidence/ce105f237536859f-LOCAL-VERIFICATION.json",
+    "original_sha256": "ce105f237536859fac28e52dd2829dc24110e1f437a3c621a9ac82ac640380e0",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/paper_endpoint/evidence/8f7be0d13f1afea0-RECEIPT.json",
+    "original_sha256": "8f7be0d13f1afea00c7efacbf781b6b75760b2d86309a987e03b495d1343fcf3",
+    "original_role": "receipt"
+  }
+]

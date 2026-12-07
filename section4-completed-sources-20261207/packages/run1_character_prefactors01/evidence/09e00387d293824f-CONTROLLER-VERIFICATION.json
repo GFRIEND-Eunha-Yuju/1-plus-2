@@ -1,0 +1,231 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "09e00387d293824f57459643ccafd990a003558417ca64c5d43d53ff64ed3d10",
+  "original_bytes": 9113,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/run1-character-prefactors01/accepted/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "controller-grouped-small-evidence-v1",
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "recorded_at": "2026-12-05T03:41:15.986689+00:00",
+    "receipt_sha256": "2a806c1aa19deeee736c6a09a34ebcfc5ea1ca75375ea1922e92f3c2201b3ce3",
+    "receipt": "work/controller/run1-character-prefactors01/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-prefactors01/formal01",
+    "modules": [
+      "Section4Integration.Run1CharacterPrefactors"
+    ],
+    "stages_verified": 8,
+    "owned_counts": {
+      "AuditRun1CharacterPrefactors": 2,
+      "InspectRun1CharacterPrefactors": 0,
+      "Section4Integration.Run1CharacterPrefactors": 17
+    },
+    "files_verified": {
+      "logs/acceptance-01/FROZEN-RECEIPT.json": {
+        "sha256": "2a806c1aa19deeee736c6a09a34ebcfc5ea1ca75375ea1922e92f3c2201b3ce3",
+        "bytes": 23197
+      },
+      "audit/AuditRun1CharacterPrefactors.lean": {
+        "sha256": "2818f50e253f82710d8bc99e536d522478a9969de5bc5894cffd5f423b77f131",
+        "bytes": 1668
+      },
+      "inspect/InspectRun1CharacterPrefactors.lean": {
+        "sha256": "5b22d181c4848cf92c03ae64424f0f7f8c9d45e13d0305a7d78fcaf7e9a1c057",
+        "bytes": 1822
+      },
+      "logs/acceptance-01/01-inputs-before.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/01-inputs-before.log": {
+        "sha256": "526d5954dbb476090a62df303ed08aef40d1e480a13b5835fec4343f5ad4ef4a",
+        "bytes": 1859
+      },
+      "logs/acceptance-01/02-compile-Run1CharacterPrefactors.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/02-compile-Run1CharacterPrefactors.log": {
+        "sha256": "c0ab3939683d7b11dbb565f8120737833b964e7c7a0114ec5be3279629677210",
+        "bytes": 2526
+      },
+      "logs/acceptance-01/03-all-owned-audit.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/03-all-owned-audit.log": {
+        "sha256": "38b8242fcbfd53aa7618f9d4510bdf4e8509749f8f8a44cdf6cf9129939c8eca",
+        "bytes": 5194
+      },
+      "logs/acceptance-01/04-replay-Run1CharacterPrefactors.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/04-replay-Run1CharacterPrefactors.log": {
+        "sha256": "fa46104a7c6b320dcfef1fd862fb686921cc51afe733e72ac99e2292413f332e",
+        "bytes": 1566
+      },
+      "logs/acceptance-01/05-audit-replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/05-audit-replay.log": {
+        "sha256": "636571a9e79249a97c943517e8f743c1d3536396ca9ede94a973cfb23e99bd0e",
+        "bytes": 1521
+      },
+      "logs/acceptance-01/06-stored-owned-inspect.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/06-stored-owned-inspect.log": {
+        "sha256": "b3f4e4f96a78ccaca585e3466feb4c21d0dc8e4f7a9d98e0719add685f76a96b",
+        "bytes": 5279
+      },
+      "logs/acceptance-01/07-inspector-replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/07-inspector-replay.log": {
+        "sha256": "46dac96b3cb6054c29372cbce60099415098e787d8ee1461913030e4565ccd18",
+        "bytes": 1527
+      },
+      "logs/acceptance-01/08-inputs-after.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/acceptance-01/08-inputs-after.log": {
+        "sha256": "406d00df9770fa12012152460b0ce9d9c08f6ecbe023b955682cc70355f31788",
+        "bytes": 1856
+      },
+      "logs/acceptance-01/PASS.json": {
+        "sha256": "4c464a53183bc5fb468216c4cf21141020b7a55333b210d09dc215bc054a41eb",
+        "bytes": 7564
+      },
+      "logs/acceptance-01/accepted-artifacts.json": {
+        "sha256": "e6b2b6958bbc724ff5fd703194a1d7962b139f37dbb54136e6a2a12fbee48716",
+        "bytes": 2120
+      },
+      "logs/acceptance-01/dependency-stability.json": {
+        "sha256": "1a1df34c4ffde47cd3e402d09996a2b9030bea3d878fe83b3709890283dfa79d",
+        "bytes": 561
+      },
+      "logs/acceptance-01/input-snapshot/audit/AuditRun1CharacterPrefactors.lean": {
+        "sha256": "2818f50e253f82710d8bc99e536d522478a9969de5bc5894cffd5f423b77f131",
+        "bytes": 1668
+      },
+      "logs/acceptance-01/input-snapshot/inspect/InspectRun1CharacterPrefactors.lean": {
+        "sha256": "5b22d181c4848cf92c03ae64424f0f7f8c9d45e13d0305a7d78fcaf7e9a1c057",
+        "bytes": 1822
+      },
+      "logs/acceptance-01/input-snapshot/project/Section4Integration/Run1CharacterPrefactors.lean": {
+        "sha256": "279e3729395e323ea620ccf6444a2986c00f2feaf8846ab966f2e63fc919185c",
+        "bytes": 6902
+      },
+      "logs/acceptance-01/input-snapshot/scripts/env.sh": {
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5",
+        "bytes": 651
+      },
+      "logs/acceptance-01/input-snapshot/scripts/evidence.py": {
+        "sha256": "8545e5aa999756e5230b62da2e3df117bb0317161ff2b3eda35cc42575085193",
+        "bytes": 6024
+      },
+      "logs/acceptance-01/input-snapshot/scripts/guard.py": {
+        "sha256": "46a927d00175ce02778dd46b27e1698fc47b07acfe822b3ec0c4900a0c6162b4",
+        "bytes": 2035
+      },
+      "logs/acceptance-01/input-snapshot/scripts/modules.json": {
+        "sha256": "09123a7ebd9170b8a168311b8bcf328a2c295e98e3022a8ac62f465c7c76f6ff",
+        "bytes": 52
+      },
+      "logs/acceptance-01/input-snapshot/scripts/parents.json": {
+        "sha256": "4b3b2836965f30fccc51d1923a157ddc30c15070c80124df7c22b27710f81615",
+        "bytes": 314
+      },
+      "logs/acceptance-01/input-snapshot/scripts/prepare.py": {
+        "sha256": "a56c5fab17f1cc58dbf00ccd615d964ce46b571c020ca36094c0101fda076687",
+        "bytes": 1629
+      },
+      "logs/acceptance-01/input-snapshot/scripts/run.sh": {
+        "sha256": "c03167b610936d6260623631631a05a925c583e851cb7825b4cd3dd9ad285bf3",
+        "bytes": 499
+      },
+      "logs/acceptance-01/input-snapshot/scripts/seal.py": {
+        "sha256": "d3018e23ba645fbc5957c1794a70e292608bc0aab8c0c36cc37413300390dae3",
+        "bytes": 2912
+      },
+      "logs/acceptance-01/input-snapshot/scripts/validate.py": {
+        "sha256": "eb47449156b49fef6472253531e7417b265d0c584e661a59dd02ee814b19dd79",
+        "bytes": 6795
+      },
+      "logs/acceptance-01/key-inputs.json": {
+        "sha256": "8af682b32d9684181310049461f1d524b49e0a0bb2196f44fc065d28ba5fb7ad",
+        "bytes": 4395
+      },
+      "logs/acceptance-01/owned-declarations.json": {
+        "sha256": "32cc286212700956f5250f190b6011233b9e199c866b41f179a1e0b6c72257ff",
+        "bytes": 3088
+      },
+      "logs/acceptance-01/stages.json": {
+        "sha256": "afe7f48d4fff97b4a54edffb5b522b5858fe60c7b5b49c8a7f98ba015a5e670e",
+        "bytes": 2364
+      },
+      "project/Section4Integration/Run1CharacterPrefactors.lean": {
+        "sha256": "279e3729395e323ea620ccf6444a2986c00f2feaf8846ab966f2e63fc919185c",
+        "bytes": 6902
+      },
+      "scripts/env.sh": {
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5",
+        "bytes": 651
+      },
+      "scripts/evidence.py": {
+        "sha256": "8545e5aa999756e5230b62da2e3df117bb0317161ff2b3eda35cc42575085193",
+        "bytes": 6024
+      },
+      "scripts/guard.py": {
+        "sha256": "46a927d00175ce02778dd46b27e1698fc47b07acfe822b3ec0c4900a0c6162b4",
+        "bytes": 2035
+      },
+      "scripts/modules.json": {
+        "sha256": "09123a7ebd9170b8a168311b8bcf328a2c295e98e3022a8ac62f465c7c76f6ff",
+        "bytes": 52
+      },
+      "scripts/parents.json": {
+        "sha256": "4b3b2836965f30fccc51d1923a157ddc30c15070c80124df7c22b27710f81615",
+        "bytes": 314
+      },
+      "scripts/prepare.py": {
+        "sha256": "a56c5fab17f1cc58dbf00ccd615d964ce46b571c020ca36094c0101fda076687",
+        "bytes": 1629
+      },
+      "scripts/run.sh": {
+        "sha256": "c03167b610936d6260623631631a05a925c583e851cb7825b4cd3dd9ad285bf3",
+        "bytes": 499
+      },
+      "scripts/seal.py": {
+        "sha256": "d3018e23ba645fbc5957c1794a70e292608bc0aab8c0c36cc37413300390dae3",
+        "bytes": 2912
+      },
+      "scripts/validate.py": {
+        "sha256": "eb47449156b49fef6472253531e7417b265d0c584e661a59dd02ee814b19dd79",
+        "bytes": 6795
+      }
+    },
+    "omitted_full_evidence": [
+      "lib/AuditRun1CharacterPrefactors.olean",
+      "lib/InspectRun1CharacterPrefactors.olean",
+      "lib/Section4Integration/Run1CharacterPrefactors.olean",
+      "logs/acceptance-01/after-dependencies.json",
+      "logs/acceptance-01/before-dependencies.json",
+      "reports/overlay.json"
+    ],
+    "remote_receipt_and_owned_artifacts": {
+      "status": "PASS",
+      "verified_files": 4
+    },
+    "newly_completed_cells": 0,
+    "scope": "Pinned small sources/logs/receipts and current owned artifacts verified. No new Lean replay and no rehash of full inherited closure by this collector. No full source-cell budget proven.",
+    "verifier_sha256": "24a6d1c53bf66acc32aec9ba988aa60b76606cf1713159320916cff5b156d261"
+  }
+}

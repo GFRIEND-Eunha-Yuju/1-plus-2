@@ -1,0 +1,549 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "d0e2fe9ed6e4fc99197c04cee03a0e49eeb8e11696f8f432555050b2bb3efb45",
+  "original_bytes": 24915,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v38-20261205T171656424397Z/batch15q3/reports/batch15q3/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "herschel-new-leaves15-q3-controller-new-only-v1",
+    "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+    "batch": "batch15q3",
+    "verified_at_utc": "2026-12-05T17:13:49.682068+00:00",
+    "input_sha256": "e3b294b626dd8d498af208ac8ae5882c9565626eeb065ce7d7b8edd2bfa81a63",
+    "components": [
+      {
+        "name": "thin041-extra04-small01",
+        "kind": "column",
+        "qbin": 41,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin041-extra04-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin041-extra04-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin041-extra04",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin041-extra04-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin041-extra04/reports/PASS.json",
+        "source_receipt_sha256": "c66b1d869c03ecb108dd71d95fbd82a3c2f356d2784d59b1dbbc588cb494933a",
+        "source_manifest_sha256": "e6a76194766e5306223f97d97251ef85f622519e9474a2c9ae81a82f5488c3c5",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 179,
+        "original_cpus": [
+          164,
+          165
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 79,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 179,
+          "receipt_sha256": "c66b1d869c03ecb108dd71d95fbd82a3c2f356d2784d59b1dbbc588cb494933a",
+          "manifest_sha256": "e6a76194766e5306223f97d97251ef85f622519e9474a2c9ae81a82f5488c3c5",
+          "cpus": [
+            164,
+            165
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn041435.boundary_checked",
+            "TripleRun1ThinColumn041435.column_upper",
+            "TripleRun1ThinBin041Contribution435.weight_le",
+            "TripleRun1ThinBin041Contribution435.case_term_le",
+            "TripleRun1ThinBin041Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin041Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin041Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      },
+      {
+        "name": "thin043-extra04-small01",
+        "kind": "column",
+        "qbin": 43,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin043-extra04-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin043-extra04-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin043-extra04",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin043-extra04-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin043-extra04/reports/PASS.json",
+        "source_receipt_sha256": "ab80467f0f596eb65ad2b95be1491e624ddd04d436f1567b0f9b599396ee2452",
+        "source_manifest_sha256": "37b02eb64f320541a654556ce89dd32740d64deb9d03aa284f00c94515e57ec0",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 179,
+        "original_cpus": [
+          166,
+          167
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 79,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 179,
+          "receipt_sha256": "ab80467f0f596eb65ad2b95be1491e624ddd04d436f1567b0f9b599396ee2452",
+          "manifest_sha256": "37b02eb64f320541a654556ce89dd32740d64deb9d03aa284f00c94515e57ec0",
+          "cpus": [
+            166,
+            167
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn043435.boundary_checked",
+            "TripleRun1ThinColumn043435.column_upper",
+            "TripleRun1ThinBin043Contribution435.weight_le",
+            "TripleRun1ThinBin043Contribution435.case_term_le",
+            "TripleRun1ThinBin043Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin043Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin043Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      },
+      {
+        "name": "thin049-extra04-small01",
+        "kind": "column",
+        "qbin": 49,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin049-extra04-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin049-extra04-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin049-extra04",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin049-extra04-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin049-extra04/reports/PASS.json",
+        "source_receipt_sha256": "15585ab3fddd5aba330ab58e836ea147264317b973abc4b31d4b6a071cc9de74",
+        "source_manifest_sha256": "ee11e977a4d1ef0f832857a68989bb54e3a916fb8c0888eab7aeff0a051f1c50",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 179,
+        "original_cpus": [
+          178,
+          179
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 79,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 179,
+          "receipt_sha256": "15585ab3fddd5aba330ab58e836ea147264317b973abc4b31d4b6a071cc9de74",
+          "manifest_sha256": "ee11e977a4d1ef0f832857a68989bb54e3a916fb8c0888eab7aeff0a051f1c50",
+          "cpus": [
+            178,
+            179
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn049435.boundary_checked",
+            "TripleRun1ThinColumn049435.column_upper",
+            "TripleRun1ThinBin049Contribution435.weight_le",
+            "TripleRun1ThinBin049Contribution435.case_term_le",
+            "TripleRun1ThinBin049Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin049Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin049Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      },
+      {
+        "name": "thin054-extra04-small01",
+        "kind": "column",
+        "qbin": 54,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin054-extra04-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin054-extra04-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin054-extra04",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin054-extra04-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin054-extra04/reports/PASS.json",
+        "source_receipt_sha256": "c62c9410a4f194676563e42be144f190c0064fcdd79a74bf0d87a0dfbf42a0dd",
+        "source_manifest_sha256": "aa7413d3996a45a8100fbfca6bf3ab0d03a52c9be56951d8fd5bbbeced20e35a",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 179,
+        "original_cpus": [
+          190,
+          191
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 79,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 179,
+          "receipt_sha256": "c62c9410a4f194676563e42be144f190c0064fcdd79a74bf0d87a0dfbf42a0dd",
+          "manifest_sha256": "aa7413d3996a45a8100fbfca6bf3ab0d03a52c9be56951d8fd5bbbeced20e35a",
+          "cpus": [
+            190,
+            191
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn054435.boundary_checked",
+            "TripleRun1ThinColumn054435.column_upper",
+            "TripleRun1ThinBin054Contribution435.weight_le",
+            "TripleRun1ThinBin054Contribution435.case_term_le",
+            "TripleRun1ThinBin054Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin054Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin054Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      },
+      {
+        "name": "thin076-extra04-small01",
+        "kind": "column",
+        "qbin": 76,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin076-extra04-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin076-extra04-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin076-extra04",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin076-extra04-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin076-extra04/reports/PASS.json",
+        "source_receipt_sha256": "562e5dbeeb01675f8d052cb984c9643b0aee9b5d8c647736c29e0e66060927b6",
+        "source_manifest_sha256": "11ab96d710b05bdcbc25f5b1bbd96d083e3c689a7321bb77e6e1607e6b96a75a",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 179,
+        "original_cpus": [
+          172,
+          173
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 79,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 179,
+          "receipt_sha256": "562e5dbeeb01675f8d052cb984c9643b0aee9b5d8c647736c29e0e66060927b6",
+          "manifest_sha256": "11ab96d710b05bdcbc25f5b1bbd96d083e3c689a7321bb77e6e1607e6b96a75a",
+          "cpus": [
+            172,
+            173
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn076435.boundary_checked",
+            "TripleRun1ThinColumn076435.column_upper",
+            "TripleRun1ThinBin076Contribution435.weight_le",
+            "TripleRun1ThinBin076Contribution435.case_term_le",
+            "TripleRun1ThinBin076Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin076Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin076Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      }
+    ],
+    "counts": {
+      "modules": 110,
+      "existing_compile_stages": 110,
+      "existing_independent_replay_stages": 110,
+      "existing_final_audit_stages": 5,
+      "owned_declarations": 6160,
+      "private_declarations": 5860,
+      "public_apis": 35,
+      "package_files": 895,
+      "direct_import_modules": 25,
+      "own_small_input_records": 395,
+      "packages": 5,
+      "current_unique_paths_checked_twice": 1909,
+      "current_bytes_per_pass": 308486369,
+      "parent_manifest_records_reparsed": 0,
+      "parent_target_files_rescanned": 0
+    },
+    "same_d_arithmetic_case_cap_sum_by_window": {
+      "1383/32..173/4": {
+        "qbins": [
+          41,
+          43,
+          49,
+          54,
+          76
+        ],
+        "case_caps_true_false": [
+          "597749193446403665729477673360269103573282181421/90349790461564059761172202324676513671875000000000",
+          "6523753347655746438757166373488948666511702374371/993847695077204657372894225571441650390625000000000"
+        ],
+        "arithmetic_metadata_only": true
+      }
+    },
+    "new_lean_invocations": 0,
+    "new_independent_replays": 0,
+    "new_owned_audit_runs": 0,
+    "parent_target_tree_rescans": 0,
+    "complete_new_cells": 0,
+    "principal_budget_discharged": false,
+    "tests": {
+      "status": "PASS",
+      "batch": "batch15q3",
+      "tests_run": 44,
+      "failures": 0,
+      "errors": 0,
+      "code_sha256": {
+        "guard.py": "bb63a448b341e807290a067f3ca31847f9a9b9bb54abd4102a2be5fd15cbf664",
+        "identity_new.py": "19a1eb25107185a5a80b0b22bc870da8244e2b3250f16a3a1812354c0bf40365",
+        "low012_contract.py": "ed31fd90ed729c6b64350ff115774a35a2db4129eae976c46d5e50a86c16d90b",
+        "math_shared.py": "acb8f50e17bedf66500a40bec4e89ae2f6a50deff8abfc43be5d2dd9b268773f",
+        "prepare_local.py": "fdf48dfb1ee83cd3e699a0c4a6be3df8571ba87107b5c9ea13c527faa0ec5f27",
+        "seal_new.py": "6710f76f4709c8c6b33c13ad620ea80722f66ead9efb5b0ad04b54bc7eb73f5e",
+        "test_new.py": "c707989e7c565a12e16fb7f9fdc021ed684843f9703a32e8b41ae46751424f20",
+        "verify_new.py": "c0998233f47b043ce9bc9d0178f3eec53461ee91e6a4f20b9465d63d0e566870"
+      },
+      "new_lean_invocations": 0,
+      "new_owned_audit_runs": 0,
+      "new_independent_replays": 0
+    },
+    "code_sha256": {
+      "guard.py": "bb63a448b341e807290a067f3ca31847f9a9b9bb54abd4102a2be5fd15cbf664",
+      "identity_new.py": "19a1eb25107185a5a80b0b22bc870da8244e2b3250f16a3a1812354c0bf40365",
+      "low012_contract.py": "ed31fd90ed729c6b64350ff115774a35a2db4129eae976c46d5e50a86c16d90b",
+      "math_shared.py": "acb8f50e17bedf66500a40bec4e89ae2f6a50deff8abfc43be5d2dd9b268773f",
+      "prepare_local.py": "fdf48dfb1ee83cd3e699a0c4a6be3df8571ba87107b5c9ea13c527faa0ec5f27",
+      "seal_new.py": "6710f76f4709c8c6b33c13ad620ea80722f66ead9efb5b0ad04b54bc7eb73f5e",
+      "test_new.py": "c707989e7c565a12e16fb7f9fdc021ed684843f9703a32e8b41ae46751424f20",
+      "verify_new.py": "c0998233f47b043ce9bc9d0178f3eec53461ee91e6a4f20b9465d63d0e566870"
+    },
+    "before_after_identities_equal": true,
+    "scope": "Exact new source/APIs and signed rational table arithmetic; fixed original compile/replay/all-owned/raw audit logs; current new objects and exact direct inputs only. Shared sealed parent receipts/contracts inherited, no parent lists/indexes scanned. No original proof process run.",
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "Only the five fixed q3/g0 numerical leaves are reviewed here; they have no reachable CheckedGRH. Low012/g1 and the resumed bin66 package are explicitly not accepted by this receipt.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "Original q3 guards evidence 320/256 GiB with observed spawn and 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ],
+    "resources": {
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "conflicts": [],
+      "cpus": [
+        124,
+        125
+      ],
+      "ended_unix": 1796490829.6825533,
+      "error": null,
+      "global_maximum_used_fraction": 0.8,
+      "hostname": "ZhangLabCQMU-3",
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/new-leaves15-q3-receive01/lane124-125.lock",
+      "maximum_observed_used_fraction": 0.10057851623673486,
+      "maximum_rss_kib": 33792,
+      "memory_usage_definition": "(MemTotal - MemAvailable) / MemTotal",
+      "minimum_available_kib": 1187756512,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "nice": 10,
+      "pid": 1605915,
+      "runtime_minimum_gib": 256,
+      "samples": 9203,
+      "seconds": 3.957582,
+      "started_unix": 1796490825.724973,
+      "startup": {
+        "available_kib": 1192795888,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_gib": 320,
+      "status": "PASS"
+    },
+    "supporting_reports": {
+      "reports/batch15q3/API-CONTRACTS.json": {
+        "sha256": "9c62e15d613edf88706d791fdd6899ee1890e462497ad2db8e7e1dafefc0615a",
+        "bytes": 51019
+      },
+      "reports/batch15q3/CURRENT-IDENTITIES.json": {
+        "sha256": "c34e887ae681aa06de29c4aa3080cc5d8251b08fbbdde2ddb8ad80151160e9c7",
+        "bytes": 1173210
+      },
+      "reports/batch15q3/DIRECT-IMPORTS.json": {
+        "sha256": "6c80ee5df8a061d8aadc04ae4adf2aca32e2bab784ecf9b879a44b39ea182035",
+        "bytes": 195235
+      },
+      "reports/batch15q3/STAGE-EVIDENCE.json": {
+        "sha256": "7632cdb5514a55c2dddf38d6cc3df2b6070d672cff9be12861d83c762a9dfcb8",
+        "bytes": 245785
+      },
+      "reports/batch15q3/TESTS.json": {
+        "sha256": "52ee656a061c1c9c145048d59dc6e376248d8f66f42d3a20dc6e8b32aea9b09b",
+        "bytes": 925
+      },
+      "reports/batch15q3/TESTS.log": {
+        "sha256": "460b8d9e30fe2028e99e103b248f2542ec199a642c4d3700f362b51a866c88dc",
+        "bytes": 3603
+      },
+      "reports/batch15q3-controller.resource.json": {
+        "sha256": "ef081f11aa6ead7bdf2da6b88779e5011d2bb8c48d4ab4f49dbd8ea0fa9e5897",
+        "bytes": 974
+      },
+      "reports/batch15q3-tests.resource.json": {
+        "sha256": "a8f65b8e68f9589398363eefb53286dba2c3d31a1e702c7990987f29f1b91cc6",
+        "bytes": 973
+      }
+    }
+  }
+}

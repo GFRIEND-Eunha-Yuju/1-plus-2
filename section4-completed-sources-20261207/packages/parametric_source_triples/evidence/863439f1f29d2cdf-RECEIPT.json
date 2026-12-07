@@ -1,0 +1,69 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "863439f1f29d2cdf666e594dedf841f114eca02068dd43c69379fa32e91b74a7",
+  "original_bytes": 2578,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/parametric-source-triples/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.ParametricSourceTriples",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/parametric-source-triples/attempt01",
+    "checked_at": "2026-12-04T20:07:11.241933+00:00",
+    "stages": [
+      {
+        "name": "compile-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-ParametricSourceTriples.log",
+        "log_sha256": "dacdfbf7aecefa8f00e774b4a743ece1984008e93e4b30e2a255c4a68c44630d"
+      },
+      {
+        "name": "audit-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/audit-ParametricSourceTriples.log",
+        "log_sha256": "3582aa24ec1451b85093fab7e9295424225953edc1f90fa331d894e698b3689a"
+      },
+      {
+        "name": "replay-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-ParametricSourceTriples.log",
+        "log_sha256": "2813a75d04d0132e942b8453dbd08acf80a30c58ced89e2ff40bf583eb2a7854"
+      },
+      {
+        "name": "replay-audit-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-audit-ParametricSourceTriples.log",
+        "log_sha256": "5360f62773552c7611bcb11dd0cffdea611c69b6fd0bfb04c14e619ce09f3891"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.ParametricSourceTriples",
+        "10"
+      ],
+      [
+        "AuditParametricSourceTriples",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 1074035 dependency records stable",
+    "dependency_manifest_sha256": "7cedef805b3b831fd4f6550545a1abe96427dcd377a675e099f13307de29af55",
+    "source_stability": "PASS",
+    "artifact_sha256": "d4ea39bb92977d9886c3cde8955dd581b2c93d46e5d5b2d3c4e56a5c187b6a8f",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "8b95690df7016f25e927304dbd51eba634fd9f23497eb8d00e4b391452e7e0e8",
+    "artifact_manifest_sha256": "de2e94802418ade873319c5a1d164cb7e76b7149d4c1c9ef9fccb7d8b3aed885",
+    "parents_manifest_sha256": "f4cc563ea7b44184488b6e015acd421aec9fd404cbaeb55803d3a911d41b1fe3",
+    "parent_file_sets_sha256": "3b30f06ecd9cc14227ad32376fdfa2fb429df44a4d3be3ced5522423a9b57b24",
+    "stage_manifest_sha256": "5cade613da37a159aa28436ac9e1e52f31883802881d1bf3f8fc6b4f72bde18c",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Exact four-family decomposition of actual positiveTripleSum for both original weights and all original paper cells; not a sieve estimate or per-cell numerical budget."
+  }
+}

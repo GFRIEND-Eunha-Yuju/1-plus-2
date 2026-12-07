@@ -1,0 +1,764 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "484dc1d09051f5f17f4ee3371f8e747e5f6a169929b3bdd516b435bc5217d90c",
+  "original_bytes": 29623,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_FINITE_HIGH4194304",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-high4194304-review01/reports/ACCEPTED.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_FINITE_HIGH4194304",
+    "accepted": true,
+    "time_utc": "2026-12-07T07:06:07.722369+00:00",
+    "producer_final": {
+      "path": "dot1://home/results/finite-prefix-next01/compression01/reports/FINAL01.json",
+      "sha256": "a3d934df5790e93fa9b9b26777fea7a6bafff253ec8ee3c29f25670ef465f9e2"
+    },
+    "contract": {
+      "root": "Compression01.High4194304.covered",
+      "expanded_type": "∀ j : Nat, j < 4194304 → Section4.HasRepresentation (3988711817852459024 + 2*j)",
+      "half_open_even_interval": [
+        3988711817852459024,
+        3988711817860847632
+      ],
+      "even_slots": 4194304,
+      "free_hypotheses": []
+    },
+    "raw": {
+      "owned": 50,
+      "types": 5062,
+      "values": 4583,
+      "constructors": 235,
+      "GRH": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "exact_types": 4,
+      "exact_definitions": 2
+    },
+    "owned_inventory": [
+      "Compression01.High4194304.anchors_checked",
+      "Compression01.High4194304.anchors_checked._proof_1",
+      "Compression01.High4194304.covered",
+      "Compression01.High4194304.fullmask",
+      "Compression01.High4194304.fullmask._proof_1",
+      "Compression01.High4194304.inverse",
+      "Compression01.High4194304.pool",
+      "Compression01.High4194304.pool_primes",
+      "Compression01.High4194304.pool_primes._proof_1",
+      "Compression01.High4194304.pool_primes._proof_2",
+      "Compression01.High4194304.rows",
+      "Compression01.ProductAnchor",
+      "Compression01.ProductAnchor._sizeOf_1",
+      "Compression01.ProductAnchor._sizeOf_inst",
+      "Compression01.ProductAnchor.casesOn",
+      "Compression01.ProductAnchor.ctorIdx",
+      "Compression01.ProductAnchor.left",
+      "Compression01.ProductAnchor.mk",
+      "Compression01.ProductAnchor.mk._flat_ctor",
+      "Compression01.ProductAnchor.mk.inj",
+      "Compression01.ProductAnchor.mk.injEq",
+      "Compression01.ProductAnchor.mk.noConfusion",
+      "Compression01.ProductAnchor.mk.sizeOf_spec",
+      "Compression01.ProductAnchor.noConfusion",
+      "Compression01.ProductAnchor.noConfusionType",
+      "Compression01.ProductAnchor.offset",
+      "Compression01.ProductAnchor.rec",
+      "Compression01.ProductAnchor.recOn",
+      "Compression01.ProductAnchor.right",
+      "Compression01.anchorOK",
+      "Compression01.anchorOK.eq_1",
+      "Compression01.checked_product_tile",
+      "Compression01.checked_product_tile._proof_2",
+      "Compression01.poolEntries",
+      "Compression01.poolEntries._f",
+      "Compression01.poolEntries._sunfold",
+      "Compression01.poolEntries.eq_1",
+      "Compression01.poolEntries.eq_2",
+      "Compression01.poolEntries.eq_def",
+      "Compression01.poolEntries.match_1",
+      "Compression01.prime_pool_from_basis",
+      "Compression01.prime_pool_from_basis._proof_1",
+      "Compression01.prime_pool_from_basis._proof_2",
+      "Compression01.prime_pool_from_basis._proof_3",
+      "_private.Compression01.ProductTile.0.Compression01.contains_mem",
+      "_private.Compression01.ProductTile.0.Compression01.member_dvd_prod",
+      "_private.Compression01.ProductTile.0.Compression01.poolEntries.match_1.eq_1",
+      "_private.Compression01.ProductTile.0.Compression01.poolEntries.match_1.eq_2",
+      "_private.Compression01.ProductTile.0.Compression01.poolEntries.match_1.splitter",
+      "_private.Compression01.ProductTile.0.Compression01.translated_bit_witness"
+    ],
+    "source_pins": {
+      "source/Compression01/ProductTile.lean": {
+        "bytes": 5048,
+        "sha256": "6df407445e882e6394eed69ef1624d7152bd9e94717cc9db9be501f9374f6148"
+      },
+      "source/Compression01/High4194304.lean": {
+        "bytes": 14936,
+        "sha256": "9b7333a89fcde310ea6d5c5448dfc78fc476447b354eaee2dcdeddee3caa523f"
+      },
+      "source/Compression01/High4194304Raw.lean": {
+        "bytes": 6166,
+        "sha256": "de428389127cd44d18f9feab95dc8777467950aa5cec7c0dc5f297e85b11df65"
+      }
+    },
+    "objects": [
+      {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.ilean",
+        "resolved": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.ilean",
+        "sha256": "230ef164eaf3d2209a5f9f66f8c5a76c11fe99373493f631127eb5d7222e0b6f",
+        "stat": {
+          "ctime_ns": 1796625340731333923,
+          "device": 2064,
+          "inode": 1226875102,
+          "mode": 33204,
+          "mtime_ns": 1796625340731333923,
+          "size": 18647
+        }
+      },
+      {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.olean",
+        "resolved": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.olean",
+        "sha256": "5115ccef312f17907f37c0a5ae98b0d3a7f1ed560d469335dc01a11c63effbf4",
+        "stat": {
+          "ctime_ns": 1796625340711333862,
+          "device": 2064,
+          "inode": 1226875092,
+          "mode": 33204,
+          "mtime_ns": 1796625340711333862,
+          "size": 262832
+        }
+      },
+      {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.ilean",
+        "resolved": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.ilean",
+        "sha256": "b502497385f35db23acf23438eb593934a5bbdc72d2409db4d43543b3755e4e9",
+        "stat": {
+          "ctime_ns": 1796625380783449042,
+          "device": 2064,
+          "inode": 1226941612,
+          "mode": 33204,
+          "mtime_ns": 1796625380783449042,
+          "size": 31525
+        }
+      },
+      {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.olean",
+        "resolved": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.olean",
+        "sha256": "e0f2a501c388e83d2dfb752078a36546bb5332253b3592fce0a742811ccd4555",
+        "stat": {
+          "ctime_ns": 1796625380667448723,
+          "device": 2064,
+          "inode": 1226941599,
+          "mode": 33204,
+          "mtime_ns": 1796625380667448723,
+          "size": 852456
+        }
+      }
+    ],
+    "stages": [
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "-o",
+          "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.olean",
+          "-i",
+          "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/lib/Compression01/ProductTile.ilean",
+          "Compression01/ProductTile.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+        "end": "2026-12-07T14:35:41.191981+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T14:35:41.302837+08:00",
+          "ids": [
+            3620559
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/logs/01-compile.log",
+        "log_sha256": "5213f4dcebdb620d24d5ffc2653e2b65e5ddfbe0b5fe2374f7836c54b9283517",
+        "max_rss_kB": 4123984,
+        "max_sample_gap_seconds": 0.20111503079533577,
+        "memory_admission": {
+          "at": "2026-12-07T14:35:37.765957+08:00",
+          "available_bytes": 952063770624,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 620277547008,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 950841733120,
+        "name": "compile",
+        "pgid": 3620559,
+        "pid": 3620559,
+        "sampled_peaks_bytes": {
+          "VmData": 7246499840,
+          "VmHWM": 4199186432,
+          "VmRSS": 4199186432,
+          "VmSize": 7745011712
+        },
+        "seconds": 3.424015,
+        "sid": 3620559,
+        "stage": 1,
+        "start": "2026-12-07T14:35:37.768037+08:00",
+        "status": "PASS",
+        "system_seconds": 1.46973,
+        "user_seconds": 1.749298
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/leanchecker",
+          "-v",
+          "Compression01.ProductTile"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+        "end": "2026-12-07T14:35:57.040795+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T14:35:57.149230+08:00",
+          "ids": [
+            3620831
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/compression01/reports/helper01/logs/02-replay.log",
+        "log_sha256": "617ad2287ff1e124d01fd0e66285c1fd5d8337f05ad41b14cb0e952e77e123ff",
+        "max_rss_kB": 3624508,
+        "max_sample_gap_seconds": 0.20908203581348062,
+        "memory_admission": {
+          "at": "2026-12-07T14:35:44.958348+08:00",
+          "available_bytes": 951447736320,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 619661512704,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 950301487104,
+        "name": "replay",
+        "pgid": 3620831,
+        "pid": 3620831,
+        "sampled_peaks_bytes": {
+          "VmData": 7113224192,
+          "VmHWM": 3711496192,
+          "VmRSS": 3711496192,
+          "VmSize": 7490306048
+        },
+        "seconds": 12.080118,
+        "sid": 3620831,
+        "stage": 2,
+        "start": "2026-12-07T14:35:44.960742+08:00",
+        "status": "PASS",
+        "system_seconds": 9.17903,
+        "user_seconds": 1.777488
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "-o",
+          "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.olean",
+          "-i",
+          "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/lib/Compression01/High4194304.ilean",
+          "Compression01/High4194304.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+        "end": "2026-12-07T14:36:21.168985+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T14:36:21.278741+08:00",
+          "ids": [
+            3622081
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/logs/01-compile.log",
+        "log_sha256": "7e5e63dec984dee56336581fcaf107816d0efdbaeca7f45208e84c008ec9a8f7",
+        "max_rss_kB": 4244388,
+        "max_sample_gap_seconds": 0.20286028692498803,
+        "memory_admission": {
+          "at": "2026-12-07T14:36:17.541414+08:00",
+          "available_bytes": 951152537600,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 619366313984,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 950227513344,
+        "name": "compile",
+        "pgid": 3622081,
+        "pid": 3622081,
+        "sampled_peaks_bytes": {
+          "VmData": 7344033792,
+          "VmHWM": 4346253312,
+          "VmRSS": 4286562304,
+          "VmSize": 7709990912
+        },
+        "seconds": 3.626769,
+        "sid": 3622081,
+        "stage": 1,
+        "start": "2026-12-07T14:36:17.542279+08:00",
+        "status": "PASS",
+        "system_seconds": 1.473323,
+        "user_seconds": 2.060257
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/leanchecker",
+          "-v",
+          "Compression01.High4194304"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+        "end": "2026-12-07T14:36:36.260276+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T14:36:36.369444+08:00",
+          "ids": [
+            3622383
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/compression01/reports/leaf01/logs/02-replay.log",
+        "log_sha256": "4bab0afd00428044055142d212e18d465d327fb652ddc0b500a897e34b9e96e6",
+        "max_rss_kB": 3787588,
+        "max_sample_gap_seconds": 0.20401307800784707,
+        "memory_admission": {
+          "at": "2026-12-07T14:36:24.976601+08:00",
+          "available_bytes": 950784745472,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 618998521856,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 949766586368,
+        "name": "replay",
+        "pgid": 3622383,
+        "pid": 3622383,
+        "sampled_peaks_bytes": {
+          "VmData": 7345270784,
+          "VmHWM": 3878490112,
+          "VmRSS": 3809406976,
+          "VmSize": 7655829504
+        },
+        "seconds": 11.281752,
+        "sid": 3622383,
+        "stage": 2,
+        "start": "2026-12-07T14:36:24.978586+08:00",
+        "status": "PASS",
+        "system_seconds": 9.221999,
+        "user_seconds": 1.909101
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "Compression01/High4194304Raw.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+        "end": "2026-12-07T14:36:58.989785+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T14:36:59.099579+08:00",
+          "ids": [
+            3623529
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/compression01/reports/raw01/logs/01-raw.log",
+        "log_sha256": "299283daecfb6ff9bbc613e7cbe2073933f0d1afde2399e145af19af113afd3e",
+        "max_rss_kB": 4129732,
+        "max_sample_gap_seconds": 0.20485036680474877,
+        "memory_admission": {
+          "at": "2026-12-07T14:36:54.307192+08:00",
+          "available_bytes": 950629875712,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 618843652096,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 949966647296,
+        "name": "raw",
+        "pgid": 3623529,
+        "pid": 3623529,
+        "sampled_peaks_bytes": {
+          "VmData": 7345180672,
+          "VmHWM": 4225331200,
+          "VmRSS": 4224204800,
+          "VmSize": 7843692544
+        },
+        "seconds": 4.68069,
+        "sid": 3623529,
+        "stage": 1,
+        "start": "2026-12-07T14:36:54.309161+08:00",
+        "status": "PASS",
+        "system_seconds": 1.435937,
+        "user_seconds": 3.0394
+      }
+    ],
+    "direct_routes": [
+      {
+        "phase": "helper01",
+        "module": "FinitePrefix435.PilotPrimeProductBasis",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "sha256": "22ad136972a6f75dc7b81ac252a445dbb55e237c10174f539518f0b3519571f3"
+      },
+      {
+        "phase": "helper01",
+        "module": "FinitePrefix435.WideSource22",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/WideSource22.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/WideSource22.olean",
+        "sha256": "fa631adb70229dc555ee68603901c35e6dce65f8ddfd85498e0895943a8b9e78"
+      },
+      {
+        "phase": "helper01",
+        "module": "Section4.FiniteCertificateImport",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "sha256": "577e9114496245e3ba3043442dbf7896df6a2c1d55926f7b54fb590bfeba0374"
+      },
+      {
+        "phase": "helper01",
+        "module": "Section4.FiniteCover",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-port435/checkpoints/port435-frozen29-20261204/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "sha256": "61acc3242c21697d957e059f29acde2837a82587076f585b60bc1aaeede25337"
+      },
+      {
+        "phase": "leaf01",
+        "module": "FinitePrefix435.PilotPrimeProductBasis",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "sha256": "22ad136972a6f75dc7b81ac252a445dbb55e237c10174f539518f0b3519571f3"
+      },
+      {
+        "phase": "leaf01",
+        "module": "FinitePrefix435.WideSource22",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/WideSource22.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/WideSource22.olean",
+        "sha256": "fa631adb70229dc555ee68603901c35e6dce65f8ddfd85498e0895943a8b9e78"
+      },
+      {
+        "phase": "leaf01",
+        "module": "Section4.FiniteCertificateImport",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "sha256": "577e9114496245e3ba3043442dbf7896df6a2c1d55926f7b54fb590bfeba0374"
+      },
+      {
+        "phase": "leaf01",
+        "module": "Section4.FiniteCover",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-port435/checkpoints/port435-frozen29-20261204/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "sha256": "61acc3242c21697d957e059f29acde2837a82587076f585b60bc1aaeede25337"
+      },
+      {
+        "phase": "raw01",
+        "module": "FinitePrefix435.PilotPrimeProductBasis",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "sha256": "22ad136972a6f75dc7b81ac252a445dbb55e237c10174f539518f0b3519571f3"
+      },
+      {
+        "phase": "raw01",
+        "module": "FinitePrefix435.WideSource22",
+        "path": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/WideSource22.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/WideSource22.olean",
+        "sha256": "fa631adb70229dc555ee68603901c35e6dce65f8ddfd85498e0895943a8b9e78"
+      },
+      {
+        "phase": "raw01",
+        "module": "Section4.FiniteCertificateImport",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "sha256": "577e9114496245e3ba3043442dbf7896df6a2c1d55926f7b54fb590bfeba0374"
+      },
+      {
+        "phase": "raw01",
+        "module": "Section4.FiniteCover",
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-port435/checkpoints/port435-frozen29-20261204/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "sha256": "61acc3242c21697d957e059f29acde2837a82587076f585b60bc1aaeede25337"
+      }
+    ],
+    "current_identity_count": 68,
+    "runtime_stat_reuse": [
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/lib/lean/libInit_shared.so",
+        "reused_from": "dot1://home/results/finite-prefix-next01/run04/INPUTS-BEFORE.json",
+        "sha256": "7831b707e868cee76c353d26649fbd8981b2f4d7e0329af55bbf4fa9e0c69350",
+        "stat": {
+          "ctime_ns": 1796346883437523442,
+          "device": 2064,
+          "inode": 1230710014,
+          "mode": 33184,
+          "mtime_ns": 1791823282000000000,
+          "size": 6264
+        }
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/lib/lean/libleanshared.so",
+        "reused_from": "dot1://home/results/finite-prefix-next01/run04/INPUTS-BEFORE.json",
+        "sha256": "efef27df56f2197139afe12f1a2b63913a05f1aba81ce88824c44100431ed8c4",
+        "stat": {
+          "ctime_ns": 1796346885001523310,
+          "device": 2064,
+          "inode": 1230710065,
+          "mode": 33184,
+          "mtime_ns": 1791823284000000000,
+          "size": 231113560
+        }
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/lib/lean/libleanshared_1.so",
+        "reused_from": "dot1://home/results/finite-prefix-next01/run04/INPUTS-BEFORE.json",
+        "sha256": "691bf49d9e542a15808fad9d1f8c5df45860166f77efa57961b5335e65a3a0ed",
+        "stat": {
+          "ctime_ns": 1796346884669523338,
+          "device": 2064,
+          "inode": 1230710052,
+          "mode": 33184,
+          "mtime_ns": 1791823282000000000,
+          "size": 6264
+        }
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/lib/lean/libleanshared_2.so",
+        "reused_from": "dot1://home/results/finite-prefix-next01/run04/INPUTS-BEFORE.json",
+        "sha256": "141cbfdb3bc2016cd68e0bebc2e5494818213b462ed985afa6d975d4872fb8ec",
+        "stat": {
+          "ctime_ns": 1796346883437523442,
+          "device": 2064,
+          "inode": 1230710019,
+          "mode": 33184,
+          "mtime_ns": 1791823282000000000,
+          "size": 6264
+        }
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/lib/lean/libLake_shared.so",
+        "reused_from": "dot1://home/results/finite-prefix-next01/run04/INPUTS-BEFORE.json",
+        "sha256": "d68867df340056b40726fde3939a9d2021901cc6944f971dd6a6a778bd9ea25b",
+        "stat": {
+          "ctime_ns": 1796346884693523336,
+          "device": 2064,
+          "inode": 1230710060,
+          "mode": 33184,
+          "mtime_ns": 1791823285000000000,
+          "size": 14070032
+        }
+      }
+    ],
+    "historical_resource_contract": "Producer CPU48-51/j4/nice19/heap24GiB/AS-DATA32GiB/33GiB slot/gross309; not 16GiB. Runtime libraries reused by full stat, not fresh transitive closure.",
+    "history": {
+      "gen01": {
+        "additional_GiB": 0,
+        "aggregate_GiB": 309,
+        "at": "2026-12-07T14:34:37.870408+08:00",
+        "controller_pgid": 3618144,
+        "controller_pid": 3618235,
+        "controller_sid": 3618144,
+        "coverage_written": false,
+        "drain": {
+          "at": "2026-12-07T14:34:41.973886+08:00",
+          "ids": [
+            3270143,
+            3270280,
+            3312140,
+            3316338,
+            3316487,
+            3316668,
+            3317382,
+            3481899,
+            3482177,
+            3483873,
+            3484634,
+            3492357,
+            3492616,
+            3499496,
+            3499699,
+            3500797,
+            3501704,
+            3529327,
+            3529806,
+            3530236,
+            3530834,
+            3618315
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "end": "2026-12-07T14:34:41.973950+08:00",
+        "error": "RuntimeError: Stage 1 generate failed: Child cap changed",
+        "inputs_unchanged": true,
+        "lock": {
+          "device": 2064,
+          "inode": 1237001190,
+          "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/reports/cpu48-51.lock"
+        },
+        "lock_released": true,
+        "outputs": [],
+        "phase": "generate",
+        "seconds": 4.103558,
+        "stages": [
+          {
+            "command": [
+              "/usr/bin/python3.8",
+              "-B",
+              "dot1://home/results/finite-prefix-next01/compression01/scripts/generate01.py"
+            ],
+            "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+            "end": "2026-12-07T14:34:41.684275+08:00",
+            "exit_code": -9,
+            "failure": "Child cap changed",
+            "group_drain": {
+              "at": "2026-12-07T14:34:41.789601+08:00",
+              "ids": [
+                3618315
+              ],
+              "matches": [],
+              "permission_gaps": []
+            },
+            "guard_failure": "Child cap changed",
+            "log": "dot1://home/results/finite-prefix-next01/compression01/reports/gen01/logs/01-generate.log",
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_rss_kB": 10660,
+            "max_sample_gap_seconds": 2.7460046112537384e-05,
+            "memory_admission": {
+              "at": "2026-12-07T14:34:41.677937+08:00",
+              "available_bytes": 950538420224,
+              "floor_denominator": 5,
+              "floor_numerator": 1622821642240,
+              "pass_guard": true,
+              "reservation_bytes": 331786223616,
+              "residual_bytes": 618752196608,
+              "total_bytes": 1622821642240
+            },
+            "minimum_MemAvailable_bytes": 950536871936,
+            "name": "generate",
+            "pgid": 3618315,
+            "pid": 3618315,
+            "sampled_peaks_bytes": {
+              "VmData": 569344,
+              "VmHWM": 774144,
+              "VmRSS": 774144,
+              "VmSize": 10018816
+            },
+            "seconds": 0.005447,
+            "sid": 3618315,
+            "stage": 1,
+            "start": "2026-12-07T14:34:41.678841+08:00",
+            "status": "FAILED",
+            "system_seconds": 0.004680999999999999,
+            "user_seconds": 0.0
+          }
+        ],
+        "status": "FAILED"
+      },
+      "no_parent_replay": true,
+      "consumer_corrections": [
+        "review01: AFTER absent evidence is represented by unchanged=true and source run02 checks, plus current absence",
+        "review02: accepted run04 donor pins and exact resolved paths bind WideSource22; no inherited rescan"
+      ]
+    },
+    "donor_reviews": [
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/finite-prefix-run04-review01/reports/ACCEPTED.json",
+        "sha256": "541ba0c9d9f93598ac1e0e9f1980ce23c8e5a5c2714acabfdfdd804d9235da97"
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/finite-high4096-review01/reports/ACCEPTED.json",
+        "sha256": "a8788915c20de203425a475f59f07a13014380147f6a1a04b2073ea064900273"
+      }
+    ],
+    "tests": {
+      "positive": 1,
+      "negative": 14,
+      "rejected": [
+        "interval",
+        "root",
+        "source",
+        "pass",
+        "exit",
+        "argv",
+        "before",
+        "owned",
+        "GRH",
+        "axiom",
+        "post",
+        "history",
+        "runtime",
+        "raw-definition"
+      ]
+    },
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "checkpoint_modified": false,
+    "global_gap": "OPEN",
+    "resources": {
+      "control_GiB": 1,
+      "future_Lean_GiB": 0,
+      "samples": [
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 946839662592
+        },
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 946847027200
+        }
+      ],
+      "prepaid": true
+    },
+    "operations": {
+      "Lean_invocations": 0,
+      "replays": 0,
+      "inherited_tree_scans": 0,
+      "parent_manifest_reads": 0,
+      "object_downloads": 0
+    }
+  }
+}

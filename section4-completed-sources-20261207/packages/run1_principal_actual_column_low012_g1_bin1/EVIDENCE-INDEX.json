@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_principal_actual_column_low012_g1_bin1/evidence/b84a5a00e284b38c-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "b84a5a00e284b38ceb2a7986065853b5b196d5ba5c773df5d6171cb786b7ac4d",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run1_principal_actual_column_low012_g1_bin1/evidence/b84a5a00e284b38c-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "b84a5a00e284b38ceb2a7986065853b5b196d5ba5c773df5d6171cb786b7ac4d",
+    "original_role": "controller_verification"
+  }
+]

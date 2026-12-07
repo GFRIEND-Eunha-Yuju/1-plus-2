@@ -1,0 +1,45 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "e245816ad982bbb697578f3b58d04510bc188c782a71ffd70382356ac84c62f0",
+  "original_bytes": 1134,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-ordinary-source-reconciled/accepted/legacy/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.FirstCellOrdinarySource",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-ordinary-source/attempt01",
+    "checked_at": "2026-12-04T18:56:26.930442+00:00",
+    "stages": [
+      {
+        "name": "compile-FirstCellOrdinarySource",
+        "exit": 0
+      },
+      {
+        "name": "audit-FirstCellOrdinarySource",
+        "exit": 0
+      },
+      {
+        "name": "replay-FirstCellOrdinarySource",
+        "exit": 0
+      },
+      {
+        "name": "replay-audit-FirstCellOrdinarySource",
+        "exit": 0
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.FirstCellOrdinarySource",
+        "1"
+      ]
+    ],
+    "dependency_stability": "PASS 474431 dependency records stable",
+    "dependency_manifest_sha256": "e513a728d4054dcf65a6748f3d8b2b3aaae999361b8fff62973d0d5102b52795",
+    "source_stability": "PASS",
+    "artifact_sha256": "30d19e2cdb646fe2e6798e3ef2d81b5d6e012bb029097e2e89869d2d18ac5a62",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true
+  }
+}

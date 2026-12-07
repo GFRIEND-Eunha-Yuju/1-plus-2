@@ -1,0 +1,72 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "3a8d8cc68b892e2bd2f98566e8fadb296fb322c313c3c8c1f8dbe3837b01f8e5",
+  "original_bytes": 7627,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+  "original_path": "local://section4-workspace/work/controller/plain-ordinary130-131-transport01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "ordinary130131-controller-evidence-v1",
+    "status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+    "recorded_at": "2026-12-05T04:18:36.497798+00:00",
+    "receipt_sha256": "c5e6135540ffdcaa54dc19de7078f0daf7859cc327c64269efa3cbd777223b8f",
+    "files_verified": {
+      "DEPENDENCY-REFERENCES.json": "4fde46f5166f6014b31cbc75e2db4d5ee3b515b2a262791a9cdb80ee572a49d2",
+      "README.md": "3ecb08331147ebb7f1c0de07f7307de1b15027806ade15b8b64b0921815fd05d",
+      "inputs.json": "3dbb72bd03d3e876c6cfe6a54fb7c289bccc6b9c8e48bdfdb9c582de7d9a1d5a",
+      "logs/audit_compile-Section4.PlainOrdinaryDomain1764Audit-01.log": "da6881528b1f586e471115fb6e66b1ada98a0460c3be9e841b54a07e8d6c6676",
+      "logs/audit_compile-Section4.PlainOrdinaryDomain1764Audit-01.log.json": "ff41cfac2b044777f11e191c0381b9e9ede69bf18b84075d99ce969863227c71",
+      "logs/audit_replay-Section4.PlainOrdinaryDomain1764Audit-01.log": "045ce3334d1c2a5909a5f478094409fa6f5efd1d0919e5efa89795f220be2847",
+      "logs/audit_replay-Section4.PlainOrdinaryDomain1764Audit-01.log.json": "166e04a450a5f2877dbb1925e9119ca182dfed76f9b9428e4c313efc501c0e96",
+      "logs/main_compile-Section4.PlainOrdinaryDomain1764-01.log": "73ebb01e5143fe1340fac3c282622d3115244c07f10f71dc50095e38883d3b33",
+      "logs/main_compile-Section4.PlainOrdinaryDomain1764-01.log.json": "1ff3210fba23d96ef5b8a4a195e8d4464f7e86e45bd98b34314fd23adce287b3",
+      "logs/main_replay-Section4.PlainOrdinaryDomain1764-01.log": "59232b72affda078e169711a682840dc098bd01073d3e1edea65c6860e66075f",
+      "logs/main_replay-Section4.PlainOrdinaryDomain1764-01.log.json": "f000a5442732d3ebb4b47a23125dd233f6fef998e22dd436bda7620619508858",
+      "reports/CENSUS.json": "5534913f39f8b6a1b4b1cb146aaab93361758623550c89f9700a2150c5d5255b",
+      "reports/EXACT-CELLS.json": "eb7c66a72169f07c16dd54497b7740ffb02743a0a471f0568f4de3e9a3f90642",
+      "reports/MODULES.json": "b28c1c9c014c8d7f022b7558835645a2090b77846b8b832f4ed79d7b5c92b689",
+      "reports/SOURCE-CONTRACT.json": "7ed539f5fc403bbf5c0e69e061e6208c49cad9d8703c0bc5f06d1bc8138b3d69",
+      "reports/audit_compile-Section4.PlainOrdinaryDomain1764Audit.json": "296080bc0ce8d96681c887797c4dad91331e242350ed5f44b614f7af7200d288",
+      "reports/audit_replay-Section4.PlainOrdinaryDomain1764Audit.json": "c3a743d80d8ad8c2857e70e6be8304cfa224c98c42d6a56e741cafdc8b6f573c",
+      "reports/main_compile-Section4.PlainOrdinaryDomain1764.json": "0199ae190cc3325d09a4d96802f1c48589af20f477dff2a4bbeb33c938eff282",
+      "reports/main_replay-Section4.PlainOrdinaryDomain1764.json": "2966c9b592a502b46b3baa195844f76e655bae0858d62d14545c3b58880aecc1",
+      "scripts/dev_compile.py": "d4bb6cad9d41b821e44ed3befe48536a7e74c80380a3312f7d59bb1235a0beac",
+      "scripts/formal_tools.py": "1cf2f7b47203e0ca261c93a44be1f3d67d3b3df1832b0f05ef263cbe5fb16910",
+      "scripts/run_formal.py": "af883f7de7956526a9dd18ce7a7695e88ab4c31e1bb43e72bb0d9184e1e0604e",
+      "source/Section4/PlainOrdinaryDomain1764.lean": "c9385e584b9f75e1b17a4abb73f87fe196820d4ab1d7e02c77d07ae240d63440",
+      "source/Section4/PlainOrdinaryDomain1764Audit.lean": "4b1ff9183ce61b5994f935c3319a77298be9d4b562b2189788b1591d39164532",
+      "verification.json": "c5e6135540ffdcaa54dc19de7078f0daf7859cc327c64269efa3cbd777223b8f",
+      "MANIFEST.json": "caa3f8dbea47c27fe02fb37b3589ddbd0bbc6bef6c264dd306863bf75205518b"
+    },
+    "remote_checked_files": {
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/verification.json": "c5e6135540ffdcaa54dc19de7078f0daf7859cc327c64269efa3cbd777223b8f",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/inputs.json": "3dbb72bd03d3e876c6cfe6a54fb7c289bccc6b9c8e48bdfdb9c582de7d9a1d5a",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/dependencies.json": "99e477551fa978a00ec2cb6e3588aa19b88c1c01196199b70d3bd7279464a199",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/verification.json": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/logs/main_compile-Section4.PlainOrdinaryDomain1764-01.log": "73ebb01e5143fe1340fac3c282622d3115244c07f10f71dc50095e38883d3b33",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/source/Section4/PlainOrdinaryDomain1764.lean": "c9385e584b9f75e1b17a4abb73f87fe196820d4ab1d7e02c77d07ae240d63440",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/lib/Section4/PlainOrdinaryDomain1764.olean": "94ff8919cc3347db49c671e8db9d77a96ffca153171ee25f711233ee72ed5489",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/logs/audit_compile-Section4.PlainOrdinaryDomain1764Audit-01.log": "da6881528b1f586e471115fb6e66b1ada98a0460c3be9e841b54a07e8d6c6676",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/source/Section4/PlainOrdinaryDomain1764Audit.lean": "4b1ff9183ce61b5994f935c3319a77298be9d4b562b2189788b1591d39164532",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/lib/Section4/PlainOrdinaryDomain1764Audit.olean": "cdd4fc0d5870d16b81f8a4a8d44d812e3620f0bfa76827f0aff9155e3b0e9aa7",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/logs/main_replay-Section4.PlainOrdinaryDomain1764-01.log": "59232b72affda078e169711a682840dc098bd01073d3e1edea65c6860e66075f",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/extension-domain1764/runs/20261205T040910.029771Z/logs/audit_replay-Section4.PlainOrdinaryDomain1764Audit-01.log": "045ce3334d1c2a5909a5f478094409fa6f5efd1d0919e5efa89795f220be2847"
+    },
+    "remote_result": {
+      "status": "PASS",
+      "files_verified": 12,
+      "verified_at": "2026-12-05T04:18:36.921072+00:00"
+    },
+    "verifier_sha256": "9abee5425e316f9e4763ca23fe4211e5e1df34359f425dfa10bc973b036a3153",
+    "log_contract_sha256": "f35ce0524fe369c2dab454b60c8cf79174afad2a326e12f4ecff842fc20de7ac",
+    "ordinary_source_indices": [
+      130,
+      131
+    ],
+    "ordinary_source_cells_added": 2,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "scope": "Exact original paperCells 130..131 ordinary side only. Four formal main/audit compile/replay stages and all 14 main-owned declarations verified from pinned evidence; current remote sources, own olean artifacts, logs, receipt and dependency-manifest bytes rehashed. CheckedGRH dependency reached. No new Lean replay and no independent replay or full rehash of the external closure. Complete cells added: zero."
+  }
+}

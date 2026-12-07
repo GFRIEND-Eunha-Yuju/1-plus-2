@@ -1,0 +1,333 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "a8788915c20de203425a475f59f07a13014380147f6a1a04b2073ea064900273",
+  "original_bytes": 12003,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_FINITE_HIGH4096",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-high4096-review01/reports/ACCEPTED.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_FINITE_HIGH4096",
+    "accepted": true,
+    "time_utc": "2026-12-07T06:51:55.135209+00:00",
+    "producer_result": {
+      "path": "dot1://home/results/finite-prefix-next01/high-window01/reports/RESULT-HIGH03.json",
+      "sha256": "b6418cd590329ca7e9c912ef69cfa60ad891b808c9b13a19c670ee82b34e5d73"
+    },
+    "producer_final": {
+      "path": "dot1://home/results/finite-prefix-next01/high-window01/run03/FINAL.json",
+      "sha256": "23a738c9f4a4c76876ec04164e5082954b25407f8264de266641c3e306e89a7a"
+    },
+    "contract": {
+      "roots": [
+        "HighWindow01.covered",
+        "HighWindow01.interval"
+      ],
+      "expanded_type": "forall j:Nat, j < 4096 -> Section4.HasRepresentation (3988711817860847632 + 2*j)",
+      "interval_type": "forall N:Nat, Even N -> 3988711817860847632 <= N -> N < 3988711817860855824 -> Section4.HasRepresentation N",
+      "free_hypotheses": [],
+      "half_open_even_interval": [
+        3988711817860847632,
+        3988711817860855824
+      ],
+      "even_slots": 4096
+    },
+    "raw": {
+      "roots": [
+        "HighWindow01.covered",
+        "HighWindow01.interval"
+      ],
+      "owned": [
+        "_private.HighWindow01.Top4096.0.HighWindow01.witness_count._proof_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.inverse",
+        "_private.HighWindow01.Top4096.0.HighWindow01.pool",
+        "HighWindow01.covered",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries",
+        "_private.HighWindow01.Top4096.0.HighWindow01.rOffsets",
+        "_private.HighWindow01.Top4096.0.HighWindow01.prime_pool_from_basis._proof_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries._sunfold",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.eq_2",
+        "_private.HighWindow01.Top4096.0.HighWindow01.prime_pool_from_basis",
+        "_private.HighWindow01.Top4096.0.HighWindow01.witness_count",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.eq_def",
+        "_private.HighWindow01.Top4096.0.HighWindow01.prime_pool_from_basis._proof_2",
+        "_private.HighWindow01.Top4096.0.HighWindow01.witnesses_checked",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries._f",
+        "_private.HighWindow01.Top4096.0.HighWindow01.member_dvd_prod",
+        "HighWindow01.interval._proof_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.witnesses",
+        "_private.HighWindow01.Top4096.0.HighWindow01.witnesses_checked._proof_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.contains_mem",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.match_1.eq_2",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.match_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.pool_primes._proof_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.prime_pool_from_basis._proof_3",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.eq_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.pool_primes._proof_2",
+        "HighWindow01.interval",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.match_1.splitter",
+        "HighWindow01.interval._proof_2",
+        "_private.HighWindow01.Top4096.0.HighWindow01.poolEntries.match_1.eq_1",
+        "_private.HighWindow01.Top4096.0.HighWindow01.pool_primes",
+        "HighWindow01.covered._proof_1"
+      ],
+      "types": 3890,
+      "values": 3380,
+      "constructors": 251,
+      "GRH": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "all_owned_zero_GRH": true
+    },
+    "source_sha256": "06138e4ed7b7518930edc6f82b4e398cd562a6ee675cb60ebc60e01eae9b87dd",
+    "raw_source_sha256": "2fc4a991f1912cbba73203117132049ae73be3d4d0bf202ba7024813894e5d7c",
+    "object_sha256": "d081967929c2963f70ccb09a2a34ed3676a2b9100052c0c5206bed119e6c75e0",
+    "stages": [
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "-o",
+          "dot1://home/results/finite-prefix-next01/high-window01/run03/lib/HighWindow01/Top4096.olean",
+          "-i",
+          "dot1://home/results/finite-prefix-next01/high-window01/run03/lib/HighWindow01/Top4096.ilean",
+          "HighWindow01/Top4096.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/high-window01/repair03/source",
+        "end": "2026-12-07T13:43:34.817945+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:43:34.925517+08:00",
+          "ids": [
+            3499699
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/high-window01/run03/logs/01-compile.log",
+        "log_sha256": "79d0f0bd879b69775e3a4db79b1bf8307aa5114a8802d0695f3c39e4958bf9fd",
+        "max_rss_kB": 5375000,
+        "max_sample_gap_seconds": 0.20994697511196136,
+        "memory_admission": {
+          "at": "2026-12-07T13:43:08.860629+08:00",
+          "available_bytes": 951075844096,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 619289620480,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 949215051776,
+        "name": "compile",
+        "pgid": 3499699,
+        "pid": 3499699,
+        "sampled_peaks_bytes": {
+          "VmData": 8442658816,
+          "VmHWM": 5504000000,
+          "VmRSS": 5504000000,
+          "VmSize": 8951664640
+        },
+        "seconds": 25.955425,
+        "sid": 3499699,
+        "stage": 1,
+        "start": "2026-12-07T13:43:08.862589+08:00",
+        "status": "PASS",
+        "system_seconds": 1.778798,
+        "user_seconds": 24.063747
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/leanchecker",
+          "-v",
+          "HighWindow01.Top4096"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/high-window01/repair03/source",
+        "end": "2026-12-07T13:43:57.527983+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:43:57.636457+08:00",
+          "ids": [
+            3500797
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/high-window01/run03/logs/02-replay.log",
+        "log_sha256": "c920f3534f6ad452b6b03d8f4c41653577dac004993006ff7f9749fe282243b5",
+        "max_rss_kB": 4824000,
+        "max_sample_gap_seconds": 0.207730527035892,
+        "memory_admission": {
+          "at": "2026-12-07T13:43:38.612385+08:00",
+          "available_bytes": 950940717056,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 619154493440,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 949866536960,
+        "name": "replay",
+        "pgid": 3500797,
+        "pid": 3500797,
+        "sampled_peaks_bytes": {
+          "VmData": 8236744704,
+          "VmHWM": 4939776000,
+          "VmRSS": 4939776000,
+          "VmSize": 8571461632
+        },
+        "seconds": 18.913777,
+        "sid": 3500797,
+        "stage": 2,
+        "start": "2026-12-07T13:43:38.614257+08:00",
+        "status": "PASS",
+        "system_seconds": 8.795219,
+        "user_seconds": 9.942074
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "HighWindow01/Top4096Raw.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/high-window01/repair03/source",
+        "end": "2026-12-07T13:44:05.339472+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:44:05.459309+08:00",
+          "ids": [
+            3501704
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/high-window01/run03/logs/03-raw.log",
+        "log_sha256": "4ca70b21e47b8b6d5132f2e5b143906972a411a740c89d8a26351ecbd7f4e6cb",
+        "max_rss_kB": 4124076,
+        "max_sample_gap_seconds": 0.20129087986424565,
+        "memory_admission": {
+          "at": "2026-12-07T13:44:01.310709+08:00",
+          "available_bytes": 953047719936,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 621261496320,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 952461602816,
+        "name": "raw",
+        "pgid": 3501704,
+        "pid": 3501704,
+        "sampled_peaks_bytes": {
+          "VmData": 7188246528,
+          "VmHWM": 4216672256,
+          "VmRSS": 4216672256,
+          "VmSize": 7619780608
+        },
+        "seconds": 4.026857,
+        "sid": 3501704,
+        "stage": 3,
+        "start": "2026-12-07T13:44:01.312673+08:00",
+        "status": "PASS",
+        "system_seconds": 1.350667,
+        "user_seconds": 2.525508
+      }
+    ],
+    "direct_routes": [
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/PilotPrimeProductBasis.olean",
+        "bytes": 147264,
+        "sha256": "22ad136972a6f75dc7b81ac252a445dbb55e237c10174f539518f0b3519571f3"
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCertificateImport.olean",
+        "bytes": 595952,
+        "sha256": "577e9114496245e3ba3043442dbf7896df6a2c1d55926f7b54fb590bfeba0374"
+      }
+    ],
+    "current_identity_count": 117,
+    "history": [
+      {
+        "attempt": "run01",
+        "first_error": "Literal raw theorem type mismatch caused by unsynthesized OfNat metavariables",
+        "stage": "raw"
+      },
+      {
+        "attempt": "run02",
+        "first_error": "Unsafe or partial compiler-generated poolEntries._unsafe_rec",
+        "stage": "raw"
+      }
+    ],
+    "reviewer_history": "review.py rejected three generated public proof declarations by an over-restrictive namespace test; review02 pins the complete authenticated 32-name inventory; original failed script/report retained",
+    "historical_resource_contract": "CPU48-51/j4/nice19/heap24GiB/AS-DATA32GiB/33GiB slot/gross309; not 16GiB",
+    "tests": {
+      "positive": 1,
+      "negative": 14,
+      "rejected": [
+        "window",
+        "count",
+        "changed_input",
+        "source",
+        "auditor",
+        "exit",
+        "replay",
+        "owned",
+        "GRH",
+        "axiom",
+        "drain",
+        "history",
+        "runtime",
+        "object"
+      ]
+    },
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "checkpoint_modified": false,
+    "global_gap": "OPEN",
+    "resources": {
+      "control_GiB": 1,
+      "future_Lean_GiB": 0,
+      "samples": [
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 950401265664
+        },
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 950367014912
+        }
+      ],
+      "no_old704_debit": true
+    },
+    "operations": {
+      "Lean_invocations": 0,
+      "replays": 0,
+      "inherited_tree_scans": 0,
+      "parent_manifest_reads": 0,
+      "object_downloads": 0
+    }
+  }
+}

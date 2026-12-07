@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/parametric_source_triples/evidence/7049326adcd0db70-LOCAL-VERIFICATION.json",
+    "original_sha256": "7049326adcd0db70c03df549b45ac9ead7f26bafa3517a93440526efd8743b8e",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/parametric_source_triples/evidence/863439f1f29d2cdf-RECEIPT.json",
+    "original_sha256": "863439f1f29d2cdf666e594dedf841f114eca02068dd43c69379fa32e91b74a7",
+    "original_role": "receipt"
+  }
+]

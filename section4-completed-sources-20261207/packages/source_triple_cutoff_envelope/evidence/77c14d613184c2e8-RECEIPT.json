@@ -1,0 +1,167 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "77c14d613184c2e8c49f8ffef0503b3b1fe530f4e6971d36a19a6827294def77",
+  "original_bytes": 5245,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_MODULE_AND_AUDITS",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v32-20261205T161414517349Z/source-triple-cutoff-envelope01/reports/verification02/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "cutoff-envelope-verification-v1",
+    "status": "PASS_NEW_MODULE_AND_AUDITS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-triple-cutoff-envelope01",
+    "finished_utc": "2026-12-05T16:12:09.873559+00:00",
+    "module": "Section4Integration.SourceTripleCutoffEnvelope",
+    "source_sha256": "215c36a08a9df4cd6defe7717edc139ee81dea4dac8fbd8a5a8998a11f113f47",
+    "main_compile": "reused dev-1 exit0; not recompiled",
+    "new_stages": [
+      {
+        "stage": "compile-AuditSourceTripleCutoffEnvelope",
+        "args": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/AuditSourceTripleCutoffEnvelope.olean",
+          "source/audit/AuditSourceTripleCutoffEnvelope.lean"
+        ],
+        "exit": 0,
+        "elapsed_seconds": 4.006731953006238,
+        "minimum_available_kib": 1201138008,
+        "terminated_reason": null,
+        "log": "logs/compile-AuditSourceTripleCutoffEnvelope-02.log",
+        "log_sha256": "c01de12d049e77395aeb3094b5ad308dab86f4c133609c93964b2fccd353c36b",
+        "cpus": [
+          32,
+          33
+        ],
+        "address_space_gib": 16,
+        "heap_mib": 12288
+      },
+      {
+        "stage": "compile-InspectSourceTripleCutoffEnvelope",
+        "args": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/InspectSourceTripleCutoffEnvelope.olean",
+          "source/audit/InspectSourceTripleCutoffEnvelope.lean"
+        ],
+        "exit": 0,
+        "elapsed_seconds": 4.50737333483994,
+        "minimum_available_kib": 1197579236,
+        "terminated_reason": null,
+        "log": "logs/compile-InspectSourceTripleCutoffEnvelope-02.log",
+        "log_sha256": "1b75cf543fdd5f4e7b2f79098853adc9198b97c334713f50e8f302aa88acdea9",
+        "cpus": [
+          32,
+          33
+        ],
+        "address_space_gib": 16,
+        "heap_mib": 12288
+      },
+      {
+        "stage": "replay-Section4Integration.SourceTripleCutoffEnvelope",
+        "args": [
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.SourceTripleCutoffEnvelope"
+        ],
+        "exit": 0,
+        "elapsed_seconds": 14.513823356013745,
+        "minimum_available_kib": 1190493720,
+        "terminated_reason": null,
+        "log": "logs/replay-Section4Integration.SourceTripleCutoffEnvelope-02.log",
+        "log_sha256": "1e19719b7f806f9e671761eb3ba4e04d3e0aa36ec3beaa8ca48d3b24e7bfe700",
+        "cpus": [
+          32,
+          33
+        ],
+        "address_space_gib": 16,
+        "heap_mib": 12288
+      },
+      {
+        "stage": "replay-AuditSourceTripleCutoffEnvelope",
+        "args": [
+          "leanchecker",
+          "--verbose",
+          "AuditSourceTripleCutoffEnvelope"
+        ],
+        "exit": 0,
+        "elapsed_seconds": 9.010378209874034,
+        "minimum_available_kib": 1198765380,
+        "terminated_reason": null,
+        "log": "logs/replay-AuditSourceTripleCutoffEnvelope-02.log",
+        "log_sha256": "634f583e6f4ec5a523b2eca19ffb6a3985687b38662ff4fa00e0655f1044b0cf",
+        "cpus": [
+          32,
+          33
+        ],
+        "address_space_gib": 16,
+        "heap_mib": 12288
+      },
+      {
+        "stage": "replay-InspectSourceTripleCutoffEnvelope",
+        "args": [
+          "leanchecker",
+          "--verbose",
+          "InspectSourceTripleCutoffEnvelope"
+        ],
+        "exit": 0,
+        "elapsed_seconds": 8.510199945885688,
+        "minimum_available_kib": 1198391776,
+        "terminated_reason": null,
+        "log": "logs/replay-InspectSourceTripleCutoffEnvelope-02.log",
+        "log_sha256": "65493d23dfdf08eb971bcc1f20699a65b29dd027b4a65891444d80d906814430",
+        "cpus": [
+          32,
+          33
+        ],
+        "address_space_gib": 16,
+        "heap_mib": 12288
+      }
+    ],
+    "audited": {
+      "counts": [
+        {
+          "module": "Section4Integration.SourceTripleCutoffEnvelope",
+          "total": 12,
+          "private": 0
+        },
+        {
+          "module": "AuditSourceTripleCutoffEnvelope",
+          "total": 3,
+          "private": 3
+        }
+      ],
+      "raw_roots": 15,
+      "raw_closure": 16594,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_grh_count": 0,
+      "self_owned_count": 0
+    },
+    "parent_pins": {
+      "reports/RECEIPT.json": "863439f1f29d2cdf666e594dedf841f114eca02068dd43c69379fa32e91b74a7",
+      "reports/parents.json": "f4cc563ea7b44184488b6e015acd421aec9fd404cbaeb55803d3a911d41b1fe3",
+      "reports/parent-file-sets.json": "3b30f06ecd9cc14227ad32376fdfa2fb429df44a4d3be3ced5522423a9b57b24",
+      "reports/dependencies.json": "7cedef805b3b831fd4f6550545a1abe96427dcd377a675e099f13307de29af55"
+    },
+    "inputs_sha256": "d4bc8830c619055e2021692800802cacde520a1fdf2cc8a438a3004a4e4c9ee3",
+    "artifacts_sha256": "bf8bae196e12b1841d8091a2cb893f8cfee69dd0042d0e8d88f25cfef35a2290",
+    "source_inputs_stable": true,
+    "direct_imports_stable": true,
+    "new_lean_compiles": 2,
+    "independent_replays": 3,
+    "recursive_parent_scan": false,
+    "ordinary_source_cells_added": 0,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "proof_claim": "Exact antitone positive arithmetic triple weight and mixed-cutoff normalized envelope for both original weights. No numerical budget has been discharged.",
+    "grh_requirement": "Finite algebraic comparison needs no GRH; this does not alter CheckedGRH requirements for analytic bounds."
+  }
+}

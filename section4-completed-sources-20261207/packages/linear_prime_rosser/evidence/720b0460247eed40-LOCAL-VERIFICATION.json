@@ -1,0 +1,30 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "720b0460247eed4065356f5ef844f1b2c4ad1d6164ce8f5a0de7902442a18708",
+  "original_bytes": 947,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/linear-prime-rosser/received/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "checked_at": "2026-12-04T20:20:15.044750+00:00",
+    "module": "Section4Integration.LinearPrimeRosser",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/linear-prime-rosser/attempt01",
+    "receipt_sha256": "1b6d08db07e64518c0fb02530cede5e8d1b5ef412f59d53955c55c05710ca65f",
+    "stage_logs_verified": 10,
+    "stage_resources_verified": 10,
+    "source_archive_files_verified": 14,
+    "source_files_pinned_to_receipt": 6,
+    "owned_module_counts": {
+      "Section4Integration.LinearPrimeRosser": 22,
+      "AuditLinearPrimeRosser": 0
+    },
+    "bytes_fetched": 75177,
+    "remote_only_dependency_evidence": {
+      "reports/overlay.json": "be36ba0ada46636d806be69e385206d6f5301af534274416fffd11fde6c96e5b"
+    },
+    "complete_cells_added": 0,
+    "scope": "Local transport and bounded source/evidence verification. Not a new proof replay. Large dependency overlay and binaries remain remote."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "19cdba26fd6015b810ecc30dae69c20a99c75cfc58ef8b66c3e36ef0fcd64f0c",
+  "original_bytes": 3057,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-complete-triples/attempt03/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.FirstCellCompleteTriples",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-complete-triples/attempt03",
+    "checked_at": "2026-12-05T02:45:15.825706+00:00",
+    "stages": [
+      {
+        "name": "compile-FirstCellCompleteTriples",
+        "exit": 0,
+        "log": "logs/compile-FirstCellCompleteTriples.log",
+        "log_sha256": "a82e3d4423fdf2f283a158c887fa056a69ef7638f9cacdd5cb7c4498f7233f4c"
+      },
+      {
+        "name": "audit-FirstCellCompleteTriples",
+        "exit": 0,
+        "log": "logs/audit-FirstCellCompleteTriples.log",
+        "log_sha256": "c26da81f658718f89ee527aeee7d85a664be73f076f259fac991c6e6f0fecb81"
+      },
+      {
+        "name": "replay-FirstCellCompleteTriples",
+        "exit": 0,
+        "log": "logs/replay-FirstCellCompleteTriples.log",
+        "log_sha256": "afc94b2009127ee3dcd7c1b882a848d661760a531887479c2c32826e25656f9a"
+      },
+      {
+        "name": "replay-audit-FirstCellCompleteTriples",
+        "exit": 0,
+        "log": "logs/replay-audit-FirstCellCompleteTriples.log",
+        "log_sha256": "a08715ffa76cdf36b4a6f58aedd51e878f01905d140ffd868b561b518de648d2"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.FirstCellCompleteTriples",
+        "8"
+      ],
+      [
+        "AuditFirstCellCompleteTriples",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 2443983 dependency records stable",
+    "dependency_manifest_sha256": "129cd56411f338fb20a69a2af87df9180462ac9010d8c13d898a8624393340e0",
+    "source_stability": "PASS",
+    "artifact_sha256": "7acb5c1e2fb91b480ac0c0b45fe39332d52cdaf3b0693160d3a4d61881049a62",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "ordinary_source_cells_added": 0,
+    "triples_source_cells_added": 1,
+    "conditional_principal_windows_required": false,
+    "source_cells_zero_based": [
+      0
+    ],
+    "parent_symlinks_manifest_sha256": "4c60d8d5346b47cab5a39ec2bbc9ebe853c09dab07db5f10b3de3ebbef507f66",
+    "source_manifest_sha256": "8fa1ef9c8f13414e44a19796b31e10411dc5727418c8b8af97777b45808772cd",
+    "artifact_manifest_sha256": "9077615c74e41d43285e478c64b5992dc64c894a249489e6767f9e60b5c13ed7",
+    "parents_manifest_sha256": "7acfedc4118da3f31e2bfc2eae0e848e89baadb571edad3d258c2b632e5d6caf",
+    "parent_file_sets_sha256": "d01b2311f18dbf00a85b77a6b7d86f376ed596638fc54beadd0c2d9d381a7c57",
+    "stage_manifest_sha256": "b914bc2e2bcdc8d0af35b9fbb99f6ce62e9f0072080289bbea1796d8936bc83f",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Unconditional first-cell actual normalized source triple upper bound. All sixteen real principal window proofs and exact original character allocations are supplied. No analytic budget premise; original printed budgets and source objects unchanged. This package proves the triples side only; any whole-cell count also requires the separately accepted ordinary side."
+  }
+}

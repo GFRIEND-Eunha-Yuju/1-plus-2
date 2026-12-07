@@ -1,0 +1,1399 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "96f37b9c15cce6eace8648eba439f4bac1d5dc312fcad1bce9a0dc98cfc3fe10",
+  "original_bytes": 74704,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/ordinary-agent/run-two-cells17-31/accepted1718/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "artifacts": {
+      "AuditRunTwoSourceCells017018": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/AuditRunTwoSourceCells017018.olean",
+        "sha256": "4f5b3428ce119702a6f12b005d60bfd4dcb30f34be5ea7f67ad8ade8af9c9fc1"
+      },
+      "InspectRunTwoSourceCells017018Audit": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/InspectRunTwoSourceCells017018Audit.olean",
+        "sha256": "cb82606edff37752bc6ab09cfc035a1d40347668f95c63371918398f193f2112"
+      },
+      "Section4.RunTwoLateEndpoints256258": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateEndpoints256258.olean",
+        "sha256": "60881a7e73353d0512c8184a34d15f1ab8faa2617a43db8bd4ad03755d66ad2f"
+      },
+      "Section4.RunTwoLateMoment17": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateMoment17.olean",
+        "sha256": "345e6df316d9b1c1910cde92689eeb660c4f6a0bb1e09d09cc44dff3180fcd55"
+      },
+      "Section4.RunTwoLateMoment18": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateMoment18.olean",
+        "sha256": "f033e3cc979a82766319c72d4ab11312276277f056c786cf7edf66b18d0ad211"
+      },
+      "Section4.RunTwoLateWindow17": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateWindow17.olean",
+        "sha256": "bab476759f38eb5c15ecf1fac9a72c1127c88369c8b58dee00bf047f6a6ab698"
+      },
+      "Section4.RunTwoLateWindow18": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateWindow18.olean",
+        "sha256": "e6c7fbecc37c7d566465f94e817c638b1e6d094b47db764b44aa0305a403f53c"
+      },
+      "Section4.RunTwoLateWord256": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateWord256.olean",
+        "sha256": "402a58eb2691cf39817a67546b8260992f9eb2c17af040bcdf49ce8b055abcbd"
+      },
+      "Section4.RunTwoLateWord257": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateWord257.olean",
+        "sha256": "921d18e15e844a8c1c587d3ebd7b0d2150b5b9350318ebe7c42f8dd7ebfb49e6"
+      },
+      "Section4.RunTwoLateWord258": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoLateWord258.olean",
+        "sha256": "a541c5e781467c3abeb2ebd3c2610a3078d35d5e10396e1fc77768b92a55a70d"
+      },
+      "Section4.RunTwoMoments256258": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoMoments256258.olean",
+        "sha256": "cb0a7106b7d2d6007edff39ba2511984f1d4da235eb7ca68f1a885f77634ae8b"
+      },
+      "Section4.RunTwoPrunedWindow": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4/RunTwoPrunedWindow.olean",
+        "sha256": "1c09f11f5ceea62ba5c7e62188824b6efafe13241dd551419dbd0d544ac811f5"
+      },
+      "Section4Integration.RunTwoActualEarly17": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoActualEarly17.olean",
+        "sha256": "116bd2f2f187e000e64966906c90b0b60eba26eca6a0ed7f266ac3a865a2abef"
+      },
+      "Section4Integration.RunTwoActualEarly18": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoActualEarly18.olean",
+        "sha256": "f53c66fd830c46752f288596108a46dd8e5d7b6a187cd5df9569c7fd5dbfd6fd"
+      },
+      "Section4Integration.RunTwoCell17": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoCell17.olean",
+        "sha256": "b255a8548dcaf7268e4b2a58ff17e75957f5d29a6417f51d0f58c993694c7c2b"
+      },
+      "Section4Integration.RunTwoCell18": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoCell18.olean",
+        "sha256": "837473526645291fbbe5d7f36a3553a34d71f03763488020b36b1542bd604871"
+      },
+      "Section4Integration.RunTwoSourceCell017": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoSourceCell017.olean",
+        "sha256": "d727595d8b75d69f386fcbe95f96bd3a69b50bf6385f7941355c9293ad442a62"
+      },
+      "Section4Integration.RunTwoSourceCell018": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoSourceCell018.olean",
+        "sha256": "c3686b02292ca223847738eb3beb550067f83e51ab77ab55e69e75f96548ab84"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017.olean",
+        "sha256": "e8ea2a0d3beb6d8855b2fe4a5b09222268c1146603414dad2fc2b87317c2e167"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk00": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk00.olean",
+        "sha256": "42bc1f8464e2a7b03c21bc0740f37c1a027d9417f224d19dd9d2e22197b599c5"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk01": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk01.olean",
+        "sha256": "20506a0b9efb404a2085123e4858493b616a3efb142c98aea113fdd673e880cb"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk02": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk02.olean",
+        "sha256": "e27e5dade9221b87e964ae3d7ab232df1a730e7c23681e08e5729984e10d2588"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk03": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk03.olean",
+        "sha256": "9289b695c8dc17a463bb4411585ece4ad1b7cb21292a376e0f001d744a2e1aed"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk04": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk04.olean",
+        "sha256": "a028f2621035d8ac6cb4a3cc0ce7fd8e01762c77d05a75b3177417f9cdc2e8ff"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk05": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk05.olean",
+        "sha256": "9a613004a4629936d4b7cfd931d66609df70ff084a757c49a056ee584a06a399"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk06": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk06.olean",
+        "sha256": "87b1ac30bd944c8baed19f3946007f815e3e83f19ec3dbb91e37506f7edfec83"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk07": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk07.olean",
+        "sha256": "51b60ab6f841fe6a07fbb578c841a517b9d17ffe2c37ee731796b2ef2df1d656"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk08": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk08.olean",
+        "sha256": "ff9f1bf7f42a3294f68d1b51ff239a5cd979384bf8a56c9b116c89b7e392413d"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk09": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk09.olean",
+        "sha256": "f327aac1cce2d7b92ff1d6ea3edfaacb6ca65934a24bbb7bb0da32b9427dde5d"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk10": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk10.olean",
+        "sha256": "261196ec3a39d7ce27066a62b2f6bc13cc87fea5b629efcf5a3eda42230e1f87"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk11": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk11.olean",
+        "sha256": "5883c0e81217c387fb8360a12f1b0870959e6590f61765f0e731fdf42754432a"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk12": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk12.olean",
+        "sha256": "c30fc2e12c177fe97494dc740e76847eb5473301c0f2bb9fa42bde73a10bdfc2"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk13": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk13.olean",
+        "sha256": "8e54e3a9d723d22119a84d4bcfa70112f1f0a880dd574265e4799bca1a9d518b"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk14": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Chunk14.olean",
+        "sha256": "80226cf0e46ffe2ebe1fa5d2cf446f555d6f6a0906dcabb3d39bfb6dcd49fa52"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell017Data": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell017Data.olean",
+        "sha256": "135d7493740c068faa00c5c48493bbbff5adfe84e31b20898ff2ad5ce0d111d3"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018.olean",
+        "sha256": "a6723c208f402787cb7156802940b60fe77eb65a7792a00321a7fd8aa47e6a6e"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk00": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk00.olean",
+        "sha256": "2b302eaa72dccf9609443ef507c73d1f5dba0e65d41c8af4129822ecbdb93861"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk01": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk01.olean",
+        "sha256": "12033608bab272a380b6df2facc962bbefaa8b3a7b08f4eb75d990dce8fac6a7"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk02": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk02.olean",
+        "sha256": "a5ed4d3b61c1ee6e4081c145dddd180e522a6dd421caddbb4fd07cc49f2f30f3"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk03": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk03.olean",
+        "sha256": "01466973c56193fb18d582268ae763b423576c06b198e30f115af68a08543bb7"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk04": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk04.olean",
+        "sha256": "4021c53aed1b43f71739410e0ed2c5d63975fed752f94dec65df3d37d83f2482"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk05": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk05.olean",
+        "sha256": "a10d2c4f5562da2149e6a9efc5e116c699af1a232395247028d636324f426a41"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk06": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk06.olean",
+        "sha256": "05ab39e24f0ceabfeebfdca988d9e2012b41435b27e90200732263f8bf59cc2d"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk07": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk07.olean",
+        "sha256": "8332053e7f399ae89956b6012f08acb16f3913031b05d1c1551c466f486f0c9d"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk08": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk08.olean",
+        "sha256": "c8a56d8db22c10126d3982daec942e97d13f8b6b3f53819e8109f832b7c0e376"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk09": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk09.olean",
+        "sha256": "b0f3591bc644750097e08f32735e5adfb9e6dd121aeb4c65f889295ff407c858"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk10": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk10.olean",
+        "sha256": "dcb27dd2aa7808939c668ffc87a8a68e5a276caeef4381a283a02e44592e473a"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk11": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk11.olean",
+        "sha256": "69cbeee34c5e75927b45fb0b393c5d6ebbdf7e5e1f7782837c7fa0d7d9e18389"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk12": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk12.olean",
+        "sha256": "617805ffaf91fb21071cabeb7d8823674bb2e1fba7ca0a26180c01a49fa9e047"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk13": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk13.olean",
+        "sha256": "5ff1090564c2161fb22432fb0cab986e3ceebf003bb2a10c15dd12c9098e2f7b"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk14": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Chunk14.olean",
+        "sha256": "b633ca9f681c942c0fef523b3496b455fba18f6be14659c6077ad6fe79e217c3"
+      },
+      "Section4Integration.RunTwoTwentyFiniteCell018Data": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib/Section4Integration/RunTwoTwentyFiniteCell018Data.olean",
+        "sha256": "75203e54573a67a8a5e984f225ce36a81da30b0858a85e36ad728173af22655b"
+      }
+    },
+    "audit_scope": "Every main, imported compiled audit, and current inspector declaration including private/generated; recursive collectAxioms. Every new module independently replayed.",
+    "checked_at": "2026-12-05T12:20:59.717025+08:00",
+    "compile_reused_from_same_byte_development": true,
+    "complete_cells_certified": 0,
+    "dependencies_records": 235639,
+    "dependencies_unique": 110197,
+    "dependency_manifest_sha256": "89ada30a05c02169f93a921cbc771fc5dc15e8726631353022d03d5c5bc1340c",
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/lib",
+    "modules": [
+      "Section4.RunTwoPrunedWindow",
+      "Section4.RunTwoLateWindow17",
+      "Section4.RunTwoLateWindow18",
+      "Section4Integration.RunTwoTwentyFiniteCell017Data",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk00",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk01",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk02",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk03",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk04",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk05",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk06",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk07",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk08",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk09",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk10",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk11",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk12",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk13",
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk14",
+      "Section4Integration.RunTwoTwentyFiniteCell017",
+      "Section4Integration.RunTwoActualEarly17",
+      "Section4Integration.RunTwoTwentyFiniteCell018Data",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk00",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk01",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk02",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk03",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk04",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk05",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk06",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk07",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk08",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk09",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk10",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk11",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk12",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk13",
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk14",
+      "Section4Integration.RunTwoTwentyFiniteCell018",
+      "Section4Integration.RunTwoActualEarly18",
+      "Section4.RunTwoLateWord256",
+      "Section4.RunTwoLateWord257",
+      "Section4.RunTwoLateWord258",
+      "Section4.RunTwoLateEndpoints256258",
+      "Section4.RunTwoMoments256258",
+      "Section4.RunTwoLateMoment17",
+      "Section4Integration.RunTwoCell17",
+      "Section4Integration.RunTwoSourceCell017",
+      "Section4.RunTwoLateMoment18",
+      "Section4Integration.RunTwoCell18",
+      "Section4Integration.RunTwoSourceCell018"
+    ],
+    "ordinary_source_cells_added": 2,
+    "ordinary_theorems": [
+      "Section4Integration.RunTwoSourceCell017.cell017_source_ordinary_lower",
+      "Section4Integration.RunTwoSourceCell018.cell018_source_ordinary_lower"
+    ],
+    "original_records": [
+      {
+        "index": 17,
+        "record": [
+          11584,
+          11648,
+          185446913,
+          171024655,
+          9645335,
+          1
+        ],
+        "strategy": "⟨1, 16, 12, 125, 71, 200, 69, 257, 4, true, true, [⟨7, 20, 253, 84⟩, ⟨29, 100, 209, 69⟩, ⟨29, 100, 209, 69⟩, ⟨29, 100, 209, 69⟩, ⟨29, 100, 209, 69⟩]⟩",
+        "y": 257,
+        "z": 69
+      },
+      {
+        "index": 18,
+        "record": [
+          11648,
+          11712,
+          187626897,
+          174627136,
+          9286713,
+          1
+        ],
+        "strategy": "⟨1, 16, 12, 125, 71, 200, 69, 258, 4, true, true, [⟨7, 20, 254, 84⟩, ⟨29, 100, 211, 70⟩, ⟨29, 100, 211, 70⟩, ⟨29, 100, 211, 70⟩, ⟨29, 100, 211, 70⟩]⟩",
+        "y": 258,
+        "z": 69
+      }
+    ],
+    "owned_by_module": {
+      "AuditRunTwoSourceCells017018": 1,
+      "InspectRunTwoSourceCells017018Audit": 1,
+      "Section4.RunTwoLateEndpoints256258": 15,
+      "Section4.RunTwoLateMoment17": 609,
+      "Section4.RunTwoLateMoment18": 621,
+      "Section4.RunTwoLateWindow17": 13,
+      "Section4.RunTwoLateWindow18": 13,
+      "Section4.RunTwoLateWord256": 402,
+      "Section4.RunTwoLateWord257": 426,
+      "Section4.RunTwoLateWord258": 453,
+      "Section4.RunTwoMoments256258": 1702,
+      "Section4.RunTwoPrunedWindow": 5,
+      "Section4Integration.RunTwoActualEarly17": 3,
+      "Section4Integration.RunTwoActualEarly18": 3,
+      "Section4Integration.RunTwoCell17": 3,
+      "Section4Integration.RunTwoCell18": 3,
+      "Section4Integration.RunTwoSourceCell017": 16,
+      "Section4Integration.RunTwoSourceCell018": 13,
+      "Section4Integration.RunTwoTwentyFiniteCell017": 2,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk00": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk01": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk02": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk03": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk04": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk05": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk06": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk07": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk08": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk09": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk10": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk11": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk12": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk13": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell017Chunk14": 61,
+      "Section4Integration.RunTwoTwentyFiniteCell017Data": 5,
+      "Section4Integration.RunTwoTwentyFiniteCell018": 2,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk00": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk01": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk02": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk03": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk04": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk05": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk06": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk07": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk08": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk09": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk10": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk11": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk12": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk13": 121,
+      "Section4Integration.RunTwoTwentyFiniteCell018Chunk14": 41,
+      "Section4Integration.RunTwoTwentyFiniteCell018Data": 5
+    },
+    "parents": [
+      {
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cell16/final01/reports/RECEIPT.json",
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cell16/final01",
+        "sha256": "f5d103ba0f8909078a6db9a60bdcad80b94e86134064cf0aa891b4f6ef9e1a93"
+      }
+    ],
+    "phase_exit_codes": {
+      "all_owned_audit": 0,
+      "audit_replay": 0,
+      "main_compile": 0,
+      "main_replay": 0
+    },
+    "remaining": "No premise beyond Even N and InCell for ordinary. This receipt does not claim triples or full Section4.",
+    "resources": {
+      "as_gib": 16,
+      "cpu": "40-43",
+      "heap_mib": 12288,
+      "running_gib": 256,
+      "startup_gib": 512,
+      "threads": 2,
+      "timeout_seconds": 600
+    },
+    "source_dependency_artifact_stability": "PASS",
+    "source_global_cell_indices_zero_based": [
+      17,
+      18
+    ],
+    "sources": {
+      "scripts/batch_leaf.py": "5cd7b641dd9a5435fa3af3335a553ce2e8c43c19ea87eea76bbc1299e7bd4e43",
+      "source/AuditRunTwoSourceCells017018.lean": "f523abfe211a8db3460db392abd99b8d9817333d4f97b2d339fde238d6f13ed5",
+      "source/InspectRunTwoSourceCells017018Audit.lean": "7a4fd8a29885ef668555d1f812738b463a3b9507e064e1ceda1d9a8beee62dfc",
+      "source/Section4/RunTwoLateEndpoints256258.lean": "47226dfe5a6738407d9a1af176027e88db80d2a7274c53cd4e87f03a2c606153",
+      "source/Section4/RunTwoLateMoment17.lean": "d1df4c945237abeafe732bdfdfcacc077f7fe5e01db61102cdff549c2f8f771d",
+      "source/Section4/RunTwoLateMoment18.lean": "86dde6d4960e69f5daac24709e55ad34d4539668b3f2abc6fc2db602bc16ce8e",
+      "source/Section4/RunTwoLateWindow17.lean": "916d96cef8ee9ddd9e6c7b551727a385308455648cbed33760d87bddf7cdbaf1",
+      "source/Section4/RunTwoLateWindow18.lean": "3659f3837e0bc443313e2d5f7196f2ee5e2e144a2dd77a2a021a0540bba38017",
+      "source/Section4/RunTwoLateWord256.lean": "87c1ca402d5f0cf2af15cf976e5d41f870391d69dc8053a52c9e83f684bdddc9",
+      "source/Section4/RunTwoLateWord257.lean": "bac456fbfb972d094b3383e4649e916d568eaecdadf54126c1c339a94e6a45c5",
+      "source/Section4/RunTwoLateWord258.lean": "c45298c779dec4008505eae3e737d7f4e86883cb7dbd69ccd55e2dadcaf302ec",
+      "source/Section4/RunTwoMoments256258.lean": "f7c6a79d9f9e15bfab92a7e50d502cf1974d7fbf3cd8b48f6b3f5edbf7c914d3",
+      "source/Section4/RunTwoPrunedWindow.lean": "8482e1cc296e1940392171b3fd0bd06dd21b58f788faebc19de9ad13ca85610e",
+      "source/Section4Integration/RunTwoActualEarly17.lean": "6cecf418c162417e75268716901112b1bac37e1de93dc4b9f37d1e46b7c26025",
+      "source/Section4Integration/RunTwoActualEarly18.lean": "f19a5db208169cf6a8c0efad7e6d2ae19373f9e65e612b7a1fe121bad1606e2b",
+      "source/Section4Integration/RunTwoCell17.lean": "66b1a7d3e97dd8bb95b9e2df9454958e1c56efc1e1a10444ce4d49a014552f7f",
+      "source/Section4Integration/RunTwoCell18.lean": "74f9a9f0cb3e1da92ab6969a83e662476c6284575347396dadbd38c764a4212e",
+      "source/Section4Integration/RunTwoSourceCell017.lean": "b99494f7651275f463dcdf5fe48db6e9562f9962f02f5bed0f5fc1d3c8877d25",
+      "source/Section4Integration/RunTwoSourceCell018.lean": "9bb878d8e32e40e2d746cab02b2062607e25eacc2e3f6fd75e117f1a7d333840",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017.lean": "933e988743debab8da840e335d9ce670484091794dcb6974c4a6373ebe1e7ea3",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk00.lean": "554c5e0a902916d252af69d4b6d74e6226a23dc41b44fc8c221e65d0546ffcab",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk01.lean": "091677b83647074e540ef9365f9cf9a1bdf20b9f8b35960498471c8ccc086212",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk02.lean": "3f54dfc4dbaeb4637f28772ca118b25d809b1dae75fb0c9842c62c4f8ff452d3",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk03.lean": "4b0f51332270d2e6b1ddffd31b20803f8d388aa6255b325a8788fc6c254511ad",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk04.lean": "29362e6efb28ded379e5fe5153e9da2a65d72fd8a478d1354e5f5064361b5006",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk05.lean": "2e3d126acc7fc5b2160bc740da4d636d2466da973cabf7a10e3a3c54f868d97e",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk06.lean": "e006b93e81503a1d7e33241d57564612bc5c364fde4777504a454ca49a2c69d1",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk07.lean": "d787f53c3c81e119b23a68fe74ecae7efa34977d4a0a8088218dc55ece567f35",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk08.lean": "2c26094f3b0126acf758a96292e5e3a02f8fcd21384b0e2a56af3214d3654fe4",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk09.lean": "f6758374919e14758932986cc1ebf2813e8154bf359a3f46a6e3403643ea65c2",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk10.lean": "80ac5b7f4b350dfe71ca2d6f8d033d518978b9cab502c543f596ce09eb9de8df",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk11.lean": "14ecc201ca9ce8b84533ba6386e35450ac4bb0921a69e0ac4693ba139d1cec1b",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk12.lean": "551080d595692b0e9ba136020e4102dfecaa736f6ebc69e2ee829b1574a52e62",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk13.lean": "7de443af611a57cb8842aa6c52c8a860ef61a9ba28d2c558c143d2747cfaa59a",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Chunk14.lean": "ef01474232b7901c20cd3a8e0fd1b1052e4d294522c37c8b451d32c1bc1dd301",
+      "source/Section4Integration/RunTwoTwentyFiniteCell017Data.lean": "f3ad94cd184652b3103f919223de7570f0f7ed9f91c13f1dc9882a14acf6929a",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018.lean": "e0d88f791372eb9856b77cfa4759e41fdb4446735107bd0211e713ecdeaa4d2f",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk00.lean": "c3bf6d322615cfea3b000fba601cecf81594aefde9ab1870349cd500c7e305c5",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk01.lean": "a953dfa8ec1ba5d72e80eb4de2dfa391a50d74a40251129bcf01a8f53fd4208c",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk02.lean": "468dbb4dc1ac1ecd182a9ddd3dda846f660c5af9403d507b4d1b1fd8c51a2abe",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk03.lean": "08be50099a8c69ef990ab2247f1ab72fb6c9b8a8462b1f465b0037a998ec6b21",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk04.lean": "e97d3ab78192b6c8600cf548d5ee3328d86bd3338b0a235adb029e7f9581b824",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk05.lean": "641f597710802ce368ee7a51f58430e3a620111ef28500cf4de3277741c1cfd6",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk06.lean": "3bd9707648463edf202612e418db16f299be3a06e4d00fcc7fdc7806b98d6d4e",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk07.lean": "7e0745b8957356cca5df83ad96b5534abf1081c1c7de3cdd46a6b10ed562e61e",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk08.lean": "dbc9fd331973ae3ea5cd582193cd6dc28442db79f6759e18fa6496222d0d93b5",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk09.lean": "534240919de30130e3b90d35f33bd5e20e6eb13c9072b5eb1bad281ac49121fa",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk10.lean": "2880987f76f62bb6de61f16afe50eadbfc33cddf490a51bb0cfd2127c9ba6bd8",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk11.lean": "4eabd5687b711508e48d1635c6f014054afc3e6ec6229e0ef03e8734fdd1c6d9",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk12.lean": "da37c911a8d2b927537c2604dc4cea52850f578cae0387861dd7c73bdc7425a3",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk13.lean": "795b30034809226a80d58f93c32a528943ae553940088243c856138f5c3674d9",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Chunk14.lean": "9a140ce486ef94c6c6577038aea5b8527f005b6a073b4681296193cb843de9d0",
+      "source/Section4Integration/RunTwoTwentyFiniteCell018Data.lean": "ac06402463da7b9f271c851671566f3c594dbf94d3bd1c207afdd05e8b62a6a3"
+    },
+    "stages": [
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev01-1-main.log",
+        "maximum_rss_kib": 8672716,
+        "minimum_available_kib": 1255577748,
+        "seconds": 6.004,
+        "sha256": "679bb12437931f8ded007a7b3c32e386dcde6b6b91ea5652799551774fee004a",
+        "stage": "dev01-1-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-2-main.log",
+        "maximum_rss_kib": 8681348,
+        "minimum_available_kib": 1256159008,
+        "seconds": 6.005,
+        "sha256": "8df79292e542bc98ed04888bd68be2f43f49a0d7adff4b6f74e59397a297e078",
+        "stage": "dev02-2-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-3-main.log",
+        "maximum_rss_kib": 8681636,
+        "minimum_available_kib": 1256618328,
+        "seconds": 6.005,
+        "sha256": "2405774cfc973595717daec42c16e1aa629053ec6d9725e4ac8ac3525d80e225",
+        "stage": "dev02-3-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-4-main.log",
+        "maximum_rss_kib": 8625596,
+        "minimum_available_kib": 1255155144,
+        "seconds": 9.005,
+        "sha256": "9ee1d74dc3df1860cfc92e09be723605a277f5a56fbdca7fe570cea3371fda40",
+        "stage": "dev02-4-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-5-main.log",
+        "maximum_rss_kib": 8711616,
+        "minimum_available_kib": 1255815596,
+        "seconds": 11.006,
+        "sha256": "bc83c8cd33e09fd38be5f5a21c4cbd11a411cd59974048b945eab208f683788f",
+        "stage": "dev02-5-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-6-main.log",
+        "maximum_rss_kib": 8731364,
+        "minimum_available_kib": 1256127244,
+        "seconds": 11.006,
+        "sha256": "9c48256ad431a0d1adfdb3cc6947096bb73389c71f435cf8a73482b1df10b63e",
+        "stage": "dev02-6-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-7-main.log",
+        "maximum_rss_kib": 8731844,
+        "minimum_available_kib": 1255152560,
+        "seconds": 11.006,
+        "sha256": "64908ad3830b9f1c8b3fe8a5cbfec8e7b043fe71032b86c4c23d9dcbc7b5be00",
+        "stage": "dev02-7-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-8-main.log",
+        "maximum_rss_kib": 8746952,
+        "minimum_available_kib": 1255134576,
+        "seconds": 11.006,
+        "sha256": "0b9c9a8db6b27f3973eae9a91aee6d1767bd71518f1e4b3b861c267007622184",
+        "stage": "dev02-8-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-9-main.log",
+        "maximum_rss_kib": 8750244,
+        "minimum_available_kib": 1255634372,
+        "seconds": 11.006,
+        "sha256": "0a39559f74dfe52bd1dc169f45411caed2f56c0fb7eaf254d6730bf5380e5fa7",
+        "stage": "dev02-9-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-10-main.log",
+        "maximum_rss_kib": 8753064,
+        "minimum_available_kib": 1254643732,
+        "seconds": 11.006,
+        "sha256": "797156535282c6314079488a44967367f29698dbbd27ed608c431d1f22f8a1bd",
+        "stage": "dev02-10-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-11-main.log",
+        "maximum_rss_kib": 8755276,
+        "minimum_available_kib": 1255737408,
+        "seconds": 12.007,
+        "sha256": "45382568e0324408ef5ef30dd33584a13e383ecda10347b8f8217300230ea34e",
+        "stage": "dev02-11-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-12-main.log",
+        "maximum_rss_kib": 8763096,
+        "minimum_available_kib": 1254832928,
+        "seconds": 12.007,
+        "sha256": "e8f65965db668d41f53f9b15e5897fbc50a659cb9a6dab8c85aef4e388d99be0",
+        "stage": "dev02-12-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-13-main.log",
+        "maximum_rss_kib": 8756888,
+        "minimum_available_kib": 1254689896,
+        "seconds": 12.007,
+        "sha256": "20936ca270c93eabb69a5e5d00f5ed2c0c61e07c16fa35676937b663ac6d2f73",
+        "stage": "dev02-13-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-14-main.log",
+        "maximum_rss_kib": 8756108,
+        "minimum_available_kib": 1255527360,
+        "seconds": 13.007,
+        "sha256": "859deb7561edd4b769c144a69b4bb2b07fe2773844f31cf00a414ae8c26c6432",
+        "stage": "dev02-14-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-15-main.log",
+        "maximum_rss_kib": 8768708,
+        "minimum_available_kib": 1255040688,
+        "seconds": 12.007,
+        "sha256": "4ec0da7c205799ce5bb10a2c691f8a696d013b6120714f9eb0e1e2965ee5e3fe",
+        "stage": "dev02-15-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-16-main.log",
+        "maximum_rss_kib": 8834892,
+        "minimum_available_kib": 1254558560,
+        "seconds": 13.007,
+        "sha256": "fa1c09c16c35d884608d08fc11c36931801bfc3d4dd7e3710eeb44edf650c092",
+        "stage": "dev02-16-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-17-main.log",
+        "maximum_rss_kib": 8861496,
+        "minimum_available_kib": 1254327252,
+        "seconds": 15.008,
+        "sha256": "10fa76b9cf9e0b430fbb95043fa47544f73bdaa53c41985445eee08288c7b991",
+        "stage": "dev02-17-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-18-main.log",
+        "maximum_rss_kib": 9438128,
+        "minimum_available_kib": 1254133152,
+        "seconds": 35.014,
+        "sha256": "de5a4cc5940a2d4ae2631de005b70adb43fb512f271fd02ac12a9f4ba456970f",
+        "stage": "dev02-18-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-19-main.log",
+        "maximum_rss_kib": 11438784,
+        "minimum_available_kib": 1253737560,
+        "seconds": 60.023,
+        "sha256": "1b171117bdd9748202ebdfc30687ad8de9fe1d60162cb3535fb873c31233897f",
+        "stage": "dev02-19-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev02-20-main.log",
+        "maximum_rss_kib": 8566436,
+        "minimum_available_kib": 1257055224,
+        "seconds": 5.004,
+        "sha256": "26b84a743fb3e0b671da58520bc2b25a1e12862f693ce6ca24f11e4eeb9d2dc5",
+        "stage": "dev02-20-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-21-main.log",
+        "maximum_rss_kib": 8571176,
+        "minimum_available_kib": 1258093552,
+        "seconds": 5.004,
+        "sha256": "65a48036c504b5fb8a667e4830e9a2493f9196efaeaba9f20304e80725b483cd",
+        "stage": "dev03-21-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-22-main.log",
+        "maximum_rss_kib": 8625812,
+        "minimum_available_kib": 1256357464,
+        "seconds": 8.006,
+        "sha256": "bf91a782c960e147d79e4da29683150879840bf4bb31a9051f95ac972a419b60",
+        "stage": "dev03-22-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-23-main.log",
+        "maximum_rss_kib": 8714148,
+        "minimum_available_kib": 1256469456,
+        "seconds": 11.006,
+        "sha256": "46031a66f3cc94c9706d17d02a0d61c2de98c6cf3f2ba4115336f4781bcfcb1b",
+        "stage": "dev03-23-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-24-main.log",
+        "maximum_rss_kib": 8716076,
+        "minimum_available_kib": 1256105764,
+        "seconds": 11.006,
+        "sha256": "81e63bddd85b763d98b20baa321e37e8f4de92a7a20e02b9e84701e5974363a6",
+        "stage": "dev03-24-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-25-main.log",
+        "maximum_rss_kib": 8744836,
+        "minimum_available_kib": 1256871772,
+        "seconds": 11.006,
+        "sha256": "b4a27740c0bd7dd0b2359b9d9d60ba1e4c073261e10c48eb39ba6f4ff682b74b",
+        "stage": "dev03-25-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-26-main.log",
+        "maximum_rss_kib": 8745340,
+        "minimum_available_kib": 1257583840,
+        "seconds": 12.015,
+        "sha256": "5593cf22a54457eeaf724d61ae95513cfe3b205f510ca864be154a35287bf001",
+        "stage": "dev03-26-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-27-main.log",
+        "maximum_rss_kib": 8748264,
+        "minimum_available_kib": 1258598904,
+        "seconds": 14.007,
+        "sha256": "385074d05d79cd64a852399c0ab5e78b21173f6e87b8029ad803b13b55525a1c",
+        "stage": "dev03-27-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-28-main.log",
+        "maximum_rss_kib": 8751208,
+        "minimum_available_kib": 1257722928,
+        "seconds": 12.006,
+        "sha256": "0f3dfb83b2ddf931e8a4d3ead8fe824e529bfff73f81530f99f5be75ae3e194f",
+        "stage": "dev03-28-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-29-main.log",
+        "maximum_rss_kib": 8747928,
+        "minimum_available_kib": 1257749468,
+        "seconds": 12.006,
+        "sha256": "e2c46c6413afb45321ad569c0d2edef20b64ead96e7532b8805f9b5f2bdddee7",
+        "stage": "dev03-29-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-30-main.log",
+        "maximum_rss_kib": 8755492,
+        "minimum_available_kib": 1257823200,
+        "seconds": 12.006,
+        "sha256": "ac9859c5e7bc5f380a0a10531f9dbde5612865d4e3baf6d83ab4d42ef29dd7e6",
+        "stage": "dev03-30-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-31-main.log",
+        "maximum_rss_kib": 8768900,
+        "minimum_available_kib": 1257786768,
+        "seconds": 12.006,
+        "sha256": "17325a64ce6d5919a06a4057ad15cb1ffe78be8144f2e460efd7ad8d4d417ca6",
+        "stage": "dev03-31-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-32-main.log",
+        "maximum_rss_kib": 8763028,
+        "minimum_available_kib": 1257504212,
+        "seconds": 12.006,
+        "sha256": "5f967412802bd4d92c26218597638273d222a4b5f6e4d858735a09494d250da7",
+        "stage": "dev03-32-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-33-main.log",
+        "maximum_rss_kib": 8791944,
+        "minimum_available_kib": 1257733140,
+        "seconds": 13.006,
+        "sha256": "fbd05dc54e18770cb944db7f61f9546a7a1aa12cdb7a218d656738df81455d6b",
+        "stage": "dev03-33-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-34-main.log",
+        "maximum_rss_kib": 8827988,
+        "minimum_available_kib": 1257445564,
+        "seconds": 13.006,
+        "sha256": "06fecf3cbbdfe6a102376a9e942519f731bb27ee2811c4a3f19b331d79d5ff94",
+        "stage": "dev03-34-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-35-main.log",
+        "maximum_rss_kib": 9253752,
+        "minimum_available_kib": 1257295304,
+        "seconds": 17.007,
+        "sha256": "ebe61ae106a57f46801665e1cce6c6eb873c4959fca955d2fc95c2ef2854f48e",
+        "stage": "dev03-35-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-36-main.log",
+        "maximum_rss_kib": 9456296,
+        "minimum_available_kib": 1257423432,
+        "seconds": 39.016,
+        "sha256": "c7ec5159ebb4ebe26d3fb07f09c3a3e568dc0a365507f9022fb61e1b92f5bfdd",
+        "stage": "dev03-36-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-37-main.log",
+        "maximum_rss_kib": 11776632,
+        "minimum_available_kib": 1255244128,
+        "seconds": 50.019,
+        "sha256": "d5d3685f5877b6a447694a89d24b7a0624da83ba6c83f1ae5554b03db3ba4c8f",
+        "stage": "dev03-37-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-38-main.log",
+        "maximum_rss_kib": 8566068,
+        "minimum_available_kib": 1258964740,
+        "seconds": 5.004,
+        "sha256": "d1db60bb76d16f1b9f9f543dc05589b2b179ee7dbf85794d0a1e1ef54fbe63e3",
+        "stage": "dev03-38-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-39-main.log",
+        "maximum_rss_kib": 8572004,
+        "minimum_available_kib": 1258875248,
+        "seconds": 5.004,
+        "sha256": "a2b862932f4c6ebe5f362801713c40719f233339f12a3930a7b800371d8a1712",
+        "stage": "dev03-39-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-40-main.log",
+        "maximum_rss_kib": 8699080,
+        "minimum_available_kib": 1257556516,
+        "seconds": 17.066,
+        "sha256": "4831907b0e96fe21124f450facf3ea1bd444e67c0230c3a5211c3a601b02d4ca",
+        "stage": "dev03-40-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-41-main.log",
+        "maximum_rss_kib": 8699032,
+        "minimum_available_kib": 1257560748,
+        "seconds": 18.008,
+        "sha256": "be7046ec7c5157d231b10b6f48a83206de6f8bd0743600fea944c5887e7a4e95",
+        "stage": "dev03-41-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-42-main.log",
+        "maximum_rss_kib": 8701928,
+        "minimum_available_kib": 1257217724,
+        "seconds": 19.009,
+        "sha256": "1532b94498637a4bbf219c5358bb1d0ccb57397e3bb4478aee5674fbea59ef82",
+        "stage": "dev03-42-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-43-main.log",
+        "maximum_rss_kib": 8673700,
+        "minimum_available_kib": 1259758668,
+        "seconds": 5.004,
+        "sha256": "7c4943c4a7b177941517bad68a12a4c0af39fc91c4371e3e5c2e4f9d10739787",
+        "stage": "dev03-43-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-44-main.log",
+        "maximum_rss_kib": 8778216,
+        "minimum_available_kib": 1257936720,
+        "seconds": 160.055,
+        "sha256": "06f34532fdc967a53f4de94135eaa31282bb00f5cdf48f46d9a1cb42e738c631",
+        "stage": "dev03-44-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-45-main.log",
+        "maximum_rss_kib": 8836288,
+        "minimum_available_kib": 1258638556,
+        "seconds": 13.007,
+        "sha256": "2f79b758f9542e63fc3ab70fe1602686f66c26a974a49587c8097c29105862a2",
+        "stage": "dev03-45-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-46-main.log",
+        "maximum_rss_kib": 8788192,
+        "minimum_available_kib": 1259030180,
+        "seconds": 6.004,
+        "sha256": "83f2c1569c868e41bf5846bdece16d73f0b1b0ed565c3e1fc8cded304dd39ed4",
+        "stage": "dev03-46-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-47-main.log",
+        "maximum_rss_kib": 8776428,
+        "minimum_available_kib": 1259107564,
+        "seconds": 5.004,
+        "sha256": "a5ddf5ea8ad812dfaa710dff48a9f88bc0ee382dbc1744b5e528879d51ba13ec",
+        "stage": "dev03-47-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-48-main.log",
+        "maximum_rss_kib": 8840476,
+        "minimum_available_kib": 1257814920,
+        "seconds": 13.006,
+        "sha256": "0080b44e092eb4f29acb8f7f1aceb9f07b5e6e459025081cace47335ab0f5343",
+        "stage": "dev03-48-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-49-main.log",
+        "maximum_rss_kib": 8787504,
+        "minimum_available_kib": 1258861484,
+        "seconds": 6.004,
+        "sha256": "34f3a5115cb2bfc09ea22bbb3bddd003b476a27d95cb802f888abcb7c6173cd2",
+        "stage": "dev03-49-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/dev03-50-main.log",
+        "maximum_rss_kib": 8776128,
+        "minimum_available_kib": 1258957896,
+        "seconds": 5.004,
+        "sha256": "7f893dba55b626106b6e3b56138e1f4b378f902ebd62197acb24fffba3109ad7",
+        "stage": "dev03-50-main"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/02-audit.log",
+        "maximum_rss_kib": 8833168,
+        "minimum_available_kib": 1257420004,
+        "seconds": 42.017,
+        "sha256": "4194df8fc1f0af49c7b5e2b70c0201b8309d7b2173c1846b6d7d016c336133c0",
+        "stage": "02-audit"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/02b-inspector.log",
+        "maximum_rss_kib": 8832404,
+        "minimum_available_kib": 1257860008,
+        "seconds": 43.02,
+        "sha256": "602f9b65d97aed276539df9286ab27ca5de214619e8d0f059fa231aa8abac0a8",
+        "stage": "02b-inspector"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-1-main-replay.log",
+        "maximum_rss_kib": 8027848,
+        "minimum_available_kib": 1260103888,
+        "seconds": 9.005,
+        "sha256": "beed29bb030d459acd8d3b7b721ce97f77290d8185703bc15297d8ef00ae48d5",
+        "stage": "03-1-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-2-main-replay.log",
+        "maximum_rss_kib": 8043560,
+        "minimum_available_kib": 1260668380,
+        "seconds": 9.005,
+        "sha256": "0f7943f51994b4700f2cdbeeca50b63345ac9c72a11d3e3a686140ce2f2a35e1",
+        "stage": "03-2-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-3-main-replay.log",
+        "maximum_rss_kib": 8038052,
+        "minimum_available_kib": 1260536696,
+        "seconds": 9.005,
+        "sha256": "e1869d13c365cd9457c39db18f05848a26da6d9d1ab03fbd10f01a1a238984bf",
+        "stage": "03-3-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-4-main-replay.log",
+        "maximum_rss_kib": 7928668,
+        "minimum_available_kib": 1260845168,
+        "seconds": 9.005,
+        "sha256": "c5f8b241fc1e4670736f0a2941734030b211e6440f7fe777eeee962a59ca977e",
+        "stage": "03-4-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-5-main-replay.log",
+        "maximum_rss_kib": 8092468,
+        "minimum_available_kib": 1259839384,
+        "seconds": 15.007,
+        "sha256": "9d0ac2cf63e2a69927b513c1861ea6b1aa3429fb3d35de02f682dae85285965c",
+        "stage": "03-5-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-6-main-replay.log",
+        "maximum_rss_kib": 8096028,
+        "minimum_available_kib": 1259763892,
+        "seconds": 15.007,
+        "sha256": "5c6dcf9213b9fdccd705da1cc2f844f2cca1f7fe3080b5c1a906dcffb7c00cba",
+        "stage": "03-6-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-7-main-replay.log",
+        "maximum_rss_kib": 8101480,
+        "minimum_available_kib": 1259520880,
+        "seconds": 15.008,
+        "sha256": "7e735e4de9cc34e42d7d6be59a46b20eccf1c439657238045055fc9899dc4c8c",
+        "stage": "03-7-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-8-main-replay.log",
+        "maximum_rss_kib": 8104604,
+        "minimum_available_kib": 1259182296,
+        "seconds": 15.007,
+        "sha256": "53fbf4d84d1211b7520c8f389f76cfbbe97b074bd9b4e9c7dcf26ef44f14c7bb",
+        "stage": "03-8-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-9-main-replay.log",
+        "maximum_rss_kib": 8123612,
+        "minimum_available_kib": 1258684632,
+        "seconds": 16.007,
+        "sha256": "ba951ad4fd2cd65a38186dcc15bfdced32952d260d40def8cc542752843c94e3",
+        "stage": "03-9-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-10-main-replay.log",
+        "maximum_rss_kib": 8111492,
+        "minimum_available_kib": 1259282652,
+        "seconds": 15.007,
+        "sha256": "bbff4561f579d1311d8be0b4cbe5fb2e27c57b139739207ed1a9ecc518df3243",
+        "stage": "03-10-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-11-main-replay.log",
+        "maximum_rss_kib": 8125476,
+        "minimum_available_kib": 1259325716,
+        "seconds": 16.007,
+        "sha256": "40e50b5036c4900462399832923a6348c0b097b6fadb9eef5883ba501554fd63",
+        "stage": "03-11-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-12-main-replay.log",
+        "maximum_rss_kib": 8130212,
+        "minimum_available_kib": 1259356988,
+        "seconds": 16.007,
+        "sha256": "8bb14704f85a69202397065e8503be7fac9f6d4f4267b6a042f38ac8777a8da0",
+        "stage": "03-12-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-13-main-replay.log",
+        "maximum_rss_kib": 8139868,
+        "minimum_available_kib": 1258518084,
+        "seconds": 16.007,
+        "sha256": "b4bc7df68699a26cd5017d599a02002f9db9fad7ce8d8c4480b92981bc65f887",
+        "stage": "03-13-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-14-main-replay.log",
+        "maximum_rss_kib": 8138392,
+        "minimum_available_kib": 1258297672,
+        "seconds": 16.006,
+        "sha256": "1352f8a14416959aba02f9ed027e5c7be86774fef560a44ea2ff1f2712a6424e",
+        "stage": "03-14-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-15-main-replay.log",
+        "maximum_rss_kib": 8151816,
+        "minimum_available_kib": 1257915752,
+        "seconds": 17.012,
+        "sha256": "e9c24d362dffa6a69c612b3cabfd5bae2fb7786d2d48a7dbd6b92970d35a0b9e",
+        "stage": "03-15-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-16-main-replay.log",
+        "maximum_rss_kib": 8208248,
+        "minimum_available_kib": 1257691896,
+        "seconds": 17.007,
+        "sha256": "581ae563db68e190dfa06f19c6aacda7a99b4a55d742a6b19d236fa976d2e56c",
+        "stage": "03-16-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-17-main-replay.log",
+        "maximum_rss_kib": 8250052,
+        "minimum_available_kib": 1257718416,
+        "seconds": 19.008,
+        "sha256": "b707434cc2b836c95cb26c0fd1eaac2fab4a6be78477898a14094742bbf55802",
+        "stage": "03-17-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-18-main-replay.log",
+        "maximum_rss_kib": 8822204,
+        "minimum_available_kib": 1257267664,
+        "seconds": 36.012,
+        "sha256": "428569c372e52c4c82701a49292f8c76c5d3ec09870610236781432a84b36c99",
+        "stage": "03-18-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-19-main-replay.log",
+        "maximum_rss_kib": 10818296,
+        "minimum_available_kib": 1253149924,
+        "seconds": 64.02,
+        "sha256": "720e7124d35b3821c0045a83733b5e954b942801b7fae517a64ec18f669a482d",
+        "stage": "03-19-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-20-main-replay.log",
+        "maximum_rss_kib": 7930712,
+        "minimum_available_kib": 1256979368,
+        "seconds": 8.095,
+        "sha256": "1cbde22d48e2db142b4d69fdc86b136c8c98038e9e150d4dd8413e4e28453de3",
+        "stage": "03-20-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-21-main-replay.log",
+        "maximum_rss_kib": 7933632,
+        "minimum_available_kib": 1257388164,
+        "seconds": 8.224,
+        "sha256": "fa38e9aa3a81ccf56786ca0d179653caa90dbb49161c485785b5ad3cf8f15c9d",
+        "stage": "03-21-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-22-main-replay.log",
+        "maximum_rss_kib": 7931224,
+        "minimum_available_kib": 1255833016,
+        "seconds": 9.005,
+        "sha256": "b3ed770e65a7e690bb7b37e53c31df464f0e24620b94ab2e986dd80aca30d1b1",
+        "stage": "03-22-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-23-main-replay.log",
+        "maximum_rss_kib": 8085044,
+        "minimum_available_kib": 1256209424,
+        "seconds": 14.006,
+        "sha256": "402c8f6c1665e3380e1c9ed601c3db180784074e79862ebc88ac2a4e20769314",
+        "stage": "03-23-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-24-main-replay.log",
+        "maximum_rss_kib": 8088180,
+        "minimum_available_kib": 1254808952,
+        "seconds": 15.007,
+        "sha256": "667d25b8c374907137f6c54a2c5cf99de6c50c8e5ee000d6860b9dd7d94afbcc",
+        "stage": "03-24-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-25-main-replay.log",
+        "maximum_rss_kib": 7938308,
+        "minimum_available_kib": 1252968184,
+        "seconds": 15.007,
+        "sha256": "37ddff9d898fcc155b05e13511fca07251d3df64c93d9fc67566f885d2c50c5e",
+        "stage": "03-25-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-26-main-replay.log",
+        "maximum_rss_kib": 8102256,
+        "minimum_available_kib": 1253395508,
+        "seconds": 15.007,
+        "sha256": "479f1e9d6adcd8353a4c0cdd7cbe48cc9e5e04828931d81e6ead786da6e91457",
+        "stage": "03-26-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-27-main-replay.log",
+        "maximum_rss_kib": 8122636,
+        "minimum_available_kib": 1253175216,
+        "seconds": 15.006,
+        "sha256": "9246ebf425a7af1f081a3945b5694ea5577ea3426651838e525d398b765b40e2",
+        "stage": "03-27-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-28-main-replay.log",
+        "maximum_rss_kib": 8123844,
+        "minimum_available_kib": 1253202156,
+        "seconds": 15.006,
+        "sha256": "a679c382f0338210bd15d0cfaca5a14366f4a6c9249baaf8957ffe19369b3b47",
+        "stage": "03-28-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-29-main-replay.log",
+        "maximum_rss_kib": 8122624,
+        "minimum_available_kib": 1253113936,
+        "seconds": 15.006,
+        "sha256": "79b50f63541a110a8c498b96850c58b1be33bf06e3efa6a7ba6b81245a404822",
+        "stage": "03-29-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-30-main-replay.log",
+        "maximum_rss_kib": 8126884,
+        "minimum_available_kib": 1252940008,
+        "seconds": 15.006,
+        "sha256": "6c6ec001b497acca5f842ef400966e750f83569051683d66fdfbf7ce22432c2f",
+        "stage": "03-30-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-31-main-replay.log",
+        "maximum_rss_kib": 8155512,
+        "minimum_available_kib": 1252533972,
+        "seconds": 16.007,
+        "sha256": "c836b8451c4e913a10d34584ccf7b9ce71ba3be456d50626a5c41f1a7ef36902",
+        "stage": "03-31-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-32-main-replay.log",
+        "maximum_rss_kib": 8157092,
+        "minimum_available_kib": 1252347092,
+        "seconds": 16.006,
+        "sha256": "c0cf690efe85ac5264e488a80a1a58d832d67ddcf5599fddd293054291572039",
+        "stage": "03-32-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-33-main-replay.log",
+        "maximum_rss_kib": 8176860,
+        "minimum_available_kib": 1252067028,
+        "seconds": 16.006,
+        "sha256": "209d4d9d5af5716aac8b85086a03ad6ee4670896a95d7c6259fdae73da5fcbdb",
+        "stage": "03-33-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-34-main-replay.log",
+        "maximum_rss_kib": 8231536,
+        "minimum_available_kib": 1251946744,
+        "seconds": 17.008,
+        "sha256": "ff57a012eda128b76a3610e3845b344f4ba9f13cc1165f04d63f108b4ab90213",
+        "stage": "03-34-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-35-main-replay.log",
+        "maximum_rss_kib": 8634732,
+        "minimum_available_kib": 1252045692,
+        "seconds": 20.007,
+        "sha256": "de5de8dcbc2a9ee60a7a42a2650e3cee2ec0f9ef58758780c61261ff00e7bfe3",
+        "stage": "03-35-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-36-main-replay.log",
+        "maximum_rss_kib": 8869644,
+        "minimum_available_kib": 1251103104,
+        "seconds": 44.015,
+        "sha256": "92e96baccdf7683fdaf019baa6e1b3749b0c07f089186ad6cd47edda0f1cc71e",
+        "stage": "03-36-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-37-main-replay.log",
+        "maximum_rss_kib": 11155368,
+        "minimum_available_kib": 1251918312,
+        "seconds": 54.02,
+        "sha256": "f0a0b6a08d802893b14b3c6a40d615460cc582223b258206eef47e05ff91931d",
+        "stage": "03-37-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-38-main-replay.log",
+        "maximum_rss_kib": 7928280,
+        "minimum_available_kib": 1255285528,
+        "seconds": 9.005,
+        "sha256": "f6f0896b9810f52048f2a7fe020791fb2614c48ff854010d35e6facbc9e2f9ce",
+        "stage": "03-38-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-39-main-replay.log",
+        "maximum_rss_kib": 7937212,
+        "minimum_available_kib": 1255605524,
+        "seconds": 8.005,
+        "sha256": "186c82b9ddc8428e1d1a1566b4098a2ca4183891879ce77446d8a3c2328082a3",
+        "stage": "03-39-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-40-main-replay.log",
+        "maximum_rss_kib": 8057228,
+        "minimum_available_kib": 1255075460,
+        "seconds": 20.008,
+        "sha256": "e3d134cfa7f666b977c702af7e7a513e48daffbe7b252889872e599d08a4c388",
+        "stage": "03-40-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-41-main-replay.log",
+        "maximum_rss_kib": 8051524,
+        "minimum_available_kib": 1254415956,
+        "seconds": 21.01,
+        "sha256": "1dc30bba5ef23199869cdb4254251a11033c34affd4596b681a8a07f10edcce2",
+        "stage": "03-41-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-42-main-replay.log",
+        "maximum_rss_kib": 8052816,
+        "minimum_available_kib": 1255081788,
+        "seconds": 22.009,
+        "sha256": "fff4d6bbe87a33bf2e047eae9a4d852a6decc96b44e0dfeecea3a08f7ecca8c6",
+        "stage": "03-42-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-43-main-replay.log",
+        "maximum_rss_kib": 8049584,
+        "minimum_available_kib": 1255129364,
+        "seconds": 9.005,
+        "sha256": "fd0af9bfcca442b5923eb10d201029889f4daab33573b41496ff9a15cdb78fd9",
+        "stage": "03-43-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-44-main-replay.log",
+        "maximum_rss_kib": 8079228,
+        "minimum_available_kib": 1255039612,
+        "seconds": 161.053,
+        "sha256": "0aeddbbda986d2f6768651fe6a6ed767c5970e8e9610c3f50a1b2373d8b93987",
+        "stage": "03-44-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-45-main-replay.log",
+        "maximum_rss_kib": 8112000,
+        "minimum_available_kib": 1256731588,
+        "seconds": 9.005,
+        "sha256": "0df782c12a84f67650760c2b742a2b4bfc1dc304b7c8ee4b44c55a30b038cee5",
+        "stage": "03-45-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-46-main-replay.log",
+        "maximum_rss_kib": 8140620,
+        "minimum_available_kib": 1256035464,
+        "seconds": 9.006,
+        "sha256": "18a1ac17f183e210a919c9764a3e89d2bde3df9855852f42f662c38004d85168",
+        "stage": "03-46-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-47-main-replay.log",
+        "maximum_rss_kib": 8133656,
+        "minimum_available_kib": 1256602948,
+        "seconds": 9.005,
+        "sha256": "a8139b73964faf022b55a8c496fe20728c800615d6351ab01b8369381827612d",
+        "stage": "03-47-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-48-main-replay.log",
+        "maximum_rss_kib": 8109108,
+        "minimum_available_kib": 1256488036,
+        "seconds": 10.005,
+        "sha256": "7df78b692a2311150d90161f4859e09393d2ad7ac9bc2d4984326cff12c42da6",
+        "stage": "03-48-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-49-main-replay.log",
+        "maximum_rss_kib": 8140588,
+        "minimum_available_kib": 1256264756,
+        "seconds": 9.005,
+        "sha256": "26e6ab5b1c09db48e77883947511b31a5fba9728dc7786dacd55d164ac05e0e6",
+        "stage": "03-49-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/03-50-main-replay.log",
+        "maximum_rss_kib": 8131440,
+        "minimum_available_kib": 1256774800,
+        "seconds": 9.005,
+        "sha256": "317bd364b24ce00d9acb60025f236d04060db64e9f17573c94c8ff0d1727db59",
+        "stage": "03-50-main-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/04-audit-replay.log",
+        "maximum_rss_kib": 8139096,
+        "minimum_available_kib": 1256119624,
+        "seconds": 9.005,
+        "sha256": "ca0b7c5203e7061d1f48c674ee3b9530e68855f68f3776bd79ae523fc95bf7df",
+        "stage": "04-audit-replay"
+      },
+      {
+        "exit": 0,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/attempt01/logs/04b-inspector-replay.log",
+        "maximum_rss_kib": 8137112,
+        "minimum_available_kib": 1256565944,
+        "seconds": 9.005,
+        "sha256": "d288699a13f12728c98a40ffe3d641095e688c8f700a1296c75ef3b4662d3b70",
+        "stage": "04b-inspector-replay"
+      }
+    ],
+    "status": "PASS",
+    "triples_source_cells_added": 0,
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  }
+}

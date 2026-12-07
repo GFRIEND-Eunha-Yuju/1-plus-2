@@ -1,0 +1,28 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b85298df2a02d3d749d2cdb716405de0535eb17fdd7569f692d6db7a9a35476a",
+  "original_bytes": 1524,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-tail1115/endpoints-formal01/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "scope": "Verified compact transport evidence only, not a new kernel replay or closure replay.",
+    "receipt_sha256": "0d3c97ea209eb63cb0bb74560f9f8bdfe851c7293806b250c8989315b7179589",
+    "files_verified": {
+      "verification.json": "0d3c97ea209eb63cb0bb74560f9f8bdfe851c7293806b250c8989315b7179589",
+      "inputs.json": "354133f09316f2f71c20d076be5363032c9ce01a765e9751ecd4e997eb13ad6a",
+      "source/Section4/RunOneLateEndpoints252254.lean": "cd3637c3426c5544c7c3fabd632c9dcac5a36eeab03739595f99c723e53f3de7",
+      "source/AuditRunOneLateEndpoints252254.lean": "5ba56923fe62c4d819a558671fdc80f19856496a603063784725454328687139",
+      "source/InspectRunOneLateEndpoints252254.lean": "a72efa0d0ccdfabba27f5defa89c239cce6b98a850dda99d3c7fa36d0394ea35",
+      "logs/main_compile-Section4.RunOneLateEndpoints252254-01.log": "95ba487f83bc16fd019e7f230025f29e9d8669a95ef61322c7684c53f8be8792",
+      "logs/audit_compile-AuditRunOneLateEndpoints252254-01.log": "4c6db69051d7621c1f8c98d44974d2c3f31de0a51cadd753b8280e8fc04a0cd1",
+      "logs/main_replay-Section4.RunOneLateEndpoints252254-01.log": "808f8796f375645f14e189767c77fe749404b98a057dfa2084b93f08db7eb1a7",
+      "logs/audit_replay-AuditRunOneLateEndpoints252254-01.log": "0d1e367070fb31f01adbc1d474c0fc16c5f1403ae21bb3d0e4c7b97a59d45f37"
+    },
+    "source_cell_count": 0,
+    "remote_run": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/endpoints-formal01/runs/20261205T014755.830460Z",
+    "bytes_fetched": 35603
+  }
+}

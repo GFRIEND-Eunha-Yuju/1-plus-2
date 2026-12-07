@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/plain_original_ordinary_278_317/evidence/ae74dc1e04b8c8e6-FORMAL-RECEIPT.json",
+    "original_sha256": "ae74dc1e04b8c8e64d62369be92e820f443f4d5768228f4d406891e60fdb657d",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/plain_original_ordinary_278_317/evidence/0b88d8dc91004ea2-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "0b88d8dc91004ea25b64423095ec76d9a86a42c6ab2b441a64cde2052bc800af",
+    "original_role": "controller_verification"
+  }
+]

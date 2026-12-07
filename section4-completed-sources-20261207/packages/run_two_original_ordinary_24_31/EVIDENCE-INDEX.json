@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run_two_original_ordinary_24_31/evidence/32a462ce9640190b-SEALED-CONTROLLER.json",
+    "original_sha256": "32a462ce9640190b5c0a737f624df199e4380a17281880f56a300bb45d61f35f",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run_two_original_ordinary_24_31/evidence/48fb3bf0c6e5c0fa-verify01.json",
+    "original_sha256": "48fb3bf0c6e5c0fa1e7653c0cf93a1438e73909269dbc8873c52966f73a69112",
+    "original_role": "controller_verification"
+  }
+]

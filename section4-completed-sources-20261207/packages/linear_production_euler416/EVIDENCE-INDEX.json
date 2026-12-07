@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/linear_production_euler416/evidence/40f862569263e05f-LOCAL-VERIFICATION.json",
+    "original_sha256": "40f862569263e05fabf7bf3fe308d73dbdaebbd71a92e56f3214c100ca18f282",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/linear_production_euler416/evidence/646780f842df61e2-RECEIPT.json",
+    "original_sha256": "646780f842df61e24f4773fd2a629bd7e41704e03438c21117d3d8f6123bd48f",
+    "original_role": "receipt"
+  }
+]

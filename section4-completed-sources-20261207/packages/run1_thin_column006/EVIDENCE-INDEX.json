@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_thin_column006/evidence/e2d1f57067abe26e-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "e2d1f57067abe26e6368ea409d8684ac5f425172494784000ab0b601019cb145",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_thin_column006/evidence/78270f98056dde08-PASS.json",
+    "original_sha256": "78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37",
+    "original_role": "receipt"
+  }
+]

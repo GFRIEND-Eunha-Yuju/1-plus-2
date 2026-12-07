@@ -1,0 +1,55 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c952db74122d4d6123708e023ec420f2811f8b9782e2c12e04b52d2b43f5540b",
+  "original_bytes": 1571,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/production-gap16-review/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "utc": "2026-12-05T04:41:36.320057+00:00",
+    "receipt": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/production-gap02-acceptance01-small/RECEIPT.json",
+    "receipt_sha256": "88623358aadbf588c34b2321b492e0b794bcc33e3f9e8c0d99156f74f6a5dfb5",
+    "local_files_verified": 78,
+    "remote_verification": {
+      "status": "PASS",
+      "owned_artifacts_rehashed": 133,
+      "stage_logs_rehashed": 126,
+      "receipt_sha256": "88623358aadbf588c34b2321b492e0b794bcc33e3f9e8c0d99156f74f6a5dfb5",
+      "full_status_sha256": "a378b8d4e7089552dd10c8fb4f46b4fc690d961380ce45ab0cd3878d459e861e",
+      "start_mem_available_kib": 1257960732,
+      "min_sampled_mem_available_kib": 1257934752
+    },
+    "newly_completed_cells": 0,
+    "grh_reached": true,
+    "proof_ranges": {
+      "actual_gap_prefix": 16,
+      "capacity_closed": [
+        0,
+        2300
+      ],
+      "fixed_top": 416,
+      "integer_transition_stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "parities": [
+        "false",
+        "true"
+      ]
+    },
+    "scope": "Pinned small payload, all current owned artifact/source records, stage logs, and two parent receipts rehashed. Owned recursive type/body audit and exact replay module targets checked. No parent closure rescan and no repeated Lean replay. Gap prefix16 is not full top416 or a completed source cell.",
+    "verifier_sha256": "a33e1ed4570ecb1a13b6256a7654d5940e2959ee6513002461f0fc983e6a5717"
+  }
+}

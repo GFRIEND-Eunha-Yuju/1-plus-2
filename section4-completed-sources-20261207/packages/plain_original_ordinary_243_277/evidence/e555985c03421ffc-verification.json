@@ -1,0 +1,2539 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "e555985c03421ffc868e1d78601fda5c5f1eba1774b2a56651678bc26d68e1e3",
+  "original_bytes": 167995,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-243-277-20261205T063456.917512Z/packet/verification.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "completed_at": "2026-12-05T07:07:43.326250+00:00",
+    "run": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z",
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib",
+    "modules": [
+      "Section4.PlainPrimeTable45",
+      "Section4.PlainGap45",
+      "Section4.PlainHead45Step0",
+      "Section4.PlainHead45Step1",
+      "Section4.PlainHead45Step2",
+      "Section4.PlainHead45Step3",
+      "Section4.PlainHead45Step4",
+      "Section4.PlainHead45Step5",
+      "Section4.PlainHead45Amplitude",
+      "Section4.PlainNumeric45",
+      "Section4.PlainCutoffTransport",
+      "Section4.PlainMiddleSource45",
+      "Section4.PlainMiddleNumeric45",
+      "Section4.PlainMiddleWindows45",
+      "Section4.PlainMiddleScaled45",
+      "Section4.PlainSifted45",
+      "Section4.PlainRows45Values",
+      "Section4.PlainMiddleRows45_01",
+      "Section4.PlainMiddleRows45_02",
+      "Section4.PlainMiddleRows45_03",
+      "Section4.PlainMiddleRows45_04",
+      "Section4.PlainOrdinaryTop45",
+      "Section4.PlainTop45Tails",
+      "Section4.PlainTop45OrdinaryWindows",
+      "Section4.PlainTop45Bands",
+      "Section4.PlainOrdinarySlice243",
+      "Section4.PlainTop45Audit"
+    ],
+    "phase_exit_codes": {
+      "main_compile": 0,
+      "audit_compile": 0,
+      "main_replay": 0,
+      "audit_replay": 0
+    },
+    "stages": [
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainPrimeTable45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainPrimeTable45.olean"
+        ],
+        "started_at": "2026-12-05T06:34:56.996923+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253269064,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1110348,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:35:07.821239+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainPrimeTable45-01.log",
+        "log_sha256": "59e388a21b17623105ab91c1b145cfeaf0fb78d87cf2980c41c269ad91847a3b",
+        "mem_available_after_kib": 1251438272,
+        "max_rss_kib": 9520864,
+        "phase": "main_compile",
+        "module": "Section4.PlainPrimeTable45",
+        "source_sha256": "c5659c8b676b2cd0c63fedbf56f51461a216e97876fdad945c27626aa57dca86",
+        "artifact_sha256": "a21c0428daffee06399018fa6a058d34a0701a93ea53c5a21ad1805d138baf20"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainGap45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainGap45.olean"
+        ],
+        "started_at": "2026-12-05T06:35:07.822369+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251438564,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1110975,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:35:23.532884+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainGap45-01.log",
+        "log_sha256": "b46d44f4cf0ae01a769a00bc060c10a02d0d2b5a633c7d3c3c7e9c5eb6afd41d",
+        "mem_available_after_kib": 1252673876,
+        "max_rss_kib": 9647556,
+        "phase": "main_compile",
+        "module": "Section4.PlainGap45",
+        "source_sha256": "c63af46daf6c72da7ff0db70d5b311d69330c15b758635ce007db1fb54d588f3",
+        "artifact_sha256": "215c3b1768bcba31ace148aa710528733c4d4c3f0f30b239ad4437e2449f9c23"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step0.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step0.olean"
+        ],
+        "started_at": "2026-12-05T06:35:23.535260+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252669780,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1111595,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:35:35.299857+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step0-01.log",
+        "log_sha256": "e010a51b2548dc92f4be45c9f02e5f71f688745783dcdbd6eaf0dfb5d5892199",
+        "mem_available_after_kib": 1252620112,
+        "max_rss_kib": 9576264,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step0",
+        "source_sha256": "4616be27f39a29b6497d4d58a3be2d666037b6dddb6130537a0e709b1fb66994",
+        "artifact_sha256": "7905667336c00e8bd43d20fc9bfb75473b7f9496bbb6a5b0511a1223980ea688"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step1.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step1.olean"
+        ],
+        "started_at": "2026-12-05T06:35:35.303501+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252621120,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1112192,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:35:47.088350+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step1-01.log",
+        "log_sha256": "284ec552e315b4b7828cce2748e0d2d91aec42453200830715674069956d8a12",
+        "mem_available_after_kib": 1251379272,
+        "max_rss_kib": 9574220,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step1",
+        "source_sha256": "d57e41b41ca41a616665653f531fa24358da09d855f7b28c0f7e81c62b09b7fb",
+        "artifact_sha256": "d0ca2059f7070300fde6ff452ae02e52dbd0ea3adda75fe028c08d07d117584b"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step2.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step2.olean"
+        ],
+        "started_at": "2026-12-05T06:35:47.091815+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251379524,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1112724,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:35:58.724467+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step2-01.log",
+        "log_sha256": "5b4ac393886f814ddfb7aa0c5bec08e2199d044b8ee0a701082152ae78211d9d",
+        "mem_available_after_kib": 1254558812,
+        "max_rss_kib": 9573192,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step2",
+        "source_sha256": "eeaa0a95bf35389f93e7686c6b32a38b00786c6c436838f0d3de56023a1d4ba8",
+        "artifact_sha256": "2572e3affe55ac8bbb95bcfd1fc5b8aebc695b1749bc56401abd50157f72ac3b"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step3.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step3.olean"
+        ],
+        "started_at": "2026-12-05T06:35:58.728331+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254558812,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1113309,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:10.405721+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step3-01.log",
+        "log_sha256": "197d4ae1df4638052daa61e6939150d4ab09314863d0a67c08e3c82cd9d684b8",
+        "mem_available_after_kib": 1250088560,
+        "max_rss_kib": 9580360,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step3",
+        "source_sha256": "a387dba66bc42af2f33414fd43890808bd5cd836d585ceb3252e410be7015054",
+        "artifact_sha256": "8e4d7f8dcff39c4cf1a33ee9b7a6b011e67b87cab2ca7ad0a6ea787f1920652c"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step4.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step4.olean"
+        ],
+        "started_at": "2026-12-05T06:36:10.409252+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250090508,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1113932,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:22.666563+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step4-01.log",
+        "log_sha256": "a8265804c6f96031883cc657e5fea10307ecbaa06407ab0fd7d05094a4214a4c",
+        "mem_available_after_kib": 1252612236,
+        "max_rss_kib": 9575188,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step4",
+        "source_sha256": "2d75729761b8a96314aa35d5080197d367d042a17f23ef78dd53d4cf81b7b9f9",
+        "artifact_sha256": "8fbf0901787b1bde69f31ff9ee4fd8f960c80ec9879764e93b32b0e20186a9d2"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Step5.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Step5.olean"
+        ],
+        "started_at": "2026-12-05T06:36:22.670365+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252606124,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1114560,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:34.326370+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Step5-01.log",
+        "log_sha256": "fe166ae2ea85430b339b37475caca86a8e1d3825ac9d64e7d6b41a9e96a1d198",
+        "mem_available_after_kib": 1251631100,
+        "max_rss_kib": 9580388,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Step5",
+        "source_sha256": "cc7a41653dbbb48d8719008f95ad9057bfe8e5eec45ebf2c5d5eaa09d7b2feae",
+        "artifact_sha256": "06e29a9ee366636e751cdb341d80208b054f76c2d6c91974731a39b537aae28d"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainHead45Amplitude.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainHead45Amplitude.olean"
+        ],
+        "started_at": "2026-12-05T06:36:34.330194+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251627004,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1115150,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:40.018061+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainHead45Amplitude-01.log",
+        "log_sha256": "7a70afae6319a4513614ac583177a988b90e806674e745b2dc43a78c55a19135",
+        "mem_available_after_kib": 1250325532,
+        "max_rss_kib": 8729244,
+        "phase": "main_compile",
+        "module": "Section4.PlainHead45Amplitude",
+        "source_sha256": "a06ba4c772a14989577a87d066e92e18e6f9b80a7b0b70863cb91134218ac3bf",
+        "artifact_sha256": "f51d89f50725f2f1a21fd9f03ef59665ca12883ef363a35a62c63663cfcc59d5"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainNumeric45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainNumeric45.olean"
+        ],
+        "started_at": "2026-12-05T06:36:40.019912+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250325532,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1115304,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:52.957800+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainNumeric45-01.log",
+        "log_sha256": "409933f03a1e16e6db72a81921ee73d67a2502d11af2124bee104e87c12e09c1",
+        "mem_available_after_kib": 1252960840,
+        "max_rss_kib": 8788240,
+        "phase": "main_compile",
+        "module": "Section4.PlainNumeric45",
+        "source_sha256": "db41b203b8ed3f5a423e0f462bc5ddc334998473c4548d741b5d4ebc6319cd17",
+        "artifact_sha256": "9ca27eea4bd54ad7b03098b6f06f00ffd373f0a844c98d337c7d9ce7115440db"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainCutoffTransport.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainCutoffTransport.olean"
+        ],
+        "started_at": "2026-12-05T06:36:52.963852+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252960840,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1115892,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:36:58.975333+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainCutoffTransport-01.log",
+        "log_sha256": "12e5dd10b51927b656999715f8109a52a855c47f0f19edff84e6d2fd933dfc19",
+        "mem_available_after_kib": 1250926500,
+        "max_rss_kib": 8745624,
+        "phase": "main_compile",
+        "module": "Section4.PlainCutoffTransport",
+        "source_sha256": "0a3e1508cc791f581f79bd30bda98e9033fedcb6a6e6ea92a57f6f0ba885f079",
+        "artifact_sha256": "f4b3b8e49661ddb1eb1aec2352437312c4956c9fa0fc558be4607f4f2e6760b8"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleSource45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleSource45.olean"
+        ],
+        "started_at": "2026-12-05T06:36:58.977234+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250926500,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1116357,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:04.948476+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleSource45-01.log",
+        "log_sha256": "d28cd2cf24e3b763e8f154a6f951ca2ab00a006c455136a9346c3cbc1df6b034",
+        "mem_available_after_kib": 1253678564,
+        "max_rss_kib": 8744096,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleSource45",
+        "source_sha256": "1b559cde54db84969a5c4380e1811553cd66656ec29dafba28c8dc377ab7aed8",
+        "artifact_sha256": "d4fde927a5f7c66001a383842f79eec3059c0857508e9be5e832e6451542ff51"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleNumeric45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleNumeric45.olean"
+        ],
+        "started_at": "2026-12-05T06:37:04.950420+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253678564,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1116485,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:11.198709+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleNumeric45-01.log",
+        "log_sha256": "58ef6177972c73922a12245c55790ee499679c9ade71d47c3e9c3ed67ac50ba3",
+        "mem_available_after_kib": 1253973900,
+        "max_rss_kib": 8746696,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleNumeric45",
+        "source_sha256": "db0e591956e9e85d0a631ab84721fcc1fd2b3ccc53da07a26910516ce5fc0928",
+        "artifact_sha256": "de8129338dc6fb1f0c683b51c8ba6acc8c21ecb0f1e2096bc4fcd042b79d978d"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleWindows45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleWindows45.olean"
+        ],
+        "started_at": "2026-12-05T06:37:11.200522+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253973900,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1116968,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:17.218068+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleWindows45-01.log",
+        "log_sha256": "1ff0caff02645298fb8704a13be2968f662bbfc2dc9056b307b190422461f79d",
+        "mem_available_after_kib": 1251637904,
+        "max_rss_kib": 8762120,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleWindows45",
+        "source_sha256": "98bca83ec17077e72901b9dabcf9f011caf2c1d184c9257a689f0c4eaf87bf1c",
+        "artifact_sha256": "20ede1c72b16a33d8d6d093b501e796b8cb077e77f41ad82fb41a48e03a1306f"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleScaled45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleScaled45.olean"
+        ],
+        "started_at": "2026-12-05T06:37:17.219940+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251637904,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1117050,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:24.290753+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleScaled45-01.log",
+        "log_sha256": "cb2da0e62a147326682706791a47e20b57dcefb1fac2f095b03c58f9b3ad356a",
+        "mem_available_after_kib": 1252715712,
+        "max_rss_kib": 8783180,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleScaled45",
+        "source_sha256": "bbcf7ebd3c759128f68ee49e5021fb363c9b3ecc8ae2bfd5eb1fc34f35519a5d",
+        "artifact_sha256": "893982d036e6c36002d2a33d3ecba93f14b867d59f9361e556cc5076cd65c353"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainSifted45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainSifted45.olean"
+        ],
+        "started_at": "2026-12-05T06:37:24.293895+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252719680,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1117531,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:30.985074+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainSifted45-01.log",
+        "log_sha256": "e5b1da71d7b6cb163ce4a020277ec808e87e74aa795b0c8aa52f9183a22102d2",
+        "mem_available_after_kib": 1253306268,
+        "max_rss_kib": 8803752,
+        "phase": "main_compile",
+        "module": "Section4.PlainSifted45",
+        "source_sha256": "f1c76cb93762b19ab1a5fbe4cdf5cfbf056cde21aa78c930cb3ba4a880366654",
+        "artifact_sha256": "c97763662541c645dc7054aa67db507696794f227f8981fbd48b113d0518b430"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainRows45Values.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainRows45Values.olean"
+        ],
+        "started_at": "2026-12-05T06:37:30.986696+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253307276,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1117719,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:37.264202+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainRows45Values-01.log",
+        "log_sha256": "9d25faacb39b3ed1fd3cac403f4ae11ea108b8937c083d8bec10d59d9497763f",
+        "mem_available_after_kib": 1251452224,
+        "max_rss_kib": 8788696,
+        "phase": "main_compile",
+        "module": "Section4.PlainRows45Values",
+        "source_sha256": "060675d936c85f4048632308f00ea2df67907c3dc4b8f35c805d186dd7d1c619",
+        "artifact_sha256": "9946d91556b42e76ee3d191bf1c657d148500eaa90b9dbaa8b531488569963bc"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleRows45_01.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleRows45_01.olean"
+        ],
+        "started_at": "2026-12-05T06:37:37.265873+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251452224,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1118119,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:45.519039+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleRows45_01-01.log",
+        "log_sha256": "862962d22abdd95dc75c77eb3f6fa6fd45aec2db017e429c442c0fd9140cdb15",
+        "mem_available_after_kib": 1255101288,
+        "max_rss_kib": 8818924,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleRows45_01",
+        "source_sha256": "e8c17037568702fef091bcd67c7b49168348edeea7cdf29f7b5d46d55f91a504",
+        "artifact_sha256": "2eb5a057a344274a39fbd08e3907195c383a106bbcb818ced0ca63ad32d9868f"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleRows45_02.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleRows45_02.olean"
+        ],
+        "started_at": "2026-12-05T06:37:45.522078+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255101836,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1118626,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:37:53.890557+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleRows45_02-01.log",
+        "log_sha256": "9472be16b74d1e21a6d1e937b6c843904589d86b1314a631ff1af181bed37b9f",
+        "mem_available_after_kib": 1252049788,
+        "max_rss_kib": 8818968,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleRows45_02",
+        "source_sha256": "52efadeb4c55ee4b97972703a9a45e542e9c0f90df1dd6322072fac6ab835f7f",
+        "artifact_sha256": "a66a884697f22e4c0e9550c4ae91a588c5b4be8524e75da9a6d6626e6057a69b"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleRows45_03.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleRows45_03.olean"
+        ],
+        "started_at": "2026-12-05T06:37:53.893564+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252049536,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1118767,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:01.978891+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleRows45_03-01.log",
+        "log_sha256": "663f56f414a5295019c083bd90d9da265ef20fb6c0525aab637af078d6e4d20a",
+        "mem_available_after_kib": 1255300692,
+        "max_rss_kib": 8821628,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleRows45_03",
+        "source_sha256": "95215807d5fcd1bb2988ba5da486790764a676d2a0e1812e7595031b67d546e7",
+        "artifact_sha256": "34b04041d9e26a02ef72b1b10318eec7e39ed7ff220ec6d3535fd5e7161a20c2"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddleRows45_04.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainMiddleRows45_04.olean"
+        ],
+        "started_at": "2026-12-05T06:38:01.982467+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255288404,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1119282,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:09.622883+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainMiddleRows45_04-01.log",
+        "log_sha256": "09ac96c9a91b9b11bb90026ce8095a7c7b415caddd6e0537435894937ff3c378",
+        "mem_available_after_kib": 1252815400,
+        "max_rss_kib": 8814036,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddleRows45_04",
+        "source_sha256": "4d2497ad5a3c460f0d8e4c98576ed2a80219d30a689b2295567849c07b522713",
+        "artifact_sha256": "6639be22575cf098b822f07401edfdf3d1c1ad0a41e66a5654853db0a6cac91e"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainOrdinaryTop45.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainOrdinaryTop45.olean"
+        ],
+        "started_at": "2026-12-05T06:38:09.625641+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252811304,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1119816,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:17.852166+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainOrdinaryTop45-01.log",
+        "log_sha256": "799303f2f630f67e7d4c3a8c8379bf367d4fee2b4f7efcdf64f9354dca98ace4",
+        "mem_available_after_kib": 1252470672,
+        "max_rss_kib": 8851604,
+        "phase": "main_compile",
+        "module": "Section4.PlainOrdinaryTop45",
+        "source_sha256": "4606c767fe54ca5ea2efc217123679be40b7d8f5982d058a3a035e998354b18b",
+        "artifact_sha256": "f36550e4e38eb3cc3dbf52667b6dc2d1656d2a25a40e4583a5dddf9fdced67d5"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainTop45Tails.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainTop45Tails.olean"
+        ],
+        "started_at": "2026-12-05T06:38:17.857502+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252471684,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1120032,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:25.064497+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainTop45Tails-01.log",
+        "log_sha256": "b437e9d23e27f2ba132fe27b81463de5ec7144e9c651c426e849860e0b4f5243",
+        "mem_available_after_kib": 1253682220,
+        "max_rss_kib": 8815860,
+        "phase": "main_compile",
+        "module": "Section4.PlainTop45Tails",
+        "source_sha256": "f8bf754d04ca190b2447b13af7c8f4668b7b1dde1ea754446594938814579623",
+        "artifact_sha256": "74076c88781979746b69ce11e787e594fa7bea5e25d2a8601c2f5c588c542c8a"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainTop45OrdinaryWindows.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainTop45OrdinaryWindows.olean"
+        ],
+        "started_at": "2026-12-05T06:38:25.067032+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253678124,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1120573,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:33.454487+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainTop45OrdinaryWindows-01.log",
+        "log_sha256": "e5670429fcd931ae6ee5acd294b34701c47d02ac63a56433d0a747cc030bd221",
+        "mem_available_after_kib": 1253033024,
+        "max_rss_kib": 8838484,
+        "phase": "main_compile",
+        "module": "Section4.PlainTop45OrdinaryWindows",
+        "source_sha256": "a9f304db7109a6f27039bfc966d24b2f60979d357b0607143cea36071e51dd99",
+        "artifact_sha256": "31f046e292dcb03f0134877572b617271b5029b877c83859e2875f492570e47a"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainTop45Bands.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainTop45Bands.olean"
+        ],
+        "started_at": "2026-12-05T06:38:33.457865+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253035564,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1121166,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:39.822134+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainTop45Bands-01.log",
+        "log_sha256": "ff1866a7061ef4e57ffd261ba276e0045928be64e85e5b4e7a3cbda792de41a7",
+        "mem_available_after_kib": 1254554784,
+        "max_rss_kib": 8813548,
+        "phase": "main_compile",
+        "module": "Section4.PlainTop45Bands",
+        "source_sha256": "173b6846762ea448c498bab4a5cbc1522d8f8778432d24fe52a3af5686709b44",
+        "artifact_sha256": "07f549c23ce2a72f6d753f658a415de1169f6b19176e7c0e8fcd69dcc8d16fad"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainOrdinarySlice243.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainOrdinarySlice243.olean"
+        ],
+        "started_at": "2026-12-05T06:38:39.823696+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254554784,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1121319,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:38:48.130892+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_compile-Section4.PlainOrdinarySlice243-01.log",
+        "log_sha256": "32a91f53d73bab4aa8aed9ba42a9a5302f9c1b79cda6d89b89862410d8146b9f",
+        "mem_available_after_kib": 1254169092,
+        "max_rss_kib": 9057436,
+        "phase": "main_compile",
+        "module": "Section4.PlainOrdinarySlice243",
+        "source_sha256": "9fc7ed785752ac72e81dcc91c569406003f0c8bf6a17d6105a30aca979691a8a",
+        "artifact_sha256": "20a2128f627c90b3502a4e2589560df28c60b3a2620943fc588c15f9c348956b"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainTop45Audit.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib/Section4/PlainTop45Audit.olean"
+        ],
+        "started_at": "2026-12-05T06:38:48.133459+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254169092,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1121908,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:39:38.022190+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/audit_compile-Section4.PlainTop45Audit-01.log",
+        "log_sha256": "dd84e19e0638f9b23e367c20a705f567c4713ca39b285e440801e1a98857ba56",
+        "mem_available_after_kib": 1254422300,
+        "max_rss_kib": 10276452,
+        "phase": "audit_compile",
+        "module": "Section4.PlainTop45Audit",
+        "source_sha256": "343383a7641f6f7b66885c9e6622437ca50d90c89015f06032932fb75af9f554",
+        "artifact_sha256": "3eedcb4d9a4a0c12848bb48701d38c426b26dbb65a3bcc130c336be93c7b6fe4"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainPrimeTable45"
+        ],
+        "started_at": "2026-12-05T06:39:38.024122+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254418456,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1124336,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:40:35.675322+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainPrimeTable45-01.log",
+        "log_sha256": "c4b1bf7131babc3ab6fb5ce790007cca32b896786ae1ea2ee88023a8f34e9503",
+        "mem_available_after_kib": 1255400452,
+        "max_rss_kib": 8900668,
+        "phase": "main_replay",
+        "module": "Section4.PlainPrimeTable45",
+        "source_sha256": "c5659c8b676b2cd0c63fedbf56f51461a216e97876fdad945c27626aa57dca86",
+        "artifact_sha256": "a21c0428daffee06399018fa6a058d34a0701a93ea53c5a21ad1805d138baf20"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainGap45"
+        ],
+        "started_at": "2026-12-05T06:40:35.676946+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255402216,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1127092,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:41:37.758901+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainGap45-01.log",
+        "log_sha256": "e053c79d0001fa003839758f64cd8c772e0110da8fefca36011ab3405edd7e78",
+        "mem_available_after_kib": 1255157500,
+        "max_rss_kib": 9013552,
+        "phase": "main_replay",
+        "module": "Section4.PlainGap45",
+        "source_sha256": "c63af46daf6c72da7ff0db70d5b311d69330c15b758635ce007db1fb54d588f3",
+        "artifact_sha256": "215c3b1768bcba31ace148aa710528733c4d4c3f0f30b239ad4437e2449f9c23"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step0"
+        ],
+        "started_at": "2026-12-05T06:41:37.762762+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255157500,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1130099,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:42:37.073043+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step0-01.log",
+        "log_sha256": "4c8cba198cf9e5291a2acc0cc5e8f748246845dedf1333f3f0ff61d711b8c52c",
+        "mem_available_after_kib": 1257479452,
+        "max_rss_kib": 8933656,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step0",
+        "source_sha256": "4616be27f39a29b6497d4d58a3be2d666037b6dddb6130537a0e709b1fb66994",
+        "artifact_sha256": "7905667336c00e8bd43d20fc9bfb75473b7f9496bbb6a5b0511a1223980ea688"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step1"
+        ],
+        "started_at": "2026-12-05T06:42:37.076677+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1257479452,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1133063,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:43:35.693186+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step1-01.log",
+        "log_sha256": "666a4896d6458df925b0a6d6e27428fc53e1c7a2d0e60a4990fb2d710cad6fbf",
+        "mem_available_after_kib": 1254819284,
+        "max_rss_kib": 8933564,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step1",
+        "source_sha256": "d57e41b41ca41a616665653f531fa24358da09d855f7b28c0f7e81c62b09b7fb",
+        "artifact_sha256": "d0ca2059f7070300fde6ff452ae02e52dbd0ea3adda75fe028c08d07d117584b"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step2"
+        ],
+        "started_at": "2026-12-05T06:43:35.697004+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254815420,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1135804,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:44:34.797057+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step2-01.log",
+        "log_sha256": "4bf81a56c23d9745019e10e59aada38db480945e4e3858b803a49384919463a7",
+        "mem_available_after_kib": 1255965732,
+        "max_rss_kib": 8935620,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step2",
+        "source_sha256": "eeaa0a95bf35389f93e7686c6b32a38b00786c6c436838f0d3de56023a1d4ba8",
+        "artifact_sha256": "2572e3affe55ac8bbb95bcfd1fc5b8aebc695b1749bc56401abd50157f72ac3b"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step3"
+        ],
+        "started_at": "2026-12-05T06:44:34.800970+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255966216,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1139206,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:45:33.533883+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step3-01.log",
+        "log_sha256": "44e6dbf6c3fbf99747d83161c41e2676527d32f6b4a5883d86dcda3c2c5b86c5",
+        "mem_available_after_kib": 1255963300,
+        "max_rss_kib": 8936644,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step3",
+        "source_sha256": "a387dba66bc42af2f33414fd43890808bd5cd836d585ceb3252e410be7015054",
+        "artifact_sha256": "8e4d7f8dcff39c4cf1a33ee9b7a6b011e67b87cab2ca7ad0a6ea787f1920652c"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step4"
+        ],
+        "started_at": "2026-12-05T06:45:33.537348+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255963804,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1142115,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:46:32.625764+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step4-01.log",
+        "log_sha256": "8ec7b15137501314b240225e70055d5e664c40957d7c125ce34014d584a855b3",
+        "mem_available_after_kib": 1255441224,
+        "max_rss_kib": 8936904,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step4",
+        "source_sha256": "2d75729761b8a96314aa35d5080197d367d042a17f23ef78dd53d4cf81b7b9f9",
+        "artifact_sha256": "8fbf0901787b1bde69f31ff9ee4fd8f960c80ec9879764e93b32b0e20186a9d2"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Step5"
+        ],
+        "started_at": "2026-12-05T06:46:32.629508+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1255441224,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1145313,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:47:31.243493+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Step5-01.log",
+        "log_sha256": "d1db020faabbcccd596979bb91d039e23d779fecfa6fafd5f65bbda7867f8303",
+        "mem_available_after_kib": 1251957664,
+        "max_rss_kib": 8936832,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Step5",
+        "source_sha256": "cc7a41653dbbb48d8719008f95ad9057bfe8e5eec45ebf2c5d5eaa09d7b2feae",
+        "artifact_sha256": "06e29a9ee366636e751cdb341d80208b054f76c2d6c91974731a39b537aae28d"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainHead45Amplitude"
+        ],
+        "started_at": "2026-12-05T06:47:31.246791+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251957760,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1148506,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:48:25.090264+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainHead45Amplitude-01.log",
+        "log_sha256": "8663fdbf20174f2fda054768c3fa605c3754784a71cd02d58b4313a1c54c065e",
+        "mem_available_after_kib": 1252879304,
+        "max_rss_kib": 8088880,
+        "phase": "main_replay",
+        "module": "Section4.PlainHead45Amplitude",
+        "source_sha256": "a06ba4c772a14989577a87d066e92e18e6f9b80a7b0b70863cb91134218ac3bf",
+        "artifact_sha256": "f51d89f50725f2f1a21fd9f03ef59665ca12883ef363a35a62c63663cfcc59d5"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainNumeric45"
+        ],
+        "started_at": "2026-12-05T06:48:25.091986+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252879304,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1151160,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:49:18.367506+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainNumeric45-01.log",
+        "log_sha256": "5c374e58f34fc51b24f71f65d1bb1f6c9d174a206e11c8b0a9158e94957effd7",
+        "mem_available_after_kib": 1254341748,
+        "max_rss_kib": 8126680,
+        "phase": "main_replay",
+        "module": "Section4.PlainNumeric45",
+        "source_sha256": "db41b203b8ed3f5a423e0f462bc5ddc334998473c4548d741b5d4ebc6319cd17",
+        "artifact_sha256": "9ca27eea4bd54ad7b03098b6f06f00ffd373f0a844c98d337c7d9ce7115440db"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainCutoffTransport"
+        ],
+        "started_at": "2026-12-05T06:49:18.373489+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254341580,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1154121,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:50:11.277808+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainCutoffTransport-01.log",
+        "log_sha256": "c9d78609096c850ba8aa58c24411239778df992eb20a74f3f6327aad3504ba99",
+        "mem_available_after_kib": 1251627952,
+        "max_rss_kib": 8101916,
+        "phase": "main_replay",
+        "module": "Section4.PlainCutoffTransport",
+        "source_sha256": "0a3e1508cc791f581f79bd30bda98e9033fedcb6a6e6ea92a57f6f0ba885f079",
+        "artifact_sha256": "f4b3b8e49661ddb1eb1aec2352437312c4956c9fa0fc558be4607f4f2e6760b8"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleSource45"
+        ],
+        "started_at": "2026-12-05T06:50:11.279750+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251627952,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1156653,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:51:04.284878+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleSource45-01.log",
+        "log_sha256": "e4fc00528bc12f1c10b28d4909e1fec86fddef099dad9e6238b16940152bd566",
+        "mem_available_after_kib": 1252284408,
+        "max_rss_kib": 8097852,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleSource45",
+        "source_sha256": "1b559cde54db84969a5c4380e1811553cd66656ec29dafba28c8dc377ab7aed8",
+        "artifact_sha256": "d4fde927a5f7c66001a383842f79eec3059c0857508e9be5e832e6451542ff51"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleNumeric45"
+        ],
+        "started_at": "2026-12-05T06:51:04.286851+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252283148,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1159214,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:51:57.242776+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleNumeric45-01.log",
+        "log_sha256": "57f7ad021fca3e47b53a8fa66953edab41df2ed4b8434fcfb6a1d1de93c913a9",
+        "mem_available_after_kib": 1251241000,
+        "max_rss_kib": 8097828,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleNumeric45",
+        "source_sha256": "db0e591956e9e85d0a631ab84721fcc1fd2b3ccc53da07a26910516ce5fc0928",
+        "artifact_sha256": "de8129338dc6fb1f0c683b51c8ba6acc8c21ecb0f1e2096bc4fcd042b79d978d"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleWindows45"
+        ],
+        "started_at": "2026-12-05T06:51:57.244639+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251241000,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1162053,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:52:50.448798+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleWindows45-01.log",
+        "log_sha256": "33475c74c3d21865e934438fd9990ae7977edae9e917dbc49e6845b0da7a57e0",
+        "mem_available_after_kib": 1253600888,
+        "max_rss_kib": 8122416,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleWindows45",
+        "source_sha256": "98bca83ec17077e72901b9dabcf9f011caf2c1d184c9257a689f0c4eaf87bf1c",
+        "artifact_sha256": "20ede1c72b16a33d8d6d093b501e796b8cb077e77f41ad82fb41a48e03a1306f"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleScaled45"
+        ],
+        "started_at": "2026-12-05T06:52:50.450079+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253600888,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1164787,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:53:43.672918+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleScaled45-01.log",
+        "log_sha256": "7dedee2020a3566c257832a5bdfd594821274c18b1ffe8e216010d176088e4b0",
+        "mem_available_after_kib": 1254058332,
+        "max_rss_kib": 8122428,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleScaled45",
+        "source_sha256": "bbcf7ebd3c759128f68ee49e5021fb363c9b3ecc8ae2bfd5eb1fc34f35519a5d",
+        "artifact_sha256": "893982d036e6c36002d2a33d3ecba93f14b867d59f9361e556cc5076cd65c353"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainSifted45"
+        ],
+        "started_at": "2026-12-05T06:53:43.674830+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254060852,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1167805,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:54:36.522899+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainSifted45-01.log",
+        "log_sha256": "d18c3577ceb7ea159007aca398c7bb3036975e7561e473bb7c0ef3a77dc850f5",
+        "mem_available_after_kib": 1253060576,
+        "max_rss_kib": 8154300,
+        "phase": "main_replay",
+        "module": "Section4.PlainSifted45",
+        "source_sha256": "f1c76cb93762b19ab1a5fbe4cdf5cfbf056cde21aa78c930cb3ba4a880366654",
+        "artifact_sha256": "c97763662541c645dc7054aa67db507696794f227f8981fbd48b113d0518b430"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainRows45Values"
+        ],
+        "started_at": "2026-12-05T06:54:36.525196+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253056480,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1170171,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:55:29.732592+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainRows45Values-01.log",
+        "log_sha256": "2396d9c972fd772c9f9ea61bdf98a09758ef731c94b12d409b3e2ad6b4d7449b",
+        "mem_available_after_kib": 1253976576,
+        "max_rss_kib": 8153100,
+        "phase": "main_replay",
+        "module": "Section4.PlainRows45Values",
+        "source_sha256": "060675d936c85f4048632308f00ea2df67907c3dc4b8f35c805d186dd7d1c619",
+        "artifact_sha256": "9946d91556b42e76ee3d191bf1c657d148500eaa90b9dbaa8b531488569963bc"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleRows45_01"
+        ],
+        "started_at": "2026-12-05T06:55:29.734349+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253968384,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1172821,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:56:22.872247+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleRows45_01-01.log",
+        "log_sha256": "1afeaf9ad7214997a5263facbb5200b25c1ef32c1c0cf3e30babd205f9138980",
+        "mem_available_after_kib": 1253061976,
+        "max_rss_kib": 8153132,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleRows45_01",
+        "source_sha256": "e8c17037568702fef091bcd67c7b49168348edeea7cdf29f7b5d46d55f91a504",
+        "artifact_sha256": "2eb5a057a344274a39fbd08e3907195c383a106bbcb818ced0ca63ad32d9868f"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleRows45_02"
+        ],
+        "started_at": "2026-12-05T06:56:22.875817+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1253061976,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1175895,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:57:16.804874+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleRows45_02-01.log",
+        "log_sha256": "851cc82be03c26f68083d64f4f7e07887cf179a91b4fe5c00fa9d44cb1cd6490",
+        "mem_available_after_kib": 1252114024,
+        "max_rss_kib": 8156208,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleRows45_02",
+        "source_sha256": "52efadeb4c55ee4b97972703a9a45e542e9c0f90df1dd6322072fac6ab835f7f",
+        "artifact_sha256": "a66a884697f22e4c0e9550c4ae91a588c5b4be8524e75da9a6d6626e6057a69b"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleRows45_03"
+        ],
+        "started_at": "2026-12-05T06:57:16.808474+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252114024,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1178489,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:58:10.467891+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleRows45_03-01.log",
+        "log_sha256": "429cfce70055c54b614383be6f5d7be0602f70e599a8290914caf8aae07a37c4",
+        "mem_available_after_kib": 1252455240,
+        "max_rss_kib": 8156204,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleRows45_03",
+        "source_sha256": "95215807d5fcd1bb2988ba5da486790764a676d2a0e1812e7595031b67d546e7",
+        "artifact_sha256": "34b04041d9e26a02ef72b1b10318eec7e39ed7ff220ec6d3535fd5e7161a20c2"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddleRows45_04"
+        ],
+        "started_at": "2026-12-05T06:58:10.471205+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252451144,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1181560,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:59:03.397145+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainMiddleRows45_04-01.log",
+        "log_sha256": "3f81c493ab589248b63e7c6b0280dbac0c02e82cbd57bc8b26a22e34c3a28f8c",
+        "mem_available_after_kib": 1251808852,
+        "max_rss_kib": 8158312,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddleRows45_04",
+        "source_sha256": "4d2497ad5a3c460f0d8e4c98576ed2a80219d30a689b2295567849c07b522713",
+        "artifact_sha256": "6639be22575cf098b822f07401edfdf3d1c1ad0a41e66a5654853db0a6cac91e"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainOrdinaryTop45"
+        ],
+        "started_at": "2026-12-05T06:59:03.400197+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251809360,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1183952,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T06:59:56.688283+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainOrdinaryTop45-01.log",
+        "log_sha256": "bec2e2178d0482ba65c46f63ad89495c9f9d797f5d7458bc0b3d31532839e897",
+        "mem_available_after_kib": 1252970440,
+        "max_rss_kib": 8191180,
+        "phase": "main_replay",
+        "module": "Section4.PlainOrdinaryTop45",
+        "source_sha256": "4606c767fe54ca5ea2efc217123679be40b7d8f5982d058a3a035e998354b18b",
+        "artifact_sha256": "f36550e4e38eb3cc3dbf52667b6dc2d1656d2a25a40e4583a5dddf9fdced67d5"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainTop45Tails"
+        ],
+        "started_at": "2026-12-05T06:59:56.693941+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1252971008,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1186312,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T07:00:49.789942+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainTop45Tails-01.log",
+        "log_sha256": "976470cc38bf0af857c90291462bc627a8520220b040ec91685b7b77bcf1c0a4",
+        "mem_available_after_kib": 1254479212,
+        "max_rss_kib": 8177436,
+        "phase": "main_replay",
+        "module": "Section4.PlainTop45Tails",
+        "source_sha256": "f8bf754d04ca190b2447b13af7c8f4668b7b1dde1ea754446594938814579623",
+        "artifact_sha256": "74076c88781979746b69ce11e787e594fa7bea5e25d2a8601c2f5c588c542c8a"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainTop45OrdinaryWindows"
+        ],
+        "started_at": "2026-12-05T07:00:49.792350+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1254479212,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1189135,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T07:01:43.067450+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainTop45OrdinaryWindows-01.log",
+        "log_sha256": "a8dd5ecb925a8364bfa3194e5551af9886dc1487c6d8e98a55ca3492a941e1ce",
+        "mem_available_after_kib": 1250473644,
+        "max_rss_kib": 8166352,
+        "phase": "main_replay",
+        "module": "Section4.PlainTop45OrdinaryWindows",
+        "source_sha256": "a9f304db7109a6f27039bfc966d24b2f60979d357b0607143cea36071e51dd99",
+        "artifact_sha256": "31f046e292dcb03f0134877572b617271b5029b877c83859e2875f492570e47a"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainTop45Bands"
+        ],
+        "started_at": "2026-12-05T07:01:43.070637+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250472064,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1191857,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T07:02:35.885060+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainTop45Bands-01.log",
+        "log_sha256": "63c23701badac51b62d5aa8da7d19ae8263f2b4984aa421d96525674deb291fb",
+        "mem_available_after_kib": 1251429564,
+        "max_rss_kib": 8162312,
+        "phase": "main_replay",
+        "module": "Section4.PlainTop45Bands",
+        "source_sha256": "173b6846762ea448c498bab4a5cbc1522d8f8778432d24fe52a3af5686709b44",
+        "artifact_sha256": "07f549c23ce2a72f6d753f658a415de1169f6b19176e7c0e8fcd69dcc8d16fad"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainOrdinarySlice243"
+        ],
+        "started_at": "2026-12-05T07:02:35.886970+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251430248,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1194298,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T07:03:29.829946+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/main_replay-Section4.PlainOrdinarySlice243-01.log",
+        "log_sha256": "fdb764e609216422bcf3d67c5982a77f4efef1df293e3981e728daeb20773067",
+        "mem_available_after_kib": 1251967520,
+        "max_rss_kib": 8419176,
+        "phase": "main_replay",
+        "module": "Section4.PlainOrdinarySlice243",
+        "source_sha256": "9fc7ed785752ac72e81dcc91c569406003f0c8bf6a17d6105a30aca979691a8a",
+        "artifact_sha256": "20a2128f627c90b3502a4e2589560df28c60b3a2620943fc588c15f9c348956b"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainTop45Audit"
+        ],
+        "started_at": "2026-12-05T07:03:29.832958+00:00",
+        "supervisor_pid": 1098628,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251967520,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 1197035,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T07:04:22.808257+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/logs/audit_replay-Section4.PlainTop45Audit-01.log",
+        "log_sha256": "ca47c0add8c7172880700ce40648dd3f9cec69fc9cb713d75539086e8ec5f945",
+        "mem_available_after_kib": 1254255000,
+        "max_rss_kib": 8159296,
+        "phase": "audit_replay",
+        "module": "Section4.PlainTop45Audit",
+        "source_sha256": "343383a7641f6f7b66885c9e6622437ca50d90c89015f06032932fb75af9f554",
+        "artifact_sha256": "3eedcb4d9a4a0c12848bb48701d38c426b26dbb65a3bcc130c336be93c7b6fe4"
+      }
+    ],
+    "owned_declarations": 768,
+    "body_graph_constants": 229277,
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_sha256": {
+      "Section4.PlainPrimeTable45": "c5659c8b676b2cd0c63fedbf56f51461a216e97876fdad945c27626aa57dca86",
+      "Section4.PlainGap45": "c63af46daf6c72da7ff0db70d5b311d69330c15b758635ce007db1fb54d588f3",
+      "Section4.PlainHead45Step0": "4616be27f39a29b6497d4d58a3be2d666037b6dddb6130537a0e709b1fb66994",
+      "Section4.PlainHead45Step1": "d57e41b41ca41a616665653f531fa24358da09d855f7b28c0f7e81c62b09b7fb",
+      "Section4.PlainHead45Step2": "eeaa0a95bf35389f93e7686c6b32a38b00786c6c436838f0d3de56023a1d4ba8",
+      "Section4.PlainHead45Step3": "a387dba66bc42af2f33414fd43890808bd5cd836d585ceb3252e410be7015054",
+      "Section4.PlainHead45Step4": "2d75729761b8a96314aa35d5080197d367d042a17f23ef78dd53d4cf81b7b9f9",
+      "Section4.PlainHead45Step5": "cc7a41653dbbb48d8719008f95ad9057bfe8e5eec45ebf2c5d5eaa09d7b2feae",
+      "Section4.PlainHead45Amplitude": "a06ba4c772a14989577a87d066e92e18e6f9b80a7b0b70863cb91134218ac3bf",
+      "Section4.PlainNumeric45": "db41b203b8ed3f5a423e0f462bc5ddc334998473c4548d741b5d4ebc6319cd17",
+      "Section4.PlainCutoffTransport": "0a3e1508cc791f581f79bd30bda98e9033fedcb6a6e6ea92a57f6f0ba885f079",
+      "Section4.PlainMiddleSource45": "1b559cde54db84969a5c4380e1811553cd66656ec29dafba28c8dc377ab7aed8",
+      "Section4.PlainMiddleNumeric45": "db0e591956e9e85d0a631ab84721fcc1fd2b3ccc53da07a26910516ce5fc0928",
+      "Section4.PlainMiddleWindows45": "98bca83ec17077e72901b9dabcf9f011caf2c1d184c9257a689f0c4eaf87bf1c",
+      "Section4.PlainMiddleScaled45": "bbcf7ebd3c759128f68ee49e5021fb363c9b3ecc8ae2bfd5eb1fc34f35519a5d",
+      "Section4.PlainSifted45": "f1c76cb93762b19ab1a5fbe4cdf5cfbf056cde21aa78c930cb3ba4a880366654",
+      "Section4.PlainRows45Values": "060675d936c85f4048632308f00ea2df67907c3dc4b8f35c805d186dd7d1c619",
+      "Section4.PlainMiddleRows45_01": "e8c17037568702fef091bcd67c7b49168348edeea7cdf29f7b5d46d55f91a504",
+      "Section4.PlainMiddleRows45_02": "52efadeb4c55ee4b97972703a9a45e542e9c0f90df1dd6322072fac6ab835f7f",
+      "Section4.PlainMiddleRows45_03": "95215807d5fcd1bb2988ba5da486790764a676d2a0e1812e7595031b67d546e7",
+      "Section4.PlainMiddleRows45_04": "4d2497ad5a3c460f0d8e4c98576ed2a80219d30a689b2295567849c07b522713",
+      "Section4.PlainOrdinaryTop45": "4606c767fe54ca5ea2efc217123679be40b7d8f5982d058a3a035e998354b18b",
+      "Section4.PlainTop45Tails": "f8bf754d04ca190b2447b13af7c8f4668b7b1dde1ea754446594938814579623",
+      "Section4.PlainTop45OrdinaryWindows": "a9f304db7109a6f27039bfc966d24b2f60979d357b0607143cea36071e51dd99",
+      "Section4.PlainTop45Bands": "173b6846762ea448c498bab4a5cbc1522d8f8778432d24fe52a3af5686709b44",
+      "Section4.PlainOrdinarySlice243": "9fc7ed785752ac72e81dcc91c569406003f0c8bf6a17d6105a30aca979691a8a",
+      "Section4.PlainTop45Audit": "343383a7641f6f7b66885c9e6622437ca50d90c89015f06032932fb75af9f554"
+    },
+    "source_and_dependency_postcheck": "PASS",
+    "tracked_dependencies": 460986,
+    "parent_library_files": 110129,
+    "dependency_evidence": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/top45-extension243/runs/20261205T063456.917512Z/dependencies.json",
+    "dependency_evidence_sha256": "38d5e7b9e06baad59eb8b10ec064a129f9939b4af66381f25722acdd6b0aaea3",
+    "input_evidence_sha256": "1318d9724beec7f91c011e35040203e4d965ffa290c870e6999b2500aea8542b",
+    "parent": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper61-extension222/runs/20261205T053941.888997Z",
+      "verification_sha256": "a22e4ea4baefafb1d16667534cef551b8b10155524476c33a3b67036605f3e19"
+    },
+    "checked_grh_reached": true,
+    "old_aggregate_grh_in_body_graph": false,
+    "old_grh_exact_type_body_levels_equal_to_checked_bridge": false,
+    "external_dependency_closure_replayed": false,
+    "parent_recompiled": false,
+    "parent_replayed": false,
+    "source_contract": {
+      "status": "GENERATED_REQUIRES_LEAN",
+      "ordinary_source_indices": [
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277
+      ],
+      "source_cells": [
+        [
+          15402,
+          15404,
+          177107554,
+          166982316,
+          9013296,
+          1
+        ],
+        [
+          15404,
+          15406,
+          177272609,
+          167146198,
+          8990542,
+          1
+        ],
+        [
+          15406,
+          15408,
+          170125546,
+          160796262,
+          8504574,
+          1
+        ],
+        [
+          15408,
+          15410,
+          170294879,
+          160973652,
+          8482665,
+          1
+        ],
+        [
+          15410,
+          15412,
+          170463789,
+          161124281,
+          8466179,
+          1
+        ],
+        [
+          15412,
+          15414,
+          170632511,
+          161302172,
+          8444986,
+          1
+        ],
+        [
+          15414,
+          15416,
+          170801115,
+          161464046,
+          8423153,
+          1
+        ],
+        [
+          15416,
+          15418,
+          170969547,
+          161625856,
+          8401431,
+          1
+        ],
+        [
+          15418,
+          15420,
+          171137513,
+          161801730,
+          8381959,
+          1
+        ],
+        [
+          15420,
+          15422,
+          171305619,
+          161954211,
+          8364201,
+          1
+        ],
+        [
+          15422,
+          15424,
+          171473461,
+          162116130,
+          8342680,
+          1
+        ],
+        [
+          15424,
+          15432,
+          171640746,
+          162946388,
+          8359503,
+          1
+        ],
+        [
+          15432,
+          15440,
+          172307197,
+          163135710,
+          8809296,
+          1
+        ],
+        [
+          15440,
+          15448,
+          172970741,
+          163804922,
+          8724409,
+          1
+        ],
+        [
+          15448,
+          15456,
+          173635335,
+          164457923,
+          8640619,
+          1
+        ],
+        [
+          15456,
+          15464,
+          174300185,
+          165128387,
+          8557925,
+          1
+        ],
+        [
+          15464,
+          15472,
+          174963597,
+          165781875,
+          8478193,
+          1
+        ],
+        [
+          15472,
+          15480,
+          175620151,
+          166436645,
+          8517178,
+          1
+        ],
+        [
+          15480,
+          15488,
+          176272316,
+          167092132,
+          8437599,
+          1
+        ],
+        [
+          15488,
+          15496,
+          176921618,
+          167686368,
+          8439757,
+          1
+        ],
+        [
+          15496,
+          15504,
+          170354934,
+          161876175,
+          7921717,
+          1
+        ],
+        [
+          15504,
+          15512,
+          171013478,
+          162540752,
+          7846361,
+          1
+        ],
+        [
+          15512,
+          15520,
+          171672584,
+          163665019,
+          7315733,
+          1
+        ],
+        [
+          15520,
+          15528,
+          172332702,
+          164332900,
+          7247904,
+          1
+        ],
+        [
+          15528,
+          15536,
+          172993019,
+          164046902,
+          8108803,
+          1
+        ],
+        [
+          15536,
+          15544,
+          173647018,
+          164721862,
+          8027381,
+          1
+        ],
+        [
+          15544,
+          15552,
+          174295629,
+          165371406,
+          7950941,
+          1
+        ],
+        [
+          15552,
+          15560,
+          174940837,
+          166038007,
+          7875505,
+          1
+        ],
+        [
+          15560,
+          15568,
+          175582703,
+          166677982,
+          7850628,
+          1
+        ],
+        [
+          15568,
+          15576,
+          176220126,
+          167270420,
+          7850317,
+          1
+        ],
+        [
+          15576,
+          15584,
+          176857117,
+          166347992,
+          9344709,
+          1
+        ],
+        [
+          15584,
+          15592,
+          177495383,
+          167009893,
+          9252488,
+          1
+        ],
+        [
+          15592,
+          15600,
+          171031241,
+          161741621,
+          8162313,
+          1
+        ],
+        [
+          15600,
+          15608,
+          171682539,
+          162147046,
+          8338513,
+          1
+        ],
+        [
+          15608,
+          15616,
+          172328028,
+          162787661,
+          8256683,
+          1
+        ]
+      ],
+      "source_provenance": {
+        "/Users/joshua/Documents/Codex/2026-12-04/j-j/work/finite-agent/ordinary-coverage-audit/reports/acceptance01/audit/cells.json": "1f3a81af49609c67468495bb50a9519455af56c78d57a3ca9403b95abc87cc32",
+        "/Users/joshua/Documents/Codex/2026-12-04/j-j/work/finite-agent/evidence/section4/base/Section4/CertificateData.lean": "109887139f4e5b572427cb1311c4ed0ca486bd0cf8a9c3234db1f93988a4201e"
+      },
+      "apis": [
+        "Section4.PlainPrimeTable45.complete_table",
+        "Section4.PlainPrimeTable45.filtered_table",
+        "Section4.PlainPrimeTable45.new_cost",
+        "Section4.PlainGap45.full_gap_le_integer",
+        "Section4.PlainHead45Amplitude.selected_amplitude_le",
+        "Section4.PlainNumeric45.restriction_le",
+        "Section4.PlainCutoffTransport.all_square_deletion_lt",
+        "Section4.PlainSifted45.normalized_sifted_lower",
+        "Section4.PlainTop45Tails.inputs_167_168",
+        "Section4.PlainTop45Tails.inputs_168_169",
+        "Section4.PlainTop45Tails.inputs_169_170",
+        "Section4.PlainTop45OrdinaryWindows.ordinary_lower_167",
+        "Section4.PlainTop45OrdinaryWindows.ordinary_lower_168",
+        "Section4.PlainTop45OrdinaryWindows.ordinary_lower_169",
+        "Section4.PlainTop45OrdinaryWindows.ordinary_lower_170",
+        "Section4.PlainTop45Bands.ordinary_lower_band0",
+        "Section4.PlainTop45Bands.ordinary_lower_band1",
+        "Section4.PlainTop45Bands.ordinary_lower_band2",
+        "Section4.PlainTop45Bands.ordinary_lower_band3",
+        "Section4.PlainTop45Bands.ordinary_lower_band4",
+        "Section4.PlainTop45Bands.ordinary_lower_band5",
+        "Section4.PlainTop45Bands.ordinary_lower_band6",
+        "Section4.PlainTop45Bands.ordinary_lower_band7",
+        "Section4.PlainOrdinarySlice243.source_ordinary_lower",
+        "Section4.PlainOrdinarySlice243.new_cells_exact",
+        "Section4.PlainOrdinarySlice243.new_cells_in_domain",
+        "Section4.PlainOrdinarySlice243.paper_slice_ordinary_lower"
+      ],
+      "bands": [
+        {
+          "start": 243,
+          "end": 244,
+          "lo_units": 15402,
+          "y": 167,
+          "w": 11598310000000,
+          "powers": [
+            16,
+            15,
+            20
+          ],
+          "cap": 180464517,
+          "value": "121381152485913699947709052433/672603974280500000000000000000"
+        },
+        {
+          "start": 245,
+          "end": 257,
+          "lo_units": 15406,
+          "y": 168,
+          "w": 11688430000000,
+          "powers": [
+            34,
+            19,
+            6
+          ],
+          "cap": 174004956,
+          "value": "3657300327752172189832895579/21018368594600000000000000000"
+        },
+        {
+          "start": 258,
+          "end": 262,
+          "lo_units": 15456,
+          "y": 168,
+          "w": 12887020000000,
+          "powers": [
+            12,
+            17,
+            22
+          ],
+          "cap": 177475578,
+          "value": "14737153679645464230164086523/83037642240200000000000000000"
+        },
+        {
+          "start": 263,
+          "end": 267,
+          "lo_units": 15496,
+          "y": 169,
+          "w": 13931400000000,
+          "powers": [
+            24,
+            40,
+            4
+          ],
+          "cap": 173339466,
+          "value": "250315482437248972878989/1444076681250000000000000"
+        },
+        {
+          "start": 268,
+          "end": 271,
+          "lo_units": 15536,
+          "y": 169,
+          "w": 15066650000000,
+          "powers": [
+            19,
+            11,
+            20
+          ],
+          "cap": 175744334,
+          "value": "1595786283126381714491470069/9080157688900000000000000000"
+        },
+        {
+          "start": 272,
+          "end": 274,
+          "lo_units": 15568,
+          "y": 169,
+          "w": 16033510000000,
+          "powers": [
+            22,
+            25,
+            12
+          ],
+          "cap": 177523964,
+          "value": "45636697020688193854117231341/257073442920100000000000000000"
+        },
+        {
+          "start": 275,
+          "end": 276,
+          "lo_units": 15592,
+          "y": 170,
+          "w": 16805640000000,
+          "powers": [
+            24,
+            15,
+            15
+          ],
+          "cap": 172200655,
+          "value": "3377399405141202609489847823/19613162209000000000000000000"
+        },
+        {
+          "start": 277,
+          "end": 277,
+          "lo_units": 15608,
+          "y": 170,
+          "w": 17337210000000,
+          "powers": [
+            7,
+            49,
+            12
+          ],
+          "cap": 173029387,
+          "value": "14446937429170553689191711907/83494125162250000000000000000"
+        }
+      ],
+      "common": {
+        "step": "1/8",
+        "z": "exp(45/8)",
+        "y_indices": [
+          167,
+          168,
+          169,
+          170
+        ],
+        "logN_lower": "7701/128",
+        "logN_upper": "61"
+      },
+      "main_lower": "9995/10000",
+      "all_square_deletion_strict": "1/250",
+      "lower_selector_witness": 241,
+      "logged_source_K": [
+        235,
+        236,
+        237,
+        238,
+        239
+      ],
+      "lower_selector_is_alternative_not_original_chosen": true,
+      "full_prime_count": 58,
+      "new_primes": [
+        251,
+        257,
+        263,
+        269,
+        271,
+        277
+      ],
+      "new_middle_windows": [
+        [
+          167,
+          168
+        ],
+        [
+          168,
+          169
+        ],
+        [
+          169,
+          170
+        ]
+      ],
+      "parent_unmodified": true,
+      "external_dependency_closure_replayed": false,
+      "not_covered": "Indices278+ extend above logN61 or change subsequent cutoffs; no such extension is asserted. Ordinary only; no triples or complete-cell claim."
+    },
+    "kernel_checked_ordinary_cells": 35,
+    "ordinary_source_indices": [
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277
+    ],
+    "complete_cells_certified": 0,
+    "inherited_historical_AS_GiB": 48,
+    "own_AS_GiB": 16,
+    "lean_heap_MiB": 12288,
+    "lean_threads": 2,
+    "cpus": [
+      44,
+      45
+    ],
+    "remaining": [
+      "This receipt proves NEW ordinary only for original indices243..277. Frozen parents reused without rebuilding/replay.",
+      "Actual top45 input has58 odd primes with6 added primes251,257,263,269,271,277. N-filtering, signed-character costs, actual middle windows167..170, ALL squares, and unit/prime-power deletion are retained.",
+      "Fixed quadratic sourceZ=exp(45/8), sourceY in exp({167,168,169,170}/8), 7701/128<=logN<=61 and eight directed lower-endpoint bands.",
+      "The lower-selector witness is K241, not original logged chosen K. Exact chosen parameters recorded with source cells; no selector equality is claimed.",
+      "No all-2019, complete-cell, triples or independent global finite-gap claim. Imported external closure not independently replayed."
+    ]
+  }
+}

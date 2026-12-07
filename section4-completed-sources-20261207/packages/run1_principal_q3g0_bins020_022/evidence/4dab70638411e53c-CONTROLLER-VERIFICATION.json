@@ -1,0 +1,1343 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "4dab70638411e53c25a6d6f88d95c78d6a2323361a2d71ba9b1507e5ef03dac6",
+  "original_bytes": 97994,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/run1-socrates-bins020-022-review/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "agent_packet_recheck": {
+      "acceptance": "bins020-022-new01",
+      "actual_command_and_api_checks": true,
+      "contains_olean": false,
+      "direct_import_checks": [
+        {
+          "acceptance": "bin020",
+          "artifact_count": 39,
+          "module_count": 27,
+          "report_sha256": "4b1ca4830eda9f8e6771e4e25233672dd198cedbd52678f4973d3e26afb0249c"
+        },
+        {
+          "acceptance": "bin022",
+          "artifact_count": 39,
+          "module_count": 27,
+          "report_sha256": "bf06122c1b8475753ae510e8daf40ec5643ff08b099b29f85d7b0a164d245f16"
+        }
+      ],
+      "full_external_dependency_rescan_claimed": false,
+      "local_checks": [
+        "All transferred bytes and complete original receipts",
+        "Exact new-module compile/replay coverage",
+        "Complete transferred owned/private audit and raw kernel closure reports",
+        "Recorded resource bounds and memory floors",
+        "Exact rational cap arithmetic",
+        "Current direct-import report paths, receipt bindings, and source import coverage"
+      ],
+      "local_lean_executed": false,
+      "manifest_sha256": "18a77e618cc97ea00b533808b1cae990b59cc0ed052f946aa4489a03f48fadf3",
+      "new_complete_cells": 0,
+      "receipt_sha256": null,
+      "receipts": {
+        "bin020": "e2d350075b5aa593aa7ece32b7ca85d5766c78354147d70b494cce21cbbaa0d8",
+        "bin022": "1668ed1d47349bab5a9c39099f7cc1e4696eeff80754d9b97f70332ff568a9dc"
+      },
+      "remaining": [
+        "Zero-bin and same-d slice aggregate; broader full-quarter assembly."
+      ],
+      "remote_only": [
+        "Original Lean compilation and independent new-object replay",
+        "Original selected dependency/runtime before-after byte checks",
+        "Original large inventory hash/count and extracted-row membership checks",
+        "Current direct-import and new-owned object byte checks"
+      ],
+      "schema": "socrates-new-only-controller-verification-v1",
+      "scope": "Only the listed new columns and their separate exact divisor-case retained contribution caps. No compiled aggregate or full-quarter bound is asserted.",
+      "status": "PASS",
+      "verified_receipts": [
+        {
+          "acceptance": "bin020",
+          "owned_declarations": 1237,
+          "raw_closure_declarations": 31955,
+          "receipt_local_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-socrates-bins020-022-review/packet/bin020/PASS.json",
+          "receipt_sha256": "e2d350075b5aa593aa7ece32b7ca85d5766c78354147d70b494cce21cbbaa0d8",
+          "scope": "One original signed/support-masked Abel column and actual retained contribution, with the two divisor cases separate. No full slice, total principal budget, or complete cell follows."
+        },
+        {
+          "acceptance": "bin022",
+          "owned_declarations": 1237,
+          "raw_closure_declarations": 31955,
+          "receipt_local_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-socrates-bins020-022-review/packet/bin022/PASS.json",
+          "receipt_sha256": "1668ed1d47349bab5a9c39099f7cc1e4696eeff80754d9b97f70332ff568a9dc",
+          "scope": "One original signed/support-masked Abel column and actual retained contribution, with the two divisor cases separate. No full slice, total principal budget, or complete cell follows."
+        }
+      ]
+    },
+    "archive_sha256": "38952493186d54abc8a02bcc49a2eb27f834c31408103427e3ada50e29c23970",
+    "complete_increment": 0,
+    "group": 0,
+    "independent_replay_count": 44,
+    "manifest_sha256": "18a77e618cc97ea00b533808b1cae990b59cc0ed052f946aa4489a03f48fadf3",
+    "note": "Two exact numerical columns retaining the genuine hd and hb hypotheses. No full quarter or analytic bound is claimed.",
+    "ordinary_increment": 0,
+    "original_compile_count": 44,
+    "owned_declarations": 2474,
+    "qbins": [
+      20,
+      22
+    ],
+    "quarter": 3,
+    "receipts": {
+      "bin020": "e2d350075b5aa593aa7ece32b7ca85d5766c78354147d70b494cce21cbbaa0d8",
+      "bin022": "1668ed1d47349bab5a9c39099f7cc1e4696eeff80754d9b97f70332ff568a9dc"
+    },
+    "remote_verification": {
+      "direct_imports": [
+        {
+          "acceptance": "bin020",
+          "artifacts": 39,
+          "modules": 27,
+          "report_sha256": "4b1ca4830eda9f8e6771e4e25233672dd198cedbd52678f4973d3e26afb0249c"
+        },
+        {
+          "acceptance": "bin022",
+          "artifacts": 39,
+          "modules": 27,
+          "report_sha256": "bf06122c1b8475753ae510e8daf40ec5643ff08b099b29f85d7b0a164d245f16"
+        }
+      ],
+      "files": [
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Init.ir",
+          "sha256": "7b2ead262f23b25293bf661ae2372b190b84a7b883a48aa19154c6b380f3d1e9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Init.ir.sig",
+          "sha256": "5daa6a9fde00e953e0e3508c322b575158c7f08736a94ce54fdbda15b34a3ef3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Init.olean",
+          "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Init.olean.private",
+          "sha256": "33a3805a3662eefd43205a39b3c61b17a05854346c227221052c8d6437e7e3a3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Init.olean.server",
+          "sha256": "1852ae25f4e1aa51900d656bbad6ea2c83b7459b5496f13f73cc1d4f1419a3d1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Lean/Util/CollectAxioms.ir",
+          "sha256": "a48c914cd4564600672f4f2cc4144c490110b380bdfd382f2f0531b34f61cea0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Lean/Util/CollectAxioms.ir.sig",
+          "sha256": "7dea9ebc933615af5dc483d84194d4eb0e65b4d954152e6555736a703d0249b6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Lean/Util/CollectAxioms.olean",
+          "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Lean/Util/CollectAxioms.olean.private",
+          "sha256": "0b26611019b6435dbd68404a15145f8e4ee5371d184cd4bbf758d34814d6e5aa"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Lean/Util/CollectAxioms.olean.server",
+          "sha256": "a66c0e10365f3766ecbb3ed73d47d8dc97c9323b884015a98d0d1682d7efa2e1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Mathlib/Tactic/IntervalCases.ir",
+          "sha256": "f9fa0af85ccc327a59b5060b736e07e285eaaf8ef225cff13f4ec2cd72c73fc1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Mathlib/Tactic/IntervalCases.ir.sig",
+          "sha256": "8c564a267a6a0227b8655ae3135db0e2b808c13b45f8954bc335a5ef9bf514b8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Mathlib/Tactic/IntervalCases.olean",
+          "sha256": "72e99a9f0e510b21102bca59cc5c91868d83d2748e0eeb3a1bb7cf3d995421c1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Mathlib/Tactic/IntervalCases.olean.private",
+          "sha256": "b4d3ac61fd7200a8cf97fa318ce9e6a19043d8b54e1315457efde7b10aeb0bfd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/Mathlib/Tactic/IntervalCases.olean.server",
+          "sha256": "ba9871a824e2cc64cd16e0fe1b09d5e0bb0797fd6f32eb8c71c079905e516018"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/TripleRun1QMassGroup0435.olean",
+          "sha256": "5de1b0cacb0c6b02b4a6cef72b518441cbc28f7dd9da41c51b7d9e78f9adeea4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/TripleRun1ThinBridge435.olean",
+          "sha256": "b87f4f03cc36a12c97fa239f7f451dcee87939381a38656ccc376edb7dd12569"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/dependencies/lib/TripleRun1ThinKernel435.olean",
+          "sha256": "0e9d2d98686960dbc017752f6594c440da9c99707c8270fb8ca88bd66be8e7d2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/AuditTripleRun1SocQ3G0B020435.olean",
+          "sha256": "ccce6e3da56a06ff401358d7574be05513635aa806b79061c1e118113ac510f1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/InspectTripleRun1SocQ3G0B020435.olean",
+          "sha256": "3ecda4cf959df785f6e762ac7f28974e3e492849ea4ad60d683b22f337777926"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435.olean",
+          "sha256": "3373fbc5390d5c3c41d1e6179c49578cbbfcea2a80d5295b55f758df4b6c7bdb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0000.olean",
+          "sha256": "695cd6ea54777f565014341f7362b2890b572e23e5ef48acd7a9677f9600a252"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0032.olean",
+          "sha256": "4f9e1d871c458f72ea1319a7a7273f9c4157a252747500862540ce9d23f486c0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0064.olean",
+          "sha256": "8fa0752ee6c8e4780ef307bebf8673a48c8b5caa4ca2334a5bd8f288cc4c9f59"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0096.olean",
+          "sha256": "7e9e8fcd30f7851fd90cce965ee86c4423d68998e7b22d740b322a7f245c87e9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0128.olean",
+          "sha256": "2d2a449fd6928754b41751683104f355231f1501cd3cc20ac2ea4642cf139648"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0160.olean",
+          "sha256": "a4337f809ccbb844a83fe919b785affb974b7da291fed44461d52f19bd5a0fbf"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0192.olean",
+          "sha256": "9b9ad9a6a09e755906679ab4e816bdde9ed6fdb10c3d83df2c5702e44b5b4ca3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0224.olean",
+          "sha256": "39a912843c3ee22fa543acb09fc384d77b1fd6eb90a22acfdb020692c6c80e32"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0256.olean",
+          "sha256": "c71a240354752ad43ca65cbd2f231dbde40a2866ce625137b5505e2feef77959"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0288.olean",
+          "sha256": "72d33cdf787419db7d01c5196da7a3538b996162f4cf45bf7c78967ef8773d4e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0320.olean",
+          "sha256": "f54bdeae1c3475af13bb785de5f775e34a011301d9a7abb4c2d4aca653f5b105"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0352.olean",
+          "sha256": "ebf3d483a170a7236b51bef7161b402e68148040068c50c231f9010823c1f9ef"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0384.olean",
+          "sha256": "fabf413c47f1b5f7c3def6abaf06c71d871ad3796e0eedb2085799ba06ce00bd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0416.olean",
+          "sha256": "3825ca103f1002298806cbb5df39e06b9a71b4cb3b99d7cf28dc270087fe47f4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0448.olean",
+          "sha256": "01f79fc9cc333fef4a56cf68468a82abf5165f822cf16714d092b342e269a15b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0480.olean",
+          "sha256": "a4d8029c95d5c65f76749f782de404fe3856bd270c31c83e69115df2dac769cd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Block0512.olean",
+          "sha256": "0c5f6ed953c8dc255c5236c244606b00a97f38761e373cc0fe9fe034831a402c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Contribution.olean",
+          "sha256": "0a32fc7d1cfd24b9925335a4249d0e2a2118a0f36cde560ddcd883e8c546e0f1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/lib/TripleRun1SocQ3G0B020435Data.olean",
+          "sha256": "984e9511b787b4f53663647a573bab6816618fb05fc3020f42ecd6291b083dd0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/AuditTripleRun1SocQ3G0B020435.compile.01.log",
+          "sha256": "6daa11045f09a34a033e5a1eb343810358b008423ebb673d68ffc1b25b90ed07"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/AuditTripleRun1SocQ3G0B020435.replay.01.log",
+          "sha256": "8f25bcfd4db236ae0fd6c7ddebc4e8908eaa899323fec0cac64b0e02c50b4c47"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/InspectTripleRun1SocQ3G0B020435.compile.01.log",
+          "sha256": "2202e542e50c0295760f35181403217054200efcbb48bb187c5dc388c015e59b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/InspectTripleRun1SocQ3G0B020435.replay.01.log",
+          "sha256": "b71b90b8caeb4f14d7f79e200395baf38ff8b7ddb8b3f3d338181f928a4c2992"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435.compile.01.log",
+          "sha256": "4e7a5c19191c27ac48ef14829d9b5b482ffb7dcad4c22575fe0a06c205a7c731"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435.replay.01.log",
+          "sha256": "6ed1b4a90b26ec80f5d16d1bf1e2e855f7391b8ba45a3618d1329ea244f5a8d6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0000.compile.01.log",
+          "sha256": "b2e123765d2245382f39863ccd3e92a5849ae3ab32fc373910dd880536e6f57f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0000.replay.01.log",
+          "sha256": "df6dcbe4a9283919d82b35cb41bdec47651842406648f1589f7e0c8aac515950"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0032.compile.01.log",
+          "sha256": "5629b29850ff9de6c5d949e66eb120649cdce14ea0f6e81dfeecbd86f48499ce"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0032.replay.01.log",
+          "sha256": "22470819196363e69cfa689abfa99f8d3508610dfebc7eac4a1a28ef96dac570"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0064.compile.01.log",
+          "sha256": "487ecfd58899df42fd2d538b1aeea2c81da5c0c29d3494955f604cfe3784e7cb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0064.replay.01.log",
+          "sha256": "06c90f16ebc46d7855c24f13cf533deedb15f60aff2ab7a19219561ae1ed6f70"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0096.compile.01.log",
+          "sha256": "c8ced71dea4fcb3f5ceb8569f855d0d30d0a96216edd8d500261173b332a1d85"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0096.replay.01.log",
+          "sha256": "f2d20c0ec0f9c42bb2c680be6d7748a2c58867eaf2db1ebd8881d75b9ea67f1d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0128.compile.01.log",
+          "sha256": "4290af0fc033bb81affa44834e2290125cbae4e2b0866cf0c13a35ffdbfc8221"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0128.replay.01.log",
+          "sha256": "dc7aec0c23f8d26cc8eeebab80020b98df0946812997a3bde09e4fbdd639e117"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0160.compile.01.log",
+          "sha256": "f3ae72a805bb599717a39496d9707895efc0106c6c132b678081434bb9c3257d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0160.replay.01.log",
+          "sha256": "d6e360118d5a01414ed85522dcb39e7e05465136b6a3c219dafd4928592bd84a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0192.compile.01.log",
+          "sha256": "f09e02e18eeedb805243d66fbffa0e6285db6b6e1a6f8c1685826a5384744f1c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0192.replay.01.log",
+          "sha256": "54b2ede91a83ec1d10bfd5f3f7faef16f28ee8236f2ace8306affa4741dbebe6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0224.compile.01.log",
+          "sha256": "50bb5759b9d6a4e006fb3f01c479b05e6c98a6c9a91dba2ded9e564b85a9b822"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0224.replay.01.log",
+          "sha256": "ff2b2e96fa36751deafdcd1974ba4f0e25ae5d4759b005d4fa45f6ebbb2b600e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0256.compile.01.log",
+          "sha256": "18a7189845111f53a7d724715205995f0165db69f56e988342bb3f594f6ed92c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0256.replay.01.log",
+          "sha256": "e83c8f8867022621c6eeb12e65c830fc2121e5b5d3402fd6d1f54541e7e7d959"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0288.compile.01.log",
+          "sha256": "23c059566ca095e94bfed13fa417a5d1be33e26afced593034e71760424c4d9b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0288.replay.01.log",
+          "sha256": "3461616d707329d6fe106753dcec67f4892533917adb0a03c593a1595578fab6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0320.compile.01.log",
+          "sha256": "8a1186761ac3ab0ec1069cd3fb7a3f1eb86e2b1941e3f4f1f85590542f1e309e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0320.replay.01.log",
+          "sha256": "16aef5523c54f9c928c21e2b925d779fd3c9f3b798feb66e00a7242ce2758133"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0352.compile.01.log",
+          "sha256": "a1184e5295437e20681906f83307867c7f0e1a2628e5c5d1c4e48c25bc3f64ba"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0352.replay.01.log",
+          "sha256": "8c5cb0f11d6aa851e832b1b33b65e0d03957431daccb2e9cffb9d74ffcfa9371"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0384.compile.01.log",
+          "sha256": "77ac332c28f9726b6ba9e3a117a207ccb89553639253214953c6ff2c1485008a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0384.replay.01.log",
+          "sha256": "97ce05d73234fbcba32feb9579c38c05d1e4b45791b05e415d01b6a1170c1d79"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0416.compile.01.log",
+          "sha256": "f4112086b89e14a6eafa177898463308d53dfd263ba0e0c43b6d2fa580aa3f90"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0416.replay.01.log",
+          "sha256": "fff4dbfa96bc9b131941402949b6fa0491f8624c54268a8773f601a4bbd0e8b5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0448.compile.01.log",
+          "sha256": "6afab08bbf6e94247b246860a9c59f5fbadac911b341169d45f5d13d6afd71c3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0448.replay.01.log",
+          "sha256": "0f6b74435547066000547d8fab9d684716bd53ca30bd00b666e61b463b6ee54e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0480.compile.01.log",
+          "sha256": "a3803163b236ec4df5e771c2824c21efa8f605d6e97622c58131fcc4742bfcdd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0480.replay.01.log",
+          "sha256": "8199c2da51268705dfd419c8f8e8bea7b3c202fa0563940f105de5f1771ef7eb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0512.compile.01.log",
+          "sha256": "1ffd3dd357a84f0f7072fd518d2f6f6d4977b9e275c8921b9ad1fd68b819aad4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Block0512.replay.01.log",
+          "sha256": "b6e348643c791b802e49d0319e202fb0d36a14a0e67970722dcf6b258ddf9427"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Contribution.compile.01.log",
+          "sha256": "e5e355b695be01a93e2026ac8947d46aa7b379d56bbd246342f50ff28bcaa46f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Contribution.replay.01.log",
+          "sha256": "0b2a2534c35ebb4e719d4435fa6f6ae9c98ad69ca01aefa7a6cffaeed07af5ff"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Data.compile.01.log",
+          "sha256": "14cffbfa92c5c74b4a20139b710971faf5c754d8f83cd777658113e0dd6f9579"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/logs/TripleRun1SocQ3G0B020435Data.replay.01.log",
+          "sha256": "f695b8b257fe9564bbb74cb009131e361abeeae44f6dd433ca07602b707f47c1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/AuditTripleRun1SocQ3G0B020435.compile.01.resource.json",
+          "sha256": "b846f63447f18cf9c1a32e8dc594e1fab7f0a2aa512c72ab4476312341cba1a3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/AuditTripleRun1SocQ3G0B020435.replay.01.resource.json",
+          "sha256": "72dd000dd41f003a81a2abdad6d3a4139a041a189df4ff1ccc3806a3a38a50d3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/InspectTripleRun1SocQ3G0B020435.compile.01.resource.json",
+          "sha256": "37c7c99efefcc0348561f409018f66f3cf562c23632820f13f4ee7f02826c43a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/InspectTripleRun1SocQ3G0B020435.replay.01.resource.json",
+          "sha256": "bd3773e74a4b8d414d131665212c83e54ac21bf98c2bd9af5266e6095965e76a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/PASS.json",
+          "sha256": "e2d350075b5aa593aa7ece32b7ca85d5766c78354147d70b494cce21cbbaa0d8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435.compile.01.resource.json",
+          "sha256": "5a5729a58e727ee763701dcb8517ca45e77416a7c8a452400b99bc60c81ed119"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435.replay.01.resource.json",
+          "sha256": "c3eb5f8cc01a9807787e32e0a49a07bc38f57e75888ecdbb5d367d135ab77f4d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0000.compile.01.resource.json",
+          "sha256": "9007444b8ad9af707f4faf322c0e2ea4235d4d67dd8aac0da73ac750baddd304"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0000.replay.01.resource.json",
+          "sha256": "89abad9de81663b0f99e129d9234ac7557f0f4e93a8e1ee51a48dfd483284bf5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0032.compile.01.resource.json",
+          "sha256": "85e82aed353624670ea35155666ef609feba408d106ab5573e3b4debcaa4478c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0032.replay.01.resource.json",
+          "sha256": "bceb70f0bb79fc7cf1d4107cf7b58f2f5285ece806d523dfc3b9891d02048b85"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0064.compile.01.resource.json",
+          "sha256": "d2027bd044a0d4df81ee17a297dcbb413c71cfa2cac69f3e1e6f2854e9522195"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0064.replay.01.resource.json",
+          "sha256": "1e463b410489f8e60b624cce3290fe61458710264fe550d23c9f4f8489e57afd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0096.compile.01.resource.json",
+          "sha256": "377dcdeab46cce694ab274b600ca1a265b887490d7f1cfe242e1676d2456b4ad"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0096.replay.01.resource.json",
+          "sha256": "34d99249e7511777b51b9931f520d2184b2757ef45e72a4263273bcd516dd661"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0128.compile.01.resource.json",
+          "sha256": "f6cc01ad3b32f362af78467dbca79ef9641adf3a0ce52ec103147ba25c4499d7"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0128.replay.01.resource.json",
+          "sha256": "30815c7cf32898fba77836572670a38d5f501b53e6ac27e906e607f822a2e4a1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0160.compile.01.resource.json",
+          "sha256": "3747f6e76057da14e45a044e0fd483afd914bca89c4c98b07de58ff120d32fe8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0160.replay.01.resource.json",
+          "sha256": "5bdb625ead91793d0ebaf95553fc4711b899d753db93b5d8b454f3200fc347b9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0192.compile.01.resource.json",
+          "sha256": "8a02e68eb937b6500639540c6b02e63a4ff58a508c7e9d73720f356e6272cff0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0192.replay.01.resource.json",
+          "sha256": "70bf9bafc35cec1c740d59783036cf6882d8635e10501727f5458c670b3c56e1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0224.compile.01.resource.json",
+          "sha256": "bcb7404ce23f5257ad7206753b02033bf28aaab340de614cbac1e8585da1e08d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0224.replay.01.resource.json",
+          "sha256": "4d6e5940c6c93258c44359084e40f67210dff06b9b743daec4f326cfc3068c4a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0256.compile.01.resource.json",
+          "sha256": "c4d06d326aa9035ce27c7df63647ff1a9a2c1be2b5e2095bfcdd47058f3bdc8e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0256.replay.01.resource.json",
+          "sha256": "3514121a1ac2a7a3b7d38704b1db8f0f63a79578307ff929f2276781c95cb933"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0288.compile.01.resource.json",
+          "sha256": "d30b358b41d464938051b53bd48aea5e566d26d8118c55594637aad9f994b856"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0288.replay.01.resource.json",
+          "sha256": "435e4ea0053e353d4743c0c1265bbe7b97806b8a54c4ef9d7099b3b2a07d65c7"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0320.compile.01.resource.json",
+          "sha256": "8768d6eda68bac4cf0fad048e396a9d5e679e4bcdbfc733cd5f818563d71bacc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0320.replay.01.resource.json",
+          "sha256": "c17f656b9686e4c9bdcebd9daf8a6a74fcdb5ec9d92126046b63f710059af789"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0352.compile.01.resource.json",
+          "sha256": "5de0cd9fd86f15a5eaed290e53300b91c1ac2b9772dfa6ad203d18692308ae20"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0352.replay.01.resource.json",
+          "sha256": "aaf8367c05a9a8b8abb3eeed2846c7f349cfe0270669eafc16252dd7005cc844"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0384.compile.01.resource.json",
+          "sha256": "11bb8dde3cd22d26a0c2450837f854ef87460e3fac5b2ccd60ae8904731247eb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0384.replay.01.resource.json",
+          "sha256": "18653b769bb25ddbb9322d2d4b47de5a3cef9e20e14a04829d35211d5bdea060"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0416.compile.01.resource.json",
+          "sha256": "a4d75173dfa020c520f936817491f9fa9d7ffdfae0362a1a2316efb453e2787a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0416.replay.01.resource.json",
+          "sha256": "bd311ec9e41b99522debb332ef8f3525a4f20aeb7e838ea019616ac5adbaed36"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0448.compile.01.resource.json",
+          "sha256": "af15672cad6b2ec048b4b774853f498b74a00a291bab152a563abe919c28b2f8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0448.replay.01.resource.json",
+          "sha256": "ec92d546f90da92f49f1820f8dee42e036f0dd9cc8f8c583213d7d000a44eac2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0480.compile.01.resource.json",
+          "sha256": "8993ba2ce3a326d32b57200dba09d50fb39dff9341dbf3b8bc28ced6afdd5b1f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0480.replay.01.resource.json",
+          "sha256": "7a32c1985555ccb5b4f516a412252ba6e12ba88b08da53e90a6a5528a4ddbff1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0512.compile.01.resource.json",
+          "sha256": "37aa06c47b2e3d205588883263c71488ac761c7897b64b9fdb593f093f40177e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Block0512.replay.01.resource.json",
+          "sha256": "66ff77a67efb4ced360f0bf843de74f7225520f74c184e485eef24360996e3c9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Contribution.compile.01.resource.json",
+          "sha256": "4a65da93f55e280cc5dca3ef6cabc57cce646771ada84be6ed0ca61936c1437c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Contribution.replay.01.resource.json",
+          "sha256": "6d0e54f09834f48a23d95f38c4ff362a1313809a70dfa2c108b5f70437e96a9d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Data.compile.01.resource.json",
+          "sha256": "ae7f61f502dd6f47fb263b5bd9bd2be58b0b34f2b0209f2f822a2d5e4fbd5fd2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/reports/TripleRun1SocQ3G0B020435Data.replay.01.resource.json",
+          "sha256": "0f68fb79302188a967a547836c9d91510239c32f2ca4e94d0a14d6c23381c973"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/AuditTripleRun1SocQ3G0B020435.lean",
+          "sha256": "12a8346c26f1ad994b305509cc507024d38f8f6b2c2542f0ce5314b77492d76a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/InspectTripleRun1SocQ3G0B020435.lean",
+          "sha256": "e00594ed97740edbf511c8e6c0a59b918592a0d32b68a26a542137ac7a9fe728"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435.lean",
+          "sha256": "b2a20a4e4b8bd7165e096d773e1e37e268daeb143a7e3a999b07fa82a5f485d7"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0000.lean",
+          "sha256": "7cccbbc21a766b1f0f748fbce940369a801e5e7657e8705c464b786fa714ef83"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0032.lean",
+          "sha256": "2f94bfcb80a1930441d829d6e995fab571aac9c1ddf3dd48fd5c1eb2ab7bad4b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0064.lean",
+          "sha256": "5cc6810bfad42f7d19dbec06a3f7864539dbb98926cfafdbc2c1118d12ace284"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0096.lean",
+          "sha256": "d13a091450b6ee5f637887b1151f85547ea79359decf9d76e34a638a958238c2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0128.lean",
+          "sha256": "0937b55cc4f2b82c422a562307f4c34c727579a8e5378f52ef141c099b66071f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0160.lean",
+          "sha256": "53ffb0ca7d81824ecbb4b0d89d0dd5e3b7d5ddd3362b87ad3273d985fc375bc1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0192.lean",
+          "sha256": "89059beef6dbcc2b534264cf2e082a0236251e917e9d55931e57ec6089b26e19"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0224.lean",
+          "sha256": "cb101593cd28da62540299c23ced02e6a2f101357e3b3bc8865adef5ea13d43d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0256.lean",
+          "sha256": "6b7685904d428533bbdd22c898697f3b8a31893c43d14b236bec7cac7359fabb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0288.lean",
+          "sha256": "5ea1f9885009bf65eef242f2188a41ff93329a71c360154181254cfd779fe6b5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0320.lean",
+          "sha256": "ea92e84bea6bc6486d8ddc3dc46b4baeb536483c4ec1ec8d29401a3867d967ae"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0352.lean",
+          "sha256": "04327302c491bf4bd2432a0c95c5d3a82c9108072e13b7cf5050236de0b4a39c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0384.lean",
+          "sha256": "42d3c7de6e28cee8f887f7971536f9bc284c92182951b40b4046d592a0a62735"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0416.lean",
+          "sha256": "cc540d1c6d16337d87f68713740fe2e1e0e9d61411dd94d57c1eb6572d64971f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0448.lean",
+          "sha256": "df374316191469b83fc4557fcffef53862b483a64cddeeacbec13c956dbca0ae"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0480.lean",
+          "sha256": "ca6268ce79473004a386e74affc037cefbab3547a6766bcc98adaf2c1a2c4540"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Block0512.lean",
+          "sha256": "84f5b3ef62d650375ad9f14e2d5d1761503f42809d3cc9308fc954fbdaf0f63f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Contribution.lean",
+          "sha256": "4ca0abc91e0d6d4fc9acb260e225064abfddcd89a418b77ccd00d21eb5c61579"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/numeric-forward/acceptance/bin020/source/TripleRun1SocQ3G0B020435Data.lean",
+          "sha256": "d4a83b0cee1fca54bbc16622f2d1aaec693c1379fc638fe168187ce3645b8c1f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Init.ir",
+          "sha256": "7b2ead262f23b25293bf661ae2372b190b84a7b883a48aa19154c6b380f3d1e9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Init.ir.sig",
+          "sha256": "5daa6a9fde00e953e0e3508c322b575158c7f08736a94ce54fdbda15b34a3ef3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Init.olean",
+          "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Init.olean.private",
+          "sha256": "33a3805a3662eefd43205a39b3c61b17a05854346c227221052c8d6437e7e3a3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Init.olean.server",
+          "sha256": "1852ae25f4e1aa51900d656bbad6ea2c83b7459b5496f13f73cc1d4f1419a3d1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Lean/Util/CollectAxioms.ir",
+          "sha256": "a48c914cd4564600672f4f2cc4144c490110b380bdfd382f2f0531b34f61cea0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Lean/Util/CollectAxioms.ir.sig",
+          "sha256": "7dea9ebc933615af5dc483d84194d4eb0e65b4d954152e6555736a703d0249b6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Lean/Util/CollectAxioms.olean",
+          "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Lean/Util/CollectAxioms.olean.private",
+          "sha256": "0b26611019b6435dbd68404a15145f8e4ee5371d184cd4bbf758d34814d6e5aa"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Lean/Util/CollectAxioms.olean.server",
+          "sha256": "a66c0e10365f3766ecbb3ed73d47d8dc97c9323b884015a98d0d1682d7efa2e1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Mathlib/Tactic/IntervalCases.ir",
+          "sha256": "f9fa0af85ccc327a59b5060b736e07e285eaaf8ef225cff13f4ec2cd72c73fc1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Mathlib/Tactic/IntervalCases.ir.sig",
+          "sha256": "8c564a267a6a0227b8655ae3135db0e2b808c13b45f8954bc335a5ef9bf514b8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Mathlib/Tactic/IntervalCases.olean",
+          "sha256": "72e99a9f0e510b21102bca59cc5c91868d83d2748e0eeb3a1bb7cf3d995421c1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Mathlib/Tactic/IntervalCases.olean.private",
+          "sha256": "b4d3ac61fd7200a8cf97fa318ce9e6a19043d8b54e1315457efde7b10aeb0bfd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/Mathlib/Tactic/IntervalCases.olean.server",
+          "sha256": "ba9871a824e2cc64cd16e0fe1b09d5e0bb0797fd6f32eb8c71c079905e516018"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/TripleRun1QMassGroup0435.olean",
+          "sha256": "5de1b0cacb0c6b02b4a6cef72b518441cbc28f7dd9da41c51b7d9e78f9adeea4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/TripleRun1ThinBridge435.olean",
+          "sha256": "b87f4f03cc36a12c97fa239f7f451dcee87939381a38656ccc376edb7dd12569"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/dependencies/lib/TripleRun1ThinKernel435.olean",
+          "sha256": "0e9d2d98686960dbc017752f6594c440da9c99707c8270fb8ca88bd66be8e7d2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/AuditTripleRun1SocQ3G0B022435.olean",
+          "sha256": "a5019ad5665979f67c099f8ef6e152baf40ad19e9d68a59cd33a8ec783374882"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/InspectTripleRun1SocQ3G0B022435.olean",
+          "sha256": "f39420aa7a7f858414bda0ac8a4f0edfd741218f5337654c217e27e3531a80c3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435.olean",
+          "sha256": "aeafe9f273debda4d9fd60f08cee2d7dbc5c28032929562aa3a4c13513056bb0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0000.olean",
+          "sha256": "7d5c949e5677b01726ef7f433050ad589bc31d0349ba6ef776a1e59db64da42e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0032.olean",
+          "sha256": "ffb241d508f0431e9b5c6a2672175b61dad34e400fc5c6447f0a0dc8e2b94447"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0064.olean",
+          "sha256": "8105c5d7685a33ef35eecd4444066f608852d3d829f14849e276d684cd64dbe8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0096.olean",
+          "sha256": "58b651cadec890d7c5f4fe6d1e949d7922d95afacc8e2e375e6f16884970c8fc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0128.olean",
+          "sha256": "2044b76fb51c6a77cb7db72a073ca5f1a0bab5b827c8dd5111e5fc94168fe6d5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0160.olean",
+          "sha256": "bde39fd130f70794aa83b3e388721177b6600167c35dca9d59c28b6cc9483048"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0192.olean",
+          "sha256": "0f807d8c2c5508e85ef037b3247602364205d162cdb16eebe508c5a8a09beaa4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0224.olean",
+          "sha256": "86d2d1783ecc9be8c7a7e67253b00e776a91c84959033d7e371e2283254f6b2b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0256.olean",
+          "sha256": "653fa5188288a651d32a8034e15b51ac79b718ee3d590bacaa67af8311c0d899"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0288.olean",
+          "sha256": "c11ee70d66a6340d51ee7b8cd88a756dd448a767861fce27862f8a603559f076"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0320.olean",
+          "sha256": "ebcf05798a43e03cf612676bc77c081e1a85589df547beb9b42fd693f7579b81"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0352.olean",
+          "sha256": "895c04468dde0d8b6858f4f3fb5f4e7e03d2a767e7837511bb8c4e6b58c625b8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0384.olean",
+          "sha256": "615543c3bcb4603bb073490f4b393899666c64133a50b0aba6d5837c0b6b479a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0416.olean",
+          "sha256": "45bafb1686ba4d2285054a461186710bd1c7e983ca6c5ecf99edc66c47b75db4"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0448.olean",
+          "sha256": "caa6b0dedc49a633129c1aebc2e0725c06f414da50509ef07cc87e8fd2096c05"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0480.olean",
+          "sha256": "2cf17a86d88fa71fcd4b5eebb1a24a279906d3a42c8a52961c2a67f42c0e09f0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Block0512.olean",
+          "sha256": "09b56507f596bdfa8177d75769a46694d6e198b6b8f1165a6ca5cddb02098e62"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Contribution.olean",
+          "sha256": "25bd2adda48391f7506185ab8a5e4c0f648b284ad88a1290d84469ec8ade967b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/lib/TripleRun1SocQ3G0B022435Data.olean",
+          "sha256": "38607c7de47abefc12d87ef95148df9df41cddc923547221ffddb466bd33c5e9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/AuditTripleRun1SocQ3G0B022435.compile.01.log",
+          "sha256": "cfdcf62339522756851623c6c547e71eb9844bd40bee0c07f515f2e1a9850183"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/AuditTripleRun1SocQ3G0B022435.replay.01.log",
+          "sha256": "bb4463e638e37b5e3c623b150384039bf6418a14e057cf8fb83e7892fba9ca76"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/InspectTripleRun1SocQ3G0B022435.compile.01.log",
+          "sha256": "508751adcefafa501a5d128df9aada98d77bf8eb34ed4d7f0d875fdae786bd89"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/InspectTripleRun1SocQ3G0B022435.replay.01.log",
+          "sha256": "cf3dffa7c78737c69ee1b369a2972928a580985949f6361c308874e14ef7f78f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435.compile.01.log",
+          "sha256": "ff725993ef577e67f1dedb890c57ae6617dc85ebc9ceb7a43b1773ff086d2c88"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435.replay.01.log",
+          "sha256": "58aadcb7870e6baa6b63167df39c12ff3b9195390b827a40a92bf80edd47b0e1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0000.compile.01.log",
+          "sha256": "b5885bef9830ed69b29544e466b16fdb8c190153a714d825f951b08aab4020e9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0000.replay.01.log",
+          "sha256": "b0d2ef749012b9b25f8b93d077511115e6524b0919a2581e9363bc3126ce42b1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0032.compile.01.log",
+          "sha256": "db493ac8ba30baa6cda8f5f16199f94156617ea8deb93075c37b8ef84a53c606"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0032.replay.01.log",
+          "sha256": "ad500e85df1d7f977ba242ea6d7a82b89b4b37832fde49a72b3c502d643d1c77"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0064.compile.01.log",
+          "sha256": "200d07c4be99578c22295e69f68c4943d7867129eeb133e51daf30538dbb89dc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0064.replay.01.log",
+          "sha256": "c609ec76332940a1d312e869ec33c4681b88e538e27c34427b2733410f6e6dac"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0096.compile.01.log",
+          "sha256": "3f89a37b7dbe3fec4db7c37031ded95b40a231259a05a2903a2346871138fb18"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0096.replay.01.log",
+          "sha256": "e08f51bc0021a398ce66fca73454a25e05542231423339ee63fb96da7e987f16"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0128.compile.01.log",
+          "sha256": "90f7046aa8e978894eaa2eb5895bdd7cff78528e96290c840288718df8c6e320"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0128.replay.01.log",
+          "sha256": "db5f69e01aace02d272d7907f134bd3859cc41f8467db78bc71623a75ed278b8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0160.compile.01.log",
+          "sha256": "b8f39fc1379f17eb8538ea5deacf3e150209697054f69f7eed3efc8b13b1a070"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0160.replay.01.log",
+          "sha256": "e9f9387445f6397066ccbcf144606c3517144035ee4da37463c0ab911323f832"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0192.compile.01.log",
+          "sha256": "2877d9933a6075bb8666e418fdc8497a3220b4fc75d422f3e40131d9f2835d9c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0192.replay.01.log",
+          "sha256": "c8d90e5f684b452190d4fb021b2fc0f4ac4dd82584d5cc1bff13ddee951a8409"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0224.compile.01.log",
+          "sha256": "9ac33fdfdf0b37d6cd70a20b339d3965f06468bc33e88bfbbdb88252dcb4f253"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0224.replay.01.log",
+          "sha256": "94537dc0103b29e14caab351d2b1e5934ed23a476b8a9cdee9dfdf70d20855d9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0256.compile.01.log",
+          "sha256": "b19e5849af269a575b7f5212661b5bed6e4bcce46d1c14fee81a449d36c79912"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0256.replay.01.log",
+          "sha256": "3ce7e19c834f90f2cc79c1b9bb8b109e65d4947c6d2525dffa50f648491651d0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0288.compile.01.log",
+          "sha256": "c3b71ed7d9b0eb496322bafaff9fe9a4e8173daa37bbaba9955ff6ddc0ed0033"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0288.replay.01.log",
+          "sha256": "be5bf133e13f8f099e14d5adfeed4938001890bebf24688b63f5c211faf5813a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0320.compile.01.log",
+          "sha256": "7e5382f28426a122bca9c348d5b36f6fed5d5ffb980d9bc6603900ae5dbc3edf"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0320.replay.01.log",
+          "sha256": "b2b7a3ae509bfeccd3f75fd2e79b22190a6e8ba52c3146f76daedfb1e39ad83f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0352.compile.01.log",
+          "sha256": "9ce5b00fbb7381e9f66cbddea70b24f8ed5f3ee0914d39ed5868e7078e66a377"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0352.replay.01.log",
+          "sha256": "758633942b5afd8a9534944cc96ec3fb5db68501bc59795b6588cecfa39f584c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0384.compile.01.log",
+          "sha256": "25b222503d1404759a6c9bd35416a5c1e3faecf2fce6133181a772a53d38cbc9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0384.replay.01.log",
+          "sha256": "e9712e531c1e38d6afe28b0620aab6722eaebb17843aae623971d48c35317997"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0416.compile.01.log",
+          "sha256": "202a5b2f30a8495e3e8e522f85bf1d476f603ba959b431ec9afaf8c36d98000c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0416.replay.01.log",
+          "sha256": "7293bc5dc1c77a37b3f6cc7e2cedc947887b8fa224b54d95500f11c9042295f7"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0448.compile.01.log",
+          "sha256": "d3bcbb2ad62e8d9986bea4fd299e1d306cfa97a1bc85afaf180bc8f923d8986d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0448.replay.01.log",
+          "sha256": "63167da16e6539fd36c42a15870032a6b657b514e438dcc881907f739c902ef9"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0480.compile.01.log",
+          "sha256": "bee163baa82589a2a23a744d0d47ccc53daf9a53919e0be6c19b4f25cf4b5626"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0480.replay.01.log",
+          "sha256": "f671bc17d778752b0d6a489ecb61c21c2b7538bc03fbe7800fa0e287640cb2ce"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0512.compile.01.log",
+          "sha256": "c1b105d0556f836b7bfa4a39d1c782f4e4c3b24eb7640825e56e75cddec97cc1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Block0512.replay.01.log",
+          "sha256": "e58c04788d7f3110e2696108661c935047efd160fe6726e2a89f99e2eb47523a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Contribution.compile.01.log",
+          "sha256": "cb830339d06b08776884cc389ece2d5e0bcf48b735fd410a4e5d702f3c987646"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Contribution.replay.01.log",
+          "sha256": "db3420ca098f4ceaf727a79db2307b1a007bfcdcc7a02aa3e2c26c300a0e8ba3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Data.compile.01.log",
+          "sha256": "714d978a8dbc4965d0e29764c7e48a27d256f6828269c83b544868083ba40f97"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/logs/TripleRun1SocQ3G0B022435Data.replay.01.log",
+          "sha256": "b9ca789f79452b08b2d25dbe2dff17c49420a4e1c8ffbebed5669ec9fd1f71ab"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/AuditTripleRun1SocQ3G0B022435.compile.01.resource.json",
+          "sha256": "cdb56450e5bbb925d41d05920f2578a5a012b0c7a0a1fe87064134d1a5df4f44"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/AuditTripleRun1SocQ3G0B022435.replay.01.resource.json",
+          "sha256": "be7c4914eae0b09ebc5369539d187f967ca8ac57adb30d9484a901433ae53716"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/InspectTripleRun1SocQ3G0B022435.compile.01.resource.json",
+          "sha256": "e792bd6286bb3255ff9bbe921d067a464c06c4e4b70f34f834406b1dc403a179"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/InspectTripleRun1SocQ3G0B022435.replay.01.resource.json",
+          "sha256": "73f2626797c19bfd15c39c593611273bdc5173730fb09b96cbed3f30f7dd8d86"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/PASS.json",
+          "sha256": "1668ed1d47349bab5a9c39099f7cc1e4696eeff80754d9b97f70332ff568a9dc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435.compile.01.resource.json",
+          "sha256": "8ec58cf81678ce7e51a6d2556d0ac2f0ed7b1af84cc41c444ea680f099a9588a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435.replay.01.resource.json",
+          "sha256": "c8e682ac8495b99f9a20750da8b0fd6aa36db0f9d2beae3d7cf30401728a606b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0000.compile.01.resource.json",
+          "sha256": "950b4257c7a167ac6fe5de73323c318d14c7ec7f8d0c0434d861ce082f4575df"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0000.replay.01.resource.json",
+          "sha256": "eee0792cc85fe673a0e5a4d986d2145f31b7984c544bc6af4d0eadc0b9558771"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0032.compile.01.resource.json",
+          "sha256": "09c6866d060b9d59f83cd0ae24d89fa4d1e24f51ee6e0362429f4e754378f402"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0032.replay.01.resource.json",
+          "sha256": "91166df35fb570d26adaeea8a0b2e9b089c4c4e557d33941b0b83dbf64d65137"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0064.compile.01.resource.json",
+          "sha256": "b720442d1db970ec9be30b51e110d54596fbc1d51c2e5e60e035fb08323a43eb"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0064.replay.01.resource.json",
+          "sha256": "4aeaaef14ffe858d0d4df30c909e6193ad475e9cff47401db64f31bdbd36dd02"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0096.compile.01.resource.json",
+          "sha256": "38767566471117d12871acf60e1f78fb774aae37c11e0a6abd6ac9e7ce242a5b"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0096.replay.01.resource.json",
+          "sha256": "49daa39f748f221bc8b368382a2316a71a72d2b10730d9a3b21141379d0780e3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0128.compile.01.resource.json",
+          "sha256": "e3a6943f5eb8c6573fff976fab38e4d4ea5544040f3519b2ee9439a16224b614"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0128.replay.01.resource.json",
+          "sha256": "12f850e8aa33b9b2298c7e6381538de5baf09048a196d4c37eca672a2bc85ec0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0160.compile.01.resource.json",
+          "sha256": "320783292503b7a7542f20d66a3bcfa8eaab76ffa3643fe5a2ae086ec8f91a02"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0160.replay.01.resource.json",
+          "sha256": "9cac0ae5d463b7c869ebc8ee286cf0638f849dde63e228fb8950b2a5adcbfa4c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0192.compile.01.resource.json",
+          "sha256": "5ebc4097948fd43277b585d5e95d6e6cc8325f09def888f8b92fb808ae2399aa"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0192.replay.01.resource.json",
+          "sha256": "442b3c3ed093fcd8cc7527cedd127b119ea2154d01c6fbfb83abf74e5eab564c"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0224.compile.01.resource.json",
+          "sha256": "2aab5bda2417fc0355aad8269a92bd285475babb1947916480c775a68be0c0b1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0224.replay.01.resource.json",
+          "sha256": "2bb1ba67690f7e18986f1a407d09e74d6287a70b2aadd29fc3433c93f2fe1eac"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0256.compile.01.resource.json",
+          "sha256": "bf621910ece5d8e6c0e93e1df646c09fdc7a0f28648d64eabcecb866c96243f3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0256.replay.01.resource.json",
+          "sha256": "de1b77d0fe02a1c36bf95d320614fe6b24ec52a800b1a38a194f333e0c8baf8e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0288.compile.01.resource.json",
+          "sha256": "b4778d8029fa86f6ba71144124d99a93a441ac429dfdb8c0c3711ed5a9a78bf5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0288.replay.01.resource.json",
+          "sha256": "c0b856f1b1426ed242598a665133a47866800a91261795adb9bf2f6786053a04"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0320.compile.01.resource.json",
+          "sha256": "d640682e4fa54c918b100230cdaf3ef83fdbe0dc1d949629daf97db4ea5bb851"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0320.replay.01.resource.json",
+          "sha256": "320139c551c35e14164c4e2449b5d768737a86f51e5d656a75d20b2efae5506a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0352.compile.01.resource.json",
+          "sha256": "88d2d4d88fb36a047926f63da721b4d5fadc218ce2e7526ed59c6f6f148ca1f8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0352.replay.01.resource.json",
+          "sha256": "f525d31cc162ffdad9717075a72c93d9fbae49f8fcf6321668292334efa39350"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0384.compile.01.resource.json",
+          "sha256": "b59fd07d56352f91fbde426b9ace4be2f9799d94e56772cec7fdcedc82762cb0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0384.replay.01.resource.json",
+          "sha256": "164f6fcf3f8d9d0a7e8d31443eb59763f83f1f68586cf9f2ebb2d294dcec5cc0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0416.compile.01.resource.json",
+          "sha256": "c03aa1e44a216e3d87085f1ec44c9dc4f86d44a1ecfdaf315009bc7cea6de842"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0416.replay.01.resource.json",
+          "sha256": "9a892083d11e8a9d1f5b7f0a601bd79ae2315adc17da5181c49474f442e6824e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0448.compile.01.resource.json",
+          "sha256": "e176d1ffde0e3fab981ccbe55c0babda5fa0562fe9096634b8a3291d769d8388"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0448.replay.01.resource.json",
+          "sha256": "3ec8cc8a78d31af8c2a4b780dd4ff9cd010117572bf57192dd6873dcb96e486e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0480.compile.01.resource.json",
+          "sha256": "d1e819cfce2672413db3c223597f4119bdabd6cf15506a7fecbbcde22062e0c6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0480.replay.01.resource.json",
+          "sha256": "7b3d4e06d1e7af02d3088ce084ea3486b8ef41f3ca7c0e89423ba7ba09fef57f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0512.compile.01.resource.json",
+          "sha256": "d0c993a17fdbb2290b6c26514aade057034bcb1d69de267dd3f2ee792b0e53fa"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Block0512.replay.01.resource.json",
+          "sha256": "c683563ea62ccde4c940279c757440101ae4f08a47e4a35362a15e7c086848e2"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Contribution.compile.01.resource.json",
+          "sha256": "375f0bf99be41bfe1919e25990331ea6fdcacad32b00021a8def92e9598c58fc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Contribution.replay.01.resource.json",
+          "sha256": "13e6536802aecf042a0500cb181712ee4378b68ac849b327f1cc65782cc36afc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Data.compile.01.resource.json",
+          "sha256": "e5230d3dc54a5914f1ebe04c6b04338cbe8c4b546ef7434475b27bd52e5b1dd5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/reports/TripleRun1SocQ3G0B022435Data.replay.01.resource.json",
+          "sha256": "732d59a3efdb8794b7044ec830c3cb6bbcfd827f771e27bd86aa5de2c70172bc"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/AuditTripleRun1SocQ3G0B022435.lean",
+          "sha256": "4263dc9a83f44b0349863a805514e355d5a6b1b12bdbe97c3cb8ed3a99f8adef"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/InspectTripleRun1SocQ3G0B022435.lean",
+          "sha256": "af78036fff026d45e3efd14b4854095fa78a4341c3a5aeeb6cc122cb4b2ba8b0"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435.lean",
+          "sha256": "05fbf2641e67f9809c6138281a7524a0b45b99d87814b92af98022d3c5b752b6"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0000.lean",
+          "sha256": "1461ec2849e4358cbdde12f03d1bedcaf7bbbff1d809ab64b661a6edf81c8cbd"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0032.lean",
+          "sha256": "2ce60615c42f150c4d06dbb7e0d260371643d6ea05e09eec88811fb9e42aa5ca"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0064.lean",
+          "sha256": "5783f61d0d1857f12f7efb7545bb9dd1f271eebfda3ee615a1c3780f8a7ae36a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0096.lean",
+          "sha256": "3689fc44d9b738a0c0746949bbae7a235ffda089cef1a7c8273f461b1354bff1"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0128.lean",
+          "sha256": "e4bd583796cee3c61959c6f4b98f8332523ee3cf02425359762d009561405754"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0160.lean",
+          "sha256": "c8ea4743c4e45fd908ffee159020587072e72673839c3859c707819a846dbc83"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0192.lean",
+          "sha256": "66f95e0ec52e58c79ad08afa4d4196d064175c3edd46def3281313c8555f5297"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0224.lean",
+          "sha256": "3fadd56868629332cd3e676eccdbc8d6ff800b0f44e88d174ae7cd8063bd8243"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0256.lean",
+          "sha256": "d6cdabddbdd0c0c558b6258ac29cc353e502d60f2828a5b3bdc20440085e560d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0288.lean",
+          "sha256": "f971702745ccbc9f804d0c8339ef155ef7f0f3c2b8e90941f2aa259254febe51"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0320.lean",
+          "sha256": "380e88a24b8426d2a75e892e5febb04120c101958fb8a1cc7cfc535c6f11c39f"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0352.lean",
+          "sha256": "f5d4f2e80846ca544e043bdfaeed90a2857889a38a37e9f7903a8b782c80b189"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0384.lean",
+          "sha256": "98f3cea772bfec376bd5635f009366d6dafefdbf9eb07e9b656ff49f7f35c014"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0416.lean",
+          "sha256": "71cab634a7dbbced4de58791682bfaf343737ece983ae5b02e0dfa5210f657a3"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0448.lean",
+          "sha256": "6f2fd8341da709131459027bd1da0ef1742ec995371e0466a025f88491d199f8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0480.lean",
+          "sha256": "57280f013ddacee1a5143a514007243b15f5536e1d71cdd775f4f7146af6640e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Block0512.lean",
+          "sha256": "ba6e906d4a52731e98ada583013992144b72acedfac0586be967ed49490b2af5"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Contribution.lean",
+          "sha256": "72471e8accecf147b18844142f011b252e8265e82175cf3cc1fd584c7fb33b6e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-principal-socrates-q3g0-01102801/workers/lane64-65/numeric-forward/acceptance/bin022/source/TripleRun1SocQ3G0B022435Data.lean",
+          "sha256": "840e7fb364fb3caf66039b63c7a61aa1afcd5905c207ba2673bb4744f9f6ea7d"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/reports/PASS.json",
+          "sha256": "78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37"
+        }
+      ],
+      "min_sampled_mem_available_kib": 1226507292,
+      "new_kernel_replays": 0,
+      "new_lean_compilations": 0,
+      "recursive_parent_rescans": 0,
+      "start_mem_available_kib": 1227076168,
+      "status": "PASS_CURRENT_OWNED_AND_DIRECT_IMPORT_IDENTITIES"
+    },
+    "reviewed_at": "2026-12-05T15:30:52.982011+00:00",
+    "reviewer_sha256": "13ff23ec72df8ae6d477825092a29bf97bbfbb5120f4fc7d77dbeebc55bed547",
+    "schema": "controller-socrates-bins020-022-review-v1",
+    "section4_complete": false,
+    "source_index": 1,
+    "status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+    "triples_increment": 0,
+    "verifier_pins": {
+      "agent_verify_snapshot.py": "2e4ff0795ab43600bec5a9832ada6a7d772f9b629adbaaadc42569d9750c9932",
+      "expanded_evidence_common.py": "eeae0d0ef7f6d82c4a802c2877a184bddf348e5a47414d41137a2918de8532f6",
+      "review_small_commands.py": "6cc53877094e359d92c867ca847410bb798fe1eec6505237f52a49542c714bea"
+    }
+  }
+}

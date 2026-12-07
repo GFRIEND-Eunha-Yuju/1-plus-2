@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/highrange07_original_ordinary_1979_1985/evidence/bca7a5ea33d4c1cc-RECEIPT.json",
+    "original_sha256": "bca7a5ea33d4c1cc59fba782a201a07298a147bbf724483dae5901f862b5d2e6",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/highrange07_original_ordinary_1979_1985/evidence/adb639330d13c2d3-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "adb639330d13c2d3d2364652346f8bab1fca94e46b1073bed255bd58a90072d4",
+    "original_role": "review"
+  }
+]

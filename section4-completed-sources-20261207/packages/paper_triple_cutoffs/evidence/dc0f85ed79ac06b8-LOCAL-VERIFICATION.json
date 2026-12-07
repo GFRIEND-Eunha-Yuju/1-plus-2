@@ -1,0 +1,47 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "dc0f85ed79ac06b8c10ee034068ae7fda7484a59476bb3bbbc7b1635a397644d",
+  "original_bytes": 1552,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-triple-cutoffs/received/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "checked_at": "2026-12-04T20:09:30.729772+00:00",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01",
+    "receipt_sha256": "c6bfd78dc1cae0e2c77cee5ffbd87fd6eac5d19ea9a6cee5fe9b14fc679f6350",
+    "stage_logs_verified": 12,
+    "stage_resources_verified": 12,
+    "small_evidence_files_verified": 31,
+    "source_archive_files_verified": 17,
+    "source_files_pinned_to_receipt": 7,
+    "source_and_control_files_pinned_to_receipt": 17,
+    "owned_module_counts": {
+      "Section4Integration.PaperTripleCutoffs.Data": 46,
+      "Section4Integration.PaperTripleCutoffs": 25,
+      "AuditPaperTripleCutoffs": 0
+    },
+    "scope": "Local source, receipt, logs and bounded evidence verification only. Not a new proof replay; large dependency overlay and binaries remain remote.",
+    "classification": {
+      "requested_universal": "FALSE",
+      "total_paper_cells": 2019,
+      "passing": 1694,
+      "failing": 325,
+      "quadratic_total": 1295,
+      "quadratic_passing": 1295,
+      "linear_total": 724,
+      "linear_passing": 399,
+      "equalities": 58,
+      "kernel_finite_certificate": "decide +kernel over immutable paperStrategies and paperCells; source-lookup and real logarithm bridges",
+      "first_failure_zero_based_index": 1497,
+      "first_failure_run": 83,
+      "first_failure_index_in_run": 1,
+      "first_failure_gap": "1/8",
+      "last_failure_zero_based_index": 2018,
+      "last_failure_gap": "100",
+      "caller_analytic_assumptions": [],
+      "complete_cells_added": 0
+    }
+  }
+}

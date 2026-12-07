@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "04054208a302fb79869ee5b28a9c71e68d1371deef50bfe0d67d851618898998",
+  "original_bytes": 791,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-ordinary-reduction/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.PaperOrdinaryReduction",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/paper-ordinary-reduction/attempt01",
+    "receipt_sha256": "bddbe94422757b173881d31551ae3ad4f56e509845f4e1896b2b2fc1ee733e01",
+    "files_fetched": 26,
+    "bytes_fetched": 37541,
+    "sources_verified": 13,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.PaperOrdinaryReduction",
+        "6"
+      ],
+      [
+        "AuditPaperOrdinaryReduction",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

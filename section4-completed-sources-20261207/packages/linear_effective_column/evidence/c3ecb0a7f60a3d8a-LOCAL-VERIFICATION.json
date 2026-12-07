@@ -1,0 +1,50 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c3ecb0a7f60a3d8a01708670d6ddb45ad17a63c4d812962135d0d5d641a3e781",
+  "original_bytes": 2961,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/linear-effective-column/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "receipt_sha256": "c94ef23c4d5f1e2ac59371adcf448f7a9cca715b0943e9b00cf8b6b91024f822",
+    "receipt_relative": "reports/PASS.json",
+    "recorded_at": "2026-12-05T00:18:27.944833+00:00",
+    "files_verified": 17,
+    "collected_files": {
+      "remote-identities.sha256": "a1ce3ce402aa19f6c9ccc0e877acbc0c2c6559e0f41dc08124e39926799ed825",
+      "source/AuditTripleLinearEffectiveColumn435.lean": "b5360de25fe54ec7a5ade396d9e039c5bf3f002ce04ea0439b7577cb0abb706d",
+      "source/InspectTripleLinearEffectiveColumn435.lean": "b8d2e16911f72ad5bbf9c8c5a0b46c6e2b1636a20362a418aff105e15096d5b8",
+      "source/TripleLinearEffectiveColumn435.lean": "0c30fde013f3e7ac1de184a6d763fe03b620818e18c009a3101ea8616e834534",
+      "logs/TripleLinearEffectiveColumn435.replay.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/TripleLinearEffectiveColumn435.replay.log": "00246b43cf879611d691778c1f51143b4b22b07f3c7274275aae2fb7fb3e10ae",
+      "logs/TripleLinearEffectiveColumn435.compile.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/InspectTripleLinearEffectiveColumn435.compile.log": "16c51a4adb729d54c2e7a801811e757bc2bd597041a581a2afb49e9b9a85b434",
+      "logs/AuditTripleLinearEffectiveColumn435.replay.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/InspectTripleLinearEffectiveColumn435.replay.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/InspectTripleLinearEffectiveColumn435.compile.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/AuditTripleLinearEffectiveColumn435.compile.log": "4e4115d1a1cc5926ac33383081d2dae89fb17ce174e53173e2efd9508c14bccb",
+      "logs/AuditTripleLinearEffectiveColumn435.compile.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/AuditTripleLinearEffectiveColumn435.replay.log": "f1d42de294363669da522356b0c5e1451fa0c0932f7ddbd8398dddc3dbfadd8d",
+      "logs/TripleLinearEffectiveColumn435.compile.log": "32aa15375dbb2e6cd5b4ef5c6bd5160415b42908e8617f8bb6731bb97d88e73c",
+      "logs/InspectTripleLinearEffectiveColumn435.replay.log": "d9aad6904dd250021548ad80fc2e02210180a58bbd74ba59e0b5c79f4f78fb57",
+      "reports/PASS.json": "c94ef23c4d5f1e2ac59371adcf448f7a9cca715b0943e9b00cf8b6b91024f822"
+    },
+    "ordinary_source_cells_added": 0,
+    "complete_paper_cells_added": 0,
+    "does_not_replay_proofs": true,
+    "scope": "Source/receipt/log transport and exact remote identities only; not a new proof replay.",
+    "proof_boundary": "Actual false source fixed-q,r column and full complementary pair bounded by directed Wstar column; genuine longLongMass remains SUBTRACTED. No free moment/integral/budget input.",
+    "strict_imported_owned_counts": {
+      "TripleLinearEffectiveColumn435": {
+        "total": 9,
+        "private": 0
+      },
+      "AuditTripleLinearEffectiveColumn435": {
+        "total": 0,
+        "private": 0
+      }
+    }
+  }
+}

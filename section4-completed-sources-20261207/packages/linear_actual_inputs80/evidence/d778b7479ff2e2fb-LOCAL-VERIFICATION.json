@@ -1,0 +1,29 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "d778b7479ff2e2fbc8ed1ea81004e2d68a98b5202163ff3a95ff9c842f4a64e8",
+  "original_bytes": 1167,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/actual-input80-review/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "utc": "2026-12-05T03:30:08.072775+00:00",
+    "receipt": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/actual-input80-acceptance03-small/RECEIPT.json",
+    "receipt_sha256": "e2478a2d4f0890f3f2c9a56a3a4a2385138cc7acf8a49863d1ee71a9380f888f",
+    "local_files_verified": 13,
+    "remote_verification": {
+      "status": "PASS",
+      "owned_artifacts_rehashed": 201,
+      "stage_logs_rehashed": 196,
+      "receipt_sha256": "e2478a2d4f0890f3f2c9a56a3a4a2385138cc7acf8a49863d1ee71a9380f888f",
+      "full_status_sha256": "0db1bbf3795c74441db6f3b3f81aeb62da8a55a15a29eeeb203c949e18b82f6d",
+      "start_mem_available_kib": 1257086820,
+      "min_sampled_mem_available_kib": 1257078964
+    },
+    "newly_completed_cells": 0,
+    "grh_reached": true,
+    "scope": "Pinned local small evidence and all 201 current owned artifact/source records plus 196 stage logs rehashed. Full 47057-record inherited dependency manifest NOT rescanned; no new Lean replay; no complete original source-cell budget.",
+    "verifier_sha256": "5bb9eef388409616bbca7549d56d9f494d296dfd490ace2c9ff23798ba040461"
+  }
+}

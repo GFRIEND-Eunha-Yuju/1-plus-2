@@ -1,0 +1,49 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b0d3fa56741ae5ef0f506d2c6065431028e72e57a639ff08ea53cbc4064c58f9",
+  "original_bytes": 2053,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/cell16-review/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "utc": "2026-12-05T03:34:03.400405+00:00",
+    "receipt": "local://section4-workspace/work/ordinary-agent/run-two-cell16/accepted01/handoff-index16/final/RECEIPT.json",
+    "receipt_sha256": "f5d103ba0f8909078a6db9a60bdcad80b94e86134064cf0aa891b4f6ef9e1a93",
+    "manifest": "local://section4-workspace/work/ordinary-agent/run-two-cell16/accepted01/handoff-index16/SHA256SUMS.json",
+    "manifest_sha256": "9f628bba0e03f9b175064f613889193643e2b00eb0e85b62ed10b4a597302c9c",
+    "local_files_verified": 111,
+    "remote_verification": {
+      "status": "PASS",
+      "receipt_sha256": "f5d103ba0f8909078a6db9a60bdcad80b94e86134064cf0aa891b4f6ef9e1a93",
+      "owned_artifacts_rehashed": 10,
+      "sources_rehashed": 11,
+      "parent_receipts_rehashed": 2,
+      "stage_logs_rehashed": 20,
+      "recursive_axiom_owned_counts": {
+        "Section4.RunTwoLateWord255": 378,
+        "Section4.RunTwoLateEndpoints255": 5,
+        "Section4.RunTwoMoments255": 502,
+        "Section4.RunTwoLateWindow16": 13,
+        "Section4.RunTwoLateMoment16": 585,
+        "Section4Integration.RunTwoZ69ActualAlgebra": 37,
+        "Section4Integration.RunTwoCell16": 6,
+        "Section4Integration.RunTwoSourceCell016": 16,
+        "AuditRunTwoSourceCell016": 1,
+        "InspectRunTwoSourceCell016Audit": 1
+      },
+      "start_mem_available_kib": 1256250232,
+      "min_sampled_mem_available_kib": 1256243616
+    },
+    "ordinary_source_cell_indices": [
+      16
+    ],
+    "triples_source_cell_indices": [],
+    "accepted_at": "2026-12-05T03:29:16.733177+00:00",
+    "original_deadline": "2026-12-05T11:19:00+08:00",
+    "deadline_met": false,
+    "scope": "111 local payload files checked; final eight mathematical modules plus audit/inspector current objects, 20 stage logs and recursive owned axiom records rechecked. Parent receipts pinned. No new Lean replay; full inherited dependency closure NOT rescanned. Only ordinary original source index16 added.",
+    "verifier_sha256": "245f87ba840856f0b79efa767bc49841453bb1744a9a0b5a6682411652865e6a"
+  }
+}

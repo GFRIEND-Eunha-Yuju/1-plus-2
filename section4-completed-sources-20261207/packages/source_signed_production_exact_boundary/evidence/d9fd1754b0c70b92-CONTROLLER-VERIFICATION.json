@@ -1,0 +1,1585 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "d9fd1754b0c70b926c0d17aeecef1512d6657bc4d1ee6b25b6ed5b43096cd4f1",
+  "original_bytes": 71798,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_BOUNDARY_ONLY_REGISTRATION",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "boundary-v43-registration-verification-v1",
+    "status": "PASS_BOUNDARY_ONLY_REGISTRATION",
+    "utc": "2026-12-06T00:44:25.375912+00:00",
+    "base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/checkpoint-v42-registration01/outputs/section4-checkpoints/source-bridges-20261205T180230373256Z.json",
+    "base_sha256": "1691c461d073edc115d0b1c3bbb5fa24d8483330ecc5c35edbe4aacb999d2cda",
+    "packet": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01",
+    "packet_pins": {
+      "reports/RECEIPT.json": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819",
+      "reports/OWNED-MANIFEST.json": "4294684155d12cc2753dfe6e70875de3b4fb6e76b3bed0800015929476b20b8f"
+    },
+    "manifest_members": 39,
+    "manifest_bytes": 158685,
+    "packet_files_with_bootstrap": 41,
+    "scope": "Exact compact boundary-tent identity and same-signed-divisor progression formula bound the original normalized paper sum. No numerical budget discharged; not a complete source cell.",
+    "accepted_compilations": 3,
+    "independent_replays": 3,
+    "owned_counts": [
+      {
+        "module": "SignedProductionBoundary",
+        "total": 25,
+        "private": 0
+      },
+      {
+        "module": "AuditSignedProductionBoundary",
+        "total": 7,
+        "private": 7
+      }
+    ],
+    "raw_kernel_closure": {
+      "roots": 32,
+      "declarations": 41358,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_grh_count": 0,
+      "unsafe_partial": 0,
+      "inspector_self_owned": 0
+    },
+    "full_theorem_types": {
+      "Section4Integration.SignedProductionBoundary.paper_normalized_le_signed_production": "Section4Integration.SignedProductionBoundary.paper_normalized_le_signed_production (c : Section4.Cell)\n  (hc : c ∈ Section4.paperCells) (d : Bool → Section4Integration.SignedProductionRegrouping.SieveData)\n  (a : Bool → Section4Integration.SignedProductionRegrouping.PairWidths) (N T : ℕ) (hcell : Section4.InCell c N) {δ : ℝ}\n  (hδ : 0 < δ)\n  (hw :\n    ∀ (m : Bool),\n      ((a m).sourceWindow m (Section4.cellUpper c) δ (Section4.Strategy.paperZ c) (Section4.Strategy.paperY c)).Valid)\n  (hr : ∀ (m l : Bool), ((d m).recipe (a m) l).Valid (Section4.quadraticCell c) T (Section4.cellUpper c)) :\n  Section4.positiveTripleSum (Section4.quadraticCell c) N (Section4.Strategy.paperZ c) (Section4.Strategy.paperY c) /\n      Section4.normalizingMass (Section4.quadraticCell c) N (Section4.Strategy.paperZ c) ≤\n    (Real.log ↑N * ↑T +\n        Real.log ↑N *\n          (Section4Integration.SignedProductionBoundary.sourceSignedProduction (Section4.quadraticCell c) true (d true)\n              (a true) N (Section4.cellUpper c) δ (Section4.Strategy.paperZ c) (Section4.Strategy.paperY c) +\n            Section4Integration.SignedProductionBoundary.sourceSignedProduction (Section4.quadraticCell c) false\n              (d false) (a false) N (Section4.cellUpper c) δ (Section4.Strategy.paperZ c)\n              (Section4.Strategy.paperY c))) /\n      Section4.normalizingMass (Section4.quadraticCell c) N (Section4.Strategy.paperZ c)"
+    },
+    "expected_type_witnesses": {
+      "expected_original_normalized": "private theorem expected_original_normalized (c : Cell) (hc : c ∈ paperCells)\n    (d : Bool → SieveData) (a : Bool → PairWidths) (N T : ℕ) (hcell : InCell c N)\n    {δ : ℝ} (hδ : 0 < δ)\n    (hw : ∀ m, ((a m).sourceWindow m (cellUpper c) δ (paperZ c) (paperY c)).Valid)\n    (hr : ∀ m l, ((d m).recipe (a m) l).Valid (quadraticCell c) T (cellUpper c)) :\n    positiveTripleSum (quadraticCell c) N (paperZ c) (paperY c) /\n        normalizingMass (quadraticCell c) N (paperZ c) ≤\n      (Real.log (N:ℝ)*(T:ℝ) + Real.log (N:ℝ) *\n        (sourceSignedProduction (quadraticCell c) true (d true) (a true) N\n          (cellUpper c) δ (paperZ c) (paperY c) +\n         sourceSignedProduction (quadraticCell c) false (d false) (a false) N\n          (cellUpper c) δ (paperZ c) (paperY c))) /\n        normalizingMass (quadraticCell c) N (paperZ c) :=\n  paper_normalized_le_signed_production c hc d a N T hcell hδ hw hr",
+      "expected_active_support": "private theorem expected_active_support (w : Window) (hw : w.Valid)\n    (K : ℕ → ℕ → ℕ → ℝ) (Q V : Finset ℕ) :\n    boundaryMass w K Q V =\n      (∑ q ∈ Q, ∑ r ∈ V,\n        ∑ s ∈ (V.filter (fun p : ℕ => w.middle-w.transition < Real.log (p:ℝ) ∧\n          Real.log (p:ℝ) < w.middle+w.transition)),\n          K q r s * w.short r * tent w s) / 2 := boundaryMass_eq_active w hw K Q V",
+      "expected_exact_boundary": "private theorem expected_exact_boundary (w : Window) (hw : w.Valid) (p : ℕ) :\n    boundary w p = asymmetricG w.transition w.transition w.middle w.middle\n      (Real.log (p:ℝ)) := boundary_eq_tent w hw p",
+      "expected_signed_kernel": "private theorem expected_signed_kernel (d : SieveData) (quadratic : Bool)\n    (N q r s : ℕ) (b δ : ℝ) :\n    d.kernel quadratic N b δ q r s =\n      PaperSignedSmoothing.productWeight quadratic d.degree N b δ d.linearScale (q,r,s) *\n      integerUpper d.cost d.cap d.primes ((N:ℤ)-(q*r*s:ℕ)) := rfl",
+      "expected_same_signed_divisor": "private theorem expected_same_signed_divisor (d : SieveData) (w : Window) (hw : w.Valid)\n    (quadratic : Bool) (N : ℕ) (b δ : ℝ) (Q V : Finset ℕ) :\n    productionUpper w (d.kernel quadratic N b δ) Q V =\n      ∑ k ∈ divisorSet d.primes, (lambda d.cost true d.cap d.primes k:ℝ) *\n        (progressionMass d k quadratic N b δ Q V w.whole w.whole / 4 +\n         progressionMass d k quadratic N b δ Q V w.short (tent w) / 2) :=\n  productionUpper_eq_signed d w hw quadratic N b δ Q V",
+      "expected_actual_progression": "private theorem expected_actual_progression (d : SieveData) (k : ℕ) (quadratic : Bool)\n    (N : ℕ) (b δ : ℝ) (Q V : Finset ℕ) (f g : ℕ → ℝ) :\n    progressionMass d k quadratic N b δ Q V f g =\n      ∑ q ∈ Q, ∑ r ∈ V, ∑ s ∈ V,\n        (if (k:ℤ) ∣ (N:ℤ)-(q*r*s:ℕ) then\n          PaperSignedSmoothing.productWeight quadratic d.degree N b δ d.linearScale (q,r,s)\n        else 0) * f r * g s := rfl",
+      "expected_source_cutoffs": "private theorem expected_source_cutoffs (quadratic medium : Bool) (d : SieveData)\n    (a : PairWidths) (N : ℕ) (b δ z y : ℝ) :\n    sourceSignedProduction quadratic medium d a N b δ z y =\n      signedProduction d (a.sourceWindow medium b δ z y) quadratic N b δ\n        (SourcePrimeTriples.firstPrimes medium N b δ z y)\n        (symmetricPrimes (a.sourceWindow medium b δ z y) N) := rfl"
+    },
+    "owned_declaration_axioms": {
+      "audit02": {
+        "main": {
+          "Section4Integration.SignedProductionBoundary.activeBoundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.asymmetricG_left_of_le_upper": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.asymmetricG_right_of_ge_lower": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_eq_active": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_eq_tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_eq_tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_le_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.clamped_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.mass_eq_signed_progressions": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.paper_normalized_le_signed_production": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.productionUpper_eq_signed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.progressionMass": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.shifted_plateau_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.sourceProduction_eq_signed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.sourceSignedProduction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent_zero_left": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent_zero_right": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.progressionMass.eq_1": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction._proof_1": [
+            "propext"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction._proof_2": [
+            "propext"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction.eq_1": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "audit": {
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_active_support": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_actual_progression": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_exact_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_original_normalized": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_same_signed_divisor": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_signed_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_source_cutoffs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "inspect01": {
+        "main": {
+          "Section4Integration.SignedProductionBoundary.activeBoundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.asymmetricG_left_of_le_upper": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.asymmetricG_right_of_ge_lower": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_eq_active": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_eq_tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundaryMass_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_eq_tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_le_one": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.boundary_nonneg": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.clamped_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.mass_eq_signed_progressions": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.paper_normalized_le_signed_production": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.productionUpper_eq_signed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.progressionMass": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.shifted_plateau_difference": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.sourceProduction_eq_signed": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.sourceSignedProduction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent_zero_left": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.tent_zero_right": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.progressionMass.eq_1": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction._proof_1": [
+            "propext"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction._proof_2": [
+            "propext"
+          ],
+          "Section4Integration.SignedProductionBoundary.signedProduction.eq_1": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "audit": {
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_active_support": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_actual_progression": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_exact_boundary": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_original_normalized": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_same_signed_divisor": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_signed_kernel": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "_private.source.audit.AuditSignedProductionBoundary.0.expected_source_cutoffs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "recorded_direct_identities": {
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+        "bytes": 6760,
+        "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+        "bytes": 2697,
+        "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+        "bytes": 9024,
+        "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+        "bytes": 4749,
+        "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+        "bytes": 508536,
+        "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+        "bytes": 421048,
+        "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+        "bytes": 44088,
+        "sha256": "b3f8eb90238a695e165c2f2739978d5ac3e224ca0b4ffa6d74151496d3315f9a"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/leanchecker": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/leanchecker",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/leanchecker",
+        "bytes": 59656,
+        "sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6"
+      },
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+        "bytes": 2304,
+        "sha256": "9a71e210c98a51870f5ab1db778c5449b9914bd95e47c873165648f2bb267f76"
+      }
+    },
+    "identity_validation_level": "Compare authenticated recorded pins only; no binary/tool or parent-proof reread.",
+    "recorded_stage_resources": [
+      {
+        "stage": "main02",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1097918520,
+        "maximum_rss_kib": 8578296,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/SignedProductionBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/SignedProductionBoundary.lean",
+            "bytes": 11055,
+            "sha256": "c5a9f1b52d01caa59800c0de476521c8eb0f430616b34ae5198d9d8181fb5c0f"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/main02.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/main02.source.lean",
+            "bytes": 11055,
+            "sha256": "c5a9f1b52d01caa59800c0de476521c8eb0f430616b34ae5198d9d8181fb5c0f"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "audit02",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1112294640,
+        "maximum_rss_kib": 8596672,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/AuditSignedProductionBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/AuditSignedProductionBoundary.lean",
+            "bytes": 6954,
+            "sha256": "3e1bf529d9f00121d5a0503ebf8a51c7918e42f3b2b2e05b0df93cba17ea7810"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/audit02.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/audit02.source.lean",
+            "bytes": 6954,
+            "sha256": "3e1bf529d9f00121d5a0503ebf8a51c7918e42f3b2b2e05b0df93cba17ea7810"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "inspect01",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1105452852,
+        "maximum_rss_kib": 8591528,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "bytes": 44088,
+            "sha256": "b3f8eb90238a695e165c2f2739978d5ac3e224ca0b4ffa6d74151496d3315f9a"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/InspectSignedProductionBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/InspectSignedProductionBoundary.lean",
+            "bytes": 3565,
+            "sha256": "ff4e6ebf3a7e296d505188cc68f4ea70b77ea32e020a7813f8c11887e1670e20"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/inspect01.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/inspect01.source.lean",
+            "bytes": 3565,
+            "sha256": "ff4e6ebf3a7e296d505188cc68f4ea70b77ea32e020a7813f8c11887e1670e20"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "replay-main01",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1093568704,
+        "maximum_rss_kib": 7927984,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/leanchecker",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/leanchecker",
+            "bytes": 59656,
+            "sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "bytes": 44088,
+            "sha256": "b3f8eb90238a695e165c2f2739978d5ac3e224ca0b4ffa6d74151496d3315f9a"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "bytes": 2304,
+            "sha256": "9a71e210c98a51870f5ab1db778c5449b9914bd95e47c873165648f2bb267f76"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "replay-audit01",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1093250456,
+        "maximum_rss_kib": 7924088,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/leanchecker",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/leanchecker",
+            "bytes": 59656,
+            "sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "bytes": 44088,
+            "sha256": "b3f8eb90238a695e165c2f2739978d5ac3e224ca0b4ffa6d74151496d3315f9a"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "bytes": 2304,
+            "sha256": "9a71e210c98a51870f5ab1db778c5449b9914bd95e47c873165648f2bb267f76"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "replay-inspect01",
+        "recorded_exit": 0,
+        "minimum_available_kib": 1098224408,
+        "maximum_rss_kib": 7922804,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/leanchecker",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/leanchecker",
+            "bytes": 59656,
+            "sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/AuditSignedProductionBoundary.olean",
+            "bytes": 44088,
+            "sha256": "b3f8eb90238a695e165c2f2739978d5ac3e224ca0b4ffa6d74151496d3315f9a"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/InspectSignedProductionBoundary.olean",
+            "bytes": 2304,
+            "sha256": "9a71e210c98a51870f5ab1db778c5449b9914bd95e47c873165648f2bb267f76"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "probe01",
+        "recorded_exit": 1,
+        "minimum_available_kib": 1104732924,
+        "maximum_rss_kib": 8538936,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/ProbeBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/ProbeBoundary.lean",
+            "bytes": 358,
+            "sha256": "467b0d7f3645c838550a64f03fa583b554bb69fb77ce1a330b92f3f7c4e534d8"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/probe01.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/probe01.source.lean",
+            "bytes": 358,
+            "sha256": "467b0d7f3645c838550a64f03fa583b554bb69fb77ce1a330b92f3f7c4e534d8"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "main01",
+        "recorded_exit": 1,
+        "minimum_available_kib": 1114374368,
+        "maximum_rss_kib": 8561832,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/SignedProductionBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/SignedProductionBoundary.lean",
+            "bytes": 6834,
+            "sha256": "dd15e3b2c696203335fdf73b5a78ed74e49b4aec24db60efffb19059a4813ce5"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/main01.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/main01.source.lean",
+            "bytes": 6834,
+            "sha256": "dd15e3b2c696203335fdf73b5a78ed74e49b4aec24db60efffb19059a4813ce5"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      },
+      {
+        "stage": "audit01",
+        "recorded_exit": 1,
+        "minimum_available_kib": 1126461388,
+        "maximum_rss_kib": 8560228,
+        "recorded_cpu": [
+          32,
+          33
+        ],
+        "pins": [
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/reports/RECEIPT.json",
+            "bytes": 6760,
+            "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+            "bytes": 2697,
+            "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain/bin/lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/bin/lean",
+            "bytes": 9024,
+            "sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/scripts/run_stage.py",
+            "bytes": 4749,
+            "sha256": "da394c608513ab07191d5b5ce28f100e5391ef6c4a8a50c1ae716a70e1a97140"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib/SignedProductionRegrouping.olean",
+            "bytes": 508536,
+            "sha256": "ebeae54853494fceaa729f9027d7fa72abf26016008fe20154fb570d88338449"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib/SignedProductionBoundary.olean",
+            "bytes": 421048,
+            "sha256": "b87ea1c535f845119c2d81fa85188f8e75bfd39abb59f22953bb731b915b55c3"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/AuditSignedProductionBoundary.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/source/audit/AuditSignedProductionBoundary.lean",
+            "bytes": 6946,
+            "sha256": "d3632442009ae3e36f00821d289de1f3bab97d2379ad62ffa12874486b6765fa"
+          },
+          {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/audit01.source.lean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/audit01.source.lean",
+            "bytes": 6946,
+            "sha256": "d3632442009ae3e36f00821d289de1f3bab97d2379ad62ffa12874486b6765fa"
+          }
+        ],
+        "env": {
+          "LEAN_PATH": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/four-family-production01/lib:dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/lib",
+          "LEAN_SYSROOT": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-rosser-retained-production435/production-weights/dependencies/toolchain",
+          "LEAN_NUM_THREADS": "2",
+          "LEAN_IMPORT_WORKERS": "2"
+        }
+      }
+    ],
+    "grh_requirement": "No GRH for this finite algebraic bridge; analytic parents retain their own CheckedGRH requirements.",
+    "actual_source_preserved": [
+      "original Bool weight selector",
+      "original paper cell and both cutoffs",
+      "normalizingMass",
+      "signed integerUpper at integer N-q*r*s",
+      "all four original families and 1/4,1/6,1/2 factors",
+      "Coprime N and both ramp wings"
+    ],
+    "corrections_retained": [
+      "literal boundary equals a unit tent on middle plus/minus transition",
+      "exact open-support boundary reduction, endpoints zero",
+      "broad and tent are kept under the same original signed divisor",
+      "integer complement uses Z subtraction, not truncated Nat subtraction",
+      "original four-family remainders remain in the parent identity"
+    ],
+    "failed_attempts_preserved": [
+      "probe01: incorrect exploratory fully-qualified names, retained",
+      "main01: unresolved implicit b/U parameters, retained",
+      "audit01: unannotated finite-filter binder inferred real instead of natural, rejected by axiom audit; snapshot retained"
+    ],
+    "remaining_obligations": [
+      "construct admissible pair widths and same-table recipes for numeric instantiations",
+      "prove principal and nonprincipal estimates for both broad and tent progression sums",
+      "connect those estimates to the original budgets; no identification with existing q-only formulas established",
+      "finish all remaining source cells, global finite gap, and final gate"
+    ],
+    "inherited_history_policy": "Every prior field/component except registration metadata is equal to pinned v42, including ExplicitBoxing and analytic CheckedGRH requirements.",
+    "tests": {
+      "status": "PASS",
+      "tests": 416,
+      "failures": 0,
+      "errors": 0,
+      "generator_sha256": "a56560bf4a76ae9b76cd02bfd1526210f4d5dd37794baaf6b5a03ff96fa4c369",
+      "test_source_sha256": "e56ca2f0c906f905dae7042aa7bed6e47da67952951edac075ff557769712ad0",
+      "test_log_sha256": "6562b9c249ad3fd1bffed5d343bb3dd096511aec9e6190bad3042f3f6424d789",
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0,
+      "parent_tree_scans": 0
+    },
+    "registration_resources": {
+      "status": "PASS",
+      "phase": "preflight-and-tests",
+      "started": "2026-12-06T00:44:23.786480+00:00",
+      "pid": 87754,
+      "affinity": [
+        140,
+        141
+      ],
+      "nice": 10,
+      "as_limit_bytes": 1073741824,
+      "data_limit_bytes": 1073741824,
+      "system_mem_total_kib": 1320578320,
+      "minimum_available_kib": 1081860796,
+      "samples": [
+        {
+          "utc": "2026-12-06T00:44:23.786621+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1082631284
+        },
+        {
+          "utc": "2026-12-06T00:44:23.838066+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1082604456
+        },
+        {
+          "utc": "2026-12-06T00:44:24.044551+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1081860796
+        },
+        {
+          "utc": "2026-12-06T00:44:24.337313+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1082797736
+        },
+        {
+          "utc": "2026-12-06T00:44:24.647198+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1083078368
+        },
+        {
+          "utc": "2026-12-06T00:44:24.937696+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1083822408
+        },
+        {
+          "utc": "2026-12-06T00:44:25.263056+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1083753048
+        },
+        {
+          "utc": "2026-12-06T00:44:25.375195+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1085151472
+        }
+      ],
+      "violations": [],
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0,
+      "process_dispatch_blocked_by_audit_hook": true
+    },
+    "coverage_unchanged": true,
+    "coverage": {
+      "paper_runs": 104,
+      "paper_cells": 2019,
+      "ordinary_source_cells": 418,
+      "ordinary_source_cell_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374,
+        375,
+        376,
+        377,
+        378,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018
+      ],
+      "endpoint_source_cells": 2019,
+      "triples_source_cells": 1,
+      "triples_source_cell_indices": [
+        0
+      ],
+      "two_sided_evidence_cell_indices": [
+        0
+      ],
+      "two_sided_evidence_cells": 1,
+      "unified_additive_cell_indices": [
+        0
+      ],
+      "unified_additive_cells": 1
+    },
+    "all_numeric_increments": 0,
+    "section4_complete": false,
+    "finite_gap": {
+      "certified_prefix": 564386325504,
+      "remaining_upper": "exp(42.83)",
+      "status": "UNRESOLVED_BY_THIS_SECTION4_CHECKPOINT"
+    },
+    "final_bounds_gate": "NOT_RUN_NO_COMPLETE_SOURCE_ANALYTIC_BOUNDS_INSTANCE",
+    "drive_upload": "NOT_STARTED",
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "parent_artifact_rehashes": 0,
+    "olean_downloads": 0
+  }
+}

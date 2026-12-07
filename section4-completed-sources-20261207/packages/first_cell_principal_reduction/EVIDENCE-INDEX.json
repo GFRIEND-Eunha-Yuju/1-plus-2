@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/first_cell_principal_reduction/evidence/41f11ad42d20d731-LOCAL-VERIFICATION.json",
+    "original_sha256": "41f11ad42d20d731ae93a95f3fb25bf8bc8836063ca2ad96cfc58729d1909efb",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/first_cell_principal_reduction/evidence/6d66937d27c0cb4b-RECEIPT.json",
+    "original_sha256": "6d66937d27c0cb4b3640f051797fd64cf0b90ea7473ab1df02962dbc031fa6bf",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "ae3a1035e576e3e564f6ba8aaaeebf3cc5ae65d9cf12b7bb503893b3211bd400",
+  "original_bytes": 8226,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_ORIGINAL_CHARACTER_BUDGETS_NEW_ONLY_WITH_INHERITED_HISTORY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v40-20261205T174409594681Z/character/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_GRH": "Section4Integration.CheckedGRH.manuscript_grh",
+    "axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "component": "run67-original-character",
+    "controller_verification": {
+      "bytes": 19074,
+      "path": "reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "cf914c76400e94a752d9e140bd75967b84ddd384d337eadb85690aaf847f3cdc"
+    },
+    "counts": {
+      "current_bytes_per_pass": 289325893,
+      "current_passes": 2,
+      "current_paths": 2554,
+      "direct_loadable_parts": 35,
+      "direct_modules": 25,
+      "full_dependency_manifests_opened": 0,
+      "logical": 1868,
+      "new_lean_invocations": 0,
+      "new_math_modules": 203,
+      "new_owned_audits": 0,
+      "new_replays": 0,
+      "olean_downloads": 0,
+      "original_independent_replays": 203,
+      "original_successful_compiles": 203,
+      "owned": 1870,
+      "private_owned": 68,
+      "raw_graph": 228598,
+      "recursive_parent_scans": 0,
+      "runtime_companions": 2
+    },
+    "coverage": {
+      "character_budget_increment": 2,
+      "character_original_indices": [
+        6,
+        7
+      ],
+      "complete_cells": 0,
+      "ordinary": 0,
+      "principal": 0,
+      "triples": 0
+    },
+    "cutoff": 67,
+    "direct_input_boundary": "35 necessary loadable parts are identity-stable now. Five match selected prior historical pins; four match prior current-only fingerprints; twenty-six have no selected historical per-object pin and remain current fingerprints only. None is asserted to establish a missing proof-time pin.",
+    "direct_input_pin_levels": {
+      "CURRENT_FINGERPRINT_ONLY_NO_SELECTED_HISTORICAL_OBJECT_PIN": 26,
+      "MATCHES_PRIOR_CURRENT_FINGERPRINT_NOT_PROOF_TIME_PIN": 4,
+      "MATCHES_PRIOR_HISTORICAL_PIN": 5
+    },
+    "evidence": {
+      "acceptance": {
+        "bytes": 1397,
+        "path": "reports/accept02.json",
+        "sha256": "b8f85be94dc6187896d5021d19d104b503fced0e3783d85e5b69c142903b4ee4"
+      },
+      "current_identities": {
+        "bytes": 1773537,
+        "path": "reports/accept02/CURRENT-IDENTITIES.json",
+        "sha256": "f3f9b0eb9b5a0fef1b0d14e1c7f4a4d8285b42899500a95fabd9cc94ce567809"
+      },
+      "details": {
+        "bytes": 684526,
+        "path": "reports/accept02/DETAILS.json",
+        "sha256": "53d5439e61521cc3bae8c5ca1f26b2199182492a6cb16cd475c7254fce637f35"
+      },
+      "direct_history": {
+        "bytes": 57640,
+        "path": "reports/accept02/DIRECT-HISTORY.json",
+        "sha256": "1ed85a62a257a662e4f4d2cbc2867e4f1fda671239599a1707cb46243145642d"
+      },
+      "resource": {
+        "bytes": 943,
+        "path": "reports/accept02.resource.json",
+        "sha256": "c5fa696b2a954686bd29a334e35857775bdf4c769b6f64ebf9085671f4814491"
+      },
+      "trace_selected": {
+        "bytes": 51645,
+        "path": "reports/accept02/SELECTED-TRACE.json",
+        "sha256": "9803cd0f13e74f97d363dd59bddad55506383b036792210e1ca70c1d3c578a2e"
+      }
+    },
+    "full_parent_dependency_rescan": false,
+    "inherited_numeric_history": {
+      "chunk_modules": 40,
+      "current_scope": "No Numeric objects, logs or large parent dependency manifests rescanned. Only fixed small receipt/provenance metadata checked.",
+      "decide_kernel_proofs": 400,
+      "historical_compile_time_source_SHA_attested": false,
+      "historical_dev_successes": 41,
+      "not_claimed": [
+        "No retrospective source pin at the historical DEV compile time",
+        "165 Run34 replays do not replay or upgrade 41 Numeric parents",
+        "No full recursive parent hash or replay"
+      ],
+      "numeric_independent_replays": 0,
+      "numeric_modules": 41,
+      "numeric_recompiles": 0,
+      "old_acceptance": "Intake source/object hashes and mtimes, 400 re-elaborated source types, all-owned axiom/stored-body audit; NOT independent Numeric replay.",
+      "parent_replay_scope": "68 non-Numeric owned mathematical modules plus the audit and zero-declaration inspector are covered: 12 old complete CLI stages, 2 observed completed subtargets in the failed async prefix stage, 1 preserved exact retry, and 53 new exact mathematical replays plus audit/inspector. The failed stage itself stays FAIL. Parent imports are recursively loaded; no --fresh or complete parent-closure replay is claimed. Numeric modules are retained, not recompiled/replayed.",
+      "provenance_statement": "41 DEV compile successes: current 40 chunk sources contain 400 decide +kernel proofs, followed by a Numeric aggregation module. Historical compile logs record lean -j2 -M12288 and exit 0; no historical compile-time source hash is claimed where absent. Intake hashes/mtimes, 400 re-elaborated source types, owned axiom/body audit are retained; zero Numeric recompiles or independent replay this acceptance.",
+      "small_pins": {
+        "history-SMALL-RECEIPT.json": "3475983b0b274ea1aa09d33f0bf7a5884a9c794ca994c29df91fc9df1eb30710",
+        "history-numeric-level.json": "6d29ea9f5d183b0d32a8c3b8de5137bf12b8229d623a612d3b75fc287527aee1",
+        "history-resume-provenance.json": "3117e1b07b34af6e5cba31f98cb56e8510c65170c42a27ceaa6ee39e6afbf672"
+      },
+      "status": "INHERITED_HISTORY_ONLY_NOT_UPGRADED"
+    },
+    "inherited_parent": {
+      "controller_cv": {
+        "bytes": 8269,
+        "path": "inputs/RUN34-CV.json",
+        "sha256": "4a97e59933135bde02a3d1cc1ae842972c9f30c3d585be5f08be9c1c72fdbafd"
+      },
+      "controller_receipt": {
+        "bytes": 9242,
+        "path": "inputs/RUN34-RECEIPT.json",
+        "sha256": "888cd4ba24fbe13d1b9f6c4d3c3d0746d0d13abf6cf1a0f5e6d319ddff7746e9"
+      },
+      "frozen_cv_source": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/run34-character-receive01/reports/CONTROLLER-VERIFICATION.json"
+    },
+    "new_lean_invocations": 0,
+    "new_owned_audits": 0,
+    "new_replays": 0,
+    "note": "Final independently checked controller evidence for hash-pinned registration; do not replay previously successful proof work.",
+    "original_character_allowances": [
+      "6297121/1000000000",
+      "5898781/1000000000"
+    ],
+    "original_log_intervals": [
+      "[350/8,351/8]",
+      "[351/8,352/8]"
+    ],
+    "original_proof_resources": {
+      "address_and_data_gib": 16,
+      "compile_lanes": {
+        "156-157": 105,
+        "158-159": 98
+      },
+      "configured_runtime_floor_kib": [
+        264115664
+      ],
+      "lean_heap_mib": 12288,
+      "lean_threads": 2,
+      "minimum_observed_available_kib": 1158793620,
+      "nice": 10,
+      "note": "Original configured running floor is ceil(MemTotal/5)=264115664 KiB, slightly below 256 GiB. Actual recorded minima exceed 256 GiB; this is not relabeled as a configured 256-GiB floor.",
+      "replay_lanes": {
+        "156-157": 102,
+        "158-159": 101
+      }
+    },
+    "public_assumption": "Original InCell membership for original indices 6 and 7 only.",
+    "remaining_finite_numeric_hypotheses": [],
+    "runtime_companions": [
+      "Section4Integration.Run67CumulativeData.sumData._unsafe_rec",
+      "Section4Integration.Run67DataSegments.segmentData._unsafe_rec"
+    ],
+    "schema": "controller-run67-character-fixed-receipt-v1",
+    "source_indices_zero_based": [
+      6,
+      7
+    ],
+    "source_packet": {
+      "MANIFEST.json": {
+        "bytes": 230340,
+        "path": "inputs/MANIFEST.json",
+        "sha256": "21e09af7603e3f661511ff5da97d26f71ecba2d52a5841d857b7907df7334d99"
+      },
+      "RECEIPT.json": {
+        "bytes": 3758,
+        "path": "inputs/RECEIPT.json",
+        "sha256": "b54173315ecc91e8e4a0e4e3e10496f5551c34c0eb09bdf57f313a6576f0152e"
+      },
+      "run67-original-character-small.tar.gz": {
+        "bytes": 767755,
+        "path": "inputs/run67-original-character-small.tar.gz",
+        "sha256": "13d2e1a1f492a90619825ce38661bdd2a915a2834a6056d25db27094f849186e"
+      }
+    },
+    "status": "PASS_ORIGINAL_CHARACTER_BUDGETS_NEW_ONLY_WITH_INHERITED_HISTORY",
+    "tests": {
+      "count": 141,
+      "negative": 130,
+      "positive": 11,
+      "suites": [
+        {
+          "bytes": 14310,
+          "path": "reports/tests02.json",
+          "sha256": "799505d72c825f693d33d2a27c0547afcad63c1bc03f7e8adfc0e0ba0adffd2c"
+        },
+        {
+          "bytes": 3572,
+          "path": "reports/scope-tests02.json",
+          "sha256": "c349bd70dd953213f1cc9d270de23a9ba6267501a78cb260434bf89b09a6e193"
+        }
+      ]
+    },
+    "unsafe_partial_reachable": 0,
+    "verification_command": "PYTHONDONTWRITEBYTECODE=1 python3 scripts/verify_new_only.py accept02"
+  }
+}

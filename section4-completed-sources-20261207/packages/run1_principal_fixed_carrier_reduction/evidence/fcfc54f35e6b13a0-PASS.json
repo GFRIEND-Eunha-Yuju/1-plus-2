@@ -1,0 +1,917 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "fcfc54f35e6b13a0baebf5dd7dc196b44330d73cc13c160896a27944991e7f4a",
+  "original_bytes": 27243,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run1-principal-mass-review/accepted/reports/PASS.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "at": "2026-12-05T05:50:46.957698+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01",
+    "modules": [
+      "TripleRun1RetainedMassRoots435",
+      "TripleRun1UniformRetainedCap435",
+      "TripleRun1RetainedCap67",
+      "TripleRun1FinitePrincipal435",
+      "AuditRun1UniformMass435",
+      "InspectRun1UniformMass435"
+    ],
+    "owned_counts": {
+      "TripleRun1RetainedMassRoots435": {
+        "total": 314,
+        "private": 0
+      },
+      "TripleRun1UniformRetainedCap435": {
+        "total": 21,
+        "private": 0
+      },
+      "TripleRun1RetainedCap67": {
+        "total": 9,
+        "private": 0
+      },
+      "TripleRun1FinitePrincipal435": {
+        "total": 26,
+        "private": 0
+      },
+      "AuditRun1UniformMass435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "exporting": false,
+    "new_owned_axioms": 0,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "raw_kernel_closure": {
+      "declarations": 223754,
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "checked_grh_count": 1,
+      "checked_grh_reachable": [
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ]
+    },
+    "CheckedGRH": "Reachability checked by raw type/body traversal. Any reachable CheckedGRH declaration is preserved; see raw_kernel_closure and exact public theorem types.",
+    "stages": [
+      {
+        "module": "TripleRun1RetainedMassRoots435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 17.205682277679443,
+        "maximumRSS_kB": 8691532,
+        "log_sha256": "bbe19b52ee1260d2e8930d5b101b100c9c7cc0739cc9f04fa1cec48bfbfae90e",
+        "resource_sha256": "3c63bffc2076426493ff6148f738d12b377afbb6542edfcb3c63a0661117bfef",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/TripleRun1RetainedMassRoots435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/TripleRun1RetainedMassRoots435.lean"
+          ],
+          "started": 1796449635.9161055,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1257809476,
+            "reserve_kB": 67108864,
+            "controlled_pids": [
+              948664,
+              952132,
+              952402
+            ],
+            "psi_full_avg10": {
+              "io": 0.26,
+              "memory": 0.0
+            },
+            "swap": [
+              30670581,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1256218324,
+          "status": "EXITED",
+          "pid": 954315,
+          "exit": 0,
+          "ended": 1796449651.9412544,
+          "swap_after": [
+            30670582,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1UniformRetainedCap435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 6.212820768356323,
+        "maximumRSS_kB": 8642656,
+        "log_sha256": "d8c1f03cd27824580aea96057759930f0cbc672fd67702bccb493163575a3cbf",
+        "resource_sha256": "1401a0c42679d9c44c8f2e0884e9a3beccb6c48279fb744d14b53dfc7c7b1466",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/TripleRun1UniformRetainedCap435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/TripleRun1UniformRetainedCap435.lean"
+          ],
+          "started": 1796449653.1444302,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1256485160,
+            "reserve_kB": 50331648,
+            "controlled_pids": [
+              948664,
+              954885
+            ],
+            "psi_full_avg10": {
+              "io": 1.95,
+              "memory": 0.0
+            },
+            "swap": [
+              30670582,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1255894724,
+          "status": "EXITED",
+          "pid": 955551,
+          "exit": 0,
+          "ended": 1796449658.1634367,
+          "swap_after": [
+            30670584,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1RetainedCap67",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 6.211580514907837,
+        "maximumRSS_kB": 8645396,
+        "log_sha256": "739c8f13a6c37d71db2c74f1debfd80c58c6f89f03f3264bf59a48f4a7a4b600",
+        "resource_sha256": "2e85a1406b13b5d19adadc49e7561816efd7d906dd1818686036c1e1d4953073",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/TripleRun1RetainedCap67.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/TripleRun1RetainedCap67.lean"
+          ],
+          "started": 1796449659.3497264,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1256754964,
+            "reserve_kB": 50331648,
+            "controlled_pids": [
+              948664,
+              954885
+            ],
+            "psi_full_avg10": {
+              "io": 2.24,
+              "memory": 0.0
+            },
+            "swap": [
+              30670584,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1255137644,
+          "status": "EXITED",
+          "pid": 955650,
+          "exit": 0,
+          "ended": 1796449664.3702328,
+          "swap_after": [
+            30670584,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1FinitePrincipal435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 6.218495607376099,
+        "maximumRSS_kB": 8645292,
+        "log_sha256": "9d5749a49660c4bacdbd7bd7478841bb7dbcf90a580b9e1160c9a4b2ca41b21f",
+        "resource_sha256": "f634ba3a1d3d48caa0403a5c9a464e2d3d3e46d51b6db07ce77b9551fa9a9802",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/TripleRun1FinitePrincipal435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/TripleRun1FinitePrincipal435.lean"
+          ],
+          "started": 1796449665.5695958,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1255859732,
+            "reserve_kB": 67108864,
+            "controlled_pids": [
+              948664,
+              954885,
+              955637
+            ],
+            "psi_full_avg10": {
+              "io": 1.23,
+              "memory": 0.0
+            },
+            "swap": [
+              30670584,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1254921004,
+          "status": "EXITED",
+          "pid": 956241,
+          "exit": 0,
+          "ended": 1796449670.5903716,
+          "swap_after": [
+            30670588,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "AuditRun1UniformMass435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 39.22766351699829,
+        "maximumRSS_kB": 10058444,
+        "log_sha256": "a7a8e7ed5f370f43610cf5aac7a6536025584c83641e2ef2f7408d056f1216a8",
+        "resource_sha256": "369b87e721d89c59f6fadd4da693a9248ed8ff05ed3ed67c50395d78e779b203",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/AuditRun1UniformMass435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/AuditRun1UniformMass435.lean"
+          ],
+          "started": 1796449671.7925637,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1255471016,
+            "reserve_kB": 83886080,
+            "controlled_pids": [
+              948664,
+              954885,
+              955637,
+              956301
+            ],
+            "psi_full_avg10": {
+              "io": 4.13,
+              "memory": 0.0
+            },
+            "swap": [
+              30670588,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1253126396,
+          "status": "EXITED",
+          "pid": 956440,
+          "exit": 0,
+          "ended": 1796449709.8244328,
+          "swap_after": [
+            30670599,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "InspectRun1UniformMass435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 39.23468565940857,
+        "maximumRSS_kB": 10060284,
+        "log_sha256": "2cb1b789d8c5c3748ab4a0e05cd5446de00b98745528b181206b73ad061f5e59",
+        "resource_sha256": "bd827fcad4d47b0b9b0f50ff25bf531b33819e45dce63b295e1488c1b1b800f7",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/lib/InspectRun1UniformMass435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01/source/InspectRun1UniformMass435.lean"
+          ],
+          "started": 1796449711.0215168,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1254573708,
+            "reserve_kB": 67108864,
+            "controlled_pids": [
+              948664,
+              955637,
+              957663
+            ],
+            "psi_full_avg10": {
+              "io": 0.41,
+              "memory": 0.0
+            },
+            "swap": [
+              30670599,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1252613516,
+          "status": "EXITED",
+          "pid": 958499,
+          "exit": 0,
+          "ended": 1796449749.0523891,
+          "swap_after": [
+            30670615,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1RetainedMassRoots435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 11.23225450515747,
+        "maximumRSS_kB": 7937396,
+        "log_sha256": "49a39d9df3422e448d8f09c01788f0b328d78196d629545dad74053d4dfcc40d",
+        "resource_sha256": "c507b831bbf5e9d48fefb14794c1d576ba77ba4df71adb80d86b1c587c36947f",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "TripleRun1RetainedMassRoots435"
+          ],
+          "started": 1796449750.293029,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1254693712,
+            "reserve_kB": 83886080,
+            "controlled_pids": [
+              959243,
+              959575,
+              960292,
+              960439
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670615,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1252405952,
+          "status": "EXITED",
+          "pid": 961019,
+          "exit": 0,
+          "ended": 1796449760.3144855,
+          "swap_after": [
+            30670625,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1UniformRetainedCap435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 10.213778972625732,
+        "maximumRSS_kB": 8000920,
+        "log_sha256": "3c5fe722a95b98c72e98fe424cceacdf6851866ff5115379c77351ec23af1864",
+        "resource_sha256": "9eb4dee33f6cd1979bef4b94e2579502e5377f405cb7df8a1f1199b407248e0c",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "TripleRun1UniformRetainedCap435"
+          ],
+          "started": 1796449761.525947,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1253766320,
+            "reserve_kB": 100663296,
+            "controlled_pids": [
+              959243,
+              959575,
+              960292,
+              960439,
+              961372
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670625,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1252141036,
+          "status": "EXITED",
+          "pid": 961878,
+          "exit": 0,
+          "ended": 1796449770.5461304,
+          "swap_after": [
+            30670626,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1RetainedCap67",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 21.38510823249817,
+        "maximumRSS_kB": 7990772,
+        "log_sha256": "4ceb0f2c214e55d4dea22cdf68b8c80f3e080efea7c8b002f4ff779958cdd60a",
+        "resource_sha256": "f573f2398097f7af3ee4db0f54c7773b2201d54ac71231ce36420504ce2e16f0",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "TripleRun1RetainedCap67"
+          ],
+          "started": 1796449782.910767,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1254444228,
+            "reserve_kB": 67108864,
+            "controlled_pids": [
+              959575,
+              960292,
+              960439
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670630,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1252030232,
+          "status": "EXITED",
+          "pid": 962638,
+          "exit": 0,
+          "ended": 1796449791.9323907,
+          "swap_after": [
+            30670630,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "TripleRun1FinitePrincipal435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 10.217299461364746,
+        "maximumRSS_kB": 7995764,
+        "log_sha256": "ca35a134cfb8c06e65a19fd05dafd7da651afcc4cc3c8be5c4741543b8cb9da9",
+        "resource_sha256": "b652f832dd8d9ee4b53535ffd93b63159e37ec201aee2ef1f92522702f393dd1",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "TripleRun1FinitePrincipal435"
+          ],
+          "started": 1796449793.1308663,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1252283588,
+            "reserve_kB": 117440512,
+            "controlled_pids": [
+              959575,
+              960292,
+              960439,
+              962613,
+              962621,
+              962727
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670630,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1251141632,
+          "status": "EXITED",
+          "pid": 963250,
+          "exit": 0,
+          "ended": 1796449802.1509762,
+          "swap_after": [
+            30670631,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "AuditRun1UniformMass435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 10.213916778564453,
+        "maximumRSS_kB": 7990936,
+        "log_sha256": "874cc59b4e1164f8a3ff18e9a2a5149cdebef67482f0b5bfaea1bfb54f725541",
+        "resource_sha256": "ef1d025608b25c3f5c1b386451f5183b0dc6f7cffae75fe9876ea344210094c0",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "AuditRun1UniformMass435"
+          ],
+          "started": 1796449803.346236,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1251453352,
+            "reserve_kB": 150994944,
+            "controlled_pids": [
+              959575,
+              960292,
+              962621,
+              962727,
+              963261,
+              963301,
+              963374,
+              963853
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670631,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1249786640,
+          "status": "EXITED",
+          "pid": 963877,
+          "exit": 0,
+          "ended": 1796449812.3661523,
+          "swap_after": [
+            30670631,
+            103573727
+          ]
+        }
+      },
+      {
+        "module": "InspectRun1UniformMass435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 10.214579105377197,
+        "maximumRSS_kB": 7992664,
+        "log_sha256": "c9279371ca67dfa67f1c60cdbceac5e4980e6606c1afc6d50ff2e646bad71a78",
+        "resource_sha256": "0f662ae7d60884ea5f66e22e17fb0d9fd682af68b683f698fa44fa2a23e0e878",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "InspectRun1UniformMass435"
+          ],
+          "started": 1796449813.5630178,
+          "limits": {
+            "cpus": [
+              60,
+              61
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemAvailable_kB": 1250964864,
+            "reserve_kB": 117440512,
+            "controlled_pids": [
+              959575,
+              960292,
+              962727,
+              963261,
+              963374,
+              963853
+            ],
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 0.0
+            },
+            "swap": [
+              30670631,
+              103573727
+            ]
+          },
+          "minimum_MemAvailable_kB": 1248995996,
+          "status": "EXITED",
+          "pid": 964621,
+          "exit": 0,
+          "ended": 1796449822.5820928,
+          "swap_after": [
+            30670631,
+            103573727
+          ]
+        }
+      }
+    ],
+    "dependency_records": 110229,
+    "frozen_parent_records_revalidated": 110189,
+    "before_sha256": "242bfb1634a4a7674fb8731104933fc1e344db3ad13978857c1c67e66325af98",
+    "after_sha256": "242bfb1634a4a7674fb8731104933fc1e344db3ad13978857c1c67e66325af98",
+    "artifacts": {
+      "TripleRun1RetainedMassRoots435": {
+        "source": "e33f9d3adcf51f8e87efdfb2ea3386a0c421d98b8479fb8d9c47a9f58ca67b43",
+        "olean": "1067b7bd665b3657656c2827d006842d69d5539a56ff1537833badfbd0ce970f"
+      },
+      "TripleRun1UniformRetainedCap435": {
+        "source": "fe13eb537b37a54b2f4c70562c05d15200e536bd3bfeb8423ef97c2b242abe86",
+        "olean": "3321204299eb4ab238a62dbb94c80c6f5c018b5668dc1a5fd1033d0e93732e95"
+      },
+      "TripleRun1RetainedCap67": {
+        "source": "d46d7202c99dfb5c368182421dcc478fd17dc9a190980b66dcfb6ebc9bff70c8",
+        "olean": "0f1fc680f5d713d2dc0f378126c6171354f325d48ebc1a1ecb085b3f9cfc5b31"
+      },
+      "TripleRun1FinitePrincipal435": {
+        "source": "337f41a2d55bdb2ac2ab9ec872a078531bc4dc492324d216de32e693cc3631f0",
+        "olean": "9e6a8ea2a43dd062340460fd3bfa19b4c98eacaaf8edea609f996e5b138b6d9b"
+      },
+      "AuditRun1UniformMass435": {
+        "source": "2deef7633c969467321565459e595ebf4ffab89725db7b257e25700de1ddc370",
+        "olean": "c1df38fe9849cdbfa8468b146c567ccf08f27e73c043b9e0d3f61286aff88a67"
+      },
+      "InspectRun1UniformMass435": {
+        "source": "11d1fa3fdb5a690aedcc9cb9b382b862b993a891ce70c3e224abfa578ab148ed",
+        "olean": "1a588a835704ca762e87856346ba46da567aff4b0ebe601396dc26e96e80d0d5"
+      }
+    },
+    "parents": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/tight/acceptance/strict02/reports/PASS.json",
+        "sha256": "131ca93643756a4fee46130f1b58105ec39b19989e4c94b59afdd65e830b5ea3"
+      }
+    ],
+    "public_theorems": [
+      "TripleRun1RetainedMassRoots435.exact_log_gap_207",
+      "TripleRun1RetainedMassRoots435.exact_log_gap_200",
+      "TripleRun1RetainedMassRoots435.exact_log_gap_207_without67",
+      "TripleRun1UniformRetainedCap435.coefficient_eq_localMass",
+      "TripleRun1UniformRetainedCap435.localMass_complete_mul",
+      "TripleRun1UniformRetainedCap435.complete_localMass_ratio_le",
+      "TripleRun1UniformRetainedCap435.coefficient_le_source_mul_fullCap",
+      "TripleRun1UniformRetainedCap435.positive_coefficient_ratio_le",
+      "TripleRun1RetainedCap67.localMass207_le_source",
+      "TripleRun1RetainedCap67.coefficient_le_improved",
+      "TripleRun1RetainedCap67.positive_coefficient_ratio_le_improved",
+      "TripleRun1FinitePrincipal435.retainedQMass_le_fixed",
+      "TripleRun1FinitePrincipal435.maskedWeightedMass_le_fixed",
+      "TripleRun1FinitePrincipal435.normalized_principal_le_finite",
+      "TripleRun1FinitePrincipal435.source_one_quarter_cover",
+      "TripleRun1FinitePrincipal435.normalized_principal_le_allowance_of_four_bounds"
+    ],
+    "parents_recompiled": [],
+    "parents_replayed": [],
+    "source_index": 1,
+    "group_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "q_intervals": [
+      [
+        "33/8",
+        "429/64"
+      ],
+      [
+        "429/64",
+        "567/64"
+      ],
+      [
+        "567/64",
+        "689/64"
+      ],
+      [
+        "689/64",
+        "95/8"
+      ],
+      [
+        "95/8",
+        "51/4"
+      ]
+    ],
+    "uniform_r_bins": "arbitrary positive n; inherited coarse parent uses 128",
+    "certified_boundary_terms": 645,
+    "boundary_terms_inherited": true,
+    "complete_new_paperCells": 0,
+    "new_masked_numeric_certificates": 0,
+    "claim": "Exact retained-mass roots and uniform original-coefficient bounds over every N, with the extra prime 67 handled in both divisor cases without changing any cutoff. Fixed-carrier reduction discharges all N-dependent retained mass hypotheses and reduces original source-index-1 principal to four explicit N-free finite inequalities. The four numerical inequalities have not been certified; no principal budget closure or unconditional character theorem is asserted."
+  }
+}

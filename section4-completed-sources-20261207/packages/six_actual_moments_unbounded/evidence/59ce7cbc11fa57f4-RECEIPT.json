@@ -1,0 +1,71 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "59ce7cbc11fa57f4b4f33233544793e7c5bc98f87c879cfdb6a62b2ecc5cfa90",
+  "original_bytes": 2699,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/six-moment-unbounded/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.SixMomentUnbounded",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/six-moment-unbounded/attempt01",
+    "checked_at": "2026-12-04T20:53:45.783430+00:00",
+    "stages": [
+      {
+        "name": "compile-SixMomentUnbounded",
+        "exit": 0,
+        "log": "logs/compile-SixMomentUnbounded.log",
+        "log_sha256": "76ff208775f11dc046f606c970aaf83cb4b651ee6466a5a287ae8c8baa1bdd95"
+      },
+      {
+        "name": "audit-SixMomentUnbounded",
+        "exit": 0,
+        "log": "logs/audit-SixMomentUnbounded.log",
+        "log_sha256": "f36541bd9d94c77e2358b8c1dd00996753eaed536e2baa385ad78e2390420351"
+      },
+      {
+        "name": "replay-SixMomentUnbounded",
+        "exit": 0,
+        "log": "logs/replay-SixMomentUnbounded.log",
+        "log_sha256": "b56a0466e6ec664ffd653faf37648c2e305aee02affc4f38a38d595e70347f44"
+      },
+      {
+        "name": "replay-audit-SixMomentUnbounded",
+        "exit": 0,
+        "log": "logs/replay-audit-SixMomentUnbounded.log",
+        "log_sha256": "831ed115b6da8d288b26a6838eb0586032e81738b23f322639f881444e20dfc9"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.SixMomentUnbounded",
+        "32"
+      ],
+      [
+        "AuditSixMomentUnbounded",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 438863 dependency records stable",
+    "dependency_manifest_sha256": "3b661a9cfbad97bd1be79569fb2a3a905eed70cda9caf7673297edf9545fe2b7",
+    "source_stability": "PASS",
+    "artifact_sha256": "4afa874ea7b3ac94423801335be4f297441ad5f3a72c340abd77fcc591de698b",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "4af8042e5533b0468c093755cf67feafcf37111127dfc3d90b509f0f6ccbde77",
+    "artifact_manifest_sha256": "7f8669621f6934874ace798604b3fd758e91a5ff8691b90ef70594b698abec6b",
+    "parents_manifest_sha256": "a126214265660fd9a788da6666393eb347ebedf745f840cc1a8362f179000011",
+    "parent_file_sets_sha256": "239cffcd5cff778012b476376f88019ae707a285d400558a4f8e4696e273bbe8",
+    "stage_manifest_sha256": "8912ea6151262b20dbb63936d9409f9ddfede52848de59c856acd8cb1feaf053",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "All six actual normalized finite-prime moments bounded for every t >= 381/25, with no upper-t restriction and no estimated-moment or free budget premise. Exact prime-power loss retains every exponent and pays the tail from the proved scalar slack. No complete paper cell is claimed.",
+    "endpoint_source_cells": 0
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/paper_ordinary_reduction/evidence/04054208a302fb79-LOCAL-VERIFICATION.json",
+    "original_sha256": "04054208a302fb79869ee5b28a9c71e68d1371deef50bfe0d67d851618898998",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/paper_ordinary_reduction/evidence/bddbe94422757b17-RECEIPT.json",
+    "original_sha256": "bddbe94422757b173881d31551ae3ad4f56e509845f4e1896b2b2fc1ee733e01",
+    "original_role": "receipt"
+  }
+]

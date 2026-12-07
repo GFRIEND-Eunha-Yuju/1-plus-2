@@ -1,0 +1,88 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "f53e598f08e23a00ebf2bf11319c3913b6d233958104515042004c494ab44c95",
+  "original_bytes": 2139,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/production-gap96-review/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "utc": "2026-12-05T05:46:32.951384+00:00",
+    "receipt": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/production-gap05-acceptance01-small/RECEIPT.json",
+    "receipt_sha256": "1e0e24b2e1ba5af6833ca6736306f87d44487bfd1c918f9e43d877cfe58164d7",
+    "local_files_verified": 49,
+    "remote_verification": {
+      "status": "PASS",
+      "owned_artifacts_rehashed": 76,
+      "stage_logs_rehashed": 70,
+      "receipt_sha256": "1e0e24b2e1ba5af6833ca6736306f87d44487bfd1c918f9e43d877cfe58164d7",
+      "full_status_sha256": "ac2a7cff006dfb8a2797cdd4e06443b48ad157d4d979d94d96d31dfd92520f28",
+      "start_mem_available_kib": 1259161204,
+      "min_sampled_mem_available_kib": 1259155916
+    },
+    "newly_completed_cells": 0,
+    "grh_reached": true,
+    "proof_ranges": {
+      "actual_gap_prefix": 96,
+      "capacity_closed": [
+        0,
+        2300
+      ],
+      "checked_integer_entries": 147264,
+      "fixed_top": 416,
+      "integer_transition_stages": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "literal_endpoint_bounds": {
+        "false": {
+          "denominator": 1000000000000,
+          "numerator": 5387097
+        },
+        "true": {
+          "denominator": 1000000000000,
+          "numerator": 5387097
+        }
+      },
+      "literal_endpoint_capacity": 2173,
+      "literal_endpoint_object": "stagePrimes (binData 416) 96",
+      "parities": [
+        "false",
+        "true"
+      ]
+    },
+    "scope": "Pinned small payload, all current owned artifact/source records, stage logs, and two parent receipts rehashed. Owned recursive type/body audit and exact replay module targets checked. No parent closure rescan and no repeated Lean replay. Gap prefix96 is not full top416 or a completed source cell.",
+    "verifier_sha256": "35e2d147df443584ea8731009bae13bf7e1ff8deaf58894ab77ca2f838e6d3cf"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "dad280ed74fe71b508bcd9d528e37a58f7527fbacb4a4f1a72bfdb11ccde65e1",
+  "original_bytes": 6098,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_CONTROLLER_VERIFIED_STRICT_SUPPLEMENT",
+  "original_path": "local://section4-workspace/work/controller/wstar-numeric-consumer-review/reports/STRICT-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_CONTROLLER_VERIFIED_STRICT_SUPPLEMENT",
+    "recorded_utc": "2026-12-05T00:48:06.592504+00:00",
+    "receipt_sha256": "663f3acdee650396c77cd30fcb506a925567d3a53cbcbc0aff97badbb1e0b3d3",
+    "original_receipt_sha256": "baacdbb4baae219adc5564cf19e6a00b15747b0a99ad0b8d8338a3fa545ddca7",
+    "files": {
+      "logs/precheck.log": "c5ee124040737c5a061cbf32ec7b5a2774ed15e55db0618287f0709f29787098",
+      "reports/precheck.resource.json": "99a10c2f01eb6a00ac1a5142a97c620e24c4d8701d9321ef3da34a5d30548d9c",
+      "logs/compile-strict-audit.log": "c4ece3395652f4a4dc0777864b822b1048a3a21f64fb2bd20b17eb235f838c89",
+      "reports/compile-strict-audit.resource.json": "172975c4d3b7f48977871f5a3355aa4a4d2d2eae1cb6e32414275d987027e3aa",
+      "logs/pin-artifact.log": "5ae77b2449e640fa6ebf73e4b0e9830e4cfc411f5d90b755b2a9c4d2b849b9da",
+      "reports/pin-artifact.resource.json": "d614b7cdad5618a90cd5d00d7a16eb551f5dcd3eb5197b71c7ce9873efc097da",
+      "logs/inspect-all-imported.log": "883c3b1121e0f6c43dbcf171ec83950a1e341987d72b322d6b21dfd1237e4f19",
+      "reports/inspect-all-imported.resource.json": "3fdccb620f5478897d9ba9a8eb8dddec708ed03c77ccd8a99b831145170b9c63",
+      "logs/replay-strict-audit.log": "67c04476774e1d2f537e63149ec18ca5238c75650251a49229937b2e545d6a29",
+      "reports/replay-strict-audit.resource.json": "190397615210cb77dc3b73e71b70d53365c439964596c778e1a1f17c08ee7d05",
+      "logs/postcheck.log": "5c846381878bdb8c6bfa7197b7bb0a8c62315913cc1f2df8390a764597b4a8ec",
+      "reports/postcheck.resource.json": "d71e371f32609c7b921ced5d787e308b58c56f15fc84faa3e2e1cbc390896082",
+      "reports/ARTIFACT.json": "b12a8ecdcadbf7c0623191406042462b721e8fb001d2747625a7febc3082db95",
+      "reports/POSTCHECK.json": "124ae7ee26e06edd01a97f5fb1c741387cac9402dc4a6049190b766c712f6a4b",
+      "reports/stages.tsv": "234afd560823547ad96d9b1b589899a6057c97a0f5daddc0fca7068e7a300810",
+      "reports/exit.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "reports/PASS.txt": "da458922226c2477136af22f97b2fbeba13ec7b491e8fb6324bf73b1497ec708",
+      "source/AuditWstarImportedStrict.lean": "d368fa7864cd7f0ef5a7e4de2b14ed2a80bb8056429e0fa835376bc7c0d2c1e2",
+      "source/InspectWstarImportedStrict.lean": "b2f9ca8aac60a23fc7ce715eab2e80f1f9689424afe5d6cc3415eb5911d2d84e",
+      "source/ReplayWstarImportedStrict.lean": "fe65a945ed76eeea44a7d04a79b17b799e56285075234c142250a1252912e9f4"
+    },
+    "actual_artifact_bindings": [
+      {
+        "module": "Section4Integration.WstarColumnScalars",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/source/Section4Integration/WstarColumnScalars.lean",
+        "sha256": "81c6fb3734b1b0e52a07a9d25389a36096b0f0b8c0491262c0823e8127262aa2"
+      },
+      {
+        "module": "Section4Integration.WstarColumnScalars",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/lib/Section4Integration/WstarColumnScalars.olean",
+        "sha256": "3f58a99111dc5bed9e1e86a97c1722f71691132566616b55cade9020a364daff"
+      },
+      {
+        "module": "Section4Integration.WstarColumnExponentials",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/source/Section4Integration/WstarColumnExponentials.lean",
+        "sha256": "def1bb83d2aa7ad928b36fd0c38e5c1c4a4da614d76acedac811f21ac9edbbe5"
+      },
+      {
+        "module": "Section4Integration.WstarColumnExponentials",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/lib/Section4Integration/WstarColumnExponentials.olean",
+        "sha256": "d1cafe72aa83c4500237406b5f955e32e88b0016fdc71789e8c134b804bc516b"
+      },
+      {
+        "module": "Section4Integration.WstarColumnJ0",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/source/Section4Integration/WstarColumnJ0.lean",
+        "sha256": "21bb5da385c1a73bdf0b748fe9a039cac5764ec0cc428403065cfc4316ea6809"
+      },
+      {
+        "module": "Section4Integration.WstarColumnJ0",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/lib/Section4Integration/WstarColumnJ0.olean",
+        "sha256": "5a15c7c1e6fd1846689a7325cf236b5a1a17fe4a7db1b8a45938462d29a53810"
+      },
+      {
+        "module": "Section4Integration.WstarColumnJ4",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/source/Section4Integration/WstarColumnJ4.lean",
+        "sha256": "3817997abc576a3aee6570f41af6308e40209a6b36552b117fb3c3c8d5a244d6"
+      },
+      {
+        "module": "Section4Integration.WstarColumnJ4",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer/attempt01/lib/Section4Integration/WstarColumnJ4.olean",
+        "sha256": "c653d8a5af617aae212d9e90563c9eae1b74855ce95f1e5ad047c5c9bfb39f92"
+      }
+    ],
+    "strict_owned_declarations": 108,
+    "stages_verified": 6,
+    "source_cells_added": 0,
+    "full_upstream_replay_claimed": false,
+    "directory": "local://section4-workspace/work/sharp-envelope-agent/wstar-numeric-consumer-strict/accepted",
+    "receipt": "local://section4-workspace/work/sharp-envelope-agent/wstar-numeric-consumer-strict/accepted/STRICT-RECEIPT.json",
+    "local_verified_at": "2026-12-05T00:51:45.955654+00:00",
+    "local_files_verified": 20,
+    "remote_check_log": "local://section4-workspace/work/controller/wstar-numeric-consumer-review/reports/strict-remote-check.log",
+    "remote_check_log_sha256": "812d2372f3ce57a49a8a19c9232a2960cb9fbfde6df74845cfbd08d570fc8cd4",
+    "verifier_sha256": "1594942750a9cf15e6104e5483f5789cb579f7d61fcbced9b316cdca22cf8494",
+    "scope": "Four fixed-parameter mathematical modules plus old and strict audit are covered. Two parameter sets only; no original paper cell added."
+  }
+}

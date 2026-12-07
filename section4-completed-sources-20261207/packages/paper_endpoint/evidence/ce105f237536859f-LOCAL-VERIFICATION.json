@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "ce105f237536859fac28e52dd2829dc24110e1f437a3c621a9ac82ac640380e0",
+  "original_bytes": 755,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-endpoint/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.PaperEndpoint",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/paper-endpoint/attempt01",
+    "receipt_sha256": "8f7be0d13f1afea00c7efacbf781b6b75760b2d86309a987e03b495d1343fcf3",
+    "files_fetched": 26,
+    "bytes_fetched": 48273,
+    "sources_verified": 13,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.PaperEndpoint",
+        "31"
+      ],
+      [
+        "AuditPaperEndpoint",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

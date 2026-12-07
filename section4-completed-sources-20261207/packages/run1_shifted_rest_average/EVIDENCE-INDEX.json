@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_shifted_rest_average/evidence/cc2b2df0b543dd07-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "cc2b2df0b543dd0764a582df1da732613aa6933562281dfdac14dac989189116",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_shifted_rest_average/evidence/178e4bdd71272b20-FROZEN-RECEIPT.json",
+    "original_sha256": "178e4bdd71272b201bf054fd1cd6d68b3790436adbab8eccdeb52b3511de1884",
+    "original_role": "receipt"
+  }
+]

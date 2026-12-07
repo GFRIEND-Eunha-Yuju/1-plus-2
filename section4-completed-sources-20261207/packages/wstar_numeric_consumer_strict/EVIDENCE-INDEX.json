@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/wstar_numeric_consumer_strict/evidence/dad280ed74fe71b5-STRICT-VERIFICATION.json",
+    "original_sha256": "dad280ed74fe71b508bcd9d528e37a58f7527fbacb4a4f1a72bfdb11ccde65e1",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/wstar_numeric_consumer_strict/evidence/663f3acdee650396-STRICT-RECEIPT.json",
+    "original_sha256": "663f3acdee650396c77cd30fcb506a925567d3a53cbcbc0aff97badbb1e0b3d3",
+    "original_role": "receipt"
+  }
+]

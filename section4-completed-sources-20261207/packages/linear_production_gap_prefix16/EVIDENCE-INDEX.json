@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/linear_production_gap_prefix16/evidence/c952db74122d4d61-LOCAL-VERIFICATION.json",
+    "original_sha256": "c952db74122d4d6123708e023ec420f2811f8b9782e2c12e04b52d2b43f5540b",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/linear_production_gap_prefix16/evidence/88623358aadbf588-RECEIPT.json",
+    "original_sha256": "88623358aadbf588c34b2321b492e0b794bcc33e3f9e8c0d99156f74f6a5dfb5",
+    "original_role": "receipt"
+  }
+]

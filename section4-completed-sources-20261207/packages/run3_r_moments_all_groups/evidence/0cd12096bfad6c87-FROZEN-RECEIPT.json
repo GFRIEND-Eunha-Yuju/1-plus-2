@@ -1,0 +1,983 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "0cd12096bfad6c87589a53ae19c3df9ffed13c644d115e2569a1fcaaaf82a08d",
+  "original_bytes": 45565,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run3-r-moment-review/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "artifacts": {
+      "audit/AuditRun3R.lean": {
+        "bytes": 2339,
+        "sha256": "570e5054714a60e77407a67f4813b0806544d14f5082b70989396bb7bee69fec"
+      },
+      "inspect/InspectRun3R.lean": {
+        "bytes": 2125,
+        "sha256": "d67e3dd0ef05ceab6086460070e188a142846b27aaab8ed921d2b3181fa82624"
+      },
+      "lib/AuditRun3R.olean": {
+        "bytes": 36280,
+        "sha256": "2946a7828309acd937bc318b10751390b3079a635933a6e859c2ffd78f598dbe"
+      },
+      "lib/InspectRun3R.olean": {
+        "bytes": 3408,
+        "sha256": "37594bb85c1b760f22a3f7bc9281f3f3ae41295c19b6300b592b539d385a43a0"
+      },
+      "lib/Section4Integration/Run3R0ScalarCertificates.olean": {
+        "bytes": 240680,
+        "sha256": "cc12955c0108da268a3d96100e3ad58a1ae6b325615c878cc42b9ec71b21ac8e"
+      },
+      "lib/Section4Integration/Run3R1ScalarCertificates.olean": {
+        "bytes": 183424,
+        "sha256": "4bd88cbb98b49b28301a967e4502428aadb5e6e84291084ecbf9e0ea9f27931f"
+      },
+      "lib/Section4Integration/Run3R2ScalarCertificates.olean": {
+        "bytes": 131872,
+        "sha256": "520cc952b1dff88a4e17bc5604176ddf5b05b1a3fd66e6750cb0be840f437cb9"
+      },
+      "lib/Section4Integration/Run3R3ScalarCertificates.olean": {
+        "bytes": 91792,
+        "sha256": "1b4979f40b00212968a597ef7e9dc27d1a10395ca6eda55442c704cd326e9459"
+      },
+      "lib/Section4Integration/Run3R4ScalarCertificates.olean": {
+        "bytes": 63112,
+        "sha256": "1ae02bfbc9364ccece27d78c79d2d33c3695328c1e3e1d3002ebd9a4219a3411"
+      },
+      "lib/Section4Integration/Run3RMomentCertificates.olean": {
+        "bytes": 951624,
+        "sha256": "a8e001ef7889f5d29899674fb4114ea2c2ffcff37b1b20f0aa7a8a2775b8cebd"
+      },
+      "lib/Section4Integration/Run3RMomentRational.olean": {
+        "bytes": 267344,
+        "sha256": "8b334efc97043a737221ac780ef5cd21f43b114185c74752e2a6c8602c07d2e2"
+      },
+      "lib/Section4Integration/Run3RScalarExpressions.olean": {
+        "bytes": 526088,
+        "sha256": "0c64ad85637313cbe8d62281eff56e902ef0d303bc5de04f7a5b1aaab7c9f832"
+      },
+      "project/Section4Integration/Run3R0ScalarCertificates.lean": {
+        "bytes": 28873,
+        "sha256": "24d4652778c5fd2404a03d34f9d5dc99817f91411198a52a0acc73659ab7fae9"
+      },
+      "project/Section4Integration/Run3R1ScalarCertificates.lean": {
+        "bytes": 21268,
+        "sha256": "0fa1d40827c7ac0ec5a55f3e5c9ca655eb697d857fcbe9570d22e026e596ee3a"
+      },
+      "project/Section4Integration/Run3R2ScalarCertificates.lean": {
+        "bytes": 14583,
+        "sha256": "3cc83386624694bdc22beff4bd7776ef7c385f85941a79b91264477c43644dd7"
+      },
+      "project/Section4Integration/Run3R3ScalarCertificates.lean": {
+        "bytes": 9399,
+        "sha256": "ab878877a07c8df3517896b3c3492f59d073d8e5fdd99caef329a81c9c3f78f1"
+      },
+      "project/Section4Integration/Run3R4ScalarCertificates.lean": {
+        "bytes": 5756,
+        "sha256": "e8bbcc96f3265626aef777ce282ed1ef53c07f2b8d062dfdf73bd45f8873536f"
+      },
+      "project/Section4Integration/Run3RMomentCertificates.lean": {
+        "bytes": 11961,
+        "sha256": "b1e998fafc5ad5db7ae8039655b434cc141a37e8b1d7241cbf430dd11fbdfd9c"
+      },
+      "project/Section4Integration/Run3RMomentRational.lean": {
+        "bytes": 7047,
+        "sha256": "96c5baeead8916f572ec4fe0f5acf910befe93be5e69829ce9bf336b2ad1b193"
+      },
+      "project/Section4Integration/Run3RScalarExpressions.lean": {
+        "bytes": 8789,
+        "sha256": "b428e804c5e53480bd644543a8a60f26f841a387367df83213485f80f8580264"
+      },
+      "scripts/compile-dev.py": {
+        "bytes": 1009,
+        "sha256": "d6ea3c62a22643a6b7c8a5b2e07b80679e7880f5de6fdeee385fc0a842d177dd"
+      },
+      "scripts/env.sh": {
+        "bytes": 651,
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      "scripts/evidence.py": {
+        "bytes": 6283,
+        "sha256": "1bd9370ee588dcbf5f573eaa55376ca78d50e6075711279b4f486cc5da822152"
+      },
+      "scripts/generate-all.py": {
+        "bytes": 4639,
+        "sha256": "b5e2032bddacfa6690549ec77f2d9177d23e52663171ed5e2c6b291c5fe45720"
+      },
+      "scripts/guard.py": {
+        "bytes": 2035,
+        "sha256": "16d73de536510a741e50558e7082b0513cd4776e2bcd1b0d4ce059c0bcd263e8"
+      },
+      "scripts/modules.json": {
+        "bytes": 395,
+        "sha256": "bb3a255f2fda5cb55f6ebf0988af22c37a332d22322d46a01015ed54a4f9d47b"
+      },
+      "scripts/parents.json": {
+        "bytes": 297,
+        "sha256": "70c92471edee0503c9a19a43dcb27af384f7f4cfa9acb357a1b3b61e5a593c7f"
+      },
+      "scripts/prepare-dev.py": {
+        "bytes": 654,
+        "sha256": "7f4d7e0b808f04828c13cc0d513dbb88457a41be30ba57264fe105973372feca"
+      },
+      "scripts/prepare.py": {
+        "bytes": 1653,
+        "sha256": "8a9df0cea08985a6319fffb9d2f6317ba20f4c7c16fdf010e8c51fdec40a4ecb"
+      },
+      "scripts/run.sh": {
+        "bytes": 553,
+        "sha256": "b2b39e3b59073dc98c7f87580cd5151dde57a259f7a752472e08ab95456c1bcf"
+      },
+      "scripts/seal.py": {
+        "bytes": 2946,
+        "sha256": "32578c14f2e215a3dfe1fb7ab90562e2ba4f876a7268a0af3b4c80b91f4ae194"
+      },
+      "scripts/start-acceptance.sh": {
+        "bytes": 1077,
+        "sha256": "304a91ffc3a788af03a4a89b00a0f287865d6452df5e34a30527a9ab8e744275"
+      },
+      "scripts/start-dev.sh": {
+        "bytes": 342,
+        "sha256": "18301631385ee0ec03058a8cc65da7b9b27fc9189eb66bdb770cecf1f547effb"
+      },
+      "scripts/validate.py": {
+        "bytes": 6399,
+        "sha256": "f8b99d5da07248f177923bd0d3c29976dc0f334c9657daca605674ca5b6565b3"
+      }
+    },
+    "audit": "AuditRun3R",
+    "dependency_stability": {
+      "different_collisions": 0,
+      "inherited_routes": 1759144,
+      "overlay_files": 110083,
+      "overlay_routes": 110083,
+      "parent_receipts": [
+        {
+          "bytes": 35549,
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-numeric-r-rest-20261205/logs/acceptance-01/FROZEN-RECEIPT.json",
+          "sha256": "895fdc22da779846899158893816240abf6f9bc2068ca22296871d119afa6cdc"
+        }
+      ],
+      "parent_recompiled": 0,
+      "parent_records": [
+        111367
+      ],
+      "parent_replayed": 0,
+      "routes_stable": true,
+      "same_hash_collisions": 0,
+      "source_stable": true,
+      "status": "PASS",
+      "tools_stable": true,
+      "unique_files": 111459
+    },
+    "evidence": [
+      {
+        "bytes": 2339,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/audit/AuditRun3R.lean",
+        "sha256": "570e5054714a60e77407a67f4813b0806544d14f5082b70989396bb7bee69fec"
+      },
+      {
+        "bytes": 2125,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/inspect/InspectRun3R.lean",
+        "sha256": "d67e3dd0ef05ceab6086460070e188a142846b27aaab8ed921d2b3181fa82624"
+      },
+      {
+        "bytes": 36280,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/AuditRun3R.olean",
+        "sha256": "2946a7828309acd937bc318b10751390b3079a635933a6e859c2ffd78f598dbe"
+      },
+      {
+        "bytes": 3408,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/InspectRun3R.olean",
+        "sha256": "37594bb85c1b760f22a3f7bc9281f3f3ae41295c19b6300b592b539d385a43a0"
+      },
+      {
+        "bytes": 240680,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3R0ScalarCertificates.olean",
+        "sha256": "cc12955c0108da268a3d96100e3ad58a1ae6b325615c878cc42b9ec71b21ac8e"
+      },
+      {
+        "bytes": 183424,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3R1ScalarCertificates.olean",
+        "sha256": "4bd88cbb98b49b28301a967e4502428aadb5e6e84291084ecbf9e0ea9f27931f"
+      },
+      {
+        "bytes": 131872,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3R2ScalarCertificates.olean",
+        "sha256": "520cc952b1dff88a4e17bc5604176ddf5b05b1a3fd66e6750cb0be840f437cb9"
+      },
+      {
+        "bytes": 91792,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3R3ScalarCertificates.olean",
+        "sha256": "1b4979f40b00212968a597ef7e9dc27d1a10395ca6eda55442c704cd326e9459"
+      },
+      {
+        "bytes": 63112,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3R4ScalarCertificates.olean",
+        "sha256": "1ae02bfbc9364ccece27d78c79d2d33c3695328c1e3e1d3002ebd9a4219a3411"
+      },
+      {
+        "bytes": 951624,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3RMomentCertificates.olean",
+        "sha256": "a8e001ef7889f5d29899674fb4114ea2c2ffcff37b1b20f0aa7a8a2775b8cebd"
+      },
+      {
+        "bytes": 267344,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3RMomentRational.olean",
+        "sha256": "8b334efc97043a737221ac780ef5cd21f43b114185c74752e2a6c8602c07d2e2"
+      },
+      {
+        "bytes": 526088,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib/Section4Integration/Run3RScalarExpressions.olean",
+        "sha256": "0c64ad85637313cbe8d62281eff56e902ef0d303bc5de04f7a5b1aaab7c9f832"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/01-inputs-before.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1709,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/01-inputs-before.log",
+        "sha256": "3dbd00a9c7b18176d0a9974b96f203d9ae98134b8a2f0995e62f47d4708278e1"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/02-compile-Run3RMomentCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2329,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/02-compile-Run3RMomentCertificates.log",
+        "sha256": "ced1011004ccab2df00192eb70e2f6149ce333cddd5498b571ee3dc2467e2b98"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/03-compile-Run3RScalarExpressions.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2624,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/03-compile-Run3RScalarExpressions.log",
+        "sha256": "a9da68270205b4b10a76c23384131a97ce4e26050ead7f0d6fafdbe44a2097e0"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/04-compile-Run3R0ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2336,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/04-compile-Run3R0ScalarCertificates.log",
+        "sha256": "5a0f8214b43c46ac68a3a25e056ba1124c41d746c5de500c2c8b1689d7aff54d"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/05-compile-Run3R1ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2334,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/05-compile-Run3R1ScalarCertificates.log",
+        "sha256": "9125daba61ee23c2e05db854ab2c355ebea15e7cab5cb0f6c3cdd682104ef64a"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/06-compile-Run3R2ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2333,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/06-compile-Run3R2ScalarCertificates.log",
+        "sha256": "6f13de684b3ce97c6533a63b8128fce8a145b20209a973ec18efdfcda825c01c"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/07-compile-Run3R3ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2333,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/07-compile-Run3R3ScalarCertificates.log",
+        "sha256": "b9c6b350be2d299c2d0ec11bcca9e090565e30bc43954dfcc8beda454eb16def"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/08-compile-Run3R4ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2331,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/08-compile-Run3R4ScalarCertificates.log",
+        "sha256": "58dd08ae2be87d2591d5241eb6d105a00a75c5dd18fd2f99f167cf6b0c38cfe4"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/09-compile-Run3RMomentRational.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 2311,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/09-compile-Run3RMomentRational.log",
+        "sha256": "fc020e52e4bbdcea94f8f8d715a6f80aded38b56a787b8bfc67588841100d43e"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/10-all-owned-audit.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 133348,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/10-all-owned-audit.log",
+        "sha256": "f6fc1db7210774788cbdfe9ab2b82d1e2db8ec863e7832f4dabe25410e7a97b8"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/11-replay-Run3RMomentCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1566,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/11-replay-Run3RMomentCertificates.log",
+        "sha256": "ff572edd440076e6b5f0182f724d672a90647f1c39286c99ce1c768986aafc8f"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/12-replay-Run3RScalarExpressions.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1563,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/12-replay-Run3RScalarExpressions.log",
+        "sha256": "c2a2348028677df466be4585ad834e58755e6efff0f861febf614f959f7b4f33"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/13-replay-Run3R0ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1574,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/13-replay-Run3R0ScalarCertificates.log",
+        "sha256": "e52ff83ac62d88a3cdee1e87d902230e4a822731ce0df51019debb46c5ff8e04"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/14-replay-Run3R1ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1575,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/14-replay-Run3R1ScalarCertificates.log",
+        "sha256": "114e0dcc9703e18ad38209298b5487909b7a2b5feebc28f1861ca57a3ac963ab"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/15-replay-Run3R2ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1572,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/15-replay-Run3R2ScalarCertificates.log",
+        "sha256": "9212aa03c4ee64cff8d178a4d22709802479c93fd4bbe48b8d34d204afc91875"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/16-replay-Run3R3ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1571,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/16-replay-Run3R3ScalarCertificates.log",
+        "sha256": "91f8f3f909c15a56bbe03df3919fa1dfc5dd350aead61c042d1f214625291376"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/17-replay-Run3R4ScalarCertificates.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1570,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/17-replay-Run3R4ScalarCertificates.log",
+        "sha256": "5b3dd1301b03d5d9d98b95189b2be2b66d97c53b32ec0bc34fdd8a443341bfa8"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/18-replay-Run3RMomentRational.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1554,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/18-replay-Run3RMomentRational.log",
+        "sha256": "396d76a2cf2dd254cb53431dea5b33aeac345683577fae39e868adf2570f02d8"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/19-audit-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1467,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/19-audit-replay.log",
+        "sha256": "af334fc80b0a995151ec7784aa172064a6e6dd8fe4aa0bb57eca589e28f41445"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/20-stored-owned-inspect.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 132592,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/20-stored-owned-inspect.log",
+        "sha256": "b4058bc5ada6de5f4df68431f714e769fbe99e1883c9d6ac49fc05d05c726cb1"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/21-inspector-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1473,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/21-inspector-replay.log",
+        "sha256": "39af9b6791766c0e1e41b9bbb5769ea1cda252bda3876064c61670c502448269"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/22-inputs-after.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1706,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/22-inputs-after.log",
+        "sha256": "f28cef27aa26523f287900c08b7ff7e545af52fc9e4d31a08038eff7745f4fb9"
+      },
+      {
+        "bytes": 15517,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/PASS.json",
+        "sha256": "419ce65de6fb68f9386e261837226dd61479d89060a0cf07b00f110d7ba0c06d"
+      },
+      {
+        "bytes": 5087,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/accepted-artifacts.json",
+        "sha256": "46010c579732de07b8403a18d5ecbb95300bff3094500ff1c49541d86637437d"
+      },
+      {
+        "bytes": 725965035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/after-dependencies.json",
+        "sha256": "a4844325e0353d4eff087d86e7b0fdc078d98913adcb7955b308eeb9c204c3c4"
+      },
+      {
+        "bytes": 725965035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/before-dependencies.json",
+        "sha256": "a4844325e0353d4eff087d86e7b0fdc078d98913adcb7955b308eeb9c204c3c4"
+      },
+      {
+        "bytes": 543,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/dependency-stability.json",
+        "sha256": "146b8b3b124809a7d36494b14ced8d6cd2786f8be189f01b56ddd9271b323572"
+      },
+      {
+        "bytes": 2339,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/audit/AuditRun3R.lean",
+        "sha256": "570e5054714a60e77407a67f4813b0806544d14f5082b70989396bb7bee69fec"
+      },
+      {
+        "bytes": 2125,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/inspect/InspectRun3R.lean",
+        "sha256": "d67e3dd0ef05ceab6086460070e188a142846b27aaab8ed921d2b3181fa82624"
+      },
+      {
+        "bytes": 28873,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3R0ScalarCertificates.lean",
+        "sha256": "24d4652778c5fd2404a03d34f9d5dc99817f91411198a52a0acc73659ab7fae9"
+      },
+      {
+        "bytes": 21268,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3R1ScalarCertificates.lean",
+        "sha256": "0fa1d40827c7ac0ec5a55f3e5c9ca655eb697d857fcbe9570d22e026e596ee3a"
+      },
+      {
+        "bytes": 14583,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3R2ScalarCertificates.lean",
+        "sha256": "3cc83386624694bdc22beff4bd7776ef7c385f85941a79b91264477c43644dd7"
+      },
+      {
+        "bytes": 9399,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3R3ScalarCertificates.lean",
+        "sha256": "ab878877a07c8df3517896b3c3492f59d073d8e5fdd99caef329a81c9c3f78f1"
+      },
+      {
+        "bytes": 5756,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3R4ScalarCertificates.lean",
+        "sha256": "e8bbcc96f3265626aef777ce282ed1ef53c07f2b8d062dfdf73bd45f8873536f"
+      },
+      {
+        "bytes": 11961,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3RMomentCertificates.lean",
+        "sha256": "b1e998fafc5ad5db7ae8039655b434cc141a37e8b1d7241cbf430dd11fbdfd9c"
+      },
+      {
+        "bytes": 7047,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3RMomentRational.lean",
+        "sha256": "96c5baeead8916f572ec4fe0f5acf910befe93be5e69829ce9bf336b2ad1b193"
+      },
+      {
+        "bytes": 8789,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/project/Section4Integration/Run3RScalarExpressions.lean",
+        "sha256": "b428e804c5e53480bd644543a8a60f26f841a387367df83213485f80f8580264"
+      },
+      {
+        "bytes": 1009,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/compile-dev.py",
+        "sha256": "d6ea3c62a22643a6b7c8a5b2e07b80679e7880f5de6fdeee385fc0a842d177dd"
+      },
+      {
+        "bytes": 651,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/env.sh",
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      {
+        "bytes": 6283,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/evidence.py",
+        "sha256": "1bd9370ee588dcbf5f573eaa55376ca78d50e6075711279b4f486cc5da822152"
+      },
+      {
+        "bytes": 4639,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/generate-all.py",
+        "sha256": "b5e2032bddacfa6690549ec77f2d9177d23e52663171ed5e2c6b291c5fe45720"
+      },
+      {
+        "bytes": 2035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/guard.py",
+        "sha256": "16d73de536510a741e50558e7082b0513cd4776e2bcd1b0d4ce059c0bcd263e8"
+      },
+      {
+        "bytes": 395,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/modules.json",
+        "sha256": "bb3a255f2fda5cb55f6ebf0988af22c37a332d22322d46a01015ed54a4f9d47b"
+      },
+      {
+        "bytes": 297,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/parents.json",
+        "sha256": "70c92471edee0503c9a19a43dcb27af384f7f4cfa9acb357a1b3b61e5a593c7f"
+      },
+      {
+        "bytes": 654,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/prepare-dev.py",
+        "sha256": "7f4d7e0b808f04828c13cc0d513dbb88457a41be30ba57264fe105973372feca"
+      },
+      {
+        "bytes": 1653,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/prepare.py",
+        "sha256": "8a9df0cea08985a6319fffb9d2f6317ba20f4c7c16fdf010e8c51fdec40a4ecb"
+      },
+      {
+        "bytes": 553,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/run.sh",
+        "sha256": "b2b39e3b59073dc98c7f87580cd5151dde57a259f7a752472e08ab95456c1bcf"
+      },
+      {
+        "bytes": 2946,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/seal.py",
+        "sha256": "32578c14f2e215a3dfe1fb7ab90562e2ba4f876a7268a0af3b4c80b91f4ae194"
+      },
+      {
+        "bytes": 1077,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/start-acceptance.sh",
+        "sha256": "304a91ffc3a788af03a4a89b00a0f287865d6452df5e34a30527a9ab8e744275"
+      },
+      {
+        "bytes": 342,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/start-dev.sh",
+        "sha256": "18301631385ee0ec03058a8cc65da7b9b27fc9189eb66bdb770cecf1f547effb"
+      },
+      {
+        "bytes": 6399,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/input-snapshot/scripts/validate.py",
+        "sha256": "f8b99d5da07248f177923bd0d3c29976dc0f334c9657daca605674ca5b6565b3"
+      },
+      {
+        "bytes": 8166,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/key-inputs.json",
+        "sha256": "26dfc67565c1085e8704c73e83439132b0fc6bcbec6f0ae30d971b6ccfec9dd4"
+      },
+      {
+        "bytes": 148852,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/owned-declarations.json",
+        "sha256": "d76f02c067637d3b8c1a6c3f99b31c951fd46b0c450bf242cf061f22c7181bc6"
+      },
+      {
+        "bytes": 6670,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/logs/acceptance-01/stages.json",
+        "sha256": "8964088673acab80770c2efe06b35fb8cc47e148b1ec1b5a73177a08cd1dc0f8"
+      },
+      {
+        "bytes": 28873,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3R0ScalarCertificates.lean",
+        "sha256": "24d4652778c5fd2404a03d34f9d5dc99817f91411198a52a0acc73659ab7fae9"
+      },
+      {
+        "bytes": 21268,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3R1ScalarCertificates.lean",
+        "sha256": "0fa1d40827c7ac0ec5a55f3e5c9ca655eb697d857fcbe9570d22e026e596ee3a"
+      },
+      {
+        "bytes": 14583,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3R2ScalarCertificates.lean",
+        "sha256": "3cc83386624694bdc22beff4bd7776ef7c385f85941a79b91264477c43644dd7"
+      },
+      {
+        "bytes": 9399,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3R3ScalarCertificates.lean",
+        "sha256": "ab878877a07c8df3517896b3c3492f59d073d8e5fdd99caef329a81c9c3f78f1"
+      },
+      {
+        "bytes": 5756,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3R4ScalarCertificates.lean",
+        "sha256": "e8bbcc96f3265626aef777ce282ed1ef53c07f2b8d062dfdf73bd45f8873536f"
+      },
+      {
+        "bytes": 11961,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3RMomentCertificates.lean",
+        "sha256": "b1e998fafc5ad5db7ae8039655b434cc141a37e8b1d7241cbf430dd11fbdfd9c"
+      },
+      {
+        "bytes": 7047,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3RMomentRational.lean",
+        "sha256": "96c5baeead8916f572ec4fe0f5acf910befe93be5e69829ce9bf336b2ad1b193"
+      },
+      {
+        "bytes": 8789,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/project/Section4Integration/Run3RScalarExpressions.lean",
+        "sha256": "b428e804c5e53480bd644543a8a60f26f841a387367df83213485f80f8580264"
+      },
+      {
+        "bytes": 101345536,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/reports/overlay.json",
+        "sha256": "fdc948a7ddcde2945dcc33a489ea60caa1d458c711fdc4faa34c1433d4d379df"
+      },
+      {
+        "bytes": 1009,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/compile-dev.py",
+        "sha256": "d6ea3c62a22643a6b7c8a5b2e07b80679e7880f5de6fdeee385fc0a842d177dd"
+      },
+      {
+        "bytes": 651,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/env.sh",
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      {
+        "bytes": 6283,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/evidence.py",
+        "sha256": "1bd9370ee588dcbf5f573eaa55376ca78d50e6075711279b4f486cc5da822152"
+      },
+      {
+        "bytes": 4639,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/generate-all.py",
+        "sha256": "b5e2032bddacfa6690549ec77f2d9177d23e52663171ed5e2c6b291c5fe45720"
+      },
+      {
+        "bytes": 2035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/guard.py",
+        "sha256": "16d73de536510a741e50558e7082b0513cd4776e2bcd1b0d4ce059c0bcd263e8"
+      },
+      {
+        "bytes": 395,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/modules.json",
+        "sha256": "bb3a255f2fda5cb55f6ebf0988af22c37a332d22322d46a01015ed54a4f9d47b"
+      },
+      {
+        "bytes": 297,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/parents.json",
+        "sha256": "70c92471edee0503c9a19a43dcb27af384f7f4cfa9acb357a1b3b61e5a593c7f"
+      },
+      {
+        "bytes": 654,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/prepare-dev.py",
+        "sha256": "7f4d7e0b808f04828c13cc0d513dbb88457a41be30ba57264fe105973372feca"
+      },
+      {
+        "bytes": 1653,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/prepare.py",
+        "sha256": "8a9df0cea08985a6319fffb9d2f6317ba20f4c7c16fdf010e8c51fdec40a4ecb"
+      },
+      {
+        "bytes": 553,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/run.sh",
+        "sha256": "b2b39e3b59073dc98c7f87580cd5151dde57a259f7a752472e08ab95456c1bcf"
+      },
+      {
+        "bytes": 2946,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/seal.py",
+        "sha256": "32578c14f2e215a3dfe1fb7ab90562e2ba4f876a7268a0af3b4c80b91f4ae194"
+      },
+      {
+        "bytes": 1077,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/start-acceptance.sh",
+        "sha256": "304a91ffc3a788af03a4a89b00a0f287865d6452df5e34a30527a9ab8e744275"
+      },
+      {
+        "bytes": 342,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/start-dev.sh",
+        "sha256": "18301631385ee0ec03058a8cc65da7b9b27fc9189eb66bdb770cecf1f547effb"
+      },
+      {
+        "bytes": 6399,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/scripts/validate.py",
+        "sha256": "f8b99d5da07248f177923bd0d3c29976dc0f334c9657daca605674ca5b6565b3"
+      }
+    ],
+    "inspector": "InspectRun3R",
+    "later_cells_numerically_certified": 0,
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205/lib",
+    "modules": [
+      "Section4Integration.Run3RMomentCertificates",
+      "Section4Integration.Run3RScalarExpressions",
+      "Section4Integration.Run3R0ScalarCertificates",
+      "Section4Integration.Run3R1ScalarCertificates",
+      "Section4Integration.Run3R2ScalarCertificates",
+      "Section4Integration.Run3R3ScalarCertificates",
+      "Section4Integration.Run3R4ScalarCertificates",
+      "Section4Integration.Run3RMomentRational"
+    ],
+    "owned_counts": {
+      "AuditRun3R": 2,
+      "InspectRun3R": 0,
+      "Section4Integration.Run3R0ScalarCertificates": 237,
+      "Section4Integration.Run3R1ScalarCertificates": 177,
+      "Section4Integration.Run3R2ScalarCertificates": 123,
+      "Section4Integration.Run3R3ScalarCertificates": 81,
+      "Section4Integration.Run3R4ScalarCertificates": 51,
+      "Section4Integration.Run3RMomentCertificates": 64,
+      "Section4Integration.Run3RMomentRational": 19,
+      "Section4Integration.Run3RScalarExpressions": 45
+    },
+    "remaining": [
+      "Original Run1 source index3 actual r moments are numerically bounded for all five groups. All shifted-window scalar certificates are new; no full character numerical budget or complete cell is certified.",
+      "The actual coprime runR support and wholeWeight asymmetric ramp remain on the left, with true upper endpoint U+4/5 and a paid closed-left boundary.",
+      "Every conductor, selected coefficient and exceptional-prime term is retained in the frozen parent. Envelope, weighted sums and final budget remain separate obligations.",
+      "Frozen parents are hash-verified, not recompiled or replayed."
+    ],
+    "replay_scope": "Every new mathematical module, shared all-owned audit, and stored-owned inspector independently replayed with unchanged Lean.replayFromImports; imported parent closure NOT replayed. setEnv(exporting=false) used during recursive audits, including persisted private/generated declarations.",
+    "resource_limits": {
+      "address_space_gib": 16,
+      "cpu": "46-47",
+      "data_gib": 16,
+      "heap_mib": 12288,
+      "lean_threads": 2,
+      "nice": 10,
+      "running_available_gib": 256,
+      "stage_timeout_seconds": 600,
+      "start_available_gib": 512
+    },
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run3-numeric-r-20261205",
+    "schema": "run1-source-index3-allgroups-r-moment-rational-v1",
+    "sealed_utc": "2026-12-05T06:22:59Z",
+    "stages": [
+      {
+        "exit_code": 0,
+        "log_sha256": "3dbd00a9c7b18176d0a9974b96f203d9ae98134b8a2f0995e62f47d4708278e1",
+        "max_rss_kib": 3199352,
+        "min_sampled_mem_available_kib": 1228775932,
+        "seconds": 253.675,
+        "stage": "01-inputs-before",
+        "start_mem_available_kib": 1254433140
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "ced1011004ccab2df00192eb70e2f6149ce333cddd5498b571ee3dc2467e2b98",
+        "max_rss_kib": 8663780,
+        "min_sampled_mem_available_kib": 1233841356,
+        "seconds": 6.059,
+        "stage": "02-compile-Run3RMomentCertificates",
+        "start_mem_available_kib": 1241271224
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "a9da68270205b4b10a76c23384131a97ce4e26050ead7f0d6fafdbe44a2097e0",
+        "max_rss_kib": 8648588,
+        "min_sampled_mem_available_kib": 1233396296,
+        "seconds": 5.063,
+        "stage": "03-compile-Run3RScalarExpressions",
+        "start_mem_available_kib": 1234496344
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "5a0f8214b43c46ac68a3a25e056ba1124c41d746c5de500c2c8b1689d7aff54d",
+        "max_rss_kib": 9212744,
+        "min_sampled_mem_available_kib": 1225214868,
+        "seconds": 197.155,
+        "stage": "04-compile-Run3R0ScalarCertificates",
+        "start_mem_available_kib": 1244237640
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "9125daba61ee23c2e05db854ab2c355ebea15e7cab5cb0f6c3cdd682104ef64a",
+        "max_rss_kib": 9205464,
+        "min_sampled_mem_available_kib": 1226152360,
+        "seconds": 137.616,
+        "stage": "05-compile-Run3R1ScalarCertificates",
+        "start_mem_available_kib": 1231573980
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "6f13de684b3ce97c6533a63b8128fce8a145b20209a973ec18efdfcda825c01c",
+        "max_rss_kib": 9205320,
+        "min_sampled_mem_available_kib": 1226022264,
+        "seconds": 95.104,
+        "stage": "06-compile-Run3R2ScalarCertificates",
+        "start_mem_available_kib": 1234120496
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "b9c6b350be2d299c2d0ec11bcca9e090565e30bc43954dfcc8beda454eb16def",
+        "max_rss_kib": 9201176,
+        "min_sampled_mem_available_kib": 1227434420,
+        "seconds": 57.585,
+        "stage": "07-compile-Run3R3ScalarCertificates",
+        "start_mem_available_kib": 1230433744
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "58dd08ae2be87d2591d5241eb6d105a00a75c5dd18fd2f99f167cf6b0c38cfe4",
+        "max_rss_kib": 9184804,
+        "min_sampled_mem_available_kib": 1235287332,
+        "seconds": 38.074,
+        "stage": "08-compile-Run3R4ScalarCertificates",
+        "start_mem_available_kib": 1240624956
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "fc020e52e4bbdcea94f8f8d715a6f80aded38b56a787b8bfc67588841100d43e",
+        "max_rss_kib": 8649320,
+        "min_sampled_mem_available_kib": 1238975880,
+        "seconds": 5.058,
+        "stage": "09-compile-Run3RMomentRational",
+        "start_mem_available_kib": 1245292216
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "f6fc1db7210774788cbdfe9ab2b82d1e2db8ec863e7832f4dabe25410e7a97b8",
+        "max_rss_kib": 8638028,
+        "min_sampled_mem_available_kib": 1236914536,
+        "seconds": 10.062,
+        "stage": "10-all-owned-audit",
+        "start_mem_available_kib": 1238929304
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "ff572edd440076e6b5f0182f724d672a90647f1c39286c99ce1c768986aafc8f",
+        "max_rss_kib": 8001644,
+        "min_sampled_mem_available_kib": 1241903480,
+        "seconds": 8.558,
+        "stage": "11-replay-Run3RMomentCertificates",
+        "start_mem_available_kib": 1244532724
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "c2a2348028677df466be4585ad834e58755e6efff0f861febf614f959f7b4f33",
+        "max_rss_kib": 8004660,
+        "min_sampled_mem_available_kib": 1241180364,
+        "seconds": 8.557,
+        "stage": "12-replay-Run3RScalarExpressions",
+        "start_mem_available_kib": 1242348132
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "e52ff83ac62d88a3cdee1e87d902230e4a822731ce0df51019debb46c5ff8e04",
+        "max_rss_kib": 8588564,
+        "min_sampled_mem_available_kib": 1238522188,
+        "seconds": 205.66,
+        "stage": "13-replay-Run3R0ScalarCertificates",
+        "start_mem_available_kib": 1244929580
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "114e0dcc9703e18ad38209298b5487909b7a2b5feebc28f1861ca57a3ac963ab",
+        "max_rss_kib": 8590888,
+        "min_sampled_mem_available_kib": 1245828496,
+        "seconds": 157.645,
+        "stage": "14-replay-Run3R1ScalarCertificates",
+        "start_mem_available_kib": 1246240364
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "9212aa03c4ee64cff8d178a4d22709802479c93fd4bbe48b8d34d204afc91875",
+        "max_rss_kib": 8589996,
+        "min_sampled_mem_available_kib": 1247911416,
+        "seconds": 100.607,
+        "stage": "15-replay-Run3R2ScalarCertificates",
+        "start_mem_available_kib": 1251874320
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "91f8f3f909c15a56bbe03df3919fa1dfc5dd350aead61c042d1f214625291376",
+        "max_rss_kib": 8587492,
+        "min_sampled_mem_available_kib": 1248681664,
+        "seconds": 60.591,
+        "stage": "16-replay-Run3R3ScalarCertificates",
+        "start_mem_available_kib": 1251728860
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "5b3dd1301b03d5d9d98b95189b2be2b66d97c53b32ec0bc34fdd8a443341bfa8",
+        "max_rss_kib": 8561196,
+        "min_sampled_mem_available_kib": 1249130244,
+        "seconds": 39.574,
+        "stage": "17-replay-Run3R4ScalarCertificates",
+        "start_mem_available_kib": 1252470504
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "396d76a2cf2dd254cb53431dea5b33aeac345683577fae39e868adf2570f02d8",
+        "max_rss_kib": 8000968,
+        "min_sampled_mem_available_kib": 1252866248,
+        "seconds": 8.557,
+        "stage": "18-replay-Run3RMomentRational",
+        "start_mem_available_kib": 1255929764
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "af334fc80b0a995151ec7784aa172064a6e6dd8fe4aa0bb57eca589e28f41445",
+        "max_rss_kib": 8000556,
+        "min_sampled_mem_available_kib": 1253408592,
+        "seconds": 8.56,
+        "stage": "19-audit-replay",
+        "start_mem_available_kib": 1253457512
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "b4058bc5ada6de5f4df68431f714e769fbe99e1883c9d6ac49fc05d05c726cb1",
+        "max_rss_kib": 8634044,
+        "min_sampled_mem_available_kib": 1252791548,
+        "seconds": 10.563,
+        "stage": "20-stored-owned-inspect",
+        "start_mem_available_kib": 1254837924
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "39af9b6791766c0e1e41b9bbb5769ea1cda252bda3876064c61670c502448269",
+        "max_rss_kib": 8000560,
+        "min_sampled_mem_available_kib": 1254070708,
+        "seconds": 8.559,
+        "stage": "21-inspector-replay",
+        "start_mem_available_kib": 1256400384
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "f28cef27aa26523f287900c08b7ff7e545af52fc9e4d31a08038eff7745f4fb9",
+        "max_rss_kib": 3538008,
+        "min_sampled_mem_available_kib": 1248562884,
+        "seconds": 255.194,
+        "stage": "22-inputs-after",
+        "start_mem_available_kib": 1254527596
+      }
+    ],
+    "status": "PASS"
+  }
+}

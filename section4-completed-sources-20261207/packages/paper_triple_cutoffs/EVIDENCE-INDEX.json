@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/paper_triple_cutoffs/evidence/dc0f85ed79ac06b8-LOCAL-VERIFICATION.json",
+    "original_sha256": "dc0f85ed79ac06b8c10ee034068ae7fda7484a59476bb3bbbc7b1635a397644d",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/paper_triple_cutoffs/evidence/c6bfd78dc1cae0e2-FROZEN-RECEIPT.json",
+    "original_sha256": "c6bfd78dc1cae0e2c77cee5ffbd87fd6eac5d19ea9a6cee5fe9b14fc679f6350",
+    "original_role": "receipt"
+  }
+]

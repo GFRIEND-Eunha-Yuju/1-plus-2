@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "157bc7877d6ef55e5321eba078f36907f2623aee01eb4cdfd6fab84a3c3782d5",
+  "original_bytes": 784,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/parametric-double-ramp/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.ParametricDoubleRamp",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/parametric-double-ramp/attempt01",
+    "receipt_sha256": "2ef210e358203319fb5e50d56c3c98f8545f062ce0e48b33d628b47abfc4c529",
+    "files_fetched": 25,
+    "bytes_fetched": 55901,
+    "sources_verified": 12,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.ParametricDoubleRamp",
+        "55"
+      ],
+      [
+        "AuditParametricDoubleRamp",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

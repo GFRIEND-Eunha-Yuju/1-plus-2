@@ -1,0 +1,251 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b80bb18d3c8561ea892ea823e32c8dc6c240b7588d602382ae2f25c2723bd5c4",
+  "original_bytes": 13182,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/outputs/NONPRINCIPAL-CHARACTER-COVER-LOCAL-VERIFY-20261205.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "verified_at_utc": "2026-12-05T00:06:08.657172+00:00",
+    "method": "Small local delivery verification only; no Lean execution or full dependency rehash. Each local evidence file is byte-identical to the server frozen receipt; missing files are intentionally server-only artifacts/manifests.",
+    "receipt_sha256": "60b6b429aab2d06c541f5a8a9ac6169eccb0d907c0fbb22c628352a5d736871b",
+    "local_evidence_files_verified": 38,
+    "local_evidence": [
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/audit/AuditFirstCellCharacterCover.lean",
+        "sha256": "f4b1d70f04d8fd98a3bb540e7fd821c9a78c3e01fe0f614f332881ce2160e475",
+        "bytes": 1741
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/inspect/InspectFirstCellCharacterCover.lean",
+        "sha256": "e7ea075f473df702d05bd6ff84c5ba3e5a3e0fd7c4115abd68e1826ea6fa2529",
+        "bytes": 1593
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/project/Section4Integration/FirstCellCharacterCover.lean",
+        "sha256": "6c991c409f38a039298d523c79432ca9b1cc39f2a464d0b97634cbe831538a1c",
+        "bytes": 5593
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/._evidence.py",
+        "sha256": "13c74b758cbd8493ebcb0b015abc76adb523a990b5da3c6520d9124aead2c3f7",
+        "bytes": 163
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/._seal.py",
+        "sha256": "13c74b758cbd8493ebcb0b015abc76adb523a990b5da3c6520d9124aead2c3f7",
+        "bytes": 163
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/._validate.py",
+        "sha256": "13c74b758cbd8493ebcb0b015abc76adb523a990b5da3c6520d9124aead2c3f7",
+        "bytes": 163
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/env.sh",
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5",
+        "bytes": 651
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/evidence.py",
+        "sha256": "c5dfccdc7a9d11ab62e0b0f1c83f901ec6dcef5f0c0abd93d55e32d765b74353",
+        "bytes": 5850
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/guard.py",
+        "sha256": "406fc103b5cf756993e8c106c6fb44dba730816b5245ca0ac1969f1e953027a9",
+        "bytes": 2035
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/prepare.py",
+        "sha256": "e0cc04262e8ae89945b44d49b76c84d5c44b01aa933876a4732947db2b15e5b7",
+        "bytes": 1007
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/run.sh",
+        "sha256": "82ae45ae7632bd66ea692e7a28e8a3aeea32a192dfea2c5c3178ee443b31ffda",
+        "bytes": 564
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/seal.py",
+        "sha256": "1565cb1538a512b027a9a6e00b32f2174b7c6ca5af396ddfd59011c52c461e9c",
+        "bytes": 8979
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/scripts/validate.py",
+        "sha256": "448717d03934d61ca0dd4af4198f7398ccb31935907d67ae5a8314ad4a0b40e9",
+        "bytes": 6495
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/01-inputs-before.log",
+        "sha256": "551aeb96e2623d0205e724224791a841adaef0c35d383c7d1439d06e1af3589b",
+        "bytes": 1715
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/01-inputs-before.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/02-main-compile.log",
+        "sha256": "f86a2dbe880a289cdc52bee6ecbe253323a17b626b8c900e8d172fb2731e4a4c",
+        "bytes": 2394
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/02-main-compile.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/03-all-owned-audit.log",
+        "sha256": "e877428ceca778c806544b1e6070f7854e9a1fc33b36efe3a4df26b313652df3",
+        "bytes": 4911
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/03-all-owned-audit.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/04-main-replay.log",
+        "sha256": "171edea6973b04da306429d729e32903ed69973480951250c0096cc11af5d516",
+        "bytes": 1566
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/04-main-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/05-audit-replay.log",
+        "sha256": "77e25c50dc0220149d3f06354886638d7ce1f797b2b2669a09499bba6e7c35a4",
+        "bytes": 1521
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/05-audit-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/06-stored-owned-inspect.log",
+        "sha256": "9fbf899bec9f41ebf13ccd6fdce07e318d039fdfd3f05068421252695411dd59",
+        "bytes": 4953
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/06-stored-owned-inspect.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/07-inspector-replay.log",
+        "sha256": "22db4e30e39b970039780f342c4ed682d0de8c8e9430ee8c8024384082f20ffa",
+        "bytes": 1527
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/07-inspector-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/08-inputs-after.log",
+        "sha256": "0bcc8812685f63aac7fec8ecffdd13feae38077ecef97d6b4c51c40fd3fea2c0",
+        "bytes": 1707
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/08-inputs-after.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/PASS.json",
+        "sha256": "e645451151c3222a2cccc374af5b1bc41b0b13edfe77299c4098bc6909a9b63a",
+        "bytes": 10729
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/stages.json",
+        "sha256": "7d3ac3d6b6c76e93e9f0681c9b9838f6dea68725f296a1a559fe47849bc7bc5f",
+        "bytes": 5485
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/accepted-artifacts.json",
+        "sha256": "ff9a234725be17f144a7024a91eaff038eb6ba280f136314b5a4084804de062a",
+        "bytes": 2251
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/dependency-stability.json",
+        "sha256": "652cb7fdd128d6dd6127021b3e55f860af4a4efe60d1195a6d096111583cd36d",
+        "bytes": 449
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/owned-declarations.json",
+        "sha256": "6f4c61ec5ee7f6094fb4d01c218dc24a18d6dd14d4e32b7041db58bf2ba5c507",
+        "bytes": 3850
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/key-inputs.json",
+        "sha256": "80490848e64d5336dca1c43254f38b0dd18d9721794aa392b12758f87e37a966",
+        "bytes": 6224
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/reports/WINDOWS.json",
+        "sha256": "5df3f40c96e4c947b519cc272858b205127b6387f8b6efc82e8006df48e4c7a4",
+        "bytes": 7580
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/reports/API.md",
+        "sha256": "e0bff15f7b9024ac76177efe23861c00eb9db934a9e7f525219f9154557def12",
+        "bytes": 4082
+      },
+      {
+        "path": "local://section4-workspace/work/nonprincipal-primitive-agent/firstcell-character-cover/accepted/logs/acceptance-01/reports/STAGES.md",
+        "sha256": "18575416a295dc27ea13de030c9e2e65ddd772ba035500e65dab4ba7864e39a7",
+        "bytes": 581
+      }
+    ],
+    "server_only_evidence": [
+      {
+        "bytes": 8512,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/lib/AuditFirstCellCharacterCover.olean",
+        "sha256": "5156b671e2ce048588bbccb1cd0727453188b32530b5273d61a6776298fbdf5f"
+      },
+      {
+        "bytes": 2200,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/lib/InspectFirstCellCharacterCover.olean",
+        "sha256": "31c9e89d949e014999285abe640a0cea50a970788fd845139b6a5f164be2ee6c"
+      },
+      {
+        "bytes": 635336,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/lib/Section4Integration/FirstCellCharacterCover.olean",
+        "sha256": "c44823f8d0f013b622b4fcc99558695263370df0dbe2679084c9ca72a4c08dc2"
+      },
+      {
+        "bytes": 112856719,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/logs/acceptance-01/after-dependencies.json",
+        "sha256": "05a77f461430ded266804c2ac1eaa4bf63b66adaab538090d998ecf9dc5a6588"
+      },
+      {
+        "bytes": 112856719,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/logs/acceptance-01/before-dependencies.json",
+        "sha256": "05a77f461430ded266804c2ac1eaa4bf63b66adaab538090d998ecf9dc5a6588"
+      },
+      {
+        "bytes": 49936560,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-firstcell-character-cover-20261205/reports/overlay.json",
+        "sha256": "33e87c6481e446c02a31258e0243a3af3ddba59e697cfb252091b38e752a6c02"
+      }
+    ],
+    "remote_small_evidence_verified": 41,
+    "remote_key_pins_verified": 12,
+    "remote_verification_time": "2026-12-05T00:05:35.019418+00:00",
+    "exact_rational_window_rows_verified": 16,
+    "main_audit_inspector_owned": [
+      20,
+      1,
+      0
+    ],
+    "frozen_source_unchanged": true,
+    "no_olean_or_large_manifest_downloaded": true
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_finite_principal_bridge/evidence/c2af3bb1e30ff15b-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "c2af3bb1e30ff15bd4c6184089299818c579008eb9ea9e9b6944f68f0b5c1c51",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_finite_principal_bridge/evidence/f05bd44af5fa2e53-FROZEN-RECEIPT.json",
+    "original_sha256": "f05bd44af5fa2e534097e28ae7c8912a4dbf7bbbb228c9581dbd8a78515e2340",
+    "original_role": "receipt"
+  }
+]

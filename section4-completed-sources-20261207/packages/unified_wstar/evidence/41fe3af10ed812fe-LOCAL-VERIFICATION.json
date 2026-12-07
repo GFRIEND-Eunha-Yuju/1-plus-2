@@ -1,0 +1,20 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "41fe3af10ed812fea9067bb1f12738ca60d9f6ea4aeb3954ca7dcb14643728f7",
+  "original_bytes": 533,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/sharp-envelope-agent/unified-wstar/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "receipt_sha256": "99612256d5ed65f223dd60862b935572b3154663cb54b3ef7b1c259dc391cb80",
+    "owned": 105,
+    "formal_stages": 18,
+    "exact_replays": 6,
+    "unchanged_math_sources": 5,
+    "old_conflicts_excluded": 27,
+    "checked_scope": "Small receipt, all stage logs/resources, unchanged mathematical sources and source archive independently hash-checked locally. Large dependency manifests and oleans remain remote; no local recompilation or claim of local dependency replay.",
+    "downloaded_bundle_bytes": 79123
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/cells810_source/evidence/52816bc0ee550f6e-LOCAL-VERIFICATION.json",
+    "original_sha256": "52816bc0ee550f6e9cb1030710758bdf79112d1737a3205b2ec81488f19a93c3",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/cells810_source/evidence/70fcf247c7463632-RECEIPT.json",
+    "original_sha256": "70fcf247c7463632943fac226e04c59cd7b7c885472ae3faa40df4d927cc717d",
+    "original_role": "receipt"
+  }
+]

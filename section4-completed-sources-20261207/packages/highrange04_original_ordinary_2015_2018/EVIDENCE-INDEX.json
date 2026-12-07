@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/highrange04_original_ordinary_2015_2018/evidence/5729fb0bb897564b-RECEIPT.json",
+    "original_sha256": "5729fb0bb897564bece2126b5ace951af29f667694ad605cc04fe217aa868cbd",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/highrange04_original_ordinary_2015_2018/evidence/10436787a0a9ab9a-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "10436787a0a9ab9ad30a5abb468ed87e174bc0a8ad26b0debd7b2da569ccbaa2",
+    "original_role": "controller_verification"
+  }
+]

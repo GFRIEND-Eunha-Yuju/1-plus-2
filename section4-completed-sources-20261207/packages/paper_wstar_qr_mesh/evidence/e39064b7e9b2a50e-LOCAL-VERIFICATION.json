@@ -1,0 +1,22 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "e39064b7e9b2a50ecbcd6a690914a3b49cdb6e3ae4d402ee57b80bc20433bdc4",
+  "original_bytes": 555,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/sharp-envelope-agent/paper-wstar-qr-budget/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "scope": "Local small-file hashes and evidence consistency only; no local Lean rerun. Binary/large dependency manifests remain remote.",
+    "receipt_sha256": "b247000103d13a27d30e4f97b3686c250328cc6882e136864fcb66fff20cfccb",
+    "small_manifest_sha256": "a2f5f9f69c5755d85cec38f2344c2aa9af0265acaececbacfffdc4edb91bedaa",
+    "small_files": 41,
+    "small_bytes": 154388,
+    "owned": 104,
+    "formal_stages": 16,
+    "inherited_column_parameter_coverage": 724,
+    "new_finite_mesh_numerically_certified": false,
+    "complete_cells_added": 0
+  }
+}

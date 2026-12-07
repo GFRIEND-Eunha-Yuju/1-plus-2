@@ -1,0 +1,110 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "77b04c481d9ba5648b3b606859d36ea837c11c2becba3c81787f5268f3f63b0e",
+  "original_bytes": 3193,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/d15-joint-reconciled/accepted/reports/SUPPLEMENT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "scope": "Imported-owned audit supplement only; original d15 actual source theorem unchanged",
+    "at": "2026-12-05T00:09:24.464544+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/d15-imported-owned02",
+    "parent_receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/d15-joint01/acceptance/acceptance-01/reports/PASS.json",
+    "parent_receipt_sha256": "fbf4f026dbe8cd9b9bc1b6761c47b992ae44527630267e3e936896e7bf340807",
+    "exporting": false,
+    "owned_counts": {
+      "TripleFirstD15Joint435": {
+        "total": 2,
+        "private": 0
+      },
+      "AuditTripleFirstD15Joint435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "new_owned_axioms": 0,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "dependency_records": 110205,
+    "before_sha256": "bfb306c21317f4372dc5d13f4cb2f36f0807e2ba753b7cf0d5cac75e14d2b4c2",
+    "after_sha256": "bfb306c21317f4372dc5d13f4cb2f36f0807e2ba753b7cf0d5cac75e14d2b4c2",
+    "source_sha256": "5d43cfce695b187e399545f1e6e225a6c785e55c8352127b95a3757ea8828613",
+    "olean_sha256": "e18b26dd37afbde3a9fce68f8d810fee690baf3d5774b5a14d0745041042a9be",
+    "stages": [
+      {
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 9.347481966018677,
+        "log_sha256": "dd68c13448d94d5c4c4054eb70ba9454a1207cfd21ed686f792c571ea5ebf8fa",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12000",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/d15-imported-owned02/lib/InspectD15ImportedOwned435.olean",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/d15-imported-owned02/source/InspectD15ImportedOwned435.lean"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1261458644,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10
+        }
+      },
+      {
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 17.41336727142334,
+        "log_sha256": "3a00adf5b9e484d35425fbf8cf0dee3645f1839da8292e8f9ae673dcedadc58f",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "InspectD15ImportedOwned435"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1260410616,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10
+        }
+      }
+    ],
+    "parents_recompiled": false,
+    "parents_replayed": false
+  }
+}

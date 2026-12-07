@@ -1,0 +1,162 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "e2d1f57067abe26e6368ea409d8684ac5f425172494784000ab0b601019cb145",
+  "original_bytes": 4712,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/run1-thin-column006-review/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "controller-thin-column006-read-only-v1",
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "at": "2026-12-05T13:23:57.333278+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01",
+    "receipt": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/reports/thin01-small01/reports/PASS.json",
+    "receipt_sha256": "78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37",
+    "manifest_sha256": "fa5317950eb905cbc14beb518c1afc854cb90ccb5e96048bf3cdb56147fdaabf",
+    "modules": [
+      "TripleRun1ThinKernel435",
+      "TripleRun1ThinBridge435",
+      "TripleRun1ThinColumn006435Data",
+      "TripleRun1ThinColumn006435Block0000",
+      "TripleRun1ThinColumn006435Block0032",
+      "TripleRun1ThinColumn006435Block0064",
+      "TripleRun1ThinColumn006435Block0096",
+      "TripleRun1ThinColumn006435Block0128",
+      "TripleRun1ThinColumn006435Block0160",
+      "TripleRun1ThinColumn006435Block0192",
+      "TripleRun1ThinColumn006435Block0224",
+      "TripleRun1ThinColumn006435Block0256",
+      "TripleRun1ThinColumn006435Block0288",
+      "TripleRun1ThinColumn006435Block0320",
+      "TripleRun1ThinColumn006435Block0352",
+      "TripleRun1ThinColumn006435Block0384",
+      "TripleRun1ThinColumn006435Block0416",
+      "TripleRun1ThinColumn006435Block0448",
+      "TripleRun1ThinColumn006435Block0480",
+      "TripleRun1ThinColumn006435Block0512",
+      "TripleRun1ThinColumn006435",
+      "TripleRun1ThinBin006Contribution435",
+      "AuditRun1ThinColumn006435",
+      "InspectRun1ThinColumn006435"
+    ],
+    "stages_verified": 48,
+    "owned_counts": {
+      "TripleRun1ThinKernel435": {
+        "total": 119,
+        "private": 0
+      },
+      "TripleRun1ThinBridge435": {
+        "total": 74,
+        "private": 18
+      },
+      "TripleRun1ThinColumn006435Data": {
+        "total": 2,
+        "private": 0
+      },
+      "TripleRun1ThinColumn006435Block0000": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0032": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0064": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0096": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0128": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0160": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0192": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0224": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0256": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0288": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0320": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0352": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0384": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0416": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0448": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0480": {
+        "total": 73,
+        "private": 72
+      },
+      "TripleRun1ThinColumn006435Block0512": {
+        "total": 11,
+        "private": 10
+      },
+      "TripleRun1ThinColumn006435": {
+        "total": 30,
+        "private": 6
+      },
+      "TripleRun1ThinBin006Contribution435": {
+        "total": 20,
+        "private": 4
+      },
+      "AuditRun1ThinColumn006435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "owned_declarations": 1424,
+    "raw_kernel_closure": {
+      "declarations": 32059,
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "checked_grh_count": 0,
+      "checked_grh_reachable": []
+    },
+    "local_files_verified": 176,
+    "remote_hash_verification": {
+      "status": "PASS",
+      "verified_files": 203,
+      "start_mem_available_kib": 1252294512,
+      "minimum_mem_available_kib": 1252111140
+    },
+    "newly_completed_cells": 0,
+    "scope": "One complete original-index-1 group0 qbin6 column on the final log-quarter: all 513 signed, support-masked Abel boundaries, fixedWeight upper bound and actual retained-mass contribution; both 67-divisor cases. Inherits the certified q-mass table without rebuilding it. No whole group, quarter, principal budget or cell completion.",
+    "not_performed": [
+      "Lean compilation",
+      "Lean replay",
+      "full inherited dependency byte rehash",
+      "new data download"
+    ],
+    "verifier_sha256": "52bae3866b08c11ed2013276acc2b824d5f77b30d93dfbe413978df5eb5b8548"
+  }
+}

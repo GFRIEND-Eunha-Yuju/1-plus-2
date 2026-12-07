@@ -1,0 +1,811 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c3686c8840c67817012faf79200f145d205d3f27dc55c8af930edd95bd7fea4d",
+  "original_bytes": 70039,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NUMERICAL_LEAVES_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/run1-thin008-g4-review01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "controller-herschel-thin008-g4-v1",
+    "status": "PASS_NUMERICAL_LEAVES_ONLY",
+    "reviewed_at": "2026-12-05T15:34:20.098799+00:00",
+    "reviewed_inputs_sha256": "9cc5259b9299cc14c1d1eb475afcaf24295a55b4210f63b4f2b3c923d5999f33",
+    "reviewer_sha256": "a48d46b8c71ca41e8262bb54a7f373d1b95ef012a787b90e68a97bd87ba86c48",
+    "packages": {
+      "thin00802": {
+        "status": "PASS_NUMERICAL_LEAF_ONLY",
+        "receipt_sha256": "28aaf0649de4026a9c698042f3e1156a151a3ba2880fa78ddc0eef15f6e73454",
+        "manifest_sha256": "45b3825c8b7047dabbd08b604eeddbcf1b71d042a6d90a2315a71fc2a47e3e84",
+        "scope": "Original index1, quarter3 [1383/32,173/4], group0, qbin8 of 112, all 513 signed and masked Abel boundaries. One true retained-mass contribution; not a full group, quarter, principal-budget or Section4 cell. No reserved qbin11--28 generated or consumed.",
+        "packet_files": 184,
+        "modules": 22,
+        "owned_declarations": 1231,
+        "raw_kernel_closure": {
+          "declarations": 31949,
+          "axioms": "[propext, Classical.choice, Quot.sound]",
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "original_compile_records": 22,
+        "independent_replay_records": 22,
+        "reused_compiles": 18,
+        "exact_public_types": {
+          "TripleRun1ThinColumn008435.boundary_checked": "TripleRun1ThinColumn008435.boundary_checked (k : ℕ) (h : k ∈ Finset.Icc 0 512) : Section4.IntervalArithmetic.GridEncloses TripleScalarGrid435.precision (TripleRun1ThinColumn008435.boundaryTable k) (TripleRun1MaskedExpr435.maskedTermExpr 1 0 (1383 / 32) (173 / 4) (4389 / 1024) (3861 / 896) 512 k).value",
+          "TripleRun1ThinColumn008435.column_upper": "TripleRun1ThinColumn008435.column_upper : TripleRun1MaskedAbel435.maskedAbel 1 0 (↑(1383 / 32)) (↑(173 / 4)) (↑(4389 / 1024)) (↑(3861 / 896)) 512 ≤ ↑TripleRun1ThinColumn008435.columnUpper",
+          "TripleRun1ThinBin008Contribution435.weight_le": "TripleRun1ThinBin008Contribution435.weight_le : TripleRun1FinitePrincipal435.fixedWeight 0 (1383 / 32) (173 / 4) 112 512 8 ≤ ↑TripleRun1ThinColumn008435.columnUpper",
+          "TripleRun1ThinBin008Contribution435.case_term_le": "TripleRun1ThinBin008Contribution435.case_term_le (d : Bool) : 3 / 2 * (173 / 4) * (TripleRun1FinitePrincipal435.fixedWeight 0 (1383 / 32) (173 / 4) 112 512 8 * TripleRun1CoupledCap435.caseQMass d 0 112 8) ≤ ↑(TripleRun1ThinBin008Contribution435.caseContributionCap d)",
+          "TripleRun1ThinBin008Contribution435.retainedContribution_le_case": "TripleRun1ThinBin008Contribution435.retainedContribution_le_case {N : ℕ} (d : Bool) (hd : d = true ↔ 67 ∣ N) : TripleRun1ThinBin008Contribution435.retainedContribution N ≤ TripleRun1FinitePrincipal435.fixedWeight 0 (1383 / 32) (173 / 4) 112 512 8 * TripleRun1CoupledCap435.caseQMass d 0 112 8",
+          "TripleRun1ThinBin008Contribution435.normalized_retainedContribution_le": "TripleRun1ThinBin008Contribution435.normalized_retainedContribution_le {N : ℕ} (hb : Real.log ↑N ≤ 173 / 4) : 3 / 2 * Real.log ↑N * TripleRun1ThinBin008Contribution435.retainedContribution N ≤ ↑TripleRun1ThinBin008Contribution435.contributionCap"
+        },
+        "current_identity_records": 193,
+        "direct_import_artifacts": [
+          {
+            "module": "AuditRun1ThinColumn008Recovery435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/AuditRun1ThinColumn008Recovery435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/AuditRun1ThinColumn008Recovery435.olean",
+            "sha256": "c854968aefabd57e98d0fefdbf6058b90842c71de87747b1205cedfac5840dad"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Init.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean",
+            "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Init.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.private",
+            "sha256": "33a3805a3662eefd43205a39b3c61b17a05854346c227221052c8d6437e7e3a3"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Init.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.server",
+            "sha256": "1852ae25f4e1aa51900d656bbad6ea2c83b7459b5496f13f73cc1d4f1419a3d1"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Init.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir",
+            "sha256": "7b2ead262f23b25293bf661ae2372b190b84a7b883a48aa19154c6b380f3d1e9"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Init.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir.sig",
+            "sha256": "5daa6a9fde00e953e0e3508c322b575158c7f08736a94ce54fdbda15b34a3ef3"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Lean/Util/CollectAxioms.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+            "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Lean/Util/CollectAxioms.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.private",
+            "sha256": "0b26611019b6435dbd68404a15145f8e4ee5371d184cd4bbf758d34814d6e5aa"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Lean/Util/CollectAxioms.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.server",
+            "sha256": "a66c0e10365f3766ecbb3ed73d47d8dc97c9323b884015a98d0d1682d7efa2e1"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Lean/Util/CollectAxioms.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir",
+            "sha256": "a48c914cd4564600672f4f2cc4144c490110b380bdfd382f2f0531b34f61cea0"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Lean/Util/CollectAxioms.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir.sig",
+            "sha256": "7dea9ebc933615af5dc483d84194d4eb0e65b4d954152e6555736a703d0249b6"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Mathlib/Tactic/IntervalCases.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean",
+            "sha256": "72e99a9f0e510b21102bca59cc5c91868d83d2748e0eeb3a1bb7cf3d995421c1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Mathlib/Tactic/IntervalCases.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.private",
+            "sha256": "b4d3ac61fd7200a8cf97fa318ce9e6a19043d8b54e1315457efde7b10aeb0bfd"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Mathlib/Tactic/IntervalCases.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.server",
+            "sha256": "ba9871a824e2cc64cd16e0fe1b09d5e0bb0797fd6f32eb8c71c079905e516018"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Mathlib/Tactic/IntervalCases.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir",
+            "sha256": "f9fa0af85ccc327a59b5060b736e07e285eaaf8ef225cff13f4ec2cd72c73fc1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/Mathlib/Tactic/IntervalCases.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir.sig",
+            "sha256": "8c564a267a6a0227b8655ae3135db0e2b808c13b45f8954bc335a5ef9bf514b8"
+          },
+          {
+            "module": "TripleRun1QMassGroup0435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1QMassGroup0435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/checked01/lib/TripleRun1QMassGroup0435.olean",
+            "sha256": "5de1b0cacb0c6b02b4a6cef72b518441cbc28f7dd9da41c51b7d9e78f9adeea4"
+          },
+          {
+            "module": "TripleRun1ThinBin008Contribution435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinBin008Contribution435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinBin008Contribution435.olean",
+            "sha256": "1555c5002abcecf8626daf1f243dfbaf5f8ffc8611a8f89aa1b32985b9f0ac05"
+          },
+          {
+            "module": "TripleRun1ThinBridge435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinBridge435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinBridge435.olean",
+            "sha256": "b87f4f03cc36a12c97fa239f7f451dcee87939381a38656ccc376edb7dd12569"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435.olean",
+            "sha256": "7ca83ac44af617c8d829c72d3a2968fa3b66decca6d4c43c01fe7b0b4537b101"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0000",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0000.olean",
+            "sha256": "45fbdb176b7c3e48be550c8c20f235eab7c1e905533fc6bc377a3885a5f937b4"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0032",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0032.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0032.olean",
+            "sha256": "a3fe3c1143b594620f8514fbc119a20cae8b440780e785289fa291ed77441010"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0064",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0064.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0064.olean",
+            "sha256": "67aa6c06da0bc3c5e612fdc7cf8eab298481fa66189fee78932c82de843f660c"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0096",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0096.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0096.olean",
+            "sha256": "a7f5b87b7960b05884dda5f79ebf43ee1d6b795e6223e1079b9341e81cbd4c19"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0128",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0128.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0128.olean",
+            "sha256": "0b63c8832cb4bc97ebc8afd0901940c6fa50c33c219d8c3c1e456fc85c24dac6"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0160",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0160.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0160.olean",
+            "sha256": "65e1545e03e5c4024f0d252e815f4ae2d07fb8fd5c80cbddb47f2e3ea08f7af0"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0192",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0192.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0192.olean",
+            "sha256": "7be688aed584c3a4631b5788e6cd3a118140e22ea5180d76631b542104af4767"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0224",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0224.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0224.olean",
+            "sha256": "a059afbcbee446c9756e8753fd5e81132a63b2b9cdc805ba98f612939c6fa163"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0256",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0256.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0256.olean",
+            "sha256": "95fd0212e4db1e9889ce36f26b3a4e087e0f172d13f2157419d50d29ef370921"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0288",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0288.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0288.olean",
+            "sha256": "48df938a36e6f16d05b9cc556dacb4236123a638094f352c1d340f0f9597a5e0"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0320",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0320.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0320.olean",
+            "sha256": "ef971fc45eee67139d0a1c7b280d588d60ef29124a179cc695328f82947ce38e"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0352",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0352.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0352.olean",
+            "sha256": "812afe0587d863bbd8e2b267fcceb6e7639e5c334df6d91ee80fb9c7a31938e9"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0384",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0384.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0384.olean",
+            "sha256": "b78ecf2c37ff0965cadf52e666b8db7c02c9e890efde279565249fe10944d2c9"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0416",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0416.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0416.olean",
+            "sha256": "45cad3e362fba34952a97012c573911ebd4875f6383e7073f8a293cb1b7cead9"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0448",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0448.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0448.olean",
+            "sha256": "e1086eda4d4c9afdb18c765b8dd93fbfdd4293c30c9275d3ed7913c4d354693f"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0480",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0480.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0480.olean",
+            "sha256": "332577597aa8476fc3a63aa4f4a3aa6675a5107e3acd887e1e7b86409b2bd87d"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Block0512",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0512.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Block0512.olean",
+            "sha256": "ca0c26c4a7357e7f4cfff146f4a368f3dc47fdbaec276bacb7836fbcf5745971"
+          },
+          {
+            "module": "TripleRun1ThinColumn008435Data",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Data.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinColumn008435Data.olean",
+            "sha256": "8b6ed268a8b4fd501646665fe52cb03b84072eb021c9850828ea6d701e60bbf2"
+          },
+          {
+            "module": "TripleRun1ThinKernel435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin00802/lib/TripleRun1ThinKernel435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinKernel435.olean",
+            "sha256": "0e9d2d98686960dbc017752f6594c440da9c99707c8270fb8ca88bd66be8e7d2"
+          }
+        ],
+        "protocol_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 184,
+          "receipt_sha256": "28aaf0649de4026a9c698042f3e1156a151a3ba2880fa78ddc0eef15f6e73454",
+          "manifest_sha256": "45b3825c8b7047dabbd08b604eeddbcf1b71d042a6d90a2315a71fc2a47e3e84",
+          "owned_modules": 22,
+          "owned_declarations": 1231,
+          "stages": 45,
+          "reused_successful_compiles": 18,
+          "public_theorems": [
+            "TripleRun1ThinColumn008435.boundary_checked",
+            "TripleRun1ThinColumn008435.column_upper",
+            "TripleRun1ThinBin008Contribution435.weight_le",
+            "TripleRun1ThinBin008Contribution435.case_term_le",
+            "TripleRun1ThinBin008Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin008Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "ordinary_increment": 0,
+        "triples_increment": 0,
+        "complete_increment": 0
+      },
+      "coarse-g4-full-m4-n128-a01": {
+        "status": "PASS_NUMERICAL_LEAF_ONLY",
+        "receipt_sha256": "187517f36a2c6483e385bd4031aab94b24d6b3b6736eb15182d52c13315b15a4",
+        "manifest_sha256": "1158e6d8d9431e410664d1d2ef117a5047dfba55867ce6984f46f5fab4a744f4",
+        "scope": "Original index1 full-cell group4 coarse columns [1, 2] only. No complete group or cell claim. Group0 qbins11--28 untouched.",
+        "packet_files": 152,
+        "modules": 16,
+        "owned_declarations": 646,
+        "raw_kernel_closure": {
+          "declarations": 14823,
+          "axioms": "[propext, Classical.choice, Quot.sound]",
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "original_compile_records": 16,
+        "independent_replay_records": 16,
+        "reused_compiles": 0,
+        "exact_public_types": {
+          "TripleRun1CoarseG4FullM4N128K001435.boundary_checked": "TripleRun1CoarseG4FullM4N128K001435.boundary_checked (k : ℕ) (h : k ∈ Finset.Icc 0 128) : Section4.IntervalArithmetic.GridEncloses TripleScalarGrid435.precision (TripleRun1CoarseG4FullM4N128K001435.boundaryTable k) (TripleRun1MaskedExpr435.maskedTermExpr 1 4 (345 / 8) (173 / 4) (95 / 8) (387 / 32) 128 k).value",
+          "TripleRun1CoarseG4FullM4N128K001435.column_upper": "TripleRun1CoarseG4FullM4N128K001435.column_upper : TripleRun1MaskedAbel435.maskedAbel 1 4 (↑(345 / 8)) (↑(173 / 4)) (↑(95 / 8)) (↑(387 / 32)) 128 ≤ ↑TripleRun1CoarseG4FullM4N128K001435.columnUpper",
+          "TripleRun1CoarseG4FullM4N128K002435.boundary_checked": "TripleRun1CoarseG4FullM4N128K002435.boundary_checked (k : ℕ) (h : k ∈ Finset.Icc 0 128) : Section4.IntervalArithmetic.GridEncloses TripleScalarGrid435.precision (TripleRun1CoarseG4FullM4N128K002435.boundaryTable k) (TripleRun1MaskedExpr435.maskedTermExpr 1 4 (345 / 8) (173 / 4) (387 / 32) (197 / 16) 128 k).value",
+          "TripleRun1CoarseG4FullM4N128K002435.column_upper": "TripleRun1CoarseG4FullM4N128K002435.column_upper : TripleRun1MaskedAbel435.maskedAbel 1 4 (↑(345 / 8)) (↑(173 / 4)) (↑(387 / 32)) (↑(197 / 16)) 128 ≤ ↑TripleRun1CoarseG4FullM4N128K002435.columnUpper"
+        },
+        "current_identity_records": 144,
+        "direct_import_artifacts": [
+          {
+            "module": "AuditRun1CoarseG4FullA435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/AuditRun1CoarseG4FullA435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/AuditRun1CoarseG4FullA435.olean",
+            "sha256": "e7f061d879dd5821a07baab48a6baaa8d8aae4bb174a0d9b836887c91fda7983"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Init.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean",
+            "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Init.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.private",
+            "sha256": "33a3805a3662eefd43205a39b3c61b17a05854346c227221052c8d6437e7e3a3"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Init.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.server",
+            "sha256": "1852ae25f4e1aa51900d656bbad6ea2c83b7459b5496f13f73cc1d4f1419a3d1"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Init.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir",
+            "sha256": "7b2ead262f23b25293bf661ae2372b190b84a7b883a48aa19154c6b380f3d1e9"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Init.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir.sig",
+            "sha256": "5daa6a9fde00e953e0e3508c322b575158c7f08736a94ce54fdbda15b34a3ef3"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Lean/Util/CollectAxioms.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+            "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Lean/Util/CollectAxioms.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.private",
+            "sha256": "0b26611019b6435dbd68404a15145f8e4ee5371d184cd4bbf758d34814d6e5aa"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Lean/Util/CollectAxioms.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.server",
+            "sha256": "a66c0e10365f3766ecbb3ed73d47d8dc97c9323b884015a98d0d1682d7efa2e1"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Lean/Util/CollectAxioms.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir",
+            "sha256": "a48c914cd4564600672f4f2cc4144c490110b380bdfd382f2f0531b34f61cea0"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Lean/Util/CollectAxioms.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir.sig",
+            "sha256": "7dea9ebc933615af5dc483d84194d4eb0e65b4d954152e6555736a703d0249b6"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Mathlib/Tactic/IntervalCases.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean",
+            "sha256": "72e99a9f0e510b21102bca59cc5c91868d83d2748e0eeb3a1bb7cf3d995421c1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Mathlib/Tactic/IntervalCases.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.private",
+            "sha256": "b4d3ac61fd7200a8cf97fa318ce9e6a19043d8b54e1315457efde7b10aeb0bfd"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Mathlib/Tactic/IntervalCases.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.server",
+            "sha256": "ba9871a824e2cc64cd16e0fe1b09d5e0bb0797fd6f32eb8c71c079905e516018"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Mathlib/Tactic/IntervalCases.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir",
+            "sha256": "f9fa0af85ccc327a59b5060b736e07e285eaaf8ef225cff13f4ec2cd72c73fc1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/Mathlib/Tactic/IntervalCases.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir.sig",
+            "sha256": "8c564a267a6a0227b8655ae3135db0e2b808c13b45f8954bc335a5ef9bf514b8"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435.olean",
+            "sha256": "5a043a3445614d7243c886d6d8096d31ee38309ac9ab2dfc1a52e3d2e5f2a590"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Block0000",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0000.olean",
+            "sha256": "e47ba4d3d35017750ecc9c5fd4ea15a4d1f62e5efd6db430ef36eb621d24f8cd"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Block0032",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0032.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0032.olean",
+            "sha256": "9fad06ca43b3de7e59349ead30324e4cc57d3bce9bdd2d248b07213d2cca2f6a"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Block0064",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0064.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0064.olean",
+            "sha256": "99e5b9c04e187ed668471ddbe10a14e236905c78eee64eef51892cd77fec1e4e"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Block0096",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0096.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0096.olean",
+            "sha256": "f4a1e5fce9ae58975baf49e26125d0603e7eaf6fd0c199a3891d8c8a739bfa3d"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Block0128",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0128.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Block0128.olean",
+            "sha256": "5f0b808fa469ad3ded131c06cebcc3d558cb44c731ef0962e0d644083be86f39"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K001435Data",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Data.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K001435Data.olean",
+            "sha256": "b4d546f6d2649f57c6e45ac00ae35da5aaad088d667ae4a6506a3569707cb86f"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435.olean",
+            "sha256": "841826cbffbee217c1c14e86b17ba35822b566b8bfed7a25c2a08d7d8841485f"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Block0000",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0000.olean",
+            "sha256": "3bfb72d06eab93dcf4583a1f67cc187f30468a23a8147cc10e24ee99a7571460"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Block0032",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0032.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0032.olean",
+            "sha256": "be3ea15eb50e5d27b8f4cdeef1db7e50e9cd97b9503387b54001b17996a2d549"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Block0064",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0064.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0064.olean",
+            "sha256": "d3e5e25aff00a87856d5ce5293735b91cebfc21b3ff4c39c780629379034267d"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Block0096",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0096.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0096.olean",
+            "sha256": "09f7688d121fc83e2358329cc61cc5bf6be1bdba524bdc94108624c1fe1a6188"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Block0128",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0128.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Block0128.olean",
+            "sha256": "47ffe96f0fb7f0930ed7391eb5babd7c8ec0a251d7053cb231f08fcc10fd304c"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K002435Data",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Data.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1CoarseG4FullM4N128K002435Data.olean",
+            "sha256": "441560cd046529a6fa55bd5f2cadbaa05c1f560ec0d0c827f5944bbd89b295bd"
+          },
+          {
+            "module": "TripleRun1ThinBridge435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1ThinBridge435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinBridge435.olean",
+            "sha256": "b87f4f03cc36a12c97fa239f7f451dcee87939381a38656ccc376edb7dd12569"
+          },
+          {
+            "module": "TripleRun1ThinKernel435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-a01/lib/TripleRun1ThinKernel435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinKernel435.olean",
+            "sha256": "0e9d2d98686960dbc017752f6594c440da9c99707c8270fb8ca88bd66be8e7d2"
+          }
+        ],
+        "protocol_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 152,
+          "receipt_sha256": "187517f36a2c6483e385bd4031aab94b24d6b3b6736eb15182d52c13315b15a4",
+          "manifest_sha256": "1158e6d8d9431e410664d1d2ef117a5047dfba55867ce6984f46f5fab4a744f4",
+          "cpus": [
+            66,
+            67
+          ],
+          "owned_modules": 16,
+          "owned_declarations": 646,
+          "stages": 33,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1CoarseG4FullM4N128K001435.boundary_checked",
+            "TripleRun1CoarseG4FullM4N128K001435.column_upper",
+            "TripleRun1CoarseG4FullM4N128K002435.boundary_checked",
+            "TripleRun1CoarseG4FullM4N128K002435.column_upper"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "ordinary_increment": 0,
+        "triples_increment": 0,
+        "complete_increment": 0
+      },
+      "coarse-g4-full-m4-n128-b01": {
+        "status": "PASS_NUMERICAL_LEAF_ONLY",
+        "receipt_sha256": "7b038a89ca11262a87c062de240b8899783d58a61dc248617d8405b5f7b13cd3",
+        "manifest_sha256": "5d63718460148284c364e8e7d9433d6f6419bc17a5c6a0a71aa5af6218787c1f",
+        "scope": "Original index1 full-cell group4 coarse columns [3, 4] only. No complete group or cell claim. Group0 qbins11--28 untouched.",
+        "packet_files": 152,
+        "modules": 16,
+        "owned_declarations": 646,
+        "raw_kernel_closure": {
+          "declarations": 14823,
+          "axioms": "[propext, Classical.choice, Quot.sound]",
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "original_compile_records": 16,
+        "independent_replay_records": 16,
+        "reused_compiles": 0,
+        "exact_public_types": {
+          "TripleRun1CoarseG4FullM4N128K003435.boundary_checked": "TripleRun1CoarseG4FullM4N128K003435.boundary_checked (k : ℕ) (h : k ∈ Finset.Icc 0 128) : Section4.IntervalArithmetic.GridEncloses TripleScalarGrid435.precision (TripleRun1CoarseG4FullM4N128K003435.boundaryTable k) (TripleRun1MaskedExpr435.maskedTermExpr 1 4 (345 / 8) (173 / 4) (197 / 16) (401 / 32) 128 k).value",
+          "TripleRun1CoarseG4FullM4N128K003435.column_upper": "TripleRun1CoarseG4FullM4N128K003435.column_upper : TripleRun1MaskedAbel435.maskedAbel 1 4 (↑(345 / 8)) (↑(173 / 4)) (↑(197 / 16)) (↑(401 / 32)) 128 ≤ ↑TripleRun1CoarseG4FullM4N128K003435.columnUpper",
+          "TripleRun1CoarseG4FullM4N128K004435.boundary_checked": "TripleRun1CoarseG4FullM4N128K004435.boundary_checked (k : ℕ) (h : k ∈ Finset.Icc 0 128) : Section4.IntervalArithmetic.GridEncloses TripleScalarGrid435.precision (TripleRun1CoarseG4FullM4N128K004435.boundaryTable k) (TripleRun1MaskedExpr435.maskedTermExpr 1 4 (345 / 8) (173 / 4) (401 / 32) (51 / 4) 128 k).value",
+          "TripleRun1CoarseG4FullM4N128K004435.column_upper": "TripleRun1CoarseG4FullM4N128K004435.column_upper : TripleRun1MaskedAbel435.maskedAbel 1 4 (↑(345 / 8)) (↑(173 / 4)) (↑(401 / 32)) (↑(51 / 4)) 128 ≤ ↑TripleRun1CoarseG4FullM4N128K004435.columnUpper"
+        },
+        "current_identity_records": 144,
+        "direct_import_artifacts": [
+          {
+            "module": "AuditRun1CoarseG4FullB435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/AuditRun1CoarseG4FullB435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/AuditRun1CoarseG4FullB435.olean",
+            "sha256": "c1e4a1c673e13c745368c4c861f4d909b8adb3560a6e9276e47577ddd4d8539a"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Init.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean",
+            "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Init.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.private",
+            "sha256": "33a3805a3662eefd43205a39b3c61b17a05854346c227221052c8d6437e7e3a3"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Init.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean.server",
+            "sha256": "1852ae25f4e1aa51900d656bbad6ea2c83b7459b5496f13f73cc1d4f1419a3d1"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Init.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir",
+            "sha256": "7b2ead262f23b25293bf661ae2372b190b84a7b883a48aa19154c6b380f3d1e9"
+          },
+          {
+            "module": "Init",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Init.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.ir.sig",
+            "sha256": "5daa6a9fde00e953e0e3508c322b575158c7f08736a94ce54fdbda15b34a3ef3"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Lean/Util/CollectAxioms.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+            "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Lean/Util/CollectAxioms.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.private",
+            "sha256": "0b26611019b6435dbd68404a15145f8e4ee5371d184cd4bbf758d34814d6e5aa"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Lean/Util/CollectAxioms.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean.server",
+            "sha256": "a66c0e10365f3766ecbb3ed73d47d8dc97c9323b884015a98d0d1682d7efa2e1"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Lean/Util/CollectAxioms.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir",
+            "sha256": "a48c914cd4564600672f4f2cc4144c490110b380bdfd382f2f0531b34f61cea0"
+          },
+          {
+            "module": "Lean.Util.CollectAxioms",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Lean/Util/CollectAxioms.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.ir.sig",
+            "sha256": "7dea9ebc933615af5dc483d84194d4eb0e65b4d954152e6555736a703d0249b6"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Mathlib/Tactic/IntervalCases.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean",
+            "sha256": "72e99a9f0e510b21102bca59cc5c91868d83d2748e0eeb3a1bb7cf3d995421c1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Mathlib/Tactic/IntervalCases.olean.private",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.private",
+            "sha256": "b4d3ac61fd7200a8cf97fa318ce9e6a19043d8b54e1315457efde7b10aeb0bfd"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Mathlib/Tactic/IntervalCases.olean.server",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.olean.server",
+            "sha256": "ba9871a824e2cc64cd16e0fe1b09d5e0bb0797fd6f32eb8c71c079905e516018"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Mathlib/Tactic/IntervalCases.ir",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir",
+            "sha256": "f9fa0af85ccc327a59b5060b736e07e285eaaf8ef225cff13f4ec2cd72c73fc1"
+          },
+          {
+            "module": "Mathlib.Tactic.IntervalCases",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/Mathlib/Tactic/IntervalCases.ir.sig",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Tactic/IntervalCases.ir.sig",
+            "sha256": "8c564a267a6a0227b8655ae3135db0e2b808c13b45f8954bc335a5ef9bf514b8"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435.olean",
+            "sha256": "ce681cb860aaa301b064d62bb5ee53cf405c51cda131cf79dcc73b998c54b9fa"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Block0000",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0000.olean",
+            "sha256": "4799a8d60880da7ba59f4c5865959594bee7d196d8c66a92e4720344268c6f91"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Block0032",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0032.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0032.olean",
+            "sha256": "342ce58afc1efc9c7eca0cb7616895a70f779fdf190f61c2df9611762504ec99"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Block0064",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0064.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0064.olean",
+            "sha256": "5c5804a1f72134ef9e0531290dc4cfae3590bd2ae3c782af14898177b7200ada"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Block0096",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0096.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0096.olean",
+            "sha256": "e7b9893d6b2f24ba10a59a362fb90519df97f561c844cc069042e95b93b6200e"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Block0128",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0128.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Block0128.olean",
+            "sha256": "6deef61ec3516adf867772bf12c190ca1b167b1ec6cd258e9d287d7d67648fc4"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K003435Data",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Data.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K003435Data.olean",
+            "sha256": "623163321c072a2ea7e94adb9d6698a41eb08d87b17c6b6c0c65f9ec8526a61b"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435.olean",
+            "sha256": "34bf470c8e24bf5be9dd860917ec834e575611badc95dac142b53591fa06963c"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Block0000",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0000.olean",
+            "sha256": "536e7c59ed571afc23b57188f8d49823c512e11ce44d7f5a4c48468496a34428"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Block0032",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0032.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0032.olean",
+            "sha256": "36b620adfa350368115930cb734a854ee9e606d2e5ae9488196ff0298c451eeb"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Block0064",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0064.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0064.olean",
+            "sha256": "e122480556ed31702c81880e02e1006486c11ff0072e89fdcf8d6ec9e3276332"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Block0096",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0096.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0096.olean",
+            "sha256": "64e2d14842fc2f754f7d43769bdca8ab9c8ff058c8900bf24278829cc7c8ed66"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Block0128",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0128.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Block0128.olean",
+            "sha256": "11f4de3fa715737062365a9fb4aa96407845011137d5932dec9706070eb87b72"
+          },
+          {
+            "module": "TripleRun1CoarseG4FullM4N128K004435Data",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Data.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1CoarseG4FullM4N128K004435Data.olean",
+            "sha256": "c147e2a5ba5d40ce48dcd2be99482c48cef667b94e58d9e6abc947a9d0ab39ad"
+          },
+          {
+            "module": "TripleRun1ThinBridge435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1ThinBridge435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinBridge435.olean",
+            "sha256": "b87f4f03cc36a12c97fa239f7f451dcee87939381a38656ccc376edb7dd12569"
+          },
+          {
+            "module": "TripleRun1ThinKernel435",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-full-m4-n128-b01/lib/TripleRun1ThinKernel435.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib/TripleRun1ThinKernel435.olean",
+            "sha256": "0e9d2d98686960dbc017752f6594c440da9c99707c8270fb8ca88bd66be8e7d2"
+          }
+        ],
+        "protocol_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 152,
+          "receipt_sha256": "7b038a89ca11262a87c062de240b8899783d58a61dc248617d8405b5f7b13cd3",
+          "manifest_sha256": "5d63718460148284c364e8e7d9433d6f6419bc17a5c6a0a71aa5af6218787c1f",
+          "cpus": [
+            68,
+            69
+          ],
+          "owned_modules": 16,
+          "owned_declarations": 646,
+          "stages": 33,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1CoarseG4FullM4N128K003435.boundary_checked",
+            "TripleRun1CoarseG4FullM4N128K003435.column_upper",
+            "TripleRun1CoarseG4FullM4N128K004435.boundary_checked",
+            "TripleRun1CoarseG4FullM4N128K004435.column_upper"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "ordinary_increment": 0,
+        "triples_increment": 0,
+        "complete_increment": 0
+      }
+    },
+    "resource": {
+      "cpus": [
+        80,
+        81
+      ],
+      "nice": 10,
+      "AS_GiB": 4,
+      "DATA_GiB": 4,
+      "start_mem_available_kib": 1227685280,
+      "min_mem_available_kib": 1223608168,
+      "bytes_hashed_unique": 1042679326
+    },
+    "new_lean_compilations": 0,
+    "new_kernel_replays": 0,
+    "recursive_parent_rescans": 0,
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "complete_increment": 0,
+    "section4_complete": false
+  }
+}

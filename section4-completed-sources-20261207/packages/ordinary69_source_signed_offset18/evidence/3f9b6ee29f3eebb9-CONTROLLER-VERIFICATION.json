@@ -1,0 +1,345 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "3f9b6ee29f3eebb97e3522b3bf668bd49df92a6e3098cdadff9475a0da005580",
+  "original_bytes": 15203,
+  "original_role": "review",
+  "original_recorded_status": "PASS_SOURCE_SIGNED_OFFSET_COMPONENT_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/offset18/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SOURCE_SIGNED_OFFSET_COMPONENT_ONLY",
+    "recorded_at": "2026-12-06T02:35:43.879112+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18",
+    "provenance": {
+      "main": "attempt01",
+      "audit": "attempt02",
+      "verify": "attempt02"
+    },
+    "failed_attempts_preserved": [
+      {
+        "attempt": "attempt01",
+        "stage": "compile-audit",
+        "reason": "Owned inventory expected 5 but actual 9. All four exact type contracts passed. Main compiled and independently replayed; recovery does not repeat main."
+      }
+    ],
+    "api": "Ordinary69.Offset.siftedA_upper_signed_offset",
+    "type_contract": {
+      "offset": "constantWeight N H - Real.sqrt N / 16",
+      "principal_compensation": "29/80",
+      "nonprincipal_domain": "0<N, 0<H, logN>=42.83, f>1, logf<=1000, primitive character",
+      "source_object": "siftedA true N z r",
+      "support_conditions": "Original positivity, prime, coprimality, divisibility, cost-order, selection and conductor hypotheses retained.",
+      "numerical_budget_premises": 0
+    },
+    "owned_declarations": 14,
+    "source_apis": 4,
+    "compiles": 3,
+    "independent_kernel_replays": 3,
+    "inventories": {
+      "audit": {
+        "owned_counts": {
+          "Ordinary69.Offset": 9
+        },
+        "owned_declarations": [
+          "Ordinary69.Offset.nonprincipal_column_le_offset",
+          "Ordinary69.Offset.offsetWeight",
+          "Ordinary69.Offset.offsetWeight_eq",
+          "Ordinary69.Offset.siftedA_upper_signed_offset",
+          "Ordinary69.Offset.signed_source_error_le_offset",
+          "Ordinary69.Offset.offsetWeight._proof_1",
+          "Ordinary69.Offset.siftedA_upper_signed_offset._simp_1",
+          "Ordinary69.Offset.siftedA_upper_signed_offset._simp_2",
+          "Ordinary69.Offset.signed_source_error_le_offset._proof_1"
+        ],
+        "self_declarations": [
+          "offsetExpectedTypes",
+          "_private.AuditOrdinary69Offset.0.expected_nonprincipal_column_le_offset",
+          "_private.AuditOrdinary69Offset.0.expected_offsetWeight_eq",
+          "_private.AuditOrdinary69Offset.0.expected_siftedA_upper_signed_offset",
+          "_private.AuditOrdinary69Offset.0.expected_signed_source_error_le_offset"
+        ],
+        "raw_roots": 14,
+        "raw_declarations": 223031,
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "verify": {
+        "owned_counts": {
+          "Ordinary69.Offset": 9,
+          "AuditOrdinary69Offset": 5
+        },
+        "owned_declarations": [
+          "Ordinary69.Offset.nonprincipal_column_le_offset",
+          "Ordinary69.Offset.offsetWeight",
+          "Ordinary69.Offset.offsetWeight_eq",
+          "Ordinary69.Offset.siftedA_upper_signed_offset",
+          "Ordinary69.Offset.signed_source_error_le_offset",
+          "Ordinary69.Offset.offsetWeight._proof_1",
+          "Ordinary69.Offset.siftedA_upper_signed_offset._simp_1",
+          "Ordinary69.Offset.siftedA_upper_signed_offset._simp_2",
+          "Ordinary69.Offset.signed_source_error_le_offset._proof_1",
+          "offsetExpectedTypes",
+          "_private.AuditOrdinary69Offset.0.expected_nonprincipal_column_le_offset",
+          "_private.AuditOrdinary69Offset.0.expected_offsetWeight_eq",
+          "_private.AuditOrdinary69Offset.0.expected_siftedA_upper_signed_offset",
+          "_private.AuditOrdinary69Offset.0.expected_signed_source_error_le_offset"
+        ],
+        "self_declarations": [],
+        "raw_roots": 14,
+        "raw_declarations": 223031,
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "unpaid": [
+      "actual selected amplitudes",
+      "middle",
+      "squares",
+      "prime_power_deletion",
+      "ordinary_budget"
+    ],
+    "ordinary_source_cells_added": 0,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "cutoff_or_budget_changes": false,
+    "section4_complete": false,
+    "negative_tests": [
+      {
+        "test": "failed-status",
+        "status": "REJECTED"
+      },
+      {
+        "test": "nonzero-exit",
+        "status": "REJECTED"
+      },
+      {
+        "test": "runner-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "source-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "canonical-grh-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "borrowed-drift",
+        "status": "REJECTED"
+      },
+      {
+        "test": "unreserved-start",
+        "status": "REJECTED"
+      },
+      {
+        "test": "runtime-floor",
+        "status": "REJECTED"
+      },
+      {
+        "test": "over80percent",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-cpus",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-command",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-output",
+        "status": "REJECTED"
+      },
+      {
+        "test": "missing-contract",
+        "status": "REJECTED"
+      },
+      {
+        "test": "extra-owned",
+        "status": "REJECTED"
+      },
+      {
+        "test": "legacy-grh",
+        "status": "REJECTED"
+      },
+      {
+        "test": "extra-axiom",
+        "status": "REJECTED"
+      },
+      {
+        "test": "inflated-cells",
+        "status": "REJECTED"
+      },
+      {
+        "test": "closure-count",
+        "status": "REJECTED"
+      }
+    ],
+    "current_identity_checks": 24,
+    "inputs": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/source/Ordinary69/Offset.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/source/Ordinary69/Offset.lean",
+        "bytes": 8788,
+        "sha256": "fc4b3bfda676abcac90c6db821f36a1db3f6b7cba97cec4654d6d9944a8389af"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/scripts/run_stage.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/scripts/run_stage.py",
+        "bytes": 7606,
+        "sha256": "1b0e2c853aaf3a8f7424c8c513bb0070c505c35a7f7ca1a66c595de509267d54"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/scripts/setup.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/scripts/setup.py",
+        "bytes": 901,
+        "sha256": "ff8c34a3c888fccab0398484cdefd522ca4f3f1c0dc96b27e8e7091d438cc396"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/Ordinary69/Offset.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/Ordinary69/Offset.lean",
+        "bytes": 8788,
+        "sha256": "fc4b3bfda676abcac90c6db821f36a1db3f6b7cba97cec4654d6d9944a8389af"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/AuditOrdinary69Offset.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/AuditOrdinary69Offset.lean",
+        "bytes": 8688,
+        "sha256": "6d9cdd9a8bb3a939e1670198ce32783c85fd45a5451db5884bbe1e768cb2a162"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/VerifyOrdinary69Offset.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/source/VerifyOrdinary69Offset.lean",
+        "bytes": 4395,
+        "sha256": "915d6ca1df85a2b23705146a445d1ddefaf5b8939ba6f66d7a9f6ebcf65529cd"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/scripts/run_stage.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/scripts/run_stage.py",
+        "bytes": 7787,
+        "sha256": "b6700c38bb8e92575b78fcca565c677f703eded2faebe57d01514cceec3cbc53"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/scripts/setup.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/scripts/setup.py",
+        "bytes": 1873,
+        "sha256": "53a32345da79907c2a7bf2dbdfadb3fab50c793e396e9318a164d172471363c0"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/reports/compile-main.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/reports/compile-main.json",
+        "bytes": 9812,
+        "sha256": "7aafcd08398e7e036e856ff2220e1f5ed945a4bf0bf6fd08ffa39066c4ad7320"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/logs/compile-main.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/logs/compile-main.log",
+        "bytes": 1724,
+        "sha256": "553e6932d4364cfd3b3cbac6e6a21c0d5d118ef82d344f0402946aa37ece492e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/reports/replay-main.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/reports/replay-main.json",
+        "bytes": 9828,
+        "sha256": "37c240d3ce4473c400ffe3c1941bb49575c774c458ddaa86b4f5e9f3577317b6"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/logs/replay-main.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt01/logs/replay-main.log",
+        "bytes": 912,
+        "sha256": "cee73b1af360728cef4c8aa87505aba86df60104666f9e19fd5c61beedf2f35b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/compile-audit.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/compile-audit.json",
+        "bytes": 10704,
+        "sha256": "dc70b77e16bf8bdf5347f28763854bb2bc8d0de119047ea1da5f3c067277ca3c"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/compile-audit.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/compile-audit.log",
+        "bytes": 3424,
+        "sha256": "10a2c33df5cc9f56e9b58eca1913bccf717c37011f311e9afb6c1f22fd362ec6"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/replay-audit.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/replay-audit.json",
+        "bytes": 10724,
+        "sha256": "9f4bf85f9a9d5d2bdbfc679933baf7eed35744d68daa6ae41ddf63ccb0e0048d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/replay-audit.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/replay-audit.log",
+        "bytes": 919,
+        "sha256": "ddbd3a3f5895b46192442dd5257804e6df522268bc7bd3fe90b821aaeefa40e7"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/compile-verify.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/compile-verify.json",
+        "bytes": 10713,
+        "sha256": "0d06bb6b6ade55bed271110e876b528df4f43b063117157f276b311d737f4cd0"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/compile-verify.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/compile-verify.log",
+        "bytes": 3579,
+        "sha256": "0cbc33cfabddc0772ca6826bd8cce112d255e18dcd080ca454d48a9f845c214e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/replay-verify.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/reports/replay-verify.json",
+        "bytes": 10732,
+        "sha256": "00c969365c7ac7cd0eee92fb82f3d5b5f81a665e54f22368a1620acd97b68930"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/replay-verify.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/attempt02/logs/replay-verify.log",
+        "bytes": 922,
+        "sha256": "c8e3d8349a4b28e81b04821f8d64a7b1f6f2d26486c8030372fad67982cc433d"
+      }
+    ],
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "memory_samples": [
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1073006216
+      },
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1072819428
+      }
+    ],
+    "seconds": 0.017843747045844793,
+    "verifier": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/acceptance01/scripts/verify.py",
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/acceptance01/scripts/verify.py",
+      "bytes": 12082,
+      "sha256": "a82653bae787f04bbcfc3cf2c49f8c19e21e523e7e2618e4c8e7a557a53ab753"
+    },
+    "config": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/acceptance01/config.json",
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-offset18/acceptance01/config.json",
+      "bytes": 2410,
+      "sha256": "35f65770b30fbefaed91754eb0eee8eae93c9ae5f1e6abc48bcf338acc2a9a29"
+    }
+  }
+}

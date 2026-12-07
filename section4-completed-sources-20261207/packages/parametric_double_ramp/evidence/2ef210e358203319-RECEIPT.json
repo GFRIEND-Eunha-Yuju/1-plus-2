@@ -1,0 +1,71 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "2ef210e358203319fb5e50d56c3c98f8545f062ce0e48b33d628b47abfc4c529",
+  "original_bytes": 2642,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/parametric-double-ramp/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.ParametricDoubleRamp",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/parametric-double-ramp/attempt01",
+    "checked_at": "2026-12-04T20:43:39.281842+00:00",
+    "stages": [
+      {
+        "name": "compile-ParametricDoubleRamp",
+        "exit": 0,
+        "log": "logs/compile-ParametricDoubleRamp.log",
+        "log_sha256": "2412b5e13728fd934d78e8f3d9eb935af9de077260221e7365b4ccaf0d166fba"
+      },
+      {
+        "name": "audit-ParametricDoubleRamp",
+        "exit": 0,
+        "log": "logs/audit-ParametricDoubleRamp.log",
+        "log_sha256": "2d09ab5f826b399c0494414c092289c97028ccd11e6b4c5750966260da6f21c8"
+      },
+      {
+        "name": "replay-ParametricDoubleRamp",
+        "exit": 0,
+        "log": "logs/replay-ParametricDoubleRamp.log",
+        "log_sha256": "8c3dec429deda0952f544e330524eeac5c832beb1d814e870aec1da85922178d"
+      },
+      {
+        "name": "replay-audit-ParametricDoubleRamp",
+        "exit": 0,
+        "log": "logs/replay-audit-ParametricDoubleRamp.log",
+        "log_sha256": "174728f92a104b24a0ef45debd539e0cba4478877f5e677f178e802c5148254a"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.ParametricDoubleRamp",
+        "55"
+      ],
+      [
+        "AuditParametricDoubleRamp",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 219424 dependency records stable",
+    "dependency_manifest_sha256": "6fbbfb22c689883c034666a57c3bb3364d1e9245e20e3595cfd550195b19f05b",
+    "source_stability": "PASS",
+    "artifact_sha256": "34c3f31902b3ac89f4489f97ba19d9f70a414afcef659fe2f6872e83ebfe0d5d",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "5c8cc6f17ff632585d97a1a204e00ca8da7ed753ea6ad936cb914db5531c9367",
+    "artifact_manifest_sha256": "0ca7238b7e348563157014a69c6dff70d26bf39dde74541dc64d4b4fee3b0b49",
+    "parents_manifest_sha256": "145988170fb417b5d4c7726156b36320fd5e18fd93d7f12eccb24654a6bc564a",
+    "parent_file_sets_sha256": "2e637acc2b5c93652e0ab056a206eeb378dd8a48d19b7a457e31a596915bdfd9",
+    "stage_manifest_sha256": "31b2cd442ed08c1094f5fd0716887ca39acc1f4aaac2bf28ebfbf5743d31f37d",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Parameterized actual complementary-ramp finite identity with explicit long-long remainder, exact asymmetric support contraction, and first-cell specialization. No numerical budget or new complete cell.",
+    "endpoint_source_cells": 0
+  }
+}

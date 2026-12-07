@@ -1,0 +1,194 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "9a7574954c05c7caadb486ce9f6b0bf36fe36fbd64b94ea6a9929c4567dbfab7",
+  "original_bytes": 9271,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS036_039",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v54-20261206T062800102839Z/ordinary036-039/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS036_039",
+    "time": "2026-12-06T06:21:19.253300+00:00",
+    "ordinary_source_indices": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "new_ordinary_cells": 4,
+    "triples_added": 0,
+    "complete_cells_added": 0,
+    "section4_complete": false,
+    "producer_receipt_sha256": "ce13c1dc6ea71c7ef450774364c4701776614b5074955f812f497d320ba97df9",
+    "producer_manifest_sha256": "ab1468a4b93fc09e343f66451e1c5ad1372064e65a98fa86024e5e5788d405e6",
+    "packet_files": 956,
+    "packet_new_files_hashed": 953,
+    "skipped_parent_files": [
+      "parents/producer-final35-RECEIPT.json"
+    ],
+    "mathematical_modules": 171,
+    "formal_stages": 175,
+    "independent_replays": 173,
+    "development_compile_records": 171,
+    "direct_guarded_compile_modules": [
+      "RunThree3639Contract",
+      "RunThree3639GenericBlockChoice",
+      "RunThree3639GenericBlockSource",
+      "RunThree3639GenericColumns",
+      "RunThree3639GenericCore",
+      "RunThree3639GenericDirectedBounds",
+      "RunThree3639GenericRegularRows",
+      "RunThree3639GenericRows",
+      "RunThree3639GenericSource",
+      "RunThree3639SequentialAlgebra",
+      "RunThree3639SequentialChain",
+      "RunThree3639SieveConfig",
+      "Section4.RunThree3639Lower51",
+      "Section4.RunThree3639LowerSharp51"
+    ],
+    "owned": 13862,
+    "raw": {
+      "owned": 13862,
+      "safe_roots": 13860,
+      "raw_closure": 321645,
+      "aliases": {
+        "_private.source.RunThree3639GenericDirectedBounds.0.Section4Integration.RunThree3639GenericDirectedBounds.pairBound._unsafe_rec": "_private.source.RunThree3639GenericDirectedBounds.0.Section4Integration.RunThree3639GenericDirectedBounds.pairBound",
+        "_private.source.RunThree3639GenericDirectedBounds.0.Section4Integration.RunThree3639GenericDirectedBounds.sumBound._unsafe_rec": "_private.source.RunThree3639GenericDirectedBounds.0.Section4Integration.RunThree3639GenericDirectedBounds.sumBound"
+      },
+      "owned_names_sha256": "bd1221750a374158275674c9525a4db2994dccd8ebd26d5fa3f4d03a1f82cff4",
+      "contracts": [
+        "Section4Integration.RunThreeSourceCell036.cell036_source_ordinary_lower",
+        "Section4Integration.RunThreeSourceCell037.cell037_source_ordinary_lower",
+        "Section4Integration.RunThreeSourceCell038.cell038_source_ordinary_lower",
+        "Section4Integration.RunThreeSourceCell039.cell039_source_ordinary_lower"
+      ]
+    },
+    "exact_contracts": [
+      {
+        "index": 36,
+        "theorem": "Section4Integration.RunThreeSourceCell036.cell036_source_ordinary_lower",
+        "exact_statement": "theorem cell036_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell036 N) :\n    (cell036.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell036) N (paperZ cell036) (paperY cell036) /\n        normalizingMass (quadraticCell cell036) N (paperZ cell036) := by",
+        "source_line": 14
+      },
+      {
+        "index": 37,
+        "theorem": "Section4Integration.RunThreeSourceCell037.cell037_source_ordinary_lower",
+        "exact_statement": "theorem cell037_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell037 N) :\n    (cell037.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell037) N (paperZ cell037) (paperY cell037) /\n        normalizingMass (quadraticCell cell037) N (paperZ cell037) := by",
+        "source_line": 14
+      },
+      {
+        "index": 38,
+        "theorem": "Section4Integration.RunThreeSourceCell038.cell038_source_ordinary_lower",
+        "exact_statement": "theorem cell038_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell038 N) :\n    (cell038.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell038) N (paperZ cell038) (paperY cell038) /\n        normalizingMass (quadraticCell cell038) N (paperZ cell038) := by",
+        "source_line": 14
+      },
+      {
+        "index": 39,
+        "theorem": "Section4Integration.RunThreeSourceCell039.cell039_source_ordinary_lower",
+        "exact_statement": "theorem cell039_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell039 N) :\n    (cell039.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell039) N (paperZ cell039) (paperY cell039) /\n        normalizingMass (quadraticCell cell039) N (paperZ cell039) := by",
+        "source_line": 14
+      }
+    ],
+    "direct_external_imports": 60,
+    "critical_original_objects": {
+      "Section4Integration.CheckedGRH": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/successor-ordinary3639-20261206/lib/Section4Integration/CheckedGRH.olean",
+        "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+        "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339"
+      },
+      "Section4Integration.OrdinaryQuadraticChecked": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/successor-ordinary3639-20261206/lib/Section4Integration/OrdinaryQuadraticChecked.olean",
+        "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4Integration/OrdinaryQuadraticChecked.olean",
+        "sha256": "cb773904cf5c5b1228d9879e69ac7d9e4111d33edf31f811bb488d9e1438beb1"
+      }
+    },
+    "current_identity_checks": 2966,
+    "unique_current_paths": 2150,
+    "historical_failure_records": 40,
+    "tests": {
+      "status": "PASS",
+      "positive_tests": 8,
+      "negative_tests": 54,
+      "positive_cases": [
+        "fixed receipt scope and pins",
+        "953 new packet identities and exact file set; parent receipt excluded",
+        "60 direct pins and two original anchors",
+        "171 new source/object compile bindings and exact imports",
+        "175 formal stages and 13862 owned 13860 safe roots 321645 raw closure",
+        "original six fields strategy cutoff budgets and four exact source contracts",
+        "40 historical failures preserved; historical 640 plus batch reservation not upgraded",
+        "negative fixtures reject scope type raw closure proof and forbidden I/O"
+      ],
+      "negative_cases": [
+        "receipt status",
+        "receipt original_indices",
+        "receipt ordinary_source_cells_added",
+        "receipt triples_source_cells_added",
+        "receipt complete_cells_certified",
+        "receipt numerical_budget_premises",
+        "receipt exact_contracts",
+        "receipt owned_count",
+        "receipt formal_stage_count",
+        "receipt independent_replay_stage_count",
+        "receipt new_mathematical_module_replay_count",
+        "receipt allowed_axioms",
+        "receipt raw_kernel_checked_grh",
+        "receipt raw_kernel_legacy_grh_reachable",
+        "receipt manifest_sha256",
+        "receipt producer_root",
+        "receipt modules",
+        "source36 (he : Even N)",
+        "source36 paperZ cell036",
+        "source36 paperCells[36]?",
+        "source36 ordinaryPrimeSum",
+        "source37 (he : Even N)",
+        "source37 paperZ cell037",
+        "source37 paperCells[37]?",
+        "source37 ordinaryPrimeSum",
+        "source38 (he : Even N)",
+        "source38 paperZ cell038",
+        "source38 paperCells[38]?",
+        "source38 ordinaryPrimeSum",
+        "source39 (he : Even N)",
+        "source39 paperZ cell039",
+        "source39 paperCells[39]?",
+        "source39 ordinaryPrimeSum",
+        "raw roots=13860",
+        "raw total=321645",
+        "raw checked_grh_count=1",
+        "raw UNSAFE_PARTIAL_REACHABLE 0",
+        "raw NUMERICAL_BUDGET_PREMISES 0",
+        "raw Quot.sound",
+        "raw SAFE_BASE _private.source.RunThree3639GenericDirectedBounds.0.Section4Integration.RunThree3639GenericDirectedBounds.pairBound",
+        "raw EXACT_TYPE_CONTRACT Section4Integration.RunThreeSourceCell036.cell036_source_ordinary_lower",
+        "raw SELF_COUNT 0",
+        "stage exit",
+        "stage command",
+        "stage cpus",
+        "stage elapsed_s",
+        "stage reviewed_nonproof_diagnostics",
+        "proof by sorry",
+        "proof by native_decide",
+        "proof axiom unchecked : True",
+        "proof unsafe def q := 1",
+        "no inherited manifest read",
+        "no inherited directory scan",
+        "no process execution"
+      ]
+    },
+    "caveats": [
+      "Historical producer resource records use640GiB other reservation plus recorded concurrent batch reservations plus16GiB own; not relabeled as the present688GiB all-work policy.",
+      "Two generated _unsafe_rec runtime aliases have equal type/level safe bases in the same module; both aliases enumerated and axioms checked, excluded from safe raw proof roots. No unsafe/partial declaration reached by safe raw closure.",
+      "Direct-guarded historical compiles, if listed, pin current source with source<=object mtime, not a retroactive pre-compilation source hash.",
+      "Copied historical parent receipt is present in exact packet file set but not opened/rehashed; no parent manifest read or inherited tree scan.",
+      "Current identities plus existing compile/replay logs are reviewed; no Lean or kernel replays executed by this review.",
+      "Ordinary only: triples, complete cells, Section4 and global finite gap are not closed."
+    ],
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_manifest_reads": 0,
+    "parent_tree_scans": 0,
+    "objects_downloaded": 0,
+    "seconds": 3.288689346984029
+  }
+}

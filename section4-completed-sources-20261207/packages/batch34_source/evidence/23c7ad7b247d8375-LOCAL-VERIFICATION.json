@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "23c7ad7b247d8375b2ea487cc637b0862e1a910e220ddb8fb594cce6c9e41bb7",
+  "original_bytes": 794,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/batch34-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.RunOneSourceCells003004",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/batch34-ordinary-source/attempt02",
+    "receipt_sha256": "5ab072c42e63512426b814dddef519f0a50abd5fe00ec8d329cf30a22de399fb",
+    "files_fetched": 27,
+    "bytes_fetched": 45302,
+    "sources_verified": 14,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneSourceCells003004",
+        "30"
+      ],
+      [
+        "AuditRunOneSourceCells003004",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

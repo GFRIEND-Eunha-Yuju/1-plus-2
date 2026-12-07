@@ -1,0 +1,84 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "f46e50450d44d7260cfefb77ee0a764c67140a0a4e8bfb01c214e3132c2e9cd2",
+  "original_bytes": 3741,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_ORIGINAL_CHARACTER_BUDGETS",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/index5/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "run5-original-character-total-exact-replay-v1",
+    "status": "PASS_ORIGINAL_CHARACTER_BUDGETS",
+    "source_indices_zero_based": [
+      5
+    ],
+    "original_log_intervals": [
+      "[349/8,350/8]"
+    ],
+    "original_character_allowances": [
+      "6601766/1000000000"
+    ],
+    "capacity": 202,
+    "cutoff": 67,
+    "prime_list_label": "primes66 (same actual primes; source cutoff remains 67)",
+    "conductor_rows": 553,
+    "actual_integral_total_bound": "334315541301/1000000",
+    "shared_integral_cap": "351371068413/1000000",
+    "complete_character_budget_increment": 1,
+    "complete_principal_triples_increment": 0,
+    "public_theorems": [
+      "Section4Integration.Run5NextCharacterTotal.actualIntegralTotal_le",
+      "Section4Integration.Run5NextCharacterTotal.normalizedCharacters_le_original",
+      "Section4Integration.Run5NextCharacterTotal.uniformIntegralBound",
+      "Section4Integration.Run5NextCharacterTotal.interval_character_budget",
+      "Section4Integration.Run5NextCharacterTotal.index5_printed"
+    ],
+    "remaining_finite_numeric_hypotheses": [],
+    "public_assumption": "Original InCell membership for original indices 5 only.",
+    "owned_module_count": 192,
+    "owned_declaration_count": 1553,
+    "logical_declaration_count": 1551,
+    "compiler_auxiliary_count": 2,
+    "replay_count": 192,
+    "parent_replay_count": 0,
+    "parent_compile_count": 0,
+    "legacy_numeric_replay_count": 0,
+    "legacy_numeric_compile_count": 0,
+    "axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "checked_grh_body_present": true,
+    "replay_scope": "Each fresh process replays one named new module, using all its stored parts. Imports are recursively loaded, never parent-replayed. Stored raw types/bodies, including private owned declarations, have a recursive logical closure audit. Two exact generated partial runtime companions are unreachable from all logical roots.",
+    "input_files_sha256": "328daf86c59c4094c6d6ce176808c78444e85022fe7a6a3745ea75a52a4db660",
+    "inputs_sha256": "80cdd0b48977751fccb9648cd07c963bd9f9892c4e14b08be9e9e8cfa4acfd23",
+    "replay_coverage_sha256": "295ac42a92e7c9613f4d35ced4546b1dbf93094ea98c014099255973b4e55ea6",
+    "dependency_stability_sha256": "1c4511168b05f3ffd9b266f4bdb32c3a4d6cfb9a3c4d32ed24e98ff518daad91",
+    "remaining": [
+      "Original index 8 is not proved by this packet; frozen 6–7 is separately certified.",
+      "Principal, ordinary, triples and global Section4 completion are outside this character-only packet."
+    ],
+    "resource_limits": {
+      "lanes": [
+        "156-157",
+        "158-159"
+      ],
+      "lean_threads": 2,
+      "heap_mib": 12288,
+      "address_and_data_gib": 16,
+      "nice": 10,
+      "min_memavailable_fraction": "1/5",
+      "stage_timeout_seconds": 600
+    },
+    "historical_reuse": {
+      "frozen_Run34": "imports only; zero compilation and zero replay",
+      "frozen_Run67": "imports only; zero compilation and zero replay; original 6–7 formal01 remains unchanged",
+      "old_Numeric": "imports only; zero compilation and zero replay in this packet; historical 41 modules were 40 ten-window chunks (400 decide +kernel window checks) plus one aggregate DEV compilation; historical independent Numeric replay count is zero",
+      "Q_bins": "All frozen reciprocal prime bins 133..412 are reused; this packet recompiles and replays none of them.",
+      "new_successful_compilations": "reused without recompiling; see compile-evidence and failed-attempts",
+      "legacy_internal_names": "Table66/Data66/primes66 label the inherited identical prime list, not a source cutoff change; actual new source cutoff is 67",
+      "scope_note": "Inherited comments mentioning original 3–4 or 6–7 are stale descriptions; checked sourceIndex and theorem types bind only original 5."
+    }
+  }
+}

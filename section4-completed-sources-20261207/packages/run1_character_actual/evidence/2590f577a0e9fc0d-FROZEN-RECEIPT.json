@@ -1,0 +1,562 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "2590f577a0e9fc0d73362359fd8abb1f48aa18060d123f73a3b7656e1c26167f",
+  "original_bytes": 27077,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run1-character-actual01/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "artifacts": {
+      "audit/AuditRun1CharacterActual.lean": {
+        "bytes": 1652,
+        "sha256": "58486718944da802f24d60edb1643418cf83c380a4fa4d55d0c21cfcdebbc297"
+      },
+      "inspect/InspectRun1CharacterActual.lean": {
+        "bytes": 3212,
+        "sha256": "533e9b4a1f612c94b9aade9672c7ac0384b0f668f2dd5744be6738a1f28f5ae6"
+      },
+      "lib/AuditRun1CharacterActual.olean": {
+        "bytes": 11816,
+        "sha256": "efdb5bb9fcbab09e008fa4a069719e426fd57285d079bb5109a2261b0282aa9b"
+      },
+      "lib/InspectRun1CharacterActual.olean": {
+        "bytes": 2648,
+        "sha256": "df46ba63f32dbda25e8109d3e881437a21bbe10cb27db8642886ffc854bb2351"
+      },
+      "lib/Section4Integration/Run1CharacterActual.olean": {
+        "bytes": 215272,
+        "sha256": "ee82d8c8f21800f173f120dfa39b008543769318edc6f3870131ea1ebc786c29"
+      },
+      "project/Section4Integration/Run1CharacterActual.lean": {
+        "bytes": 3627,
+        "sha256": "794019328fa3a356e2a1f9fb78d822eb4931a2dbcd55ded003f06d3f9e873ce7"
+      },
+      "scripts/anchor_selection.py": {
+        "bytes": 435,
+        "sha256": "b330ea23b0340f566623a86304bb3331a539088f3226bc09ddef9b89507cb90c"
+      },
+      "scripts/check_parents.py": {
+        "bytes": 949,
+        "sha256": "dc803e3793d827528b11df62fb9a0ba3cf910b778affcf8055c1d5dce443c07e"
+      },
+      "scripts/contract.py": {
+        "bytes": 3261,
+        "sha256": "c92a5728baabcfbcd7969b11c50fa9f1595bfb84592b854c06c90fb3f737852a"
+      },
+      "scripts/env.sh": {
+        "bytes": 651,
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      "scripts/evidence.py": {
+        "bytes": 3060,
+        "sha256": "e13af5b908e944a7df6fb7f3b691b86b9811e89107f50f570e3d3c034139058c"
+      },
+      "scripts/formal_driver.sh": {
+        "bytes": 2123,
+        "sha256": "91eea0f0c3be9a9aeb8c50efbccc6d67d9187d31a9a078e773b5b06ecb2d7565"
+      },
+      "scripts/guard.py": {
+        "bytes": 2035,
+        "sha256": "46a927d00175ce02778dd46b27e1698fc47b07acfe822b3ec0c4900a0c6162b4"
+      },
+      "scripts/modules.json": {
+        "bytes": 44,
+        "sha256": "0e38bbad4771fe8e10d8ad28360bc4f1a9fa1c3dc3335fcfb40997ed0d98eac7"
+      },
+      "scripts/parents.json": {
+        "bytes": 1965,
+        "sha256": "68927c25fb85ac379c9920f60f9e05b6c9b1d509ab1eb1d67ce6047cb730d652"
+      },
+      "scripts/prepare.py": {
+        "bytes": 924,
+        "sha256": "c8df7855ea87ff674df2ac085f3c26975b699f9a56f8f0e6761e67c45d880f54"
+      },
+      "scripts/run.sh": {
+        "bytes": 495,
+        "sha256": "1cb0b6267317dc1e7f667776a4f431495166eadcfc6d98984363908882dd35fb"
+      },
+      "scripts/seal.py": {
+        "bytes": 3007,
+        "sha256": "16c3cc1704f5440dec1e2533362566758a8a52c3704f8415198bde0b342bcfe4"
+      },
+      "scripts/select_exact.py": {
+        "bytes": 1909,
+        "sha256": "1696fb6489bf9f6779d64bd5a4004279304573cfb4177a7e9f89460d49b870b0"
+      },
+      "scripts/selection-anchor.json": {
+        "bytes": 793,
+        "sha256": "f8093228c2ad1cc550592fc787e63e3e69787699da3474414525a10fb13b9071"
+      },
+      "scripts/validate.py": {
+        "bytes": 6378,
+        "sha256": "ce55807f4e914bf2b5f8bb0b274aa212fac0d7bbf5d6693080960193a647dc2f"
+      }
+    },
+    "audit": "AuditRun1CharacterActual",
+    "dependency_stability": {
+      "borrowed_roots_replayed": 0,
+      "full_unrelated_parent_tree_rehashed": false,
+      "overlay_files": 59080,
+      "parent_receipts": [
+        {
+          "bytes": 190335,
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-pair-square01/formal01/logs/acceptance-01/FROZEN-RECEIPT.json",
+          "sha256": "09e030c00c05158df8a443cf564d6009072679eb3da04c5a65e3ca0f059ed40f"
+        },
+        {
+          "bytes": 220786,
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/run1-shifted-rest-envelope/attempt01/FROZEN-RECEIPT.json",
+          "sha256": "178e4bdd71272b201bf054fd1cd6d68b3790436adbab8eccdeb52b3511de1884"
+        }
+      ],
+      "parent_recompiled": 0,
+      "routes_stable": true,
+      "selected_library_exceptions": [],
+      "source_stable": true,
+      "status": "PASS",
+      "tools_stable": true,
+      "unique_files": 59123
+    },
+    "evidence": [
+      {
+        "bytes": 1652,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/audit/AuditRun1CharacterActual.lean",
+        "sha256": "58486718944da802f24d60edb1643418cf83c380a4fa4d55d0c21cfcdebbc297"
+      },
+      {
+        "bytes": 3212,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/inspect/InspectRun1CharacterActual.lean",
+        "sha256": "533e9b4a1f612c94b9aade9672c7ac0384b0f668f2dd5744be6738a1f28f5ae6"
+      },
+      {
+        "bytes": 11816,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/lib/AuditRun1CharacterActual.olean",
+        "sha256": "efdb5bb9fcbab09e008fa4a069719e426fd57285d079bb5109a2261b0282aa9b"
+      },
+      {
+        "bytes": 2648,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/lib/InspectRun1CharacterActual.olean",
+        "sha256": "df46ba63f32dbda25e8109d3e881437a21bbe10cb27db8642886ffc854bb2351"
+      },
+      {
+        "bytes": 215272,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/lib/Section4Integration/Run1CharacterActual.olean",
+        "sha256": "ee82d8c8f21800f173f120dfa39b008543769318edc6f3870131ea1ebc786c29"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/01-inputs-before.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1698,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/01-inputs-before.log",
+        "sha256": "db8eff13ec2f8717dfad372892722059e2a17db2ebc8c3bd05932d7da61b494a"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/02-compile-Run1CharacterActual.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 3141,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/02-compile-Run1CharacterActual.log",
+        "sha256": "74c12455ceaed649b25c9360b7df0cb9225324f6c7e68a52d0b1c75eb3a965cd"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/03-all-owned-audit.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 5101,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/03-all-owned-audit.log",
+        "sha256": "b54158d1197a0fb3517880b0a9e53332c751d5f3e9613c6579f5e1f93924e607"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/04-replay-Run1CharacterActual.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1554,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/04-replay-Run1CharacterActual.log",
+        "sha256": "580e871828ee913557c8206e113d65028a33bad0a96585a649d03897970388b1"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/05-audit-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1509,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/05-audit-replay.log",
+        "sha256": "82e618a0ba5653a75997b70ef479d63ecc8069b381368789d9efb7ba6d34b382"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/06-stored-owned-inspect.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 5297,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/06-stored-owned-inspect.log",
+        "sha256": "852ae4455b21a3c721ed5ebf0beff938f36681c7db47348234735b15197d2ab0"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/07-inspector-replay.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1515,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/07-inspector-replay.log",
+        "sha256": "d138dcd3c392826110a95ff11e2ebc9476a1a9754aa68de7a36888c08912923a"
+      },
+      {
+        "bytes": 2,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/08-inputs-after.exit",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "bytes": 1695,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/08-inputs-after.log",
+        "sha256": "ccb5621410c7e304775e04d3805613485646ff7120dedc1df0ec233e094e594c"
+      },
+      {
+        "bytes": 7965,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/PASS.json",
+        "sha256": "5270aeee42800e03266151870d7aa7fb29091c04b337cd8e01a4fb7732eb5e58"
+      },
+      {
+        "bytes": 2917,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/accepted-artifacts.json",
+        "sha256": "01b322a06157ffd43a88d33578d29096d5e9ae6c62a44eea086c122970e16b79"
+      },
+      {
+        "bytes": 51889734,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/after-dependencies.json",
+        "sha256": "6f9815daa97aea2503c59ce94a2ac60ef526bcdc1b36af9730abce7ef8310b14"
+      },
+      {
+        "bytes": 51889734,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/before-dependencies.json",
+        "sha256": "6f9815daa97aea2503c59ce94a2ac60ef526bcdc1b36af9730abce7ef8310b14"
+      },
+      {
+        "bytes": 762,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/dependency-stability.json",
+        "sha256": "ddfd3bbababe14e347f559ee20ff36940129cde30b4cfd14a9a30995c98147c7"
+      },
+      {
+        "bytes": 1652,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/audit/AuditRun1CharacterActual.lean",
+        "sha256": "58486718944da802f24d60edb1643418cf83c380a4fa4d55d0c21cfcdebbc297"
+      },
+      {
+        "bytes": 3212,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/inspect/InspectRun1CharacterActual.lean",
+        "sha256": "533e9b4a1f612c94b9aade9672c7ac0384b0f668f2dd5744be6738a1f28f5ae6"
+      },
+      {
+        "bytes": 3627,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/project/Section4Integration/Run1CharacterActual.lean",
+        "sha256": "794019328fa3a356e2a1f9fb78d822eb4931a2dbcd55ded003f06d3f9e873ce7"
+      },
+      {
+        "bytes": 435,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/anchor_selection.py",
+        "sha256": "b330ea23b0340f566623a86304bb3331a539088f3226bc09ddef9b89507cb90c"
+      },
+      {
+        "bytes": 949,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/check_parents.py",
+        "sha256": "dc803e3793d827528b11df62fb9a0ba3cf910b778affcf8055c1d5dce443c07e"
+      },
+      {
+        "bytes": 3261,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/contract.py",
+        "sha256": "c92a5728baabcfbcd7969b11c50fa9f1595bfb84592b854c06c90fb3f737852a"
+      },
+      {
+        "bytes": 651,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/env.sh",
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      {
+        "bytes": 3060,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/evidence.py",
+        "sha256": "e13af5b908e944a7df6fb7f3b691b86b9811e89107f50f570e3d3c034139058c"
+      },
+      {
+        "bytes": 2123,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/formal_driver.sh",
+        "sha256": "91eea0f0c3be9a9aeb8c50efbccc6d67d9187d31a9a078e773b5b06ecb2d7565"
+      },
+      {
+        "bytes": 2035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/guard.py",
+        "sha256": "46a927d00175ce02778dd46b27e1698fc47b07acfe822b3ec0c4900a0c6162b4"
+      },
+      {
+        "bytes": 44,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/modules.json",
+        "sha256": "0e38bbad4771fe8e10d8ad28360bc4f1a9fa1c3dc3335fcfb40997ed0d98eac7"
+      },
+      {
+        "bytes": 1965,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/parents.json",
+        "sha256": "68927c25fb85ac379c9920f60f9e05b6c9b1d509ab1eb1d67ce6047cb730d652"
+      },
+      {
+        "bytes": 924,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/prepare.py",
+        "sha256": "c8df7855ea87ff674df2ac085f3c26975b699f9a56f8f0e6761e67c45d880f54"
+      },
+      {
+        "bytes": 495,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/run.sh",
+        "sha256": "1cb0b6267317dc1e7f667776a4f431495166eadcfc6d98984363908882dd35fb"
+      },
+      {
+        "bytes": 3007,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/seal.py",
+        "sha256": "16c3cc1704f5440dec1e2533362566758a8a52c3704f8415198bde0b342bcfe4"
+      },
+      {
+        "bytes": 1909,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/select_exact.py",
+        "sha256": "1696fb6489bf9f6779d64bd5a4004279304573cfb4177a7e9f89460d49b870b0"
+      },
+      {
+        "bytes": 793,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/selection-anchor.json",
+        "sha256": "f8093228c2ad1cc550592fc787e63e3e69787699da3474414525a10fb13b9071"
+      },
+      {
+        "bytes": 6378,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/input-snapshot/scripts/validate.py",
+        "sha256": "ce55807f4e914bf2b5f8bb0b274aa212fac0d7bbf5d6693080960193a647dc2f"
+      },
+      {
+        "bytes": 2558,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/key-inputs.json",
+        "sha256": "93a1d7598a0bfe3be3f879cbf15ff48a05fb1f745ddd655396f10c74d2dd9887"
+      },
+      {
+        "bytes": 3283,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/owned-declarations.json",
+        "sha256": "6dd0474c49e29751642c1b4969f622a4e59a21dfd62604b7f82df9a0268ac105"
+      },
+      {
+        "bytes": 2356,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/logs/acceptance-01/stages.json",
+        "sha256": "889ac29acb2aab1f042c4e786c99a1be16d7eb3b0df3d352b0efeb3b88d8cff1"
+      },
+      {
+        "bytes": 3627,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/project/Section4Integration/Run1CharacterActual.lean",
+        "sha256": "794019328fa3a356e2a1f9fb78d822eb4931a2dbcd55ded003f06d3f9e873ce7"
+      },
+      {
+        "bytes": 35907983,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/reports/overlay.json",
+        "sha256": "3e5ebd12a1120b34da3bb4c33449dbbf06bfa56b5b12209925a05e4aaf86cf88"
+      },
+      {
+        "bytes": 32044588,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/reports/selected-input.json",
+        "sha256": "90a0ff28140c9ccb687ec500b8c1efe7a53a753fa5c42bdd2df007eb4e79b012"
+      },
+      {
+        "bytes": 435,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/anchor_selection.py",
+        "sha256": "b330ea23b0340f566623a86304bb3331a539088f3226bc09ddef9b89507cb90c"
+      },
+      {
+        "bytes": 949,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/check_parents.py",
+        "sha256": "dc803e3793d827528b11df62fb9a0ba3cf910b778affcf8055c1d5dce443c07e"
+      },
+      {
+        "bytes": 3261,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/contract.py",
+        "sha256": "c92a5728baabcfbcd7969b11c50fa9f1595bfb84592b854c06c90fb3f737852a"
+      },
+      {
+        "bytes": 651,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/env.sh",
+        "sha256": "9e7746f08ead21cdee11ee9108583ce7f90ef9b58c9a039ab47878cbbd867df5"
+      },
+      {
+        "bytes": 3060,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/evidence.py",
+        "sha256": "e13af5b908e944a7df6fb7f3b691b86b9811e89107f50f570e3d3c034139058c"
+      },
+      {
+        "bytes": 2123,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/formal_driver.sh",
+        "sha256": "91eea0f0c3be9a9aeb8c50efbccc6d67d9187d31a9a078e773b5b06ecb2d7565"
+      },
+      {
+        "bytes": 2035,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/guard.py",
+        "sha256": "46a927d00175ce02778dd46b27e1698fc47b07acfe822b3ec0c4900a0c6162b4"
+      },
+      {
+        "bytes": 44,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/modules.json",
+        "sha256": "0e38bbad4771fe8e10d8ad28360bc4f1a9fa1c3dc3335fcfb40997ed0d98eac7"
+      },
+      {
+        "bytes": 1965,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/parents.json",
+        "sha256": "68927c25fb85ac379c9920f60f9e05b6c9b1d509ab1eb1d67ce6047cb730d652"
+      },
+      {
+        "bytes": 924,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/prepare.py",
+        "sha256": "c8df7855ea87ff674df2ac085f3c26975b699f9a56f8f0e6761e67c45d880f54"
+      },
+      {
+        "bytes": 495,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/run.sh",
+        "sha256": "1cb0b6267317dc1e7f667776a4f431495166eadcfc6d98984363908882dd35fb"
+      },
+      {
+        "bytes": 3007,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/seal.py",
+        "sha256": "16c3cc1704f5440dec1e2533362566758a8a52c3704f8415198bde0b342bcfe4"
+      },
+      {
+        "bytes": 1909,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/select_exact.py",
+        "sha256": "1696fb6489bf9f6779d64bd5a4004279304573cfb4177a7e9f89460d49b870b0"
+      },
+      {
+        "bytes": 793,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/selection-anchor.json",
+        "sha256": "f8093228c2ad1cc550592fc787e63e3e69787699da3474414525a10fb13b9071"
+      },
+      {
+        "bytes": 6378,
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/scripts/validate.py",
+        "sha256": "ce55807f4e914bf2b5f8bb0b274aa212fac0d7bbf5d6693080960193a647dc2f"
+      }
+    ],
+    "grh_reached": true,
+    "inspector": "InspectRun1CharacterActual",
+    "later_cells_numerically_certified": 0,
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01/lib",
+    "modules": [
+      "Section4Integration.Run1CharacterActual"
+    ],
+    "owned_counts": {
+      "AuditRun1CharacterActual": 2,
+      "InspectRun1CharacterActual": 0,
+      "Section4Integration.Run1CharacterActual": 17
+    },
+    "remaining": [
+      "All four actual RestBounds fields and all five source-index-1 character groups are bounded.",
+      "Character cap is 5243825473367/1250000000000000; the actual principal estimate is not supplied by this module.",
+      "No complete additional source cell or SourceAnalyticBounds follows from this component alone."
+    ],
+    "replay_scope": "Actual-character consumer, all-owned audit and stored-owned inspector replayed with the unchanged checker. Exact selected private import closure is byte-identical to controller-approved formal parents and checked before/after; no unrelated full-tree scan or parent replay.",
+    "resource_limits": {
+      "address_space_gib": 16,
+      "cpu": "34-35",
+      "data_gib": 16,
+      "heap_mib": 12288,
+      "lean_threads": 2,
+      "nice": 10,
+      "running_available_gib": 256,
+      "stage_timeout_seconds": 600,
+      "start_available_gib": 512
+    },
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-character-actual01/formal01",
+    "schema": "run1-character-actual-selected-bundle-v1",
+    "sealed_utc": "2026-12-05T13:20:37Z",
+    "selected_library_exceptions": [],
+    "stages": [
+      {
+        "exit_code": 0,
+        "log_sha256": "db8eff13ec2f8717dfad372892722059e2a17db2ebc8c3bd05932d7da61b494a",
+        "max_rss_kib": 326108,
+        "min_sampled_mem_available_kib": 1258457956,
+        "seconds": 48.079,
+        "stage": "01-inputs-before",
+        "start_mem_available_kib": 1261826576
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "74c12455ceaed649b25c9360b7df0cb9225324f6c7e68a52d0b1c75eb3a965cd",
+        "max_rss_kib": 8670372,
+        "min_sampled_mem_available_kib": 1256998752,
+        "seconds": 12.061,
+        "stage": "02-compile-Run1CharacterActual",
+        "start_mem_available_kib": 1258585104
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "b54158d1197a0fb3517880b0a9e53332c751d5f3e9613c6579f5e1f93924e607",
+        "max_rss_kib": 8670492,
+        "min_sampled_mem_available_kib": 1255945228,
+        "seconds": 10.559,
+        "stage": "03-all-owned-audit",
+        "start_mem_available_kib": 1257646844
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "580e871828ee913557c8206e113d65028a33bad0a96585a649d03897970388b1",
+        "max_rss_kib": 8041960,
+        "min_sampled_mem_available_kib": 1257469096,
+        "seconds": 8.059,
+        "stage": "04-replay-Run1CharacterActual",
+        "start_mem_available_kib": 1259089540
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "82e618a0ba5653a75997b70ef479d63ecc8069b381368789d9efb7ba6d34b382",
+        "max_rss_kib": 8037920,
+        "min_sampled_mem_available_kib": 1255952364,
+        "seconds": 8.058,
+        "stage": "05-audit-replay",
+        "start_mem_available_kib": 1257762692
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "852ae4455b21a3c721ed5ebf0beff938f36681c7db47348234735b15197d2ab0",
+        "max_rss_kib": 10171328,
+        "min_sampled_mem_available_kib": 1255884156,
+        "seconds": 43.071,
+        "stage": "06-stored-owned-inspect",
+        "start_mem_available_kib": 1256301604
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "d138dcd3c392826110a95ff11e2ebc9476a1a9754aa68de7a36888c08912923a",
+        "max_rss_kib": 8041956,
+        "min_sampled_mem_available_kib": 1255598708,
+        "seconds": 8.059,
+        "stage": "07-inspector-replay",
+        "start_mem_available_kib": 1257545516
+      },
+      {
+        "exit_code": 0,
+        "log_sha256": "ccb5621410c7e304775e04d3805613485646ff7120dedc1df0ec233e094e594c",
+        "max_rss_kib": 363356,
+        "min_sampled_mem_available_kib": 1252675088,
+        "seconds": 48.078,
+        "stage": "08-inputs-after",
+        "start_mem_available_kib": 1256096656
+      }
+    ],
+    "status": "PASS"
+  }
+}

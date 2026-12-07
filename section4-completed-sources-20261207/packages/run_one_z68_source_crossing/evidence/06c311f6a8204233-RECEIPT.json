@@ -1,0 +1,94 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "06c311f6a8204233f215e80bf9a218722d5a55321aa975d254a80c3a1ad78b06",
+  "original_bytes": 3149,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-tail1115/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.RunOneZ68SourceCrossing",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/formal01",
+    "checked_at": "2026-12-05T00:58:32.938681+00:00",
+    "stages": [
+      {
+        "name": "compile-RunOneZ68SourceCrossing",
+        "exit": 0,
+        "log": "logs/compile-RunOneZ68SourceCrossing.log",
+        "log_sha256": "ec85a9c1c06df5014dc26cedf764fee216fb7db8fd2bcf9b1095cd67e279a18a"
+      },
+      {
+        "name": "audit-RunOneZ68SourceCrossing",
+        "exit": 0,
+        "log": "logs/audit-RunOneZ68SourceCrossing.log",
+        "log_sha256": "82b811c103fd110aea793d141613f6a4b396b8c7bdd0bedba6b4729a0759c992"
+      },
+      {
+        "name": "replay-RunOneZ68SourceCrossing",
+        "exit": 0,
+        "log": "logs/replay-RunOneZ68SourceCrossing.log",
+        "log_sha256": "8cc0e250409700a9afa086f05d5ce71e2851258988af7185103fc3fb6220381f"
+      },
+      {
+        "name": "replay-audit-RunOneZ68SourceCrossing",
+        "exit": 0,
+        "log": "logs/replay-audit-RunOneZ68SourceCrossing.log",
+        "log_sha256": "6497257913f19d288d32a1227918308c1e8d236ea30331d26edcfa42a3bd5ca8"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneZ68SourceCrossing",
+        "29"
+      ],
+      [
+        "AuditRunOneZ68SourceCrossing",
+        "0"
+      ],
+      [
+        "AuditRunOneCutoffWindows",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 584558 dependency records stable",
+    "dependency_manifest_sha256": "ec243c57c6fd70f48ba96079e28d23c9b39635661cd20095d7bbf93c4531946e",
+    "source_stability": "PASS",
+    "artifact_sha256": "7e75eb915e1df4d38623770f27c1110c6e934b1d9d19d54ef2e318dfb9bb39d3",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "ccbe9a554e3e80c151388ecd03cb2d959b016f7f9cb90dabfeab846773352e67",
+    "artifact_manifest_sha256": "99db50c4c86ff05e062988f9c960984b1e47db5d4336e2e69b7c44cfdb2eb6ce",
+    "parents_manifest_sha256": "e2fb2c8d3c0ac9957f0a267afbeb3f09ffc865e4d39cd6b2ed11e3f214e4ec20",
+    "parent_file_sets_sha256": "124ded4630bca7b49805b5b4e31cab9b3d14ef230b6821e1f75cb60a2dae456b",
+    "stage_manifest_sha256": "9c5925e2230db5c6c3546981dd233bc55d7492aca685cc018bdffebccfbfd175",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "strict_imported_owned_exporting": false,
+    "strict_imported_owned_modules": [
+      "Section4Integration.RunOneZ68SourceCrossing",
+      "AuditRunOneZ68SourceCrossing",
+      "AuditRunOneCutoffWindows"
+    ],
+    "new_owned_axioms": 0,
+    "resource_policy": {
+      "cpu_lane": [
+        34,
+        35
+      ],
+      "lock": "shared-dev-lane-3435.lock",
+      "address_space_gib": 16,
+      "heap_mib": 12288,
+      "threads": 2,
+      "start_headroom_gib": 512,
+      "runtime_headroom_gib": 256
+    },
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Actual source crossing of prime 67, including half-sifted-progression cost, exact Euler normalization and p-dividing-N case; no numerical cell budget.",
+    "endpoint_source_cells": 0
+  }
+}

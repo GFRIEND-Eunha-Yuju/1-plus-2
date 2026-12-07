@@ -1,0 +1,226 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "98598fca2aebfabae2c04692c52f3ad07902875a075dfeaac9808252e85e8a3a",
+  "original_bytes": 6367,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-conclusion01/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "additional_source_cells_added": 0,
+    "artifact_manifest_sha256": "6570a1341892692fc312b91e18bacce21858dc9de93abbf733c07668d046e9ca",
+    "candidate": "Section4Integration.FirstCellConclusion.firstCell_additive",
+    "checked_at": "2026-12-05T03:02:20.768193+00:00",
+    "environment_sha256": "e76290c2a97adf4121041e44459becead6fa5f9ef084fed3a817d14028a2ec09",
+    "full_table_source_analytic_bounds": false,
+    "module": "Section4Integration.FirstCellConclusion",
+    "overlay_manifest_sha256": "5519724e64e9a13b8f1b2b05653555660edc37ee97006cf67b4ec2ec5c36e8fe",
+    "owned_module_counts": {
+      "AuditFirstCellConclusion": "0",
+      "Section4Integration.FirstCellConclusion": "4"
+    },
+    "postcheck_sha256": "c5b29414fc1a62f387b8c1bf7ad6833642be1ad923660164048aef85d0f50fd5",
+    "precheck_sha256": "48bd2b79588a64a3d5135119058648c71239f759507b6a036dbf9cf1f5e578d8",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "replay_scope": "Main, audit and both imported source-bridge root modules in exact selected library; not full upstream closure replay. One LowerCounting interface-compatible theorem-proof substitution is explicitly recorded.",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-conclusion01/formal03",
+    "schema": "first-cell-conclusion-selected-environment-v1",
+    "scope": "First original paper cell only: Even N and 43 <= log N <= 345/8. Both analytic bounds are imported proved theorems, not caller budget assumptions.",
+    "selected_input_sha256": "d6f1eb7eabe53bb8aa31e31689d6311a374203d6a9f18080fdd43090aa8d1c30",
+    "selected_library_exceptions": [
+      {
+        "basis": "same non-theorem declarations and theorem types; no ordinary external use of omitted helpers; still requires target replay",
+        "left": "c495dca6c7330ee217ad1b849666c87fed7bf414514458b40d86c627783929e6",
+        "module": "ChenSections.LowerCounting",
+        "right": "25d5986255e7f2a5ad3bd267aa6b5f251c70d099569dd6e82948102454110eac"
+      }
+    ],
+    "selected_library_manifest_sha256": "b9daf1fb699471776ecccaea65502a4e6ac2d425ccb8e18c3c73c9eb2a53a871",
+    "source_cells_zero_based": [
+      0
+    ],
+    "source_manifest_sha256": "87c63a46cef53c5f27537eb495c72ec17f4feb7ec2b09c5a7f0911613c3f81d0",
+    "stages": [
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/FirstCellConclusion.olean",
+          "source/Section4Integration/FirstCellConclusion.lean"
+        ],
+        "exit": 0,
+        "log": "logs/compile.log",
+        "log_sha256": "7bafc549eb08925780e77a11c7bfb0b3bca337edd36ff2ff9edc3c958a2151c8",
+        "name": "compile",
+        "wall_seconds": 4.992
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/AuditFirstCellConclusion.olean",
+          "source/audit/AuditFirstCellConclusion.lean"
+        ],
+        "exit": 0,
+        "log": "logs/audit.log",
+        "log_sha256": "fcb0c6673db8f8b18a004d09a6e46af5c9e51ba7d4ca2e8bfff00bafb289427c",
+        "name": "audit",
+        "wall_seconds": 5.544
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "lean",
+          "-j2",
+          "-M12288",
+          "source/audit/InspectOwnedFirstCellConclusion.lean"
+        ],
+        "exit": 0,
+        "log": "logs/inspect.log",
+        "log_sha256": "41289ff13ac4e56a3cc4001e3a4d2bb4d92a12e1c37f20042c0273a569d2a700",
+        "name": "inspect",
+        "wall_seconds": 6.233
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.FirstCellConclusion"
+        ],
+        "exit": 0,
+        "log": "logs/replay.log",
+        "log_sha256": "d91722c72408783d637a48a75400cb7e6f3e913a8977b6673a3850d9ed5b218b",
+        "name": "replay",
+        "wall_seconds": 10.162
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "leanchecker",
+          "--verbose",
+          "AuditFirstCellConclusion"
+        ],
+        "exit": 0,
+        "log": "logs/replay-audit.log",
+        "log_sha256": "c413eff028f86e4a2fe8b09fdd7c98d35181a0c6f3e47145dba683fae42f9ddc",
+        "name": "replay-audit",
+        "wall_seconds": 10.415
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.FirstCellOrdinarySource"
+        ],
+        "exit": 0,
+        "log": "logs/replay-ordinary-bridge.log",
+        "log_sha256": "9e839ffb89613a1869d38d5b2a345717d23f1f0c63451ae46d06be0485ef1ca6",
+        "name": "replay-ordinary-bridge",
+        "wall_seconds": 10.023
+      },
+      {
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=15s",
+          "300",
+          "taskset",
+          "-c",
+          "34,35",
+          "nice",
+          "-n",
+          "15",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.FirstCellCompleteTriples"
+        ],
+        "exit": 0,
+        "log": "logs/replay-triples-bridge.log",
+        "log_sha256": "91077ca96752c92502ae1921c30d4b3f26b424b055d9cd53a63cc3572ed041ec",
+        "name": "replay-triples-bridge",
+        "wall_seconds": 10.255
+      }
+    ],
+    "status": "PASS"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "6b934189e61b62de2a112d4a29f3d37041eb68e049028e3d1a52fd7d0d69a8be",
+  "original_bytes": 843,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-tail1115/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.RunOneZ68SourceCrossing",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/formal01",
+    "receipt_sha256": "06c311f6a8204233f215e80bf9a218722d5a55321aa975d254a80c3a1ad78b06",
+    "files_fetched": 23,
+    "bytes_fetched": 46722,
+    "sources_verified": 10,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneZ68SourceCrossing",
+        "29"
+      ],
+      [
+        "AuditRunOneZ68SourceCrossing",
+        "0"
+      ],
+      [
+        "AuditRunOneCutoffWindows",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "4a97e59933135bde02a3d1cc1ae842972c9f30c3d585be5f08be9c1c72fdbafd",
+  "original_bytes": 8269,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_LAYERED_NEW_ONLY_WITH_DISCLOSED_INHERITED_PARENT_HISTORY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/run34-character-receive01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "components": {
+      "linear": {
+        "manifest": {
+          "bytes": 3049,
+          "path": "reports/linear/MANIFEST.json",
+          "sha256": "359120eec106a4fbb657e70903962fa90262700bff5b1adcacdbc8f45ab436a6"
+        },
+        "receipt": {
+          "bytes": 5664,
+          "path": "reports/linear/RECEIPT.json",
+          "sha256": "0c4f9a83ed74272d290522f9d20539119b16c70e33f640ba83f1a631085bfd53"
+        },
+        "status": "PASS_SIGNED_LINEAR_INTERFACE_ONLY_NEW_ONLY"
+      },
+      "run34": {
+        "manifest": {
+          "bytes": 4278,
+          "path": "reports/run34/MANIFEST.json",
+          "sha256": "dd2a10d7ada8ba1e53771b834b88e45ca31db308d3620ee0c8c2e1f52a2cb40e"
+        },
+        "receipt": {
+          "bytes": 9242,
+          "path": "reports/run34/RECEIPT.json",
+          "sha256": "888cd4ba24fbe13d1b9f6c4d3c3d0746d0d13abf6cf1a0f5e6d319ddff7746e9"
+        },
+        "status": "PASS_ORIGINAL_CHARACTER_BUDGETS_NEW_ONLY"
+      }
+    },
+    "counts": {
+      "compiler_runtime_companions": 2,
+      "complete_cell_increment": 0,
+      "linear_numeric_budget_increment": 0,
+      "new_lean_invocations": 0,
+      "new_replays": 0,
+      "original_character_budget_increment": 2,
+      "original_independent_exact_replays": 166,
+      "original_successful_compiles": 166,
+      "owned_declarations": 1342,
+      "owned_modules": 166,
+      "principal_increment": 0,
+      "private_owned": 8,
+      "safe_logical_roots": 1340,
+      "triples_increment": 0,
+      "unique_current_paths": 2202
+    },
+    "current_only_baseline_parts": [
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/ChenSections/LowerRowProofTrans.olean",
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean",
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean.server",
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean.private"
+    ],
+    "disclosures": {
+      "direct_boundary": {
+        "baseline_history_boundary": "ChenSections.LowerRowProofTrans and Mathlib.Data.Rat.BigOperators have no per-object historical SHA in the fixed small Run34/support packets. Their exact current loadable parts, routes and before/after hashes are measured, not called historical matches. Frozen-parent acceptance is inherited; no large dependency-list scan or retrospective parent certification is claimed.",
+        "extra_direct_imports": [
+          {
+            "current_parts": [
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/ChenSections/LowerRowProofTrans.olean"
+            ],
+            "historical_object_pin_available": false,
+            "module": "ChenSections.LowerRowProofTrans"
+          },
+          {
+            "current_parts": [
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean",
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean.server",
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Mathlib/Data/Rat/BigOperators.olean.private"
+            ],
+            "historical_object_pin_available": false,
+            "module": "Mathlib.Data.Rat.BigOperators"
+          },
+          {
+            "current_parts": [
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Section4Integration/FirstCellPrimeLogRational.olean"
+            ],
+            "historical_object_pin_available": true,
+            "module": "Section4Integration.FirstCellPrimeLogRational"
+          },
+          {
+            "current_parts": [
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/interval-reuse01/lib/Section4Integration/FirstCellSignedRational.olean"
+            ],
+            "historical_object_pin_available": true,
+            "module": "Section4Integration.FirstCellSignedRational"
+          }
+        ]
+      },
+      "history": {
+        "chunk_modules": 40,
+        "current_scope": "No Numeric objects, logs or large parent dependency manifests rescanned. Only fixed small receipt/provenance metadata checked.",
+        "decide_kernel_proofs": 400,
+        "historical_compile_time_source_SHA_attested": false,
+        "historical_dev_successes": 41,
+        "not_claimed": [
+          "No retrospective source pin at the historical DEV compile time",
+          "165 Run34 replays do not replay or upgrade 41 Numeric parents",
+          "No full recursive parent hash or replay"
+        ],
+        "numeric_independent_replays": 0,
+        "numeric_modules": 41,
+        "numeric_recompiles": 0,
+        "old_acceptance": "Intake source/object hashes and mtimes, 400 re-elaborated source types, all-owned axiom/stored-body audit; NOT independent Numeric replay.",
+        "parent_replay_scope": "68 non-Numeric owned mathematical modules plus the audit and zero-declaration inspector are covered: 12 old complete CLI stages, 2 observed completed subtargets in the failed async prefix stage, 1 preserved exact retry, and 53 new exact mathematical replays plus audit/inspector. The failed stage itself stays FAIL. Parent imports are recursively loaded; no --fresh or complete parent-closure replay is claimed. Numeric modules are retained, not recompiled/replayed.",
+        "provenance_statement": "41 DEV compile successes: current 40 chunk sources contain 400 decide +kernel proofs, followed by a Numeric aggregation module. Historical compile logs record lean -j2 -M12288 and exit 0; no historical compile-time source hash is claimed where absent. Intake hashes/mtimes, 400 re-elaborated source types, owned axiom/body audit are retained; zero Numeric recompiles or independent replay this acceptance.",
+        "small_pins": {
+          "history-SMALL-RECEIPT.json": "3475983b0b274ea1aa09d33f0bf7a5884a9c794ca994c29df91fc9df1eb30710",
+          "history-numeric-level.json": "6d29ea9f5d183b0d32a8c3b8de5137bf12b8229d623a612d3b75fc287527aee1",
+          "history-resume-provenance.json": "3117e1b07b34af6e5cba31f98cb56e8510c65170c42a27ceaa6ee39e6afbf672"
+        },
+        "status": "INHERITED_HISTORY_ONLY_NOT_UPGRADED"
+      }
+    },
+    "historical_SHA_matches": 2198,
+    "resource": {
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "conflicts": [],
+      "cpus": [
+        124,
+        125
+      ],
+      "ended_unix": 1796488716.6150784,
+      "error": null,
+      "global_maximum_used_fraction": 0.8,
+      "hostname": "ZhangLabCQMU-3",
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run34-character-receive01/lane124-125.lock",
+      "maximum_observed_used_fraction": 0.09350628442847675,
+      "maximum_rss_kib": 39936,
+      "memory_usage_definition": "(MemTotal - MemAvailable) / MemTotal",
+      "minimum_available_kib": 1197095948,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "nice": 10,
+      "pid": 1060085,
+      "runtime_minimum_gib": 256,
+      "samples": 4414,
+      "seconds": 1.463031,
+      "started_unix": 1796488715.1520557,
+      "startup": {
+        "available_kib": 1198317316,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_gib": 320,
+      "status": "PASS"
+    },
+    "schema": "independent-controller-layered-new-only-v1",
+    "scope": "Review the two supplied small manifests, fixed receipts, original source/compile/replay/audit evidence and 2202 exact current paths before/after. Do not run Lean or recursively enumerate/hash/replay any frozen parent tree.",
+    "status": "PASS_LAYERED_NEW_ONLY_WITH_DISCLOSED_INHERITED_PARENT_HISTORY",
+    "tests": {
+      "count": 101,
+      "negative": 79,
+      "positive": 22
+    },
+    "verification_command": "python3 -B scripts/verify_new_only.py accept01",
+    "verifier": {
+      "bytes": 36646,
+      "path": "scripts/verify_new_only.py",
+      "sha256": "0514e911aae725e27d592f38076cf863c03bdecbbdd70c4ed8ef118884b25a29"
+    }
+  }
+}

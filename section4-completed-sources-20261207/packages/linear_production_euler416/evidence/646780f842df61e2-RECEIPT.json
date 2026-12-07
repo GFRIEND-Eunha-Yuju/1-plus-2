@@ -1,0 +1,368 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "646780f842df61e24f4773fd2a629bd7e41704e03438c21117d3d8f6123bd48f",
+  "original_bytes": 14922,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/production-euler416-collection/euler416-acceptance01-small/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "address_space_limit_kib": 16777216,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "body_graph_constants": 227180,
+    "claim": "Actual fixed-top416 Euler and source mass lower bounds, rational exp/log scale, and normalized all-N main lowerFee <=184550 times the genuine scaled selector count. No count budget premise.",
+    "completed_cst": "2026-12-05T15:18:18.310694+08:00",
+    "dependencies_rebuilt": 0,
+    "dependency_files_pinned": 50200,
+    "dependency_manifest": {
+      "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/reports/acceptance01/dependency-pins-before.json",
+      "sha256": "242200e64ca28bcfe87f41fa5b59af3a61c9ca1fbd766dba316303317d740927"
+    },
+    "elapsed_seconds": 162.34,
+    "four_phase_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/reports/acceptance01/STATUS.json",
+    "full_receipt_sha256": "bcefa8ce6be4f0bf0681d54b83c2e9fc202973ed867f36bb86378143fcfa81e9",
+    "grh_reached": true,
+    "heap_limit_mib": 12288,
+    "imported_modules_pinned": 13136,
+    "legacy_grh_reached": false,
+    "lib": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/lib",
+    "modules": [
+      "Section4Integration.LinearProductionEulerCertificate",
+      "Section4Integration.LinearProductionEuler416",
+      "Section4Integration.LinearProductionEulerSource",
+      "Section4Integration.LinearProductionScale2173",
+      "Section4Integration.LinearProductionMainFee2173"
+    ],
+    "numerical_cells_certified": 0,
+    "owned_per_module": {
+      "AuditLinearProductionEuler": 2,
+      "Section4Integration.LinearProductionEuler416": 13,
+      "Section4Integration.LinearProductionEulerCertificate": 10,
+      "Section4Integration.LinearProductionEulerSource": 4,
+      "Section4Integration.LinearProductionMainFee2173": 11,
+      "Section4Integration.LinearProductionScale2173": 5
+    },
+    "parents": [
+      {
+        "name": "actual-input80",
+        "receipt": "e2478a2d4f0890f3f2c9a56a3a4a2385138cc7acf8a49863d1ee71a9380f888f",
+        "root": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80",
+        "status": "0db1bbf3795c74441db6f3b3f81aeb62da8a55a15a29eeeb203c949e18b82f6d",
+        "tag": "acceptance03"
+      },
+      {
+        "name": "sharp-count80",
+        "receipt": "aa9b5639c04f08a8661df96a8f5748b047c98802425467f7d6e9062aaca81b75",
+        "root": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/sharp-count80",
+        "status": "becfea09a6bf9e3448d4c71446c8178187b02a9ff820533150dac2cb40468bc4",
+        "tag": "acceptance01"
+      }
+    ],
+    "proof_ranges": {
+      "actual_main_fee_multiplier": 184550,
+      "cutoff": "exp 416",
+      "euler_inverse_upper": [
+        "581020499",
+        "1000000"
+      ],
+      "euler_lower": [
+        "1721109671799105607448",
+        "1000000000000000000000000"
+      ],
+      "exponential_ratio_upper": [
+        "135336",
+        "1000000"
+      ],
+      "fixed_top": 416,
+      "log_N": [
+        4350,
+        4400
+      ],
+      "main_capacity": 2173
+    },
+    "remaining": [
+      "The genuine mainScaledCount2173 is not yet bounded by a certified production integer row.",
+      "Complete half-middle, ALL-square, deletion/additive ledger and original paper-cell budget payment remain; accepted gap416 is not imported or replayed here."
+    ],
+    "selected_dependencies_stable": true,
+    "selected_parent_evidence": {
+      "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/reports/acceptance01/selected-parent-evidence.json",
+      "sha256": "fff1ad71fee2acb1835ad82ec8b313bf7de6bdb9d6dd44ec40c1ff7e828f04b2"
+    },
+    "source_stable": true,
+    "stages": [
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/ListLinearProductionEulerImports.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/00-parent-imports.log",
+        "maximum_rss_kib": 8732396,
+        "minimum_mem_available_kib": 1252729244,
+        "phase": null,
+        "seconds": 4.507,
+        "sha256": "61a945952fcbff91d9d8ff194d9e8ce2121ca2c7466d0a629b1697c743f403c7",
+        "stage": "00-parent-imports"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionEulerCertificate.olean",
+          "project/Section4Integration/LinearProductionEulerCertificate.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/01-compile-LinearProductionEulerCertificate.log",
+        "maximum_rss_kib": 8228220,
+        "minimum_mem_available_kib": 1251589156,
+        "phase": 1,
+        "seconds": 4.807,
+        "sha256": "454f4e151820d8cb7e3224fcd6c1ec6c0e6f9874afb36b5ee8d4783880eb4fc2",
+        "stage": "01-compile-LinearProductionEulerCertificate"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionEuler416.olean",
+          "project/Section4Integration/LinearProductionEuler416.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/01-compile-LinearProductionEuler416.log",
+        "maximum_rss_kib": 8287672,
+        "minimum_mem_available_kib": 1251286444,
+        "phase": 1,
+        "seconds": 5.107,
+        "sha256": "31c3702eb31976f419fe2fcab60837ea41ff1558f0c7de721c8259ac014827a4",
+        "stage": "01-compile-LinearProductionEuler416"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionEulerSource.olean",
+          "project/Section4Integration/LinearProductionEulerSource.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/01-compile-LinearProductionEulerSource.log",
+        "maximum_rss_kib": 8748260,
+        "minimum_mem_available_kib": 1252704376,
+        "phase": 1,
+        "seconds": 4.808,
+        "sha256": "9186d58eb0d2d795e98ae4acccdd78161263c67ca555cea0a8c07d414f5fa6b1",
+        "stage": "01-compile-LinearProductionEulerSource"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionScale2173.olean",
+          "project/Section4Integration/LinearProductionScale2173.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/01-compile-LinearProductionScale2173.log",
+        "maximum_rss_kib": 8755092,
+        "minimum_mem_available_kib": 1249784224,
+        "phase": 1,
+        "seconds": 5.108,
+        "sha256": "873cb2d5c3723f7caa8b2b194f532b04fe5be9b8d6f720300ccaaa27163102ce",
+        "stage": "01-compile-LinearProductionScale2173"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionMainFee2173.olean",
+          "project/Section4Integration/LinearProductionMainFee2173.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/01-compile-LinearProductionMainFee2173.log",
+        "maximum_rss_kib": 8758676,
+        "minimum_mem_available_kib": 1247609980,
+        "phase": 1,
+        "seconds": 5.108,
+        "sha256": "e623ee8e69421cefe463aa1de4c604ac397cf1794cdcd6fe5337fbc726f4fe46",
+        "stage": "01-compile-LinearProductionMainFee2173"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/AuditLinearProductionEuler.olean",
+          "audit/AuditLinearProductionEuler.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/02-compile-audit.log",
+        "maximum_rss_kib": 8733680,
+        "minimum_mem_available_kib": 1250549920,
+        "phase": 2,
+        "seconds": 4.507,
+        "sha256": "be68d578019eb116fd6edfde6e1c0054cc8c967bccd143b1040b2d87c69b465f",
+        "stage": "02-compile-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/CheckLinearProductionEuler.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/02-owned-recursive-audit.log",
+        "maximum_rss_kib": 10191728,
+        "minimum_mem_available_kib": 1250458212,
+        "phase": 2,
+        "seconds": 37.539,
+        "sha256": "da05eee41a42e2b2584e7b2d6aa4439c81b00d9b43637eaee47796ea7767e07c",
+        "stage": "02-owned-recursive-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionEulerCertificate"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/03-replay-LinearProductionEulerCertificate.log",
+        "maximum_rss_kib": 7645528,
+        "minimum_mem_available_kib": 1251677844,
+        "phase": 3,
+        "seconds": 8.111,
+        "sha256": "1cafd980ab3522cd9c5656d036895a66d3b4599549fc08c361af8d701c74e083",
+        "stage": "03-replay-LinearProductionEulerCertificate"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionEuler416"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/03-replay-LinearProductionEuler416.log",
+        "maximum_rss_kib": 7707016,
+        "minimum_mem_available_kib": 1253132608,
+        "phase": 3,
+        "seconds": 8.213,
+        "sha256": "7bfff0f93415bde66692ec8788beeb8976ce7a5c1bb4600b23e1f7a30bd6d25f",
+        "stage": "03-replay-LinearProductionEuler416"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionEulerSource"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/03-replay-LinearProductionEulerSource.log",
+        "maximum_rss_kib": 8111788,
+        "minimum_mem_available_kib": 1250642168,
+        "phase": 3,
+        "seconds": 7.81,
+        "sha256": "15811aa1cf14933cb892f95f1a81650461ca076d2ce62e9aa88a5adee9de1458",
+        "stage": "03-replay-LinearProductionEulerSource"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionScale2173"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/03-replay-LinearProductionScale2173.log",
+        "maximum_rss_kib": 8111992,
+        "minimum_mem_available_kib": 1253013536,
+        "phase": 3,
+        "seconds": 7.811,
+        "sha256": "502d284f03104f58f4b8bb6ec31362f446fd6094550045f8fc98907bcff9cef9",
+        "stage": "03-replay-LinearProductionScale2173"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionMainFee2173"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/03-replay-LinearProductionMainFee2173.log",
+        "maximum_rss_kib": 8111380,
+        "minimum_mem_available_kib": 1251496740,
+        "phase": 3,
+        "seconds": 7.811,
+        "sha256": "111d62d95b5e1bdccabd26851994a798484bbb26d3fce9bc5bc8929924ce90de",
+        "stage": "03-replay-LinearProductionMainFee2173"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "AuditLinearProductionEuler"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/logs/acceptance01/04-audit-replay.log",
+        "maximum_rss_kib": 8107260,
+        "minimum_mem_available_kib": 1250878124,
+        "phase": 4,
+        "seconds": 7.811,
+        "sha256": "448f9b469ddcf9bbc524c9b49a9ac17a3152d1cb201c015177d16c745888c103",
+        "stage": "04-audit-replay"
+      }
+    ],
+    "status": "PASS",
+    "total_owned": 45,
+    "utc": "2026-12-05T07:18:18.310671+00:00",
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  }
+}

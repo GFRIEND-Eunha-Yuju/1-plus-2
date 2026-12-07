@@ -1,0 +1,1167 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b5d7fc9fc4ecf4c08c0c084b7539d72e936ea3ad4fb2bb64cbf822ac2439030a",
+  "original_bytes": 53645,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_ORIGINAL_ORDINARY_DOWNRANGE1986_1989",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/highrange06/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "auxiliary_level_offset": 3,
+    "body_graph_constants": 272330,
+    "cells": [
+      {
+        "capacity": 1537,
+        "cell": "⟨788480, 798720, 238164307, 215444651, 1, 1⟩",
+        "error_coefficient": 33875,
+        "euler_integer": 2435311651735682808205,
+        "fee_coefficient": 21680,
+        "gap_integer": 1105142437,
+        "hi": 3120,
+        "index": 1986,
+        "level_offset": 3,
+        "lo": 3080,
+        "main_integer": 93652229446667,
+        "margin": "41156863747077687/500000000000000000000000",
+        "margin_decimal": 8.231372749415538e-08,
+        "ordinary_theorem": "Section4Integration.HighRange06.Cell1986.original_cell1986_ordinary",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 147, 508, 1, false, false, [⟨49, 100, 754, 251⟩]⟩",
+        "target": 238164307,
+        "top": 294,
+        "triples": 215444651,
+        "units_sum": 760727295780,
+        "y": 1016
+      },
+      {
+        "capacity": 1557,
+        "cell": "⟨798720, 808960, 239462978, 216171894, 1, 1⟩",
+        "error_coefficient": 34800,
+        "euler_integer": 2402622904295794011944,
+        "fee_coefficient": 22272,
+        "gap_integer": 1113925035,
+        "hi": 3160,
+        "index": 1987,
+        "level_offset": 3,
+        "lo": 3120,
+        "main_integer": 88594871384301,
+        "margin": "2728218475826325199/1000000000000000000000000",
+        "margin_decimal": 2.7282184758263253e-06,
+        "ordinary_theorem": "Section4Integration.HighRange06.Cell1987.original_cell1987_ordinary",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 149, 514, 1, false, false, [⟨49, 100, 764, 254⟩]⟩",
+        "target": 239462978,
+        "top": 298,
+        "triples": 216171894,
+        "units_sum": 759417285645,
+        "y": 1028
+      },
+      {
+        "capacity": 1577,
+        "cell": "⟨808960, 819200, 238750332, 215000782, 1, 1⟩",
+        "error_coefficient": 35700,
+        "euler_integer": 2370800083962309030848,
+        "fee_coefficient": 22848,
+        "gap_integer": 1122596995,
+        "hi": 3200,
+        "index": 1988,
+        "level_offset": 3,
+        "lo": 3160,
+        "main_integer": 83925621682661,
+        "margin": "8842276305929002299/1000000000000000000000000",
+        "margin_decimal": 8.842276305929003e-06,
+        "ordinary_theorem": "Section4Integration.HighRange06.Cell1988.original_cell1988_ordinary",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 151, 521, 1, false, false, [⟨49, 100, 774, 257⟩]⟩",
+        "target": 238750332,
+        "top": 302,
+        "triples": 215000782,
+        "units_sum": 760115232584,
+        "y": 1042
+      },
+      {
+        "capacity": 1597,
+        "cell": "⟨819200, 829440, 238054650, 213904565, 1, 1⟩",
+        "error_coefficient": 36650,
+        "euler_integer": 2339809232808945095150,
+        "fee_coefficient": 23456,
+        "gap_integer": 1131148194,
+        "hi": 3240,
+        "index": 1989,
+        "level_offset": 3,
+        "lo": 3200,
+        "main_integer": 79606859859143,
+        "margin": "14214424586162409049/1000000000000000000000000",
+        "margin_decimal": 1.4214424586162408e-05,
+        "ordinary_theorem": "Section4Integration.HighRange06.Cell1989.original_cell1989_ordinary",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 153, 528, 1, false, false, [⟨49, 100, 784, 261⟩]⟩",
+        "target": 238054650,
+        "top": 306,
+        "triples": 213904565,
+        "units_sum": 760797069790,
+        "y": 1056
+      }
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "complete_increment": 0,
+    "controller_verifications": [
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/actual416-original-cell-review/reports/CONTROLLER-VERIFICATION.json",
+      "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/count416-review01/reports/CONTROLLER-VERIFICATION.json"
+    ],
+    "count_capacity": 2173,
+    "cutoff_or_budget_changes": false,
+    "diagnostics": [
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1986Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1987Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1988Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1989Certificate",
+        "phase": "compile"
+      }
+    ],
+    "direct_imports": 23,
+    "file_declaration_occurrences": 381,
+    "filtered_audit_rel": "logs/audit-downrange1986_1989-01/compile.filtered.log",
+    "fixed_top": 416,
+    "free_count_or_fee_budget_premises": false,
+    "full_audit_log_remote": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/compile.log",
+    "full_audit_log_sha256": "12d199e4d6b1a4ac729750cab9d9ad74af933ac28f9863126add04aaad48ab99",
+    "full_parent_manifest_downloads": 0,
+    "full_selected_imports_remote": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/reports/selected-imports-downrange1986_1989.tsv",
+    "full_selected_imports_sha256": "c81773561d3ea7dc614a2cc8b2c0521954d429bc695e09ce1609e076f5c496fe",
+    "inherited_extension_receipts": [
+      "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/reports/acceptance01/RECEIPT.json",
+      "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-base2010/RECEIPT.json",
+      "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-downrange1994_2009/RECEIPT.json",
+      "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/reports/acceptance-downrange1990_1993/RECEIPT.json"
+    ],
+    "legacy_grh_reached": false,
+    "mathematical_modules": 17,
+    "modules": [
+      {
+        "module": "Section4Integration.HighRange06Stage294",
+        "object_bytes": 27360,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage294.olean",
+        "object_sha256": "df8ae2e0771421d1a64ad558ab58c3b89a07f9510f94a3a1b4ba036f2527af1b",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1067032768,
+            "module": "Section4Integration.HighRange06Stage294",
+            "nice": 10,
+            "object_sha256": "df8ae2e0771421d1a64ad558ab58c3b89a07f9510f94a3a1b4ba036f2527af1b",
+            "peak_rss_kib": 9252092,
+            "peak_vms_kib": 15854628,
+            "phase": "compile",
+            "pid": 707731,
+            "seconds": 25.273,
+            "source_sha256": "570f1597a3d796edd2c2e7bcf3d3afbb80f08056268e0583f8bc1c26f99abfbf",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:24:51.649441+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "f1409adebd0d01488ea40b18aaa7fb90b0d71eb64cc789c6ffe78ae7cf1a197a",
+            "minimum_mem_available_kib": 1069714596,
+            "module": "Section4Integration.HighRange06Stage294",
+            "nice": 10,
+            "object_sha256": "df8ae2e0771421d1a64ad558ab58c3b89a07f9510f94a3a1b4ba036f2527af1b",
+            "peak_rss_kib": 8659116,
+            "peak_vms_kib": 15733884,
+            "phase": "replay",
+            "pid": 713976,
+            "seconds": 114.797,
+            "source_sha256": "570f1597a3d796edd2c2e7bcf3d3afbb80f08056268e0583f8bc1c26f99abfbf",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:46.447078+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage294.lean",
+        "source_rel": "project/Section4Integration/HighRange06Stage294.lean",
+        "source_sha256": "570f1597a3d796edd2c2e7bcf3d3afbb80f08056268e0583f8bc1c26f99abfbf",
+        "tag": "run01-HighRange06Stage294"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1986Certificate",
+        "object_bytes": 3785824,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Certificate.olean",
+        "object_sha256": "ef1d16d6e0e3f4a789bf92ee16f267cb128c6f6166a08d37a7d4b3a7a7e8c185",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "39a2327f7c7bf8e8942c884d95fb1ff25ffa76625a4e5ac83766248ec992818c",
+            "minimum_mem_available_kib": 1066518696,
+            "module": "Section4Integration.HighRange06Cell1986Certificate",
+            "nice": 10,
+            "object_sha256": "ef1d16d6e0e3f4a789bf92ee16f267cb128c6f6166a08d37a7d4b3a7a7e8c185",
+            "peak_rss_kib": 9352372,
+            "peak_vms_kib": 15920204,
+            "phase": "compile",
+            "pid": 744991,
+            "seconds": 37.601,
+            "source_sha256": "5a303c549431d42a107940f00b88fff87b4edf21b62ef269da235b32cb0db0f9",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:27:24.643797+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "ff00ea41792302de19684edaed574eef44f9707b0540c463e0991d847fbb851c",
+            "minimum_mem_available_kib": 1057157936,
+            "module": "Section4Integration.HighRange06Cell1986Certificate",
+            "nice": 10,
+            "object_sha256": "ef1d16d6e0e3f4a789bf92ee16f267cb128c6f6166a08d37a7d4b3a7a7e8c185",
+            "peak_rss_kib": 8677488,
+            "peak_vms_kib": 15737452,
+            "phase": "replay",
+            "pid": 754206,
+            "seconds": 97.713,
+            "source_sha256": "5a303c549431d42a107940f00b88fff87b4edf21b62ef269da235b32cb0db0f9",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:29:02.357355+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Certificate.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1986Certificate.lean",
+        "source_sha256": "5a303c549431d42a107940f00b88fff87b4edf21b62ef269da235b32cb0db0f9",
+        "tag": "run01-HighRange06Cell1986Certificate"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1986Data",
+        "object_bytes": 103040,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Data.olean",
+        "object_sha256": "12a6fd97eafbd8db3a5cea258265ae52429bfd79de0e532d6156e2b167f37051",
+        "phases": {
+          "compile": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1067037368,
+            "module": "Section4Integration.HighRange06Cell1986Data",
+            "nice": 10,
+            "object_sha256": "12a6fd97eafbd8db3a5cea258265ae52429bfd79de0e532d6156e2b167f37051",
+            "peak_rss_kib": 3534888,
+            "peak_vms_kib": 6258164,
+            "phase": "compile",
+            "pid": 707737,
+            "seconds": 11.676,
+            "source_sha256": "adc4fd7654545827151160facc7e2fa8e4c9706f30a9736a314f2567f8b849c7",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:24:38.134340+00:00"
+          },
+          "replay": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "7501ce801b02bf2e80f2e4a0b66347a7ca2762e4a87292f6a167fa3a051dd159",
+            "minimum_mem_available_kib": 1067334200,
+            "module": "Section4Integration.HighRange06Cell1986Data",
+            "nice": 10,
+            "object_sha256": "12a6fd97eafbd8db3a5cea258265ae52429bfd79de0e532d6156e2b167f37051",
+            "peak_rss_kib": 3142544,
+            "peak_vms_kib": 6235824,
+            "phase": "replay",
+            "pid": 711049,
+            "seconds": 100.213,
+            "source_sha256": "adc4fd7654545827151160facc7e2fa8e4c9706f30a9736a314f2567f8b849c7",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:18.347726+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Data.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1986Data.lean",
+        "source_sha256": "adc4fd7654545827151160facc7e2fa8e4c9706f30a9736a314f2567f8b849c7",
+        "tag": "run01-HighRange06Cell1986Data"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1986Final",
+        "object_bytes": 549496,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Final.olean",
+        "object_sha256": "2f42e9a2ea956cb2269b2478c764730d8cd09c413292da4b99833e70f57df530",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1060694508,
+            "module": "Section4Integration.HighRange06Cell1986Final",
+            "nice": 10,
+            "object_sha256": "2f42e9a2ea956cb2269b2478c764730d8cd09c413292da4b99833e70f57df530",
+            "peak_rss_kib": 9336164,
+            "peak_vms_kib": 15885492,
+            "phase": "compile",
+            "pid": 778080,
+            "seconds": 41.595,
+            "source_sha256": "2a39b8a48fe160036dad750e1893fa58d65aa05fd637bdc22231240ea29591ab",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:29:44.736901+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "54f83c66d9dd9842606869fb51a05ca9b765d0dc7b96b72c46f4dc1c031bb34d",
+            "minimum_mem_available_kib": 1068338644,
+            "module": "Section4Integration.HighRange06Cell1986Final",
+            "nice": 10,
+            "object_sha256": "2f42e9a2ea956cb2269b2478c764730d8cd09c413292da4b99833e70f57df530",
+            "peak_rss_kib": 8697024,
+            "peak_vms_kib": 15765284,
+            "phase": "replay",
+            "pid": 789135,
+            "seconds": 116.801,
+            "source_sha256": "2a39b8a48fe160036dad750e1893fa58d65aa05fd637bdc22231240ea29591ab",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:41.538352+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Final.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1986Final.lean",
+        "source_sha256": "2a39b8a48fe160036dad750e1893fa58d65aa05fd637bdc22231240ea29591ab",
+        "tag": "run01-HighRange06Cell1986Final"
+      },
+      {
+        "module": "Section4Integration.HighRange06Stage298",
+        "object_bytes": 30272,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage298.olean",
+        "object_sha256": "d692b159b4262ea2721c20cd81bdcdab1e4ab4a31f5bba6ec1920fcda02407e3",
+        "phases": {
+          "compile": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1067021172,
+            "module": "Section4Integration.HighRange06Stage298",
+            "nice": 10,
+            "object_sha256": "d692b159b4262ea2721c20cd81bdcdab1e4ab4a31f5bba6ec1920fcda02407e3",
+            "peak_rss_kib": 9253976,
+            "peak_vms_kib": 15920104,
+            "phase": "compile",
+            "pid": 707740,
+            "seconds": 24.169,
+            "source_sha256": "14e6fb314c868a1a638ef4339700440b5e8ac11d0d074963ab4a7850bfc71932",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:24:50.643125+00:00"
+          },
+          "replay": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "6a002946b19d19c0f1a976abeae023cf174ee58ad2a2bdd5f30b94471b0b903d",
+            "minimum_mem_available_kib": 1069655840,
+            "module": "Section4Integration.HighRange06Stage298",
+            "nice": 10,
+            "object_sha256": "d692b159b4262ea2721c20cd81bdcdab1e4ab4a31f5bba6ec1920fcda02407e3",
+            "peak_rss_kib": 8666592,
+            "peak_vms_kib": 15733864,
+            "phase": "replay",
+            "pid": 713889,
+            "seconds": 111.722,
+            "source_sha256": "14e6fb314c868a1a638ef4339700440b5e8ac11d0d074963ab4a7850bfc71932",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:42.365439+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage298.lean",
+        "source_rel": "project/Section4Integration/HighRange06Stage298.lean",
+        "source_sha256": "14e6fb314c868a1a638ef4339700440b5e8ac11d0d074963ab4a7850bfc71932",
+        "tag": "run01-HighRange06Stage298"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1987Certificate",
+        "object_bytes": 3821408,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Certificate.olean",
+        "object_sha256": "43ffc6125827142519efb99e3e5745d7518059fee46a0f0c9671a1a7fc7624de",
+        "phases": {
+          "compile": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "e20b4df9c3a72699a8a5e0722823963cc2525346732e32c370b95085c9596c8f",
+            "minimum_mem_available_kib": 1067696904,
+            "module": "Section4Integration.HighRange06Cell1987Certificate",
+            "nice": 10,
+            "object_sha256": "43ffc6125827142519efb99e3e5745d7518059fee46a0f0c9671a1a7fc7624de",
+            "peak_rss_kib": 9345168,
+            "peak_vms_kib": 15920208,
+            "phase": "compile",
+            "pid": 743723,
+            "seconds": 33.604,
+            "source_sha256": "33aecc6109466525b07b15e1fb4a0a2e8c6dbc5985fab489625523873d00deb9",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:27:16.745254+00:00"
+          },
+          "replay": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "894d24babbe348d8d729842f816b6b0312ceb00d13e57e972ad263e20aad1d86",
+            "minimum_mem_available_kib": 1056923772,
+            "module": "Section4Integration.HighRange06Cell1987Certificate",
+            "nice": 10,
+            "object_sha256": "43ffc6125827142519efb99e3e5745d7518059fee46a0f0c9671a1a7fc7624de",
+            "peak_rss_kib": 8685896,
+            "peak_vms_kib": 15737652,
+            "phase": "replay",
+            "pid": 752695,
+            "seconds": 123.902,
+            "source_sha256": "33aecc6109466525b07b15e1fb4a0a2e8c6dbc5985fab489625523873d00deb9",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:29:20.648045+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Certificate.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1987Certificate.lean",
+        "source_sha256": "33aecc6109466525b07b15e1fb4a0a2e8c6dbc5985fab489625523873d00deb9",
+        "tag": "run01-HighRange06Cell1987Certificate"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1987Data",
+        "object_bytes": 102904,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Data.olean",
+        "object_sha256": "fef547dd430650264a6323c573436c71b4cfbc54da28392a1ad1ff050c20098b",
+        "phases": {
+          "compile": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1067002884,
+            "module": "Section4Integration.HighRange06Cell1987Data",
+            "nice": 10,
+            "object_sha256": "fef547dd430650264a6323c573436c71b4cfbc54da28392a1ad1ff050c20098b",
+            "peak_rss_kib": 3543300,
+            "peak_vms_kib": 6250032,
+            "phase": "compile",
+            "pid": 707734,
+            "seconds": 11.691,
+            "source_sha256": "004e283a4899a4e58a2acf247609801302c2542ea6575a0d0c6d1d3376d0ac54",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:24:38.137456+00:00"
+          },
+          "replay": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "ad85578700d66ed74f57100b117d758d79562c1b1c3af734746b6509ef5c5919",
+            "minimum_mem_available_kib": 1067354680,
+            "module": "Section4Integration.HighRange06Cell1987Data",
+            "nice": 10,
+            "object_sha256": "fef547dd430650264a6323c573436c71b4cfbc54da28392a1ad1ff050c20098b",
+            "peak_rss_kib": 3142592,
+            "peak_vms_kib": 6235864,
+            "phase": "replay",
+            "pid": 711050,
+            "seconds": 98.232,
+            "source_sha256": "004e283a4899a4e58a2acf247609801302c2542ea6575a0d0c6d1d3376d0ac54",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:16.369843+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Data.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1987Data.lean",
+        "source_sha256": "004e283a4899a4e58a2acf247609801302c2542ea6575a0d0c6d1d3376d0ac54",
+        "tag": "run01-HighRange06Cell1987Data"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1987Final",
+        "object_bytes": 546504,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Final.olean",
+        "object_sha256": "03c6ca4cde9566725738ecad43d68437a18548689422add8568ce6f1e5c45190",
+        "phases": {
+          "compile": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1060712116,
+            "module": "Section4Integration.HighRange06Cell1987Final",
+            "nice": 10,
+            "object_sha256": "03c6ca4cde9566725738ecad43d68437a18548689422add8568ce6f1e5c45190",
+            "peak_rss_kib": 9338608,
+            "peak_vms_kib": 15951004,
+            "phase": "compile",
+            "pid": 782635,
+            "seconds": 37.594,
+            "source_sha256": "08ef9911fd46de530b6b419a5631ef3520877ccf4bbac376c2b5a5215ac56515",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:29:58.746877+00:00"
+          },
+          "replay": {
+            "affinity": [
+              72,
+              73
+            ],
+            "exit": 0,
+            "log_sha256": "a1f29635cb62f5e68f0deb2290000b75a619805c48d66b9d1a431e3e21f7227e",
+            "minimum_mem_available_kib": 1065034556,
+            "module": "Section4Integration.HighRange06Cell1987Final",
+            "nice": 10,
+            "object_sha256": "03c6ca4cde9566725738ecad43d68437a18548689422add8568ce6f1e5c45190",
+            "peak_rss_kib": 8698912,
+            "peak_vms_kib": 15765308,
+            "phase": "replay",
+            "pid": 793610,
+            "seconds": 108.294,
+            "source_sha256": "08ef9911fd46de530b6b419a5631ef3520877ccf4bbac376c2b5a5215ac56515",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:47.041853+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Final.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1987Final.lean",
+        "source_sha256": "08ef9911fd46de530b6b419a5631ef3520877ccf4bbac376c2b5a5215ac56515",
+        "tag": "run01-HighRange06Cell1987Final"
+      },
+      {
+        "module": "Section4Integration.HighRange06Stage302",
+        "object_bytes": 33184,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage302.olean",
+        "object_sha256": "e9774216ff7751ca566e5f036c81dafb8b1db6b1265a69ac3e31739db548c966",
+        "phases": {
+          "compile": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1069946480,
+            "module": "Section4Integration.HighRange06Stage302",
+            "nice": 10,
+            "object_sha256": "e9774216ff7751ca566e5f036c81dafb8b1db6b1265a69ac3e31739db548c966",
+            "peak_rss_kib": 9275060,
+            "peak_vms_kib": 15854636,
+            "phase": "compile",
+            "pid": 736041,
+            "seconds": 25.081,
+            "source_sha256": "36a4232ef728f7b71071fb3d814d53bbebb4e489a48426da47ada5148b0dd610",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:42.242085+00:00"
+          },
+          "replay": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "1bd17f86710066700c437ab6b3feab5d3ce00437fdcc862fd3035c6e068e07d1",
+            "minimum_mem_available_kib": 1062594064,
+            "module": "Section4Integration.HighRange06Stage302",
+            "nice": 10,
+            "object_sha256": "e9774216ff7751ca566e5f036c81dafb8b1db6b1265a69ac3e31739db548c966",
+            "peak_rss_kib": 8676544,
+            "peak_vms_kib": 15733932,
+            "phase": "replay",
+            "pid": 742844,
+            "seconds": 120.816,
+            "source_sha256": "36a4232ef728f7b71071fb3d814d53bbebb4e489a48426da47ada5148b0dd610",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:28:43.058951+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage302.lean",
+        "source_rel": "project/Section4Integration/HighRange06Stage302.lean",
+        "source_sha256": "36a4232ef728f7b71071fb3d814d53bbebb4e489a48426da47ada5148b0dd610",
+        "tag": "run01-HighRange06Stage302"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1988Certificate",
+        "object_bytes": 3865888,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Certificate.olean",
+        "object_sha256": "d0cdbba0a407573abd3b880a302e16bb577ee560f75b94c121d27865fa1d65e7",
+        "phases": {
+          "compile": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "f2520a6ef868d895889e45477630066da16b9e198188493cccb461af0875be45",
+            "minimum_mem_available_kib": 1056167020,
+            "module": "Section4Integration.HighRange06Cell1988Certificate",
+            "nice": 10,
+            "object_sha256": "d0cdbba0a407573abd3b880a302e16bb577ee560f75b94c121d27865fa1d65e7",
+            "peak_rss_kib": 9360432,
+            "peak_vms_kib": 15854656,
+            "phase": "compile",
+            "pid": 773372,
+            "seconds": 34.602,
+            "source_sha256": "839a32cea3c213b357df3d5bede8157b806c9278392ed3bfababc110146e3072",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:29:18.252280+00:00"
+          },
+          "replay": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "c50d5b45fef2c036466bdf854973f976aa6b5bdedf0a76ffb03484a0dbf49639",
+            "minimum_mem_available_kib": 1061530728,
+            "module": "Section4Integration.HighRange06Cell1988Certificate",
+            "nice": 10,
+            "object_sha256": "d0cdbba0a407573abd3b880a302e16bb577ee560f75b94c121d27865fa1d65e7",
+            "peak_rss_kib": 8687180,
+            "peak_vms_kib": 15737708,
+            "phase": "replay",
+            "pid": 782230,
+            "seconds": 116.405,
+            "source_sha256": "839a32cea3c213b357df3d5bede8157b806c9278392ed3bfababc110146e3072",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:14.657697+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Certificate.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1988Certificate.lean",
+        "source_sha256": "839a32cea3c213b357df3d5bede8157b806c9278392ed3bfababc110146e3072",
+        "tag": "run01-HighRange06Cell1988Certificate"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1988Data",
+        "object_bytes": 103040,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Data.olean",
+        "object_sha256": "e86c481bb48736527d1d27001e8f130036abe48b47ef7c2d7217ab4c626fdf52",
+        "phases": {
+          "compile": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1074635136,
+            "module": "Section4Integration.HighRange06Cell1988Data",
+            "nice": 10,
+            "object_sha256": "e86c481bb48736527d1d27001e8f130036abe48b47ef7c2d7217ab4c626fdf52",
+            "peak_rss_kib": 3537160,
+            "peak_vms_kib": 6258220,
+            "phase": "compile",
+            "pid": 736805,
+            "seconds": 16.176,
+            "source_sha256": "16c74445016ea037e25333cf04e924c0f6c5595782458c9b759bc31ddf2cd3e2",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:26:35.241869+00:00"
+          },
+          "replay": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "252f8aabf12b8f1dea91a475a28e13b02dfa200c121cfa75c78b6421c5b89ec1",
+            "minimum_mem_available_kib": 1064979616,
+            "module": "Section4Integration.HighRange06Cell1988Data",
+            "nice": 10,
+            "object_sha256": "e86c481bb48736527d1d27001e8f130036abe48b47ef7c2d7217ab4c626fdf52",
+            "peak_rss_kib": 3142880,
+            "peak_vms_kib": 6235824,
+            "phase": "replay",
+            "pid": 741658,
+            "seconds": 107.792,
+            "source_sha256": "16c74445016ea037e25333cf04e924c0f6c5595782458c9b759bc31ddf2cd3e2",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:28:23.034776+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Data.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1988Data.lean",
+        "source_sha256": "16c74445016ea037e25333cf04e924c0f6c5595782458c9b759bc31ddf2cd3e2",
+        "tag": "run01-HighRange06Cell1988Data"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1988Final",
+        "object_bytes": 551968,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Final.olean",
+        "object_sha256": "51d1c206c5736f79330144455b150539e3a736d6875bd77c411d6f33977de53b",
+        "phases": {
+          "compile": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1064733928,
+            "module": "Section4Integration.HighRange06Cell1988Final",
+            "nice": 10,
+            "object_sha256": "51d1c206c5736f79330144455b150539e3a736d6875bd77c411d6f33977de53b",
+            "peak_rss_kib": 9338616,
+            "peak_vms_kib": 15885488,
+            "phase": "compile",
+            "pid": 814608,
+            "seconds": 36.594,
+            "source_sha256": "eba46323f06cc8b98fc22cf3780cf38a2b25671ab632a1375beb51976d358818",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:51.845641+00:00"
+          },
+          "replay": {
+            "affinity": [
+              74,
+              75
+            ],
+            "exit": 0,
+            "log_sha256": "5ab4cf8953bf020090f6dfa690de414bae777b9d1f565e43d17771e0cc1b1869",
+            "minimum_mem_available_kib": 1053131900,
+            "module": "Section4Integration.HighRange06Cell1988Final",
+            "nice": 10,
+            "object_sha256": "51d1c206c5736f79330144455b150539e3a736d6875bd77c411d6f33977de53b",
+            "peak_rss_kib": 8699100,
+            "peak_vms_kib": 15765376,
+            "phase": "replay",
+            "pid": 824766,
+            "seconds": 96.727,
+            "source_sha256": "eba46323f06cc8b98fc22cf3780cf38a2b25671ab632a1375beb51976d358818",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:33:28.573281+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Final.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1988Final.lean",
+        "source_sha256": "eba46323f06cc8b98fc22cf3780cf38a2b25671ab632a1375beb51976d358818",
+        "tag": "run01-HighRange06Cell1988Final"
+      },
+      {
+        "module": "Section4Integration.HighRange06Stage306",
+        "object_bytes": 24448,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage306.olean",
+        "object_sha256": "7a58ec00d1d6e4e4768cdc5b5b2a84ae97e4898e0a290215a69151495546c2b3",
+        "phases": {
+          "compile": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1057216440,
+            "module": "Section4Integration.HighRange06Stage306",
+            "nice": 10,
+            "object_sha256": "7a58ec00d1d6e4e4768cdc5b5b2a84ae97e4898e0a290215a69151495546c2b3",
+            "peak_rss_kib": 9252224,
+            "peak_vms_kib": 15854636,
+            "phase": "compile",
+            "pid": 768920,
+            "seconds": 30.028,
+            "source_sha256": "47b43ddb02ebe655a5c8f56c9c3c68bdc7a9abdae54828aa9702ab362e6a29a6",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:28:53.761913+00:00"
+          },
+          "replay": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "e7ab1c26977878395e6ffc06b4f85d3c3067f62f4d63959220f2a81878f66170",
+            "minimum_mem_available_kib": 1060640896,
+            "module": "Section4Integration.HighRange06Stage306",
+            "nice": 10,
+            "object_sha256": "7a58ec00d1d6e4e4768cdc5b5b2a84ae97e4898e0a290215a69151495546c2b3",
+            "peak_rss_kib": 8647384,
+            "peak_vms_kib": 15733912,
+            "phase": "replay",
+            "pid": 775705,
+            "seconds": 115.291,
+            "source_sha256": "47b43ddb02ebe655a5c8f56c9c3c68bdc7a9abdae54828aa9702ab362e6a29a6",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:30:49.053569+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage306.lean",
+        "source_rel": "project/Section4Integration/HighRange06Stage306.lean",
+        "source_sha256": "47b43ddb02ebe655a5c8f56c9c3c68bdc7a9abdae54828aa9702ab362e6a29a6",
+        "tag": "run01-HighRange06Stage306"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1989Certificate",
+        "object_bytes": 3910368,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Certificate.olean",
+        "object_sha256": "987aaf132b0749431e7021f906800c4045157abac21b42fd4e4290de2fd07e47",
+        "phases": {
+          "compile": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "d3acdb9df952dd9bb9ae663b43d862ea40b41d1e0c97a1257f1c8f8c9769a209",
+            "minimum_mem_available_kib": 1072700260,
+            "module": "Section4Integration.HighRange06Cell1989Certificate",
+            "nice": 10,
+            "object_sha256": "987aaf132b0749431e7021f906800c4045157abac21b42fd4e4290de2fd07e47",
+            "peak_rss_kib": 9346344,
+            "peak_vms_kib": 15854596,
+            "phase": "compile",
+            "pid": 807803,
+            "seconds": 35.121,
+            "source_sha256": "a3b182a94cc642a77918d8333689ea032ca111d3952009c519db20bc109529ff",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:24.756240+00:00"
+          },
+          "replay": {
+            "affinity": [
+              142,
+              143
+            ],
+            "exit": 0,
+            "log_sha256": "7b9b0ef8e090148ce20c4187c77f18195eda17c0df5e1ba67703a9dfe130f383",
+            "minimum_mem_available_kib": 1053292944,
+            "module": "Section4Integration.HighRange06Cell1989Certificate",
+            "nice": 10,
+            "object_sha256": "987aaf132b0749431e7021f906800c4045157abac21b42fd4e4290de2fd07e47",
+            "peak_rss_kib": 8687232,
+            "peak_vms_kib": 15737556,
+            "phase": "replay",
+            "pid": 817398,
+            "seconds": 118.38,
+            "source_sha256": "a3b182a94cc642a77918d8333689ea032ca111d3952009c519db20bc109529ff",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:33:23.137112+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Certificate.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1989Certificate.lean",
+        "source_sha256": "a3b182a94cc642a77918d8333689ea032ca111d3952009c519db20bc109529ff",
+        "tag": "run01-HighRange06Cell1989Certificate"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1989Data",
+        "object_bytes": 103040,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Data.olean",
+        "object_sha256": "504f38f92b8a9a061154ec84795defee052d1daa29595117e692ffcdf2f84d9c",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1064526348,
+            "module": "Section4Integration.HighRange06Cell1989Data",
+            "nice": 10,
+            "object_sha256": "504f38f92b8a9a061154ec84795defee052d1daa29595117e692ffcdf2f84d9c",
+            "peak_rss_kib": 3542192,
+            "peak_vms_kib": 6258156,
+            "phase": "compile",
+            "pid": 821522,
+            "seconds": 13.578,
+            "source_sha256": "326c3f8012df5a5b347969d17fbd044f09fff3e5fc03c4f590f774ee67e2393d",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:31:55.840713+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "c998dc22fbfadc6147ade9771e396590325e0f2eba5e519791c128dafe466ad6",
+            "minimum_mem_available_kib": 1053337340,
+            "module": "Section4Integration.HighRange06Cell1989Data",
+            "nice": 10,
+            "object_sha256": "504f38f92b8a9a061154ec84795defee052d1daa29595117e692ffcdf2f84d9c",
+            "peak_rss_kib": 3142428,
+            "peak_vms_kib": 6235824,
+            "phase": "replay",
+            "pid": 825724,
+            "seconds": 89.797,
+            "source_sha256": "326c3f8012df5a5b347969d17fbd044f09fff3e5fc03c4f590f774ee67e2393d",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:33:25.638050+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Data.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1989Data.lean",
+        "source_sha256": "326c3f8012df5a5b347969d17fbd044f09fff3e5fc03c4f590f774ee67e2393d",
+        "tag": "run01-HighRange06Cell1989Data"
+      },
+      {
+        "module": "Section4Integration.HighRange06Cell1989Final",
+        "object_bytes": 553536,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Final.olean",
+        "object_sha256": "6fc10c8c86d19384a8128de71f03535586bdbe58d70bb64002524ef2064387e7",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1049326616,
+            "module": "Section4Integration.HighRange06Cell1989Final",
+            "nice": 10,
+            "object_sha256": "6fc10c8c86d19384a8128de71f03535586bdbe58d70bb64002524ef2064387e7",
+            "peak_rss_kib": 9338212,
+            "peak_vms_kib": 15885544,
+            "phase": "compile",
+            "pid": 848105,
+            "seconds": 44.166,
+            "source_sha256": "933bd09eac96a74f234d9db1bc20a86fb77594932fbf615c0d18613e668f176d",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:34:10.440840+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "6354e6919829204dcbb9b652dbdf67f572ab65fc15010a0ba0ab5eebeba2386d",
+            "minimum_mem_available_kib": 1055878984,
+            "module": "Section4Integration.HighRange06Cell1989Final",
+            "nice": 10,
+            "object_sha256": "6fc10c8c86d19384a8128de71f03535586bdbe58d70bb64002524ef2064387e7",
+            "peak_rss_kib": 8698908,
+            "peak_vms_kib": 15765412,
+            "phase": "replay",
+            "pid": 859294,
+            "seconds": 106.808,
+            "source_sha256": "933bd09eac96a74f234d9db1bc20a86fb77594932fbf615c0d18613e668f176d",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:35:57.248999+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Final.lean",
+        "source_rel": "project/Section4Integration/HighRange06Cell1989Final.lean",
+        "source_sha256": "933bd09eac96a74f234d9db1bc20a86fb77594932fbf615c0d18613e668f176d",
+        "tag": "run01-HighRange06Cell1989Final"
+      },
+      {
+        "module": "Section4Integration.HighRange06OriginalRange",
+        "object_bytes": 33184,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06OriginalRange.olean",
+        "object_sha256": "4a249d29cddfda373d6bdc704213c48bd7dcb89d661e44428efa67eabcc72294",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "minimum_mem_available_kib": 1082242204,
+            "module": "Section4Integration.HighRange06OriginalRange",
+            "nice": 10,
+            "object_sha256": "4a249d29cddfda373d6bdc704213c48bd7dcb89d661e44428efa67eabcc72294",
+            "peak_rss_kib": 9268948,
+            "peak_vms_kib": 15964924,
+            "phase": "compile",
+            "pid": 885116,
+            "seconds": 24.028,
+            "source_sha256": "54a8c983580e26f0f9a559262257f84ad96eef275a984c3bd2a5cfd8b630751c",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:36:21.868139+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "c7b1d6597bbca8c67dedcebcb6988d941e1bc72ca1c0eed4950fa734ab4363a4",
+            "minimum_mem_available_kib": 1064698952,
+            "module": "Section4Integration.HighRange06OriginalRange",
+            "nice": 10,
+            "object_sha256": "4a249d29cddfda373d6bdc704213c48bd7dcb89d661e44428efa67eabcc72294",
+            "peak_rss_kib": 8656348,
+            "peak_vms_kib": 15778680,
+            "phase": "replay",
+            "pid": 891473,
+            "seconds": 106.768,
+            "source_sha256": "54a8c983580e26f0f9a559262257f84ad96eef275a984c3bd2a5cfd8b630751c",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:38:08.636538+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06OriginalRange.lean",
+        "source_rel": "project/Section4Integration/HighRange06OriginalRange.lean",
+        "source_sha256": "54a8c983580e26f0f9a559262257f84ad96eef275a984c3bd2a5cfd8b630751c",
+        "tag": "run01-HighRange06OriginalRange"
+      },
+      {
+        "module": "Section4Integration.AuditHighRange06",
+        "object_bytes": 5672,
+        "object_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/AuditHighRange06.olean",
+        "object_sha256": "290170983588d071ca213adaaadbd3939db7fbe86f89c0b6f2f6ea4c91da4d5d",
+        "phases": {
+          "compile": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "12d199e4d6b1a4ac729750cab9d9ad74af933ac28f9863126add04aaad48ab99",
+            "minimum_mem_available_kib": 1061472620,
+            "module": "Section4Integration.AuditHighRange06",
+            "nice": 10,
+            "object_sha256": "290170983588d071ca213adaaadbd3939db7fbe86f89c0b6f2f6ea4c91da4d5d",
+            "peak_rss_kib": 11694872,
+            "peak_vms_kib": 15899356,
+            "phase": "compile",
+            "pid": 919387,
+            "seconds": 128.815,
+            "source_sha256": "71ac2f02c1a50d2065fe84fbe671016cbcccd82624d478e12967652d956adaba",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:40:18.272725+00:00"
+          },
+          "replay": {
+            "affinity": [
+              140,
+              141
+            ],
+            "exit": 0,
+            "log_sha256": "c80d353e03543917ed451b1575de61fb4f2f45fc9380e0da3b8d2a266bb8b259",
+            "minimum_mem_available_kib": 1068330244,
+            "module": "Section4Integration.AuditHighRange06",
+            "nice": 10,
+            "object_sha256": "290170983588d071ca213adaaadbd3939db7fbe86f89c0b6f2f6ea4c91da4d5d",
+            "peak_rss_kib": 8655780,
+            "peak_vms_kib": 15778656,
+            "phase": "replay",
+            "pid": 951289,
+            "seconds": 103.397,
+            "source_sha256": "71ac2f02c1a50d2065fe84fbe671016cbcccd82624d478e12967652d956adaba",
+            "stop_reason": null,
+            "utc": "2026-12-06T01:42:01.669875+00:00"
+          }
+        },
+        "source_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/AuditHighRange06.lean",
+        "source_rel": "project/Section4Integration/AuditHighRange06.lean",
+        "source_sha256": "71ac2f02c1a50d2065fe84fbe671016cbcccd82624d478e12967652d956adaba",
+        "tag": "audit-downrange1986_1989-01"
+      }
+    ],
+    "narrow_anchor_imports": 13,
+    "new_compilations": 18,
+    "new_independent_replays": 18,
+    "open_items": [
+      "New ordinary coverage is exactly 1986–1989; no triples or full-cell claim.",
+      "No new statement about the global finite gap or Section 4 completion; no checkpoint write.",
+      "The diagnostic uses an auxiliary level lo/2-3; original six fields, paperStrategy, cutoffs, and budget are unchanged."
+    ],
+    "ordinary_increment": 4,
+    "ordinary_source_cell_indices": [
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "owned_declarations": 375,
+    "packet_key": "downrange1986_1989",
+    "parent_compilations": 0,
+    "parent_pins": {
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/reports/acceptance01/RECEIPT.json": "6f6ffd49949d5b33a01d13c8df9fe47053e7ab6b5ba5bb706125fa3c63cc7e1e",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-base2010/RECEIPT.json": "6382a0566495107a582f8626f96bba0e19c3f6f9dea141f780c9658bc5c31c1e",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-downrange1994_2009/RECEIPT.json": "815e3baef41e7af7daff51a36f1e76a504ca3aab739fff2f2eab33a18e9c8bb3",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/reports/acceptance-downrange1990_1993/RECEIPT.json": "ac3343258b4d9780d7e41a02f8bcac4ec829e13e6939487f5b31d319c193c01c",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/gap-projection01/PASS.json": "376bdbfc49856058f3e18044122cba7106edced2293a9561803ef542c1c003ff",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/gap-projection01/verify.log": "109edd22f65e5cb01952b876cd0006498c6bfe2884a7fdfac45e3e2ea35d855f",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/kernel-projection-evidence.json": "bbd4b70a0ebea525823272d488d7e036d6442e70b9d5e96839ea441123585f98",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/selected-imports.json": "7e9c6f0929159fdf94ed87968536636c1eb162e47348af942b7b04fe75293092",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/actual416-original-cell-review/reports/CONTROLLER-VERIFICATION.json": "a5d5dec988e519b20a29a67d8f745a88938eab6d2b915cfc2db14d17b16e959c",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/count416-review01/reports/CONTROLLER-VERIFICATION.json": "09ec6392ed1cd5f210d3a2cb05305a1a347a5bd515fef9bd5387b273378fcbe9"
+    },
+    "parent_replays": 0,
+    "reused_count_projections": 416,
+    "reused_gap_projections": 64,
+    "schema": "highrange-original-ordinary-new-only-v2",
+    "section4_complete": false,
+    "shared_identical_declarations": [
+      [
+        "Section4Integration.HighRange06Cell1987Data",
+        "Section4.Strategy.SourceStrategy.step.eq_1"
+      ],
+      [
+        "Section4Integration.HighRange06Cell1987Data",
+        "Section4.Strategy.SourceStrategy.y.eq_1"
+      ],
+      [
+        "Section4Integration.HighRange06Cell1988Data",
+        "Section4.Strategy.SourceStrategy.step.eq_1"
+      ],
+      [
+        "Section4Integration.HighRange06Cell1988Data",
+        "Section4.Strategy.SourceStrategy.y.eq_1"
+      ],
+      [
+        "Section4Integration.HighRange06Cell1989Data",
+        "Section4.Strategy.SourceStrategy.step.eq_1"
+      ],
+      [
+        "Section4Integration.HighRange06Cell1989Data",
+        "Section4.Strategy.SourceStrategy.y.eq_1"
+      ]
+    ],
+    "status": "PASS_ORIGINAL_ORDINARY_DOWNRANGE1986_1989",
+    "system_mem_total_kib": 1320578320,
+    "toolchain": {
+      "lean_sha256": "bf8d54e4714cc4b03d3f6bb34c83b7202b87e49c8bfcbff6895c085bb90ceb38",
+      "leanchecker_sha256": "12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6",
+      "root": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain"
+    },
+    "triples_increment": 0,
+    "utc": "2026-12-06T01:42:16.270191+00:00",
+    "validation_scope": "New compilation and independent kernel replay; all owned declarations and bodies audited; inherited projection equality and actual import path binding reused from frozen evidence.",
+    "verifier": "scripts/verify_new_only.py",
+    "verifier_sha256": "a12d72e34984f79398d1907f396fa4bd13db9d3326abaada9d6ceee456f2df89"
+  }
+}

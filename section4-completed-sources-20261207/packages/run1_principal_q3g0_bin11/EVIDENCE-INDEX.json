@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_principal_q3g0_bin11/evidence/d363da76932379aa-PASS.json",
+    "original_sha256": "d363da76932379aa946ff265ed1f88ae28c178b6c5a11d61e4250eeec85adbc8",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run1_principal_q3g0_bin11/evidence/3b288b581628fbaa-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "3b288b581628fbaaf6cd3c6dc0d0a91949e8af12fbcbd7cb887bf1bb00a8d1b5",
+    "original_role": "controller_verification"
+  }
+]

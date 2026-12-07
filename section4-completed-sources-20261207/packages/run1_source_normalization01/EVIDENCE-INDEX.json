@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_source_normalization01/evidence/a29df671493035be-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "a29df671493035be9386b59c3ee0a54cd28368f26f1260a0a0c4ab57704ca760",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_source_normalization01/evidence/6329f0e135c6faac-FROZEN-RECEIPT.json",
+    "original_sha256": "6329f0e135c6faacb961bee35a9370498c4800cdc7daac47923c9146b22ddaa7",
+    "original_role": "receipt"
+  }
+]

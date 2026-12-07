@@ -1,0 +1,105 @@
+{
+  "source_archive": "zenodo24603388-section4-numeric-lean-20261204.zip",
+  "source_archive_sha256": "081afdc93afd513e33ca98121ad2b1c565ad7242ec3def974aeb9dadf364ce0a",
+  "extraction_date": "2026-12-07",
+  "scope": "Existing frozen numeric-table proof only. Not a proof that numeric bounds apply to the true sieve objects.",
+  "new_lean_execution": false,
+  "new_acceptance": false,
+  "files": [
+    {
+      "path": "lean/Audit.lean",
+      "sha256": "27a5e9b3f6692009d79a6fe081e1fa2c844e6583de63ca39e95f34b0040ec711",
+      "bytes": 1145
+    },
+    {
+      "path": "lean/Section4.lean",
+      "sha256": "78e9685455b65f8c9db71cbc99b68f943088ee7e720f88975f2c8e0a7f1520d6",
+      "bytes": 403
+    },
+    {
+      "path": "lean/Section4/ArithmeticSieve.lean",
+      "sha256": "5dfe4e09b30741135db83b0768778b973300850c1cb134e270df095e721cae62",
+      "bytes": 14791
+    },
+    {
+      "path": "lean/Section4/Bounds.lean",
+      "sha256": "ede649d7a1eb325e1a46dbbbaea6717cddee568b25a4586306c9ba1ba10d58b9",
+      "bytes": 8010
+    },
+    {
+      "path": "lean/Section4/Certificate.lean",
+      "sha256": "055be76efbe964cce012484d880373cf45f4d7a360e3381932c9bf6de8d8fe8c",
+      "bytes": 2921
+    },
+    {
+      "path": "lean/Section4/CertificateData.lean",
+      "sha256": "109887139f4e5b572427cb1311c4ed0ca486bd0cf8a9c3234db1f93988a4201e",
+      "bytes": 119398
+    },
+    {
+      "path": "lean/Section4/CertificateResults.lean",
+      "sha256": "8e37a07e95e361d7f9aa7aca44e9448a55b8e0ef65a2160d65507587b4dd6dab",
+      "bytes": 1988
+    },
+    {
+      "path": "lean/Section4/Concrete.lean",
+      "sha256": "7657e29349c289c889f6ad07f0df6a64c7910850866317592a1bd402e98e7293",
+      "bytes": 5583
+    },
+    {
+      "path": "lean/Section4/Final.lean",
+      "sha256": "a0f10e036e46fad37624043de4d180db908f957da5a3e5679169213d6aa14323",
+      "bytes": 3599
+    },
+    {
+      "path": "lean/Section4/Interval.lean",
+      "sha256": "a803d79471c75cd49ae9c202aeb25da2af6153b46aff518d70c61fd1e74cd207",
+      "bytes": 19101
+    },
+    {
+      "path": "lean/Section4/Normalization.lean",
+      "sha256": "6b7546d480c5d4a18b5a3a43213c19cfcd7dec38f52d3e6208f1301707ee9406",
+      "bytes": 8189
+    },
+    {
+      "path": "lean/Section4/ParityBridge.lean",
+      "sha256": "e6154a6f03544b492cc626a86cc0c673132f3325492365e3efb1dd483218559c",
+      "bytes": 5209
+    },
+    {
+      "path": "lean/Section4/Representation.lean",
+      "sha256": "663bea646a92c3ac1c775c404250079f8c501c229387ed3cf2a31032ebd6a8fb",
+      "bytes": 2535
+    },
+    {
+      "path": "lean/Section4/WeightIntegrals.lean",
+      "sha256": "fb4d41bd9cdff52f666a3be97c813c366675765d4b7ffdce5134c1722cc1bc99",
+      "bytes": 4357
+    },
+    {
+      "path": "lean/Section4/WeightedComparison.lean",
+      "sha256": "92d83cf7c8114610f8e8d21e4719b5d1dbcfe2267843f5ae6393a51893b3f44a",
+      "bytes": 4818
+    },
+    {
+      "path": "lean/Section4/Weights.lean",
+      "sha256": "1fdadb7d8d9f883d3191408dc43f09b4c60f3b0645f0861bad3dae73e6601c8a",
+      "bytes": 12676
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "sha256": "413683ddc80f1f321a881df208e051a022661620d49956e73d1e23b2e163db1e",
+      "bytes": 3518
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "sha256": "8d313a1f17f7bac96a8b710140088feb99c6d507569091bbe685bd6724aad8d9",
+      "bytes": 209
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "sha256": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325",
+      "bytes": 25
+    }
+  ]
+}

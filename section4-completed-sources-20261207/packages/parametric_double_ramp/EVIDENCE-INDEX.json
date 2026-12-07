@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/parametric_double_ramp/evidence/157bc7877d6ef55e-LOCAL-VERIFICATION.json",
+    "original_sha256": "157bc7877d6ef55e5321eba078f36907f2623aee01eb4cdfd6fab84a3c3782d5",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/parametric_double_ramp/evidence/2ef210e358203319-RECEIPT.json",
+    "original_sha256": "2ef210e358203319fb5e50d56c3c98f8545f062ce0e48b33d628b47abfc4c529",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,70 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "d4e2be9a0ea231773765eac8fe1652304fdde5aae5c826e5e2d6120ce9204aed",
+  "original_bytes": 2633,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/cubic-source-triples/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.CubicSourceTriples",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/cubic-source-triples/attempt01",
+    "checked_at": "2026-12-04T20:20:23.452004+00:00",
+    "stages": [
+      {
+        "name": "compile-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-CubicSourceTriples.log",
+        "log_sha256": "658fef6bba8dc95ef4eb26bcfa9056f3bcbee9fedfd1e6451c1323275b75b964"
+      },
+      {
+        "name": "audit-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/audit-CubicSourceTriples.log",
+        "log_sha256": "8cc7d90a0b4443a195c8a2848bba7220e42225dbf24b0776a9cefaddb8a6a469"
+      },
+      {
+        "name": "replay-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-CubicSourceTriples.log",
+        "log_sha256": "a5a1d49407e552f10239d9d8d6a629ae47e6b98b16c97bb783e54b33ec4e7f4c"
+      },
+      {
+        "name": "replay-audit-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-audit-CubicSourceTriples.log",
+        "log_sha256": "00414a2a880d8a6b167cd48e42050c23925d2963eb5c160e4b5947f376f76508"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.CubicSourceTriples",
+        "10"
+      ],
+      [
+        "AuditCubicSourceTriples",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 1183994 dependency records stable",
+    "dependency_manifest_sha256": "ab4d12f4fb1d7a9af67539c1ff2382b6aa34a055d4f8fa3706d489a285be8078",
+    "source_stability": "PASS",
+    "artifact_sha256": "4191956af9d80b8b5e0438087acea51e71095418545d39e30a6cc9c582724e43",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "11988208b387dd5a260d690ed4c6403f3fc4f0586a44f71838ca24b0e43f7238",
+    "artifact_manifest_sha256": "22b86d9a9b82823495967c87ddbe37714397512b03a9b7dcf63066ccf4e24ed2",
+    "parents_manifest_sha256": "8ab4845188322d0e54c964deaaa5a5ac56c74a6cf358dfc27fd8dc664755b233",
+    "parent_file_sets_sha256": "39e893cde88042a74a5609f50b3585fffe98aabd5e242828bce1ee074594921b",
+    "stage_manifest_sha256": "a84b570a6f3361263a3c79596c844249580e216e479010b3c55d34727a223891",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Exact removal of both actual all-large families under the true N <= y^3 hypothesis; source-cell two-family reduction conditional on its exact logarithmic cap. Not an assertion that every cell satisfies that cap, and not a numerical sieve budget."
+  }
+}

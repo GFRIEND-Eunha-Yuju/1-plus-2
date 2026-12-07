@@ -1,0 +1,37 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "1e89df41e21b5cdb2ebbaab2fe6b6313469778ebe8efc748345eaef7834a3cd3",
+  "original_bytes": 1167,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/batch57-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.RunOneSourceCells005006007",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/batch57-ordinary-source/attempt02",
+    "receipt_sha256": "6aa373a69570d0a07b74ff568c41144cf25a5e39bfaed16cb25857bff05e5fd6",
+    "files_fetched": 30,
+    "bytes_fetched": 65468,
+    "sources_verified": 14,
+    "stage_logs_verified": 4,
+    "supplementary_files_verified": {
+      "reports/review-seal_reviewed_receipt.py": "b944708129503e3744703186b6759d7e759033367f3789e8f53af0752773b1c0",
+      "reports/review-lint_contract.py": "c6eabdcde84cef75187dc3ef793e0a8757c2fd89cfd80c491b3ce7c71bf2020e",
+      "reports/LINTER-REVIEW.json": "2fe00c1b1aa5e820f3e8b8dc8be095bcb8e47eb5a8552631ecd1614d14252761"
+    },
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneSourceCells005006007",
+        "42"
+      ],
+      [
+        "AuditRunOneSourceCells005006007",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

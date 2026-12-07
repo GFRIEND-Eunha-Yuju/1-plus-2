@@ -1,0 +1,97 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "11a05a88b393d38bf963ce73c29004ae44258fbe99b451e67a1d97265dc0b276",
+  "original_bytes": 2301,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_RECORDED_ACTUAL_G3_EVIDENCE_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/controller/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_RECORDED_ACTUAL_G3_EVIDENCE_ONLY",
+    "utc": "2026-12-06T01:06:03.064722+00:00",
+    "checks": 555,
+    "negative_tests": [
+      {
+        "test": "source_index",
+        "status": "REJECTED"
+      },
+      {
+        "test": "original_target_met",
+        "status": "REJECTED"
+      },
+      {
+        "test": "complete_new_paperCells",
+        "status": "REJECTED"
+      },
+      {
+        "test": "allowed_axioms",
+        "status": "REJECTED"
+      },
+      {
+        "test": "remaining_obligations",
+        "status": "REJECTED"
+      },
+      {
+        "test": "parents_replayed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "before_sha256",
+        "status": "REJECTED"
+      },
+      {
+        "test": "wrong-GRH",
+        "status": "REJECTED"
+      },
+      {
+        "test": "raised-cap",
+        "status": "REJECTED"
+      },
+      {
+        "test": "accepted-log-corruption",
+        "status": "REJECTED"
+      },
+      {
+        "test": "history-omission",
+        "status": "REJECTED"
+      }
+    ],
+    "envelope_sha256": "aecaa0ee9a7c83d0fb2c5f57376edc95778091ec7600b26fcabf51fefc51648c",
+    "archive_sha256": "bc2bdf19391287b6d1d7d09cecfb7004a2bd9371a31e15f097d68754e3e19025",
+    "receipt_sha256": "18f06e332ab7e893a244e9a8b5d7ce27370768c8f60513c9702a68927e5056b1",
+    "manifest_sha256": "48e72173b49b95a8227dc50dd0f3c70133bd9db3460062adb7279917ed4a2f89",
+    "files": 55,
+    "text_bytes": 1351249,
+    "source_index": 1,
+    "group": 3,
+    "actual_group_bound_proved": true,
+    "full_principal_proved": false,
+    "new_complete_cells": 0,
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "parent_artifacts_rehashed": 0,
+    "recorded_direct_dependency_pins": 73,
+    "historical_failures_preserved": true,
+    "raw_kernel_closure": {
+      "declarations": 261915,
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "checked_grh_count": 1,
+      "checked_grh_reachable": [
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ]
+    },
+    "memory_samples": [
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1068469288
+      },
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1067880268
+      }
+    ],
+    "scope": "Pinned owned text, recorded source/output identities and three compile/three replay/final audit stages; no new proof execution or historical provenance upgrade."
+  }
+}

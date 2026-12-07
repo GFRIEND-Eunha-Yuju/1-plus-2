@@ -1,0 +1,131 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c147be4243bf8d45cf6e48104086ead1c76198dbb1c9a4a42cb4a228cdc36013",
+  "original_bytes": 5863,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_SOURCE_SUPPORT_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/index8-support/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "run8-source-prefactor-cutoff-support-exact-replay-v1",
+    "status": "PASS_SOURCE_SUPPORT_ONLY",
+    "source_indices_zero_based": [
+      8
+    ],
+    "original_log_intervals": [
+      "[352/8,353/8]"
+    ],
+    "original_character_allowances": [
+      "11590740/1000000000"
+    ],
+    "group_capacities": [
+      246,
+      204,
+      204,
+      204,
+      204
+    ],
+    "group_cutoffs": [
+      81,
+      67,
+      67,
+      67,
+      67
+    ],
+    "prefactor_source_indices_zero_based": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "prefactor_scale": "3/4",
+    "candidate_integral_total": "73174910557/100000",
+    "actual_integral_total_proved": false,
+    "complete_character_budget_increment": 0,
+    "complete_principal_triples_increment": 0,
+    "remaining_finite_numeric_hypotheses": [
+      "Pay the signed cumulative slope/offset hypotheses of narrow_bounds for the five index8 rectangles; negative coefficients require the opposite interval endpoints.",
+      "Certify the capacity246/cutoff81 and capacity204/cutoff67 conductor/cost ledgers and exact source carrier/LCM coverage.",
+      "Pay the full-Q main integrals and all nonempty exceptional-Q singleton fees; both LCM preimages remain in the source identity.",
+      "Certify new reciprocal bins 413..416 if using the current candidate; import accepted bins 133..412 without recompiling or replaying them.",
+      "Prove actualIntegralTotal <= 73174910557/100000 (or a sufficient stronger bound) before using candidate_cost_le_original; no such bound is asserted here."
+    ],
+    "parent_compile_count": 0,
+    "parent_replay_count": 0,
+    "legacy_numeric_compile_count": 0,
+    "legacy_numeric_replay_count": 0,
+    "axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "checked_grh_body_present": true,
+    "compiler_auxiliary_count": 0,
+    "public_theorems": [
+      "Section4Integration.Run8Prefactor.source_prefactor_refined",
+      "Section4Integration.Run8Prefactor.normalized_sum_le_refined_prefactor",
+      "Section4Integration.Run8Prefactor.candidate_cost_le_original",
+      "Section4Integration.Run8PrimeSupport.completeOddPrimes_81",
+      "Section4Integration.Run8PrimeSupport.logCost_eq_tableCost",
+      "Section4Integration.Run8PrimeSupport.log_prod_le",
+      "Section4Integration.Run8ParameterBridge.original_paper_rows",
+      "Section4Integration.Run8ParameterBridge.allowance_eq_original",
+      "Section4Integration.Run8ParameterBridge.original_switch",
+      "Section4Integration.Run8ParameterBridge.original_q_cuts",
+      "Section4Integration.Run8Corrections.small_corrections",
+      "Section4Integration.Run8RectangleCap.actual_cap_enclosure",
+      "Section4Integration.Run8EnvelopeTransfer.narrow_bounds",
+      "Section4Integration.Run8KernelBinding.actual_square_kernel_le",
+      "Section4Integration.Run8SourceSingleton.primitiveIntegrand_split",
+      "Section4Integration.Run8SourceSingleton.fibreIntegrand_split",
+      "Section4Integration.Run8SourceSingleton.bareFee_eq_zero_of_prime_dvd",
+      "Section4Integration.Run8SourceSingleton.fibreFee_le_gatedSingletons"
+    ],
+    "historical_compile_provenance": {
+      "modern_source_and_artifact_pins": 8,
+      "legacy_guard_log_source_pin_only": 1,
+      "legacy_module": "Section4Integration.Run8GateSingleton",
+      "legacy_artifact_compile_time_pin_available": false,
+      "legacy_artifact_acceptance_pin_and_independent_replay_required": true
+    },
+    "owned_module_count": 9,
+    "owned_declaration_count": 173,
+    "logical_declaration_count": 173,
+    "replay_count": 9,
+    "replay_scope": "Each new module is replayed once in a fresh process. All imported split parts are recursively loaded and pinned, but no parent module is replayed. Every owned stored/private declaration and its raw type/body logical closure is audited; there are no unsafe/partial auxiliary exemptions.",
+    "input_files_sha256": "9abfefe053dbca85c619f0bf1ab5d7c6f869bd122457ed4c129554322a537b0d",
+    "inputs_sha256": "38e9afd6b0a972e4ef8cd9bec82ae8f0304c62cb6d887d5e935013efe2efae59",
+    "replay_coverage_sha256": "545c26a0b59082767c7d3c63dadeaafa9469a9fea6092d787b180e0d925c4ca3",
+    "dependency_stability_sha256": "8cc571d5200220aafc8d60cd491e5c04ab6b664be824f0ab616eaccfb65818db",
+    "resource_limits": {
+      "lanes": [
+        "156-157",
+        "158-159"
+      ],
+      "lean_threads": 2,
+      "heap_mib": 12288,
+      "address_and_data_gib": 16,
+      "nice": 10,
+      "min_memavailable_fraction": "1/5",
+      "minimum_start_gib": 320,
+      "minimum_running_gib": 256,
+      "stage_timeout_seconds": 600
+    },
+    "historical_reuse": {
+      "frozen_parent_compile_and_replay": "Zero, including index5, index6–7, Run34 and all old Numeric.",
+      "old_Numeric": "Historical 41 modules: 40 ten-window chunks with 400 decide +kernel checks plus 1 aggregate DEV compile. Historical independent Numeric replay count is 0. Imports only in this support packet.",
+      "singleton01": "One prior successful compile has only its contemporaneous source SHA, guard log, and exit; there was no compile-time artifact hash. The current artifact is acceptance-pinned and independently replayed here. This is not silently upgraded to modern compile provenance."
+    },
+    "remaining": [
+      "Pay the signed cumulative slope/offset hypotheses of narrow_bounds for the five index8 rectangles; negative coefficients require the opposite interval endpoints.",
+      "Certify the capacity246/cutoff81 and capacity204/cutoff67 conductor/cost ledgers and exact source carrier/LCM coverage.",
+      "Pay the full-Q main integrals and all nonempty exceptional-Q singleton fees; both LCM preimages remain in the source identity.",
+      "Certify new reciprocal bins 413..416 if using the current candidate; import accepted bins 133..412 without recompiling or replaying them.",
+      "Prove actualIntegralTotal <= 73174910557/100000 (or a sufficient stronger bound) before using candidate_cost_le_original; no such bound is asserted here."
+    ]
+  }
+}

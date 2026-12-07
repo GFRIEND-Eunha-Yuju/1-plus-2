@@ -1,0 +1,247 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "15d5ac155d14ddc4b1573459dae6af1d7a1d51363e65d4be5314583cf00e6e7e",
+  "original_bytes": 8823,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_PROVED_PRIME_SUPPORT_AND_Q_ONLY_GATE_BRIDGE_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "signed-production-prime-gate-acceptance-v1",
+    "status": "PASS_PROVED_PRIME_SUPPORT_AND_Q_ONLY_GATE_BRIDGE_ONLY",
+    "utc": "2026-12-06T01:01:09.642338+00:00",
+    "source_sha256": {
+      "source/SignedProductionPrimeGate.lean": "5cb9710bc2286a39999f8533915fa2a23919bfcf83abfa91115afa8877e45d56",
+      "source/audit/AuditSignedProductionPrimeGate.lean": "1dcfb120fe4384a3754756a5db7c40e6c6b8bbee494c9342a4c208f074f0ec8a",
+      "source/audit/InspectSignedProductionPrimeGate.lean": "db50796789a1364574ea9fabb6100faf8e9bbb56a6a9f45dbe929c2466e7580c"
+    },
+    "artifacts": {
+      "SignedProductionPrimeGate": {
+        "source": "source/SignedProductionPrimeGate.lean",
+        "source_sha256": "5cb9710bc2286a39999f8533915fa2a23919bfcf83abfa91115afa8877e45d56",
+        "olean_sha256": "e942e3761a0e738885f0b57269671ddd17b0e89ac325ae2ed460b03d24aff8da"
+      },
+      "AuditSignedProductionPrimeGate": {
+        "source": "source/audit/AuditSignedProductionPrimeGate.lean",
+        "source_sha256": "1dcfb120fe4384a3754756a5db7c40e6c6b8bbee494c9342a4c208f074f0ec8a",
+        "olean_sha256": "328d4019b4083093bd14a0f556d49d5f42d1bad511aa55015afe6533cd1334cd"
+      },
+      "InspectSignedProductionPrimeGate": {
+        "source": "source/audit/InspectSignedProductionPrimeGate.lean",
+        "source_sha256": "db50796789a1364574ea9fabb6100faf8e9bbb56a6a9f45dbe929c2466e7580c",
+        "olean_sha256": "bafde48853221e30f3e27acbba419239bc1526105a2daf22a9f45e7254715a2f"
+      }
+    },
+    "manifest": "reports/OWNED-MANIFEST.json",
+    "manifest_sha256": "9471ba2fa8215f1266ad4a1027ba4aebffb128651f50c5976d3dbd95bb4b8498",
+    "accepted_stages": [
+      {
+        "report_sha256": "651c0fb9957ce5d81717a51e2b2227670265dadc59dfabafad2db095cf36d26a",
+        "stage": "main03",
+        "exit": 0,
+        "reason": null,
+        "seconds": 14.187310928944498,
+        "minimum_available_kib": 1077868944,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1085104992,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "cd83979a21190b0f9ee77017f9fdfbf9cf59154a94bb9bb454555d706fb6e3fa",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "e9f8b1eecc0dd838f2751fce07aacaafc65f0739a86e322b52970d2c39e17853",
+        "stage": "audit02",
+        "exit": 0,
+        "reason": null,
+        "seconds": 27.69798562815413,
+        "minimum_available_kib": 1071125676,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1079268524,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "90156cef028b1a996748dc0205199647064adc910fc39306291231f4f2904c04",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "96a896c5d9096eec16954053f8d6887d5058ab4174397c1ca663e88b928466af",
+        "stage": "inspect01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 31.80660687480122,
+        "minimum_available_kib": 1069637892,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1073013076,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "62126058432b75807818e3d2fa2c92a05f84521863a3bf89fa8f5aa1d7f1ee39",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "46d05badb9e69de7f5896b2f9a39000d80c9d6c575c8c7ddc56dfff260cb62b0",
+        "stage": "replay-main01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 59.20719097368419,
+        "minimum_available_kib": 1071006024,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1089955000,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "21571026792b9981e234f68b27f7f3ed600eafcbb175ba6de7f9cee4de035fa6",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "c7c7f12f04997a2eed5df704a3f571d59b7c605146fbe3c844f29ae4a0eb418e",
+        "stage": "replay-audit01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 60.21359983133152,
+        "minimum_available_kib": 1083360584,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1087686564,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "23f108b58f8398bd4c25fadd7a32a8cee212d24bd923c2947a058aff74fe3a70",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "075dd74c9ffee6c228566dfc2203ddd37fab8208bd8c37ac0eefb470cadf0473",
+        "stage": "replay-inspect01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 76.7808208107017,
+        "minimum_available_kib": 1064762436,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1077610216,
+          "SwapTotal": 41943036,
+          "SwapFree": 24175416
+        },
+        "pins_stable": true,
+        "log_sha256": "180fa26e62e426f8db2fe14a1c63d720a09bb45f28221d49f93d174b977e2d14",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      }
+    ],
+    "owned_counts": [
+      {
+        "module": "SignedProductionPrimeGate",
+        "total": 16,
+        "private": 0
+      },
+      {
+        "module": "AuditSignedProductionPrimeGate",
+        "total": 6,
+        "private": 6
+      }
+    ],
+    "raw_kernel_closure": {
+      "roots": 22,
+      "declarations": 62142,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_grh_count": 0,
+      "unsafe_partial": 0,
+      "inspector_self_owned": 0
+    },
+    "parent_receipt": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-boundary01/reports/RECEIPT.json",
+      "sha256": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819"
+    },
+    "main_compile": "main03 reused, not recompiled after success",
+    "accepted_compilations": 3,
+    "independent_replays": 3,
+    "all_stage_inputs_stable": true,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "failed_attempts_preserved": [
+      "main01: explicit coprimality and conditional rewrites plus missing familyShortCap namespace; snapshot retained",
+      "main02: missing familyShortCap namespace; snapshot retained",
+      "audit01: ambiguous weight constant in expected-type simplification; rejected by axiom audit; snapshot retained"
+    ],
+    "actual_source_preserved": [
+      "original Bool weight selector",
+      "original paper cell and both cutoffs",
+      "normalizingMass",
+      "signed integerUpper at integer N-q*r*s",
+      "all four original families and 1/4,1/6,1/2 factors",
+      "Coprime N and both ramp wings"
+    ],
+    "corrections_retained": [
+      "prime-table separation is proved for BOTH full ramp supports, including their wings",
+      "q-only gate follows from explicit table separation, not an unchecked r/s coprimality assumption",
+      "original signed divisor coefficients and full broad-plus-tent weight are retained exactly",
+      "original source branches, normalization and conditional recipe validity are retained"
+    ],
+    "remaining_obligations": [
+      "construct admissible widths, same-table recipes, and N-coprime tables for numeric instantiations",
+      "prove BOTH table-separation inequalities for each numerical source instantiation",
+      "prove actual principal and nonprincipal budgets including the full broad-plus-tent weight",
+      "finish all remaining source cells, global finite gap, and final gate"
+    ],
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "complete_cells_increment": 0,
+    "principal_budget_increment": 0,
+    "grh_requirement": "No GRH for this finite algebraic bridge; analytic parents retain their own CheckedGRH requirements.",
+    "namespace_overlay": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-characters01/reports/namespace-overlay.json",
+      "sha256": "680c6d00e7e3f788bf2115cef25c0602349f43072bdbbda45c9df6830b387ac4",
+      "module_count": 43,
+      "artifact_count": 43
+    },
+    "character_parent_receipt": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/signed-production-characters01/reports/RECEIPT.json",
+      "sha256": "2bb07d69e623b36ffef1f3a901e29d259973a918f487063a94b74083e85dd842"
+    },
+    "scope": "Exact reduction of the actual signed principal divisor gate to q alone after proving prime-table separation from BOTH full source ramp supports. The original normalized source sum, both branches, full broad-plus-tent weights and signed coefficients are retained. No numerical budget discharged; not a complete source cell."
+  }
+}

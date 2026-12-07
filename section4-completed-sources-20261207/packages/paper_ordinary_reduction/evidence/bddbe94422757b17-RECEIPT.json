@@ -1,0 +1,69 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "bddbe94422757b173881d31551ae3ad4f56e509845f4e1896b2b2fc1ee733e01",
+  "original_bytes": 2549,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-ordinary-reduction/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.PaperOrdinaryReduction",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/paper-ordinary-reduction/attempt01",
+    "checked_at": "2026-12-04T19:47:02.646175+00:00",
+    "stages": [
+      {
+        "name": "compile-PaperOrdinaryReduction",
+        "exit": 0,
+        "log": "logs/compile-PaperOrdinaryReduction.log",
+        "log_sha256": "bdc2cdb41d835aaaa1ff34270f4e5dead7644aab04ab99c2406e79697c0043d5"
+      },
+      {
+        "name": "audit-PaperOrdinaryReduction",
+        "exit": 0,
+        "log": "logs/audit-PaperOrdinaryReduction.log",
+        "log_sha256": "5e9b426ff148a718bed1adba0833d4cf2af50f700f1c13ca5e40e145d49c157a"
+      },
+      {
+        "name": "replay-PaperOrdinaryReduction",
+        "exit": 0,
+        "log": "logs/replay-PaperOrdinaryReduction.log",
+        "log_sha256": "82db2e19bc9511ab85abb3dbaed5671a0c36b10f97e71147160f2d73cc43db9c"
+      },
+      {
+        "name": "replay-audit-PaperOrdinaryReduction",
+        "exit": 0,
+        "log": "logs/replay-audit-PaperOrdinaryReduction.log",
+        "log_sha256": "0f477ee4cc8de94c6172f1f115add1bdf36ebc7fe7dbc391e512c8daa17990ab"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.PaperOrdinaryReduction",
+        "6"
+      ],
+      [
+        "AuditPaperOrdinaryReduction",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 964076 dependency records stable",
+    "dependency_manifest_sha256": "67b16020706621c116e57efaa66b5a655c59e4a400ed75d7d22fd2b2d5362083",
+    "source_stability": "PASS",
+    "artifact_sha256": "a90a35b1f4bcf43496d4acf0e3477cf32ba6148f1322b95d507af800431e4df6",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "4c911fb9955fac401bd7f11f6a5be1dd1380fd082348e980fb51eec08b1c2cc0",
+    "artifact_manifest_sha256": "2b0434154f17084cad56380cde0b57795515cead213e9313c1a4cc8ea1cfccb1",
+    "parents_manifest_sha256": "d692f8551aad35af03065456757e8075c0c0edbda32e770acc764bd6f26b8e37",
+    "parent_file_sets_sha256": "ad293e98a9d723aa5dc9d0ac5eff85995308886c50c7b64a34ee20daf5c187e2",
+    "stage_manifest_sha256": "b03cb6e47e2efa17b07048284f7d1e323621bb3a14fab442e5ab5268750ec1d9",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Actual-source ordinary lower reduction for all original paper cells, preserving quadratic and proven 5/6 linear branches; no per-cell numerical budget."
+  }
+}

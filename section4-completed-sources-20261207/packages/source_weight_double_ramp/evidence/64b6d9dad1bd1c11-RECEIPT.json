@@ -1,0 +1,70 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1",
+  "original_bytes": 2697,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/source-weight-double-ramp/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.SourceWeightDoubleRamp",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01",
+    "checked_at": "2026-12-05T00:05:37.345829+00:00",
+    "stages": [
+      {
+        "name": "compile-SourceWeightDoubleRamp",
+        "exit": 0,
+        "log": "logs/compile-SourceWeightDoubleRamp.log",
+        "log_sha256": "8b9ac2150c42aa770301775f0f48f965baabe8f8b024afe171c8632dd9846dde"
+      },
+      {
+        "name": "audit-SourceWeightDoubleRamp",
+        "exit": 0,
+        "log": "logs/audit-SourceWeightDoubleRamp.log",
+        "log_sha256": "f8f92ae177a3b87311cb94c3fe7819897457b8c9dd57bd0d92f252563f338e99"
+      },
+      {
+        "name": "replay-SourceWeightDoubleRamp",
+        "exit": 0,
+        "log": "logs/replay-SourceWeightDoubleRamp.log",
+        "log_sha256": "7ca670520861e2d1e0e17e87a96593c10dd175d4f5a9b3b7fd1faa06d7355b90"
+      },
+      {
+        "name": "replay-audit-SourceWeightDoubleRamp",
+        "exit": 0,
+        "log": "logs/replay-audit-SourceWeightDoubleRamp.log",
+        "log_sha256": "9596232453b8512a1fd8c7b2de04373d393da662444c2ea164ff839fcac531e6"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.SourceWeightDoubleRamp",
+        "24"
+      ],
+      [
+        "AuditSourceWeightDoubleRamp",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 438930 dependency records stable",
+    "dependency_manifest_sha256": "a6caa91760bfd73dcde0815cd15e0304f555093099acbb220d1141b9a0cd7429",
+    "source_stability": "PASS",
+    "artifact_sha256": "893bb1b497322e1479976c0eb3ef13fc1bbb544046182694cd8c2edd4427673c",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "2c220c761fb0ef450d158a293bb7e5a9133a6cff6dc8a9537d809a0123ff370a",
+    "artifact_manifest_sha256": "2254b71b324e6e76a6e5c3fbb1cb209d4a118b9c0eeec6a81443fa8527da9799",
+    "parents_manifest_sha256": "15cac42f5a7e4937e7e311b1f027027157fb60c8234204a10e5335c54bc4edab",
+    "parent_file_sets_sha256": "a0cb02478f6e0a026673cf76f605c3956f55011231a4acbe032ec0a44cdd39ba",
+    "stage_manifest_sha256": "c4878203ba4d1e6d6c7eac7cfd9a33e6da8e6351188fb069e4769bc9a4ff782c",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Exact complementary finite-sum identity for the actual Bool-selected source kernel, including linear Wstar. The true branch agrees with the original quadratic production. The long-long remainder and effective support are preserved. No cell budget is discharged."
+  }
+}

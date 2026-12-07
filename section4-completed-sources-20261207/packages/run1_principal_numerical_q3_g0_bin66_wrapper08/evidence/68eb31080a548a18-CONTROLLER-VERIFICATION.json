@@ -1,0 +1,477 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "68eb31080a548a18f8600862aceeb83cc1afabd9ec47b4eff31e0e49ecbf59ff",
+  "original_bytes": 30037,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/bin066/reports/bin066/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "bin066-wrapper08-controller-new-only-v1",
+    "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+    "batch": "bin066",
+    "verified_at_utc": "2026-12-05T17:24:21.750602+00:00",
+    "input_sha256": "737ce9a438b46710ab07eb35072c85230a2ad96bdbf05b4a319c1712a4f40a0f",
+    "components": [
+      {
+        "name": "thin066-wrapper08-small01",
+        "kind": "column",
+        "qbin": 66,
+        "original_resource_evidence": {
+          "model": "observed_spawn_and_serialized_admission",
+          "observed_spawn_recorded": true
+        },
+        "status": "PASS_NEW_ONLY_COMPONENT_NOT_PRINCIPAL_BUDGET",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin066-wrapper08-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin066-wrapper08-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08",
+        "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin066-wrapper08-small01/reports/PASS.json",
+        "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08/reports/PASS.json",
+        "source_receipt_sha256": "9c6817d75f7a9015c28df48cbaaa647d5cf6988c283c2e6093a724a277f31e95",
+        "source_manifest_sha256": "c20955ae377891d32be2c4d8223470533e3baf5e29b196bb8455793e24a2d789",
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_reused_compile_stages": 19,
+        "existing_fresh_compile_stages": 3,
+        "resume_evidence": {
+          "status": "PASS_EXACT_RESUME_PROVENANCE_NOT_PRIOR_TRANSACTION_PASS",
+          "prior_failed_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+          "prior_failed_sha256": "9cd517a2a83e374261e922fb4c74ce28b2b1831460ddd974ffd5012fc65ec9f9",
+          "resume_evidence_sha256": "c4583b237a4b37cc0e4defacbd2ab7941df145483d8c18353a8521a86adb562e",
+          "existing_reused_compiles": 19,
+          "existing_fresh_compiles": 3,
+          "existing_independent_replays": 22,
+          "existing_final_owned_audits": 1,
+          "reused_stage_records": [
+            {
+              "module": "TripleRun1ThinColumn066435Data",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 0,
+              "source_sha256": "38d7084a50d719558ef795bae40110479fdf44c3462eed078d00250b68c901cb",
+              "olean_sha256": "c11c42ff901ed53605c8fe7522d67fc1c828c655eec5fb259c6f4e04f3f150b2",
+              "log_sha256": "421606c7797a5f97064622f966ecd7069502cded4601c7c3f52f3c9cb4c72073",
+              "resource_sha256": "b8d9d9ef232c604ccc53d938d9aa60d363a7ac88f62791c18543849dfed16219",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0000",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 1,
+              "source_sha256": "caac71b7247cb918ddf9e1c15ace498169f161cbb132f1cdc5adf6689318b5c5",
+              "olean_sha256": "de78fded4974bf4a542c53debe31c2d90edf020beb8e93be717cf01d3f2ad820",
+              "log_sha256": "8124a6d0536609930337347509058674212bb438affa2f5b7baabbae36defaaa",
+              "resource_sha256": "70eee956a77bb830fbc3bd3f1d5d8a7f8b1fcb350279865fffaaecc4fdb4937c",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0032",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 2,
+              "source_sha256": "178847eea2655db331bba57c265f9e3cf2a40d7ced72ea37ddb725d02c744038",
+              "olean_sha256": "91b133a3b59a0cf5bd71330a68f6e740b9bb9ea8565936447ad4436ee01027d7",
+              "log_sha256": "79e04711693b737918e552638c60aa63850e7d042cd3200b561dd84ea4d44708",
+              "resource_sha256": "4289f67d68c5812fc36dbc446b079b3d480e7ee8b1ac3c3e8bd7678b361da6db",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0064",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 3,
+              "source_sha256": "683b49e8a0267280df2f04c03ac85f5268cac8f06fbb97f9b5e82a2a77850625",
+              "olean_sha256": "a43f55dcb048d5b1fb81bf91b1fb1dd286b004edd50ec08cbad4a7f9f00278a9",
+              "log_sha256": "c7761bce77fed0689f80a077cac06eb50d60014bf4c0e029715299d72d0b71df",
+              "resource_sha256": "3c44625c3c0ad4601f5296604585e18f8856a7fea001b443ff07ba01bcbce504",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0096",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 4,
+              "source_sha256": "312a39f0ac68060c6add5a2f4f0b020dd0b57690c8cb8becc3b10bf2e83888f6",
+              "olean_sha256": "b59f91ccf490636f2a721b95ca27bca3bb06ffcd051165b6f71258c868f95879",
+              "log_sha256": "77a61ef9684c9cb903934f9ce1fef0011bf39e5bf0d4ddd98bbe293807071396",
+              "resource_sha256": "f56b2146e0acae27e60e41cbedaf7060afbba172d8e30597c9a92aec9da648b0",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0128",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 5,
+              "source_sha256": "2743dbef4ca0836a1bb7d3ce67e13c9a00b70e6b84b5da64d8d1f351bf8886d3",
+              "olean_sha256": "0013001dcd5968da794a8685119c75ed50999e848acc47cb21aabd35002f3b90",
+              "log_sha256": "d6d62d1bae38ed532358e6fb8767da992ca092942fd5844bbbecf2477dfb5bb2",
+              "resource_sha256": "8e57766ff099665df853bf7db9b84751e1485106dba61211f00ee69e9d74795d",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0160",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 6,
+              "source_sha256": "c6bf7f1e80307dc01a45de7a5187dee5ec0d5d566813ff28e89f546e49ee2938",
+              "olean_sha256": "d04a12a3e03ea0868979feddecc923d2043f23a553c51c39bad335f51ca1c3ef",
+              "log_sha256": "fc2141361611c3acaba01adaf1dec6c9f325f9a8b05ccdc30c07e5060e90cacd",
+              "resource_sha256": "8dbfa6e4ec462696f8ffd2e1a8ac7bd428c6cfd61fbb8d0e82f9649279eae661",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0192",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 7,
+              "source_sha256": "5ffbba705784bb116a77683e1573a6d29cd28d811aaf2a6b6d8cf4127023f0b5",
+              "olean_sha256": "02288694a292009b14f297a04d41da0111f6867a9c43c8c043138dc62c301536",
+              "log_sha256": "c2b4a03922b287920ce26572fb4d75f465bfddf68e0e3611bc9aa361a682f8fe",
+              "resource_sha256": "13e4bae8379ad0724b53685ac14c1dba1144350ed33c8745616713f6153df0ad",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0224",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 8,
+              "source_sha256": "0484d49aedea219a12dac43358413eda29976da33f08892123ab6cb68711f8cb",
+              "olean_sha256": "22a7b6b416c7dcf46110c2e400eaabc729439c3cf12b81af9ccfc012705f5bda",
+              "log_sha256": "1a7e86722d9249b8c3a9e48baba024bd974de157aba3331d25d2c74cb8cdf0ac",
+              "resource_sha256": "acbff1eb20f2879249aa8f97ff2072c9c3e8f148a744179002544848205c90ef",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0256",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 9,
+              "source_sha256": "1ddd69e4e5105fca1424c213cf695503f1ce27372144ca8072162271ffdc3bbd",
+              "olean_sha256": "538dc712dc686c22e2b0c3c52f161999c24b889bdd7f4cdcc697c4644204eeaa",
+              "log_sha256": "8a11f7aaaff45880494fd91c81a12a9e601673fff349f1d35a359679e6bd9a20",
+              "resource_sha256": "c703d5c81415acf65a23e5f6748b4d40c0ad985a4622779583a3c867286b834b",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0288",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 10,
+              "source_sha256": "52ee2b0a6f192a958fe6eba67ab20398d182bf119a3f39e31ce2f2e6d8b10015",
+              "olean_sha256": "5fc7a5dbe2a16be9ef36a1471454a112256ab580c02673101d999bc1259b52d7",
+              "log_sha256": "6b69dd316176afedac0417ec68b6d85532aa78af0778c661e8dac05d652934d5",
+              "resource_sha256": "752ec7213c3beca4c4bbfc0eecf1a288ae13ce8eabf1243a71073f862c06610b",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0320",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 11,
+              "source_sha256": "4c1734954bf47c9c2ffa21c50cd8e99454ea72fd23e38a56f3d88f12e4f2958d",
+              "olean_sha256": "14e433a33f2986d4722e8cb0b6bca2ae5f3b2805c1cf50b63616fecd850ae1ae",
+              "log_sha256": "46a2d9d1aa9be3197df3e02dea089c3878e30cb170045976f1f83a5831a0bfbd",
+              "resource_sha256": "3d0eb7865617ed777ed0eccd9d844e3527af4cc311c5d16c4729b26bc40ba930",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0352",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 12,
+              "source_sha256": "51faaaf153377f5ed7319c7cc83a9beef48e66211917ddd1c5068955c0459abe",
+              "olean_sha256": "fa9bf2a66b436ebad8d42dfbd89a57a0e2881da5a5fc1aeae013a621d98bf826",
+              "log_sha256": "e7206f95d79be32ec0b2a110c5500047f3c9722648e79c9b81ebb1e168c2eddb",
+              "resource_sha256": "8892e48e0096cb124f840834ad40f025fdc462991e8acef4d00db83ea7f219bd",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0384",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 13,
+              "source_sha256": "be5a1bd2608b975cdfe959fe9fc6b9a5b205795d8f547f0378761f0ed101a7bf",
+              "olean_sha256": "fa860ae7ac4686820b97e812191f518b73cbba5dabe38c36393646234e4e077a",
+              "log_sha256": "fcc50ba17557ad340a0058dc1cb5852367a5ca5459742e4ef8d579e74e14568b",
+              "resource_sha256": "8ce364db411f100f23724358f1387f0151ce56fc19976e5707953d44a2a91031",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0416",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 14,
+              "source_sha256": "259c5e6930ca5dfc7037af11ec62b07a1b8118a94d06141b2676222e965e0c94",
+              "olean_sha256": "df8ff8644fc3e35f5aecdafae00672264dfbdd3194c1bca813c55b3fced08b8d",
+              "log_sha256": "142d3f5d51ab335a20ad0d52ca99e0d9cf65376ad61050d73c195100352bfa12",
+              "resource_sha256": "47ad42476f5da1bc3c1babbc7a2895da874794c50eb5e2997c69370098b53886",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0448",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 15,
+              "source_sha256": "278d523e2aeb358326553b49071edddab38fe3de50cb3316ee6b7b5642776d27",
+              "olean_sha256": "5ee81d90dd49368745b3e31f02af1d3f137e2178bdcd5e67bc9d863e060f3c93",
+              "log_sha256": "46a92e024196ac5d7dd953410f9835e04b7fdce32dea41d2dd363aa9908810b3",
+              "resource_sha256": "c7f3663156a390015fa57707f82c3b098aacf2e6b72b2f1ad97bee41dd811158",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0480",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 16,
+              "source_sha256": "aa52af86c25642681a2afd6de010e5a2d43673600a69b73800cab3d89dc0d067",
+              "olean_sha256": "202722388bfe93a89f41e57988ef07e3c70877065bb54a32d1adb5dfb16fbb8c",
+              "log_sha256": "37b08bfec9ef22bb8e23c277c7b19caeeb39838388eea2e9cb8ebf4dbd4900f9",
+              "resource_sha256": "8b8e0c36a7f76d6f103838969cb7b85042093feac23a69b7dc586afa07306b10",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435Block0512",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 17,
+              "source_sha256": "a05790968aa535c0dd4605ef94d03b2e6e1a6803a56067ee7f720fc651f6a24c",
+              "olean_sha256": "6ad6999d944dcbfc23327b275c4dc18e6710c65860354f4de7a20900d29aa865",
+              "log_sha256": "4505af849c9948b40958ece32d410cc6a207de1f1ba6360cf4ce0edb9be199f6",
+              "resource_sha256": "1e4fca44d8fec2fd5a6c6655c64903ea632f437d2e7f246a33dad7b29eb2ab37",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            },
+            {
+              "module": "TripleRun1ThinColumn066435",
+              "compile_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-extra04",
+              "stage_index": 18,
+              "source_sha256": "f991891b4eb87a547f6d578ecbad6fd9f0b279b5107401c378e3b0dc9bb7621d",
+              "olean_sha256": "222d1e61f7332cae239cbceaf63dd2773da6121ea3db0fc22b58c97b63ca04af",
+              "log_sha256": "ec3be4119eba62d88e316c7b3d7a3c9c54ced0d1122f815de1adfae6ede21750",
+              "resource_sha256": "0c90a9531e3cde1d9f81e3ea9237c1b47456840398c5d6a7f3a6712e8eaa5f6e",
+              "independent_replay_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08"
+            }
+          ],
+          "patched_source_change": "Only qEdgeQ indices 665→65 and 666→66. Hypotheses and 112/512 grid unchanged.",
+          "prior_failed_stage_inherited_as_pass": false,
+          "prior_snapshot_records_parsed": 0,
+          "new_lean_invocations": 0,
+          "producer_controls": {
+            "control_sha256": {
+              "provenance/numeric-forward/recovery01/scripts/accept_incremental_shared_resume08.py": "cb298ee9fc64597aeb6303bb68439cb995ee73ceb4328373d8fec497d75fd880",
+              "provenance/numeric-forward/recovery01/scripts/frozen_parent_contract03.py": "8bfd7d18e6f034e334052021bf2027c07010ab86bc226d4ab765faf5ffe66b29",
+              "provenance/scripts/guard_principal_extra04.py": "eb6a0a4ac18fd9d25c00dcd3d11321ed825c007f484432002c4160e87fd2851d",
+              "provenance/numeric-forward/recovery01/reports/thin066-wrapper08-spec.json": "f020559e0ff3dc4891b90ee2a46f6b80ffafda84cfa1eefb90211838d16c8146"
+            },
+            "replay_library_prefix": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08/lib",
+            "parent_libraries": [
+              "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01/lib"
+            ],
+            "replay_environment_evidence": "Hash-bound driver/guard constructs LEAN_PATH with current formal lib first, then frozen parent library order. Recorded commands and 22 exact replay logs checked. No historical /proc environment dump exists or is asserted.",
+            "historical_proc_environment_observed": false
+          },
+          "snapshot_binding": {
+            "reused_prior_paths_bound_to_current_snapshot": 95,
+            "prior_parent_trees_revisited": 0
+          }
+        },
+        "existing_independent_replay_stages": 22,
+        "existing_final_audit_stages": 1,
+        "owned_declarations": 1232,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31950,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "public_apis": 7,
+        "package_files": 188,
+        "original_cpus": [
+          160,
+          161
+        ],
+        "direct_import_modules": 5,
+        "own_small_input_records": 186,
+        "supplied_verifier": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 188,
+          "receipt_sha256": "9c6817d75f7a9015c28df48cbaaa647d5cf6988c283c2e6093a724a277f31e95",
+          "manifest_sha256": "c20955ae377891d32be2c4d8223470533e3baf5e29b196bb8455793e24a2d789",
+          "cpus": [
+            160,
+            161
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1232,
+          "stages": 45,
+          "reused_successful_compiles": 19,
+          "public_theorems": [
+            "TripleRun1ThinColumn066435.boundary_checked",
+            "TripleRun1ThinColumn066435.column_upper",
+            "TripleRun1ThinBin066Contribution435.weight_le",
+            "TripleRun1ThinBin066Contribution435.case_term_le",
+            "TripleRun1ThinBin066Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin066Contribution435.case_normalized_retainedContribution_le",
+            "TripleRun1ThinBin066Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        },
+        "export_provenance_not_original_input": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental04.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package04.py"
+        ],
+        "new_lean_invocations": 0,
+        "new_independent_replays": 0,
+        "new_owned_audit_runs": 0,
+        "parent_tree_rescans": 0,
+        "complete_new_cells": 0,
+        "principal_budget_discharged": false
+      }
+    ],
+    "counts": {
+      "modules": 22,
+      "existing_compile_stages": 22,
+      "existing_reused_compile_stages": 19,
+      "existing_fresh_compile_stages": 3,
+      "existing_independent_replay_stages": 22,
+      "existing_final_audit_stages": 1,
+      "owned_declarations": 1232,
+      "private_declarations": 1172,
+      "public_apis": 7,
+      "package_files": 188,
+      "direct_import_modules": 5,
+      "own_small_input_records": 186,
+      "packages": 1,
+      "current_unique_paths_checked_twice": 532,
+      "current_bytes_per_pass": 123499993,
+      "parent_manifest_records_reparsed": 0,
+      "parent_target_files_rescanned": 0
+    },
+    "same_d_arithmetic_case_cap_sum_by_window": {
+      "1383/32..173/4": {
+        "qbins": [
+          66
+        ],
+        "case_caps_true_false": [
+          "4338028175244365818766742333746089931/2655635355706323307228088378906250000000",
+          "47344649128351990358344865286354697381/29211988912769556379508972167968750000000"
+        ],
+        "arithmetic_metadata_only": true
+      }
+    },
+    "new_lean_invocations": 0,
+    "new_independent_replays": 0,
+    "new_owned_audit_runs": 0,
+    "parent_target_tree_rescans": 0,
+    "complete_new_cells": 0,
+    "principal_budget_discharged": false,
+    "tests": {
+      "status": "PASS",
+      "batch": "bin066",
+      "tests_run": 96,
+      "failures": 0,
+      "errors": 0,
+      "code_sha256": {
+        "guard.py": "bb63a448b341e807290a067f3ca31847f9a9b9bb54abd4102a2be5fd15cbf664",
+        "identity_new.py": "19a1eb25107185a5a80b0b22bc870da8244e2b3250f16a3a1812354c0bf40365",
+        "math_shared.py": "17aafc6331dedb27779a27cef0d9e59fdaedfe9549190da345437341a56ce919",
+        "package_new.py": "dca718f73a104fc9270a3b228a11471692c07efedc4b500087e789abbbd993b1",
+        "prepare_local.py": "b2c15ba4d3186ab7c983dc58d4353effdc38687687d8bb464111604a18982b8a",
+        "resume_contract.py": "c4745a8f4415991919004328c14fab4334e66c0dbe8861a844fd79f492ad4038",
+        "seal_new.py": "5acb34cb9a10dbfbcedd2c12519f9b39d983b83bd418c399fa1c1f480fcfeef9",
+        "test_new.py": "b6965f67f528a27191ea22ca99a39cb73089303074543cde5905b2fecc617689",
+        "verify_new.py": "ec9fb888ec9a43cbd890b638da9c6e27a9524d91a75e83ea31eccca90fab9dee"
+      },
+      "new_lean_invocations": 0,
+      "new_owned_audit_runs": 0,
+      "new_independent_replays": 0
+    },
+    "code_sha256": {
+      "guard.py": "bb63a448b341e807290a067f3ca31847f9a9b9bb54abd4102a2be5fd15cbf664",
+      "identity_new.py": "19a1eb25107185a5a80b0b22bc870da8244e2b3250f16a3a1812354c0bf40365",
+      "math_shared.py": "17aafc6331dedb27779a27cef0d9e59fdaedfe9549190da345437341a56ce919",
+      "package_new.py": "dca718f73a104fc9270a3b228a11471692c07efedc4b500087e789abbbd993b1",
+      "prepare_local.py": "b2c15ba4d3186ab7c983dc58d4353effdc38687687d8bb464111604a18982b8a",
+      "resume_contract.py": "c4745a8f4415991919004328c14fab4334e66c0dbe8861a844fd79f492ad4038",
+      "seal_new.py": "5acb34cb9a10dbfbcedd2c12519f9b39d983b83bd418c399fa1c1f480fcfeef9",
+      "test_new.py": "b6965f67f528a27191ea22ca99a39cb73089303074543cde5905b2fecc617689",
+      "verify_new.py": "ec9fb888ec9a43cbd890b638da9c6e27a9524d91a75e83ea31eccca90fab9dee"
+    },
+    "before_after_identities_equal": true,
+    "scope": "Exact new source/APIs and signed rational table arithmetic; fixed original compile/replay/all-owned/raw audit logs; current new objects and exact direct inputs only. Shared sealed parent receipts/contracts inherited, no parent lists/indexes scanned. No original proof process run.",
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "Replay LEAN_PATH root/order is inherited from hash-bound producer driver/guard, not a separately observed historical process environment.",
+      "Prior FAILED transaction remains FAILED; only its explicitly pinned 19 successful compile stages are reused. Its own small before.json is hashed without traversing its targets.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "Only q3/g0/bin66 is reviewed. It has no reachable CheckedGRH and is a pure numerical leaf. No principal total, low012/g1 or other batch is accepted here.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "Original bin66 guards (including 19 resumed compile stages from CPU160-161) evidence 320/256 GiB with observed spawn and 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ],
+    "resources": {
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "conflicts": [],
+      "cpus": [
+        124,
+        125
+      ],
+      "ended_unix": 1796491461.7508912,
+      "error": null,
+      "global_maximum_used_fraction": 0.8,
+      "hostname": "ZhangLabCQMU-3",
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/bin066-wrapper08-receive01/lane124-125.lock",
+      "maximum_observed_used_fraction": 0.19911073203140273,
+      "maximum_rss_kib": 27648,
+      "memory_usage_definition": "(MemTotal - MemAvailable) / MemTotal",
+      "minimum_available_kib": 1057637004,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "nice": 10,
+      "pid": 1758979,
+      "runtime_minimum_gib": 256,
+      "samples": 2650,
+      "seconds": 2.77919,
+      "started_unix": 1796491458.9717033,
+      "startup": {
+        "available_kib": 1060633728,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_gib": 320,
+      "status": "PASS"
+    },
+    "supporting_reports": {
+      "reports/bin066/API-CONTRACTS.json": {
+        "sha256": "48aa2b3e2d38c605fa16f6276b3d7f9da61efc915901f63b2bdb908ed816e167",
+        "bytes": 10652
+      },
+      "reports/bin066/CURRENT-IDENTITIES.json": {
+        "sha256": "675214c4f8e574f7b59e07ac46bd677f9ba8c247f204a784c3408662f9a29455",
+        "bytes": 330572
+      },
+      "reports/bin066/DIRECT-IMPORTS.json": {
+        "sha256": "31c6e37f03912c74bcf722d1ecf8167ebc0f02db84d0c05564ecb05d3db0ef4f",
+        "bytes": 95844
+      },
+      "reports/bin066/RESUME-EVIDENCE.json": {
+        "sha256": "43e6cede607af0c8acbb51138f5216a76c18f6dd2f1d0b7f6f24ad65b5c744b6",
+        "bytes": 17370
+      },
+      "reports/bin066/STAGE-EVIDENCE.json": {
+        "sha256": "b2309c445f025a91e98026929d6a6dc1a907e0ed74f075090493a3dc75b7ebc6",
+        "bytes": 58498
+      },
+      "reports/bin066/TESTS.json": {
+        "sha256": "8ff1dff6105476d95499d430726336381afdf5b02cfa0554ac87987cd3df0669",
+        "bytes": 1012
+      },
+      "reports/bin066/TESTS.log": {
+        "sha256": "8c828110a6303c925775fa1438111f6abef5d321d4d6eb7593411e052f67a75c",
+        "bytes": 8533
+      },
+      "reports/bin066-controller.resource.json": {
+        "sha256": "6a38651fab6f909916011602bb845f37e1f7e74a6bc61c75a4d623ac7cd85283",
+        "bytes": 975
+      },
+      "reports/bin066-tests.resource.json": {
+        "sha256": "9a03f0e17c12545dace64b4d9a69de00bb0a3d26df1135d25c9692a322e192f0",
+        "bytes": 973
+      }
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "ace9f5b03d6e9287f972ce4a4268040a60c801837be119ed2da2941b0c2468bb",
+  "original_bytes": 9189,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/run1-principal-mass-review/accepted/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "recorded_at": "2026-12-05T06:17:56.810980+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/mass-forward/acceptance/strict01",
+    "receipt": "work/controller/run1-principal-mass-review/accepted/reports/PASS.json",
+    "receipt_sha256": "fcfc54f35e6b13a0baebf5dd7dc196b44330d73cc13c160896a27944991e7f4a",
+    "modules": [
+      "TripleRun1RetainedMassRoots435",
+      "TripleRun1UniformRetainedCap435",
+      "TripleRun1RetainedCap67",
+      "TripleRun1FinitePrincipal435",
+      "AuditRun1UniformMass435",
+      "InspectRun1UniformMass435"
+    ],
+    "stages_verified": 12,
+    "owned_counts": {
+      "TripleRun1RetainedMassRoots435": {
+        "total": 314,
+        "private": 0
+      },
+      "TripleRun1UniformRetainedCap435": {
+        "total": 21,
+        "private": 0
+      },
+      "TripleRun1RetainedCap67": {
+        "total": 9,
+        "private": 0
+      },
+      "TripleRun1FinitePrincipal435": {
+        "total": 26,
+        "private": 0
+      },
+      "AuditRun1UniformMass435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "raw_kernel_closure": {
+      "declarations": 223754,
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "checked_grh_count": 1,
+      "checked_grh_reachable": [
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ]
+    },
+    "remote_verified_files": 40,
+    "small_files": {
+      "reports/PASS.json": {
+        "sha256": "fcfc54f35e6b13a0baebf5dd7dc196b44330d73cc13c160896a27944991e7f4a",
+        "bytes": 27243
+      },
+      "source/TripleRun1RetainedMassRoots435.lean": {
+        "sha256": "e33f9d3adcf51f8e87efdfb2ea3386a0c421d98b8479fb8d9c47a9f58ca67b43",
+        "bytes": 145283
+      },
+      "source/TripleRun1UniformRetainedCap435.lean": {
+        "sha256": "fe13eb537b37a54b2f4c70562c05d15200e536bd3bfeb8423ef97c2b242abe86",
+        "bytes": 8431
+      },
+      "source/TripleRun1RetainedCap67.lean": {
+        "sha256": "d46d7202c99dfb5c368182421dcc478fd17dc9a190980b66dcfb6ebc9bff70c8",
+        "bytes": 5089
+      },
+      "source/TripleRun1FinitePrincipal435.lean": {
+        "sha256": "337f41a2d55bdb2ac2ab9ec872a078531bc4dc492324d216de32e693cc3631f0",
+        "bytes": 7263
+      },
+      "source/AuditRun1UniformMass435.lean": {
+        "sha256": "2deef7633c969467321565459e595ebf4ffab89725db7b257e25700de1ddc370",
+        "bytes": 4907
+      },
+      "source/InspectRun1UniformMass435.lean": {
+        "sha256": "11d1fa3fdb5a690aedcc9cb9b382b862b993a891ce70c3e224abfa578ab148ed",
+        "bytes": 4820
+      },
+      "logs/TripleRun1RetainedMassRoots435.compile.log": {
+        "sha256": "bbe19b52ee1260d2e8930d5b101b100c9c7cc0739cc9f04fa1cec48bfbfae90e",
+        "bytes": 1234
+      },
+      "reports/TripleRun1RetainedMassRoots435.compile.resource.json": {
+        "sha256": "3c63bffc2076426493ff6148f738d12b377afbb6542edfcb3c63a0661117bfef",
+        "bytes": 1281
+      },
+      "logs/TripleRun1RetainedMassRoots435.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1UniformRetainedCap435.compile.log": {
+        "sha256": "d8c1f03cd27824580aea96057759930f0cbc672fd67702bccb493163575a3cbf",
+        "bytes": 1233
+      },
+      "reports/TripleRun1UniformRetainedCap435.compile.resource.json": {
+        "sha256": "1401a0c42679d9c44c8f2e0884e9a3beccb6c48279fb744d14b53dfc7c7b1466",
+        "bytes": 1269
+      },
+      "logs/TripleRun1UniformRetainedCap435.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1RetainedCap67.compile.log": {
+        "sha256": "739c8f13a6c37d71db2c74f1debfd80c58c6f89f03f3264bf59a48f4a7a4b600",
+        "bytes": 1855
+      },
+      "reports/TripleRun1RetainedCap67.compile.resource.json": {
+        "sha256": "2e85a1406b13b5d19adadc49e7561816efd7d906dd1818686036c1e1d4953073",
+        "bytes": 1253
+      },
+      "logs/TripleRun1RetainedCap67.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1FinitePrincipal435.compile.log": {
+        "sha256": "9d5749a49660c4bacdbd7bd7478841bb7dbcf90a580b9e1160c9a4b2ca41b21f",
+        "bytes": 1873
+      },
+      "reports/TripleRun1FinitePrincipal435.compile.resource.json": {
+        "sha256": "f634ba3a1d3d48caa0403a5c9a464e2d3d3e46d51b6db07ce77b9551fa9a9802",
+        "bytes": 1277
+      },
+      "logs/TripleRun1FinitePrincipal435.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/AuditRun1UniformMass435.compile.log": {
+        "sha256": "a7a8e7ed5f370f43610cf5aac7a6536025584c83641e2ef2f7408d056f1216a8",
+        "bytes": 60470
+      },
+      "reports/AuditRun1UniformMass435.compile.resource.json": {
+        "sha256": "369b87e721d89c59f6fadd4da693a9248ed8ff05ed3ed67c50395d78e779b203",
+        "bytes": 1281
+      },
+      "logs/AuditRun1UniformMass435.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/InspectRun1UniformMass435.compile.log": {
+        "sha256": "2cb1b789d8c5c3748ab4a0e05cd5446de00b98745528b181206b73ad061f5e59",
+        "bytes": 60568
+      },
+      "reports/InspectRun1UniformMass435.compile.resource.json": {
+        "sha256": "bd827fcad4d47b0b9b0f50ff25bf531b33819e45dce63b295e1488c1b1b800f7",
+        "bytes": 1271
+      },
+      "logs/InspectRun1UniformMass435.compile.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1RetainedMassRoots435.replay.log": {
+        "sha256": "49a39d9df3422e448d8f09c01788f0b328d78196d629545dad74053d4dfcc40d",
+        "bytes": 978
+      },
+      "reports/TripleRun1RetainedMassRoots435.replay.resource.json": {
+        "sha256": "c507b831bbf5e9d48fefb14794c1d576ba77ba4df71adb80d86b1c587c36947f",
+        "bytes": 983
+      },
+      "logs/TripleRun1RetainedMassRoots435.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1UniformRetainedCap435.replay.log": {
+        "sha256": "3c5fe722a95b98c72e98fe424cceacdf6851866ff5115379c77351ec23af1864",
+        "bytes": 980
+      },
+      "reports/TripleRun1UniformRetainedCap435.replay.resource.json": {
+        "sha256": "9eb4dee33f6cd1979bef4b94e2579502e5377f405cb7df8a1f1199b407248e0c",
+        "bytes": 999
+      },
+      "logs/TripleRun1UniformRetainedCap435.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1RetainedCap67.replay.log": {
+        "sha256": "4ceb0f2c214e55d4dea22cdf68b8c80f3e080efea7c8b002f4ff779958cdd60a",
+        "bytes": 964
+      },
+      "reports/TripleRun1RetainedCap67.replay.resource.json": {
+        "sha256": "f573f2398097f7af3ee4db0f54c7773b2201d54ac71231ce36420504ce2e16f0",
+        "bytes": 962
+      },
+      "logs/TripleRun1RetainedCap67.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/TripleRun1FinitePrincipal435.replay.log": {
+        "sha256": "ca35a134cfb8c06e65a19fd05dafd7da651afcc4cc3c8be5c4741543b8cb9da9",
+        "bytes": 974
+      },
+      "reports/TripleRun1FinitePrincipal435.replay.resource.json": {
+        "sha256": "b652f832dd8d9ee4b53535ffd93b63159e37ec201aee2ef1f92522702f393dd1",
+        "bytes": 1011
+      },
+      "logs/TripleRun1FinitePrincipal435.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/AuditRun1UniformMass435.replay.log": {
+        "sha256": "874cc59b4e1164f8a3ff18e9a2a5149cdebef67482f0b5bfaea1bfb54f725541",
+        "bytes": 963
+      },
+      "reports/AuditRun1UniformMass435.replay.resource.json": {
+        "sha256": "ef1d025608b25c3f5c1b386451f5183b0dc6f7cffae75fe9876ea344210094c0",
+        "bytes": 1033
+      },
+      "logs/AuditRun1UniformMass435.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      },
+      "logs/InspectRun1UniformMass435.replay.log": {
+        "sha256": "c9279371ca67dfa67f1c60cdbceac5e4980e6606c1afc6d50ff2e646bad71a78",
+        "bytes": 968
+      },
+      "reports/InspectRun1UniformMass435.replay.resource.json": {
+        "sha256": "0f662ae7d60884ea5f66e22e17fb0d9fd682af68b683f698fa44fa2a23e0e878",
+        "bytes": 1008
+      },
+      "logs/InspectRun1UniformMass435.replay.exit": {
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "bytes": 2
+      }
+    },
+    "historical_guard_reserve_gib": [
+      48,
+      64,
+      80,
+      96,
+      112,
+      144
+    ],
+    "observed_start_at_least_gib": 512,
+    "observed_minimum_at_least_gib": 256,
+    "newly_completed_cells": 0,
+    "scope": "Exact retained-mass and fixed-carrier reduction component only. Four finite numerical principal inequalities are still unproved. Current owned/source/log hashes and parent receipts verified; the full inherited closure was not rehashed by this collector and no Lean replay was repeated. Historical resource guard setting is reported separately from observed memory headroom.",
+    "verifier_sha256": "7d46cbd3f9ea7a253f77fbaa5f5a4806653376d9153cb374da775db19ad91e3d"
+  }
+}

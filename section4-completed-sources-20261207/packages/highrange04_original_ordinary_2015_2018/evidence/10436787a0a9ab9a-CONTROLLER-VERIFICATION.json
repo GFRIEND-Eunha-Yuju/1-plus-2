@@ -1,0 +1,262 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "10436787a0a9ab9ad30a5abb468ed87e174bc0a8ad26b0debd7b2da569ccbaa2",
+  "original_bytes": 13782,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_ORIGINAL_ORDINARY_2015_2018_REGISTRATION_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v42-20261205T180230373256Z/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "highrange04-v42-registration-verification-v1",
+    "status": "PASS_ORIGINAL_ORDINARY_2015_2018_REGISTRATION_ONLY",
+    "utc": "2026-12-06T02:02:30.373256+08:00",
+    "base": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/checkpoint-v41-registration01/outputs/section4-checkpoints/source-bridges-20261205T175721004928Z.json",
+    "base_sha256": "e8aa5894e067eca23eb3e7487444f179acdb522d9ab0e2fd5137cc672cd13c81",
+    "packet": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension04/reports/acceptance-lastfour2015_2018",
+    "packet_files": 1338,
+    "packet_pins": {
+      "RECEIPT.json": "5729fb0bb897564bece2126b5ace951af29f667694ad605cc04fe217aa868cbd",
+      "FILES.json": "e7a441ee58ba47b203c797a3991c08fddc19bbb709ea6841cee1d6c7e1d28e68",
+      "scripts/verify_new_only.py": "01042b8b3bdcfd13ccba0e0c4f472705afc8673b138bc0f574a18c3b12ef3ab7"
+    },
+    "archive": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension04/exports/highrange04-lastfour2015_2018-new-only.tar.gz",
+    "archive_sha256": "30a5ae45784ffa805bfbc9dc03ef47f1e408d581734f6a9e6c6058bc20ed33b6",
+    "archive_exact_members_verified": true,
+    "frozen_portable_verifier": "PASS_PACKET_INTEGRITY_AND_RECORDED_PROOF_EVIDENCE",
+    "accepted_compilations": 145,
+    "accepted_independent_replays": 145,
+    "mathematical_modules": 144,
+    "audit_modules": 1,
+    "owned_declarations": 9208,
+    "file_declaration_occurrences": 9214,
+    "shared_identical_declarations": 6,
+    "body_graph_constants": 291903,
+    "api_axiom_checks": 41,
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "checked_grh_basis": "Recorded full body/type dependency traversal plus independent replay of that exact audit; not inferred from the theorem type.",
+    "legacy_grh_reached": false,
+    "full_theorem_types": {
+      "Section4Integration.HighRange04.Cell2015.original_cell2015_ordinary": "Section4Integration.HighRange04.Cell2015.original_cell2015_ordinary {N : ℕ} (he : Even N)\n  (h : Section4.InCell Section4Integration.HighRange04.Cell2015.originalCell2015 N) :\n  ↑Section4Integration.HighRange04.Cell2015.originalCell2015.ordinary / ↑Section4.valueScale ≤\n    Section4.ordinaryPrimeSum (Section4.quadraticCell Section4Integration.HighRange04.Cell2015.originalCell2015) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2015.originalCell2015)\n        (Section4.Strategy.paperY Section4Integration.HighRange04.Cell2015.originalCell2015) /\n      Section4.normalizingMass (Section4.quadraticCell Section4Integration.HighRange04.Cell2015.originalCell2015) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2015.originalCell2015)",
+      "Section4Integration.HighRange04.Cell2016.original_cell2016_ordinary": "Section4Integration.HighRange04.Cell2016.original_cell2016_ordinary {N : ℕ} (he : Even N)\n  (h : Section4.InCell Section4Integration.HighRange04.Cell2016.originalCell2016 N) :\n  ↑Section4Integration.HighRange04.Cell2016.originalCell2016.ordinary / ↑Section4.valueScale ≤\n    Section4.ordinaryPrimeSum (Section4.quadraticCell Section4Integration.HighRange04.Cell2016.originalCell2016) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2016.originalCell2016)\n        (Section4.Strategy.paperY Section4Integration.HighRange04.Cell2016.originalCell2016) /\n      Section4.normalizingMass (Section4.quadraticCell Section4Integration.HighRange04.Cell2016.originalCell2016) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2016.originalCell2016)",
+      "Section4Integration.HighRange04.Cell2017.original_cell2017_ordinary": "Section4Integration.HighRange04.Cell2017.original_cell2017_ordinary {N : ℕ} (he : Even N)\n  (h : Section4.InCell Section4Integration.HighRange04.Cell2017.originalCell2017 N) :\n  ↑Section4Integration.HighRange04.Cell2017.originalCell2017.ordinary / ↑Section4.valueScale ≤\n    Section4.ordinaryPrimeSum (Section4.quadraticCell Section4Integration.HighRange04.Cell2017.originalCell2017) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2017.originalCell2017)\n        (Section4.Strategy.paperY Section4Integration.HighRange04.Cell2017.originalCell2017) /\n      Section4.normalizingMass (Section4.quadraticCell Section4Integration.HighRange04.Cell2017.originalCell2017) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2017.originalCell2017)",
+      "Section4Integration.HighRange04.Cell2018.original_cell2018_ordinary": "Section4Integration.HighRange04.Cell2018.original_cell2018_ordinary {N : ℕ} (he : Even N)\n  (h : Section4.InCell Section4Integration.HighRange04.Cell2018.originalCell2018 N) :\n  ↑Section4Integration.HighRange04.Cell2018.originalCell2018.ordinary / ↑Section4.valueScale ≤\n    Section4.ordinaryPrimeSum (Section4.quadraticCell Section4Integration.HighRange04.Cell2018.originalCell2018) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2018.originalCell2018)\n        (Section4.Strategy.paperY Section4Integration.HighRange04.Cell2018.originalCell2018) /\n      Section4.normalizingMass (Section4.quadraticCell Section4Integration.HighRange04.Cell2018.originalCell2018) N\n        (Section4.Strategy.paperZ Section4Integration.HighRange04.Cell2018.originalCell2018)",
+      "Section4Integration.HighRange04.original_cells2015_2018_ordinary": "Section4Integration.HighRange04.original_cells2015_2018_ordinary (i : ℕ) (hlo : 2015 ≤ i) (hhi : i ≤ 2018)\n  (c : Section4.Cell) (hc : Section4.paperCells[i]? = some c) {N : ℕ} (he : Even N) (hN : Section4.InCell c N) :\n  ↑c.ordinary / ↑Section4.valueScale ≤\n    Section4.ordinaryPrimeSum (Section4.quadraticCell c) N (Section4.Strategy.paperZ c) (Section4.Strategy.paperY c) /\n      Section4.normalizingMass (Section4.quadraticCell c) N (Section4.Strategy.paperZ c)"
+    },
+    "original_cells": [
+      {
+        "capacity": 2198,
+        "cell": "⟨1126400, 1139200, 240464272, 210875341, 1, 1⟩",
+        "error_coefficient": 189000,
+        "euler_integer": 1696638918050473579624,
+        "fee_coefficient": 120960,
+        "gap_integer": 1189163124,
+        "hi": 4450,
+        "index": 2015,
+        "lo": 4400,
+        "lower": "240542962124500720632999/1000000000000000000000000",
+        "main_integer": 21657515869203,
+        "margin": "78690124500720632999/1000000000000000000000000",
+        "margin_decimal": 7.869012450072064e-05,
+        "ordinary_theorem": "Section4Integration.HighRange04.Cell2015.original_cell2015_ordinary",
+        "status": "EXACT_RATIONAL_DIAGNOSTIC_NOT_PROOF",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 211, 726, 1, false, false, [⟨49, 100, 1078, 359⟩]⟩",
+        "target": 240464272,
+        "top": 422,
+        "units_sum": 758263781481,
+        "y": 1452
+      },
+      {
+        "capacity": 2223,
+        "cell": "⟨1139200, 1152000, 240895260, 211050809, 1, 1⟩",
+        "error_coefficient": 192950,
+        "euler_integer": 1680708036116276442089,
+        "fee_coefficient": 123488,
+        "gap_integer": 1162450611,
+        "hi": 4500,
+        "index": 2016,
+        "lo": 4450,
+        "lower": "241013579854775637895499/1000000000000000000000000",
+        "main_integer": 20270682686510,
+        "margin": "118319854775637895499/1000000000000000000000000",
+        "margin_decimal": 0.0001183198547756379,
+        "ordinary_theorem": "Section4Integration.HighRange04.Cell2016.original_cell2016_ordinary",
+        "status": "EXACT_RATIONAL_DIAGNOSTIC_NOT_PROOF",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 213, 734, 1, false, false, [⟨49, 100, 1090, 363⟩]⟩",
+        "target": 240895260,
+        "top": 426,
+        "units_sum": 757820058306,
+        "y": 1468
+      },
+      {
+        "capacity": 2248,
+        "cell": "⟨1152000, 1164800, 241283828, 211136458, 1, 1⟩",
+        "error_coefficient": 197875,
+        "euler_integer": 1657364868841432142634,
+        "fee_coefficient": 126640,
+        "gap_integer": 1208263774,
+        "hi": 4550,
+        "index": 2017,
+        "lo": 4500,
+        "lower": "60340616207474782080531/250000000000000000000000",
+        "main_integer": 20114810364481,
+        "margin": "19659207474782080531/250000000000000000000000",
+        "margin_decimal": 7.863682989912832e-05,
+        "ordinary_theorem": "Section4Integration.HighRange04.Cell2017.original_cell2017_ordinary",
+        "status": "EXACT_RATIONAL_DIAGNOSTIC_NOT_PROOF",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 216, 742, 1, false, false, [⟨49, 100, 1102, 367⟩]⟩",
+        "target": 241283828,
+        "top": 432,
+        "units_sum": 757425291178,
+        "y": 1484
+      },
+      {
+        "capacity": 2273,
+        "cell": "⟨1164800, 1177600, 241696297, 211302341, 1, 1⟩",
+        "error_coefficient": 201925,
+        "euler_integer": 1642159686490954447174,
+        "fee_coefficient": 129232,
+        "gap_integer": 1181905335,
+        "hi": 4600,
+        "index": 2018,
+        "lo": 4550,
+        "lower": "241813946676824122841449/1000000000000000000000000",
+        "main_integer": 18855749292446,
+        "margin": "117649676824122841449/1000000000000000000000000",
+        "margin_decimal": 0.00011764967682412284,
+        "ordinary_theorem": "Section4Integration.HighRange04.Cell2018.original_cell2018_ordinary",
+        "status": "EXACT_RATIONAL_DIAGNOSTIC_NOT_PROOF",
+        "strategy": "⟨2, 1, 12, 125, 33, 100, 218, 750, 1, false, false, [⟨49, 100, 1114, 371⟩]⟩",
+        "target": 241696297,
+        "top": 436,
+        "units_sum": 757000340541,
+        "y": 1500
+      }
+    ],
+    "unchanged_original_fields_cutoffs_budgets": true,
+    "free_count_or_fee_budget_premises": false,
+    "full_audit_sha256": "55eca9adc4621609fdc7ad712769bf25732acb0c3247627b49df0b8cd5ef99ee",
+    "filtered_audit_exact": true,
+    "selected_import_path_log_sha256": "d5357dedbdc337329e8f98227692689ee6891913de93f3fb826121556119c02b",
+    "owned_exact_module_rows": 144,
+    "selected_direct_imports": 571,
+    "selected_anchors": 11,
+    "inherited_projection_counts": {
+      "count": 416,
+      "gap": 64
+    },
+    "inherited_evidence_policy": "Inherited top416/gap projections and parent acceptances are reused at their existing evidence level; no historical parent evidence is upgraded.",
+    "historical_proof_resources": {
+      "phases": 290,
+      "minimum_available_kib": 1042126308,
+      "maximum_rss_kib": 12292720,
+      "maximum_vms_kib": 16086116
+    },
+    "resource_records": {
+      "status": "PASS",
+      "phase": "preflight-and-tests",
+      "started": "2026-12-05T18:02:27.679251+00:00",
+      "pid": 2359162,
+      "nice": 10,
+      "affinity": [
+        140,
+        141
+      ],
+      "as_limit_bytes": 1073741824,
+      "data_limit_bytes": 1073741824,
+      "minimum_available_kib": 1093411036,
+      "system_mem_total_kib": 1320578320,
+      "samples": [
+        {
+          "utc": "2026-12-05T18:02:27.679359+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1100438508
+        },
+        {
+          "utc": "2026-12-05T18:02:28.180454+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1100024152
+        },
+        {
+          "utc": "2026-12-05T18:02:28.681977+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1098442716
+        },
+        {
+          "utc": "2026-12-05T18:02:29.184104+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1096686336
+        },
+        {
+          "utc": "2026-12-05T18:02:29.407701+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1095337260
+        },
+        {
+          "utc": "2026-12-05T18:02:29.749073+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1096134084
+        },
+        {
+          "utc": "2026-12-05T18:02:30.332777+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1093893552
+        },
+        {
+          "utc": "2026-12-05T18:02:30.372643+00:00",
+          "MemTotal": 1320578320,
+          "MemAvailable": 1093411036
+        }
+      ],
+      "violations": [],
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0
+    },
+    "history": [
+      "ExplicitBoxing PANIC text remains in HighRange04CountBand001To008 compile log (exit 0); independent kernel replay and all-owned audit passed. Not all compilation logs are clean.",
+      "Initial GapFinal missing fullDensity namespace failed; only the unpassed module was repaired. Failed source/log and lock-refusal history are retained.",
+      "Diagnostic bin9 degree241 was superseded by degree252 for capacity2273. Rational diagnostics are not Lean proof.",
+      "Inherited top416/gap projections and parent acceptances are reused at their existing evidence level; no historical parent evidence is upgraded."
+    ],
+    "tests": {
+      "status": "PASS",
+      "tests": 178,
+      "failures": 0,
+      "errors": 0,
+      "generator_sha256": "f58633cca918d3a9caf730a7135061ffb77af12d76d8fd271b4ed974f6a22731",
+      "test_sha256": "dbfac3068da85bbe32ddf6823d2ad74831352b160e78d0bf4fbd6da0ee44b33a",
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0,
+      "parent_tree_scans": 0,
+      "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/highrange04-review/attempt01/reports/registration01-tests.log",
+      "log_sha256": "b7ce01ec5ce557e6a27e2b0d785de39faf8946150a19e19689257963f1288aae"
+    },
+    "ordinary_source_cells_added": 4,
+    "ordinary_source_cell_indices": [
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "ordinary_total": 418,
+    "triples_increment": 0,
+    "complete_increment": 0,
+    "section4_complete": false,
+    "finite_gap": {
+      "certified_prefix": 564386325504,
+      "remaining_upper": "exp(42.83)",
+      "status": "UNRESOLVED_BY_THIS_SECTION4_CHECKPOINT"
+    },
+    "drive_upload": "NOT_STARTED",
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "parent_artifact_rehashes": 0,
+    "olean_downloads": 0
+  }
+}

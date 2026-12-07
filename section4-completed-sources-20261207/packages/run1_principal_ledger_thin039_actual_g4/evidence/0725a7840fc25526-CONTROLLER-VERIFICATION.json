@@ -1,0 +1,362 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "0725a7840fc25526da2c82698d97571a32dfc7bbac0e9f8851f919d7937187f6",
+  "original_bytes": 15928,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v32-20261205T161414517349Z/herschel-new-components-review/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "herschel-three-components-controller-new-only-v1",
+    "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+    "verified_at_utc": "2026-12-05T16:04:22.928768+00:00",
+    "components": [
+      {
+        "name": "principal-ledger01-small01",
+        "status": "PASS_NEW_ONLY_COMPONENT",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/principal-ledger01-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/principal-ledger01-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01",
+        "receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/principal-ledger01-small01/reports/PASS.json",
+        "receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/reports/PASS.json",
+        "receipt_sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655",
+        "manifest_sha256": "d1015d1dc2475270ea69c7bc5f1d439739e7a9a227ccbc25bd5243d658d78981",
+        "package_files": 809,
+        "modules": 113,
+        "existing_compile_stages": 113,
+        "existing_independent_replay_stages": 113,
+        "existing_final_verifier_stages": 1,
+        "owned_declarations": 4860,
+        "private_declarations": 3127,
+        "existing_raw_closure": {
+          "declarations": 232064,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 1,
+          "checked_grh_reachable": [
+            "Section4Integration.CheckedGRH.manuscript_grh"
+          ]
+        },
+        "external_direct_import_modules": 13,
+        "complete_new_cells": 0,
+        "unanchored_export_provenance_only": [
+          "provenance/package_incremental02.py",
+          "provenance/verify_small_package02.py"
+        ],
+        "supplied_validator_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 809,
+          "receipt_sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655",
+          "manifest_sha256": "d1015d1dc2475270ea69c7bc5f1d439739e7a9a227ccbc25bd5243d658d78981",
+          "owned_modules": 113,
+          "owned_declarations": 4860,
+          "stages": 227,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1AllMassTable435.qmass_checked",
+            "TripleRun1AllMassTable435.retained_bin_ratio_le",
+            "TripleRun1AllMassTable435.retained_group_ratio_le",
+            "TripleRun1TotalNumeric435.normalized_principal_le_total",
+            "TripleRun1TotalNumeric435.total_exceeds_original_allowance",
+            "TripleRun1TotalNumeric435.coarseExcess_exact",
+            "TripleRun1BlockedQ67Contribution435.normalized_retainedContribution_le",
+            "TripleRun1PaidLedger435.actualTotal_split",
+            "TripleRun1PaidLedger435.paid_terms_le",
+            "TripleRun1PaidLedger435.normalized_principal_le_paid_remainingActual",
+            "TripleRun1PaidLedger435.normalized_principal_le_paid_remainingFinite",
+            "TripleRun1PrincipalStatus435.blockedCap_exact",
+            "TripleRun1PrincipalStatus435.thinCap_exact",
+            "TripleRun1PrincipalStatus435.paidCap_exact",
+            "TripleRun1PrincipalStatus435.outstandingBudget_exact",
+            "TripleRun1PrincipalStatus435.paid_add_outstanding",
+            "TripleRun1PrincipalStatus435.coarse_total_exact"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        }
+      },
+      {
+        "name": "thin039-lane666701-small01",
+        "status": "PASS_NEW_ONLY_COMPONENT",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin039-lane666701-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/thin039-lane666701-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin039-lane666701",
+        "receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin039-lane666701-small01/reports/PASS.json",
+        "receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin039-lane666701/reports/PASS.json",
+        "receipt_sha256": "d71cc93317553186555367d1a2d786472753a9cdd33f9f2efed3ee09659548e4",
+        "manifest_sha256": "48925bfd6a77480f102171091fb39e827471286d706e61aba4fc1f79ce5a81db",
+        "package_files": 194,
+        "modules": 22,
+        "existing_compile_stages": 22,
+        "existing_independent_replay_stages": 22,
+        "existing_final_verifier_stages": 1,
+        "owned_declarations": 1231,
+        "private_declarations": 1172,
+        "existing_raw_closure": {
+          "declarations": 31949,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 0,
+          "checked_grh_reachable": []
+        },
+        "external_direct_import_modules": 5,
+        "complete_new_cells": 0,
+        "unanchored_export_provenance_only": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental03.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package03.py"
+        ],
+        "supplied_validator_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 194,
+          "receipt_sha256": "d71cc93317553186555367d1a2d786472753a9cdd33f9f2efed3ee09659548e4",
+          "manifest_sha256": "48925bfd6a77480f102171091fb39e827471286d706e61aba4fc1f79ce5a81db",
+          "cpus": [
+            66,
+            67
+          ],
+          "owned_modules": 22,
+          "owned_declarations": 1231,
+          "stages": 45,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1ThinColumn039435.boundary_checked",
+            "TripleRun1ThinColumn039435.column_upper",
+            "TripleRun1ThinBin039Contribution435.weight_le",
+            "TripleRun1ThinBin039Contribution435.case_term_le",
+            "TripleRun1ThinBin039Contribution435.retainedContribution_le_case",
+            "TripleRun1ThinBin039Contribution435.normalized_retainedContribution_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        }
+      },
+      {
+        "name": "coarse-g4-actual01-small01",
+        "status": "PASS_NEW_ONLY_COMPONENT",
+        "local_package": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/coarse-g4-actual01-small01",
+        "remote_package": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/reports/coarse-g4-actual01-small01",
+        "formal_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-actual01",
+        "receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/coarse-g4-actual01-small01/reports/PASS.json",
+        "receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g4-actual01/reports/PASS.json",
+        "receipt_sha256": "0e7b0f8fc5ef674db500f26e3fc2bfaf9d993680ce7bed419ef41297269b58aa",
+        "manifest_sha256": "fe789ddd4483b6df506737a273f9bd7d239d46365ed4a30c40deef9301abb769",
+        "package_files": 45,
+        "modules": 3,
+        "existing_compile_stages": 3,
+        "existing_independent_replay_stages": 3,
+        "existing_final_verifier_stages": 1,
+        "owned_declarations": 45,
+        "private_declarations": 14,
+        "existing_raw_closure": {
+          "declarations": 229251,
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "checked_grh_count": 1,
+          "checked_grh_reachable": [
+            "Section4Integration.CheckedGRH.manuscript_grh"
+          ]
+        },
+        "external_direct_import_modules": 6,
+        "complete_new_cells": 0,
+        "unanchored_export_provenance_only": [
+          "provenance/numeric-forward/recovery01/scripts/package_incremental03.py",
+          "provenance/numeric-forward/recovery01/scripts/verify_small_package03.py"
+        ],
+        "supplied_validator_result": {
+          "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+          "files": 45,
+          "receipt_sha256": "0e7b0f8fc5ef674db500f26e3fc2bfaf9d993680ce7bed419ef41297269b58aa",
+          "manifest_sha256": "fe789ddd4483b6df506737a273f9bd7d239d46365ed4a30c40deef9301abb769",
+          "cpus": [
+            68,
+            69
+          ],
+          "owned_modules": 3,
+          "owned_declarations": 45,
+          "stages": 7,
+          "reused_successful_compiles": 0,
+          "public_theorems": [
+            "TripleRun1CoarseG4Actual435.actual_column_le",
+            "TripleRun1CoarseG4Actual435.caseCap_exact",
+            "TripleRun1CoarseG4Actual435.retainedEnvelope_ratio_le",
+            "TripleRun1CoarseG4Actual435.groupPrincipal_div_le",
+            "TripleRun1CoarseG4Actual435.normalized_group_principal_le_case",
+            "TripleRun1CoarseG4Actual435.normalized_group_principal_le"
+          ],
+          "not_a_new_kernel_replay": true,
+          "original_target_met": false
+        }
+      }
+    ],
+    "totals": {
+      "modules": 138,
+      "existing_compile_stages": 138,
+      "existing_independent_replay_stages": 138,
+      "existing_final_verifier_stages": 3,
+      "owned_declarations": 6136,
+      "private_declarations": 4313,
+      "package_files": 1048,
+      "current_unique_paths_checked_twice": 2301,
+      "current_bytes_per_pass": 663770953,
+      "external_direct_import_occurrences": 24,
+      "external_direct_import_unique_modules": 20
+    },
+    "new_lean_invocations": 0,
+    "new_independent_replays": 0,
+    "recursive_parent_target_scans": 0,
+    "complete_new_cells": 0,
+    "principal_budget_discharged": false,
+    "g4_all_four_log_quarters": true,
+    "excluded_optional_bundle": "g4-actual-new-only01",
+    "tests": {
+      "status": "PASS",
+      "tests": 24,
+      "failures": 0,
+      "errors": 0,
+      "verifier_sha256": "cb833412fdc9ada47adc2c4cc774d9283e1f520a03ca2277259d2533783143d5",
+      "test_code_sha256": "42d32ed2a84570e12587f1df5819ae90a609f6fdc8581233a9f34697a68454e8",
+      "new_lean_invocations": 0
+    },
+    "mathematical_contracts": {
+      "source_index": 1,
+      "common_d_contract": "Every case-indexed sum uses one d with hd : d = true ↔ 67 ∣ N. Maxima in public case-free APIs are after their full sums.",
+      "ledger": {
+        "scope": "Full-cell coarse total; paid/remaining ledger only quarter3. No remaining<=outstanding proof.",
+        "paid_bins": [
+          4,
+          6
+        ],
+        "log_interval_paid": [
+          "1383/32",
+          "173/4"
+        ],
+        "coarse_total": "252779244997/1000000000000",
+        "allowance": "222259034526633/1250000000000000",
+        "coarse_excess": "93715021719617/1250000000000000",
+        "paid_quarter3": "555090130711208487634855342235495449/74386983513648596692085266113281250000",
+        "outstanding_quarter3": "6487784027628786727091486284152584533237/38086135558988081506347656250000000000000",
+        "principal_budget_discharged": false,
+        "printed_api_exception": "normalized_principal_le_actualTotal is source+owned-audit verified, not separately printed in the original receipt."
+      },
+      "thin039": {
+        "scope": "Original group0 bin39, quarter3, m112/n512; actual retained contribution and both 67-divisibility cases.",
+        "column_upper": "1763549450375005724607/500000000000000000000000",
+        "required_upper_log_hypothesis": "hb : log N ≤ 173/4",
+        "new_grh_premise": false,
+        "rational_case_caps": "Existing kernel-checked case expressions retained. No controller re-evaluation of parent mass table asserted."
+      },
+      "g4": {
+        "scope": "Actual original groupPrincipal N 1 4 divided by original sourceMass, whole cell1.",
+        "all_four_log_quarters_covered": true,
+        "log_interval": [
+          "345/8",
+          "173/4"
+        ],
+        "quarter_endpoints": [
+          "345/8",
+          "1381/32",
+          "691/16",
+          "1383/32",
+          "173/4"
+        ],
+        "q_regions_fine_bin_cutpoints": [
+          0,
+          28,
+          56,
+          84,
+          112
+        ],
+        "coarse_q_edges": [
+          "95/8",
+          "387/32",
+          "197/16",
+          "401/32",
+          "51/4"
+        ],
+        "full_cell_cap_both_d": "6534259949537124825074089814004226345491/8000000000000000000000000000000000000000000",
+        "hb_source": "Derived from hc via cell_contains_iff and source_logRight; never deleted or replaced by a numerical-budget premise.",
+        "distinction": "Four imported coarse certificates partition q, while each is valid on the full log interval; no four separate log-quarter certificates are asserted."
+      },
+      "all_components_complete_new_cells": 0,
+      "whole_principal_paid": false,
+      "finiteBridge_four_certificates": false,
+      "trust_scope": "Fresh Python validation of source/recorded evidence/current identities; existing all-owned raw-kernel and independent replay logs, no fresh Lean execution."
+    },
+    "before_after_identities_equal": true,
+    "receipt_scope": "Independent controller acceptance of the fixed source, existing compile/replay/all-owned evidence, and currently matching new objects/direct imports. Inherited recursive closure relies on frozen parent receipts.",
+    "supporting_reports": {
+      "API-CONTRACTS.json": {
+        "sha256": "875baede0fba44c65cb409af4628cbb680012559f56841596527f137af498b7c",
+        "bytes": 36388
+      },
+      "STAGE-EVIDENCE.json": {
+        "sha256": "1908c56a4da0d667861806a1961f65d11500d8958e6a1c17de956f88f2030d2a",
+        "bytes": 306038
+      },
+      "DIRECT-IMPORTS.json": {
+        "sha256": "b5a460d4ea59a6e88b5d97024f950cb7029b92fb0837af70f3264c04077b5d20",
+        "bytes": 222901
+      },
+      "CURRENT-IDENTITIES.json": {
+        "sha256": "e014382a5d5e23f60c6f72ee2e2162d75edfffc2b920c605e028b42f45310801",
+        "bytes": 1428185
+      },
+      "controller.resource.json": {
+        "sha256": "bbef9947fd0a410e2cb82bb392ce9830c8764080c2aee8ba2a1ede53cd8589a5",
+        "bytes": 831
+      },
+      "TESTS.json": {
+        "sha256": "854842bfe7dee801034795236df600f2df5be7698b6e8e67e13f66d9a708c576",
+        "bytes": 278
+      },
+      "tests.resource.json": {
+        "sha256": "436f777dde046e485d68018189cb0f1ce530d9388db0965f7c5e32db83abf8da",
+        "bytes": 830
+      }
+    },
+    "controller_resources": {
+      "hostname": "ZhangLabCQMU-3",
+      "pid": 560769,
+      "started_unix": 1796486657.4725943,
+      "ended_unix": 1796486662.929177,
+      "elapsed_seconds": 5.456583023071289,
+      "cpus": [
+        124,
+        125
+      ],
+      "nice": 10,
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "startup": {
+        "available_kib": 1203061704,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_kib": 335544320,
+      "runtime_minimum_kib": 268435456,
+      "observed_minimum_available_kib": 1203061704,
+      "samples": 16724,
+      "peak_self_rss_kib": 96568,
+      "startup_conflicts": [],
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/lane124-125.lock",
+      "status": "PASS",
+      "error": null,
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0
+    }
+  }
+}

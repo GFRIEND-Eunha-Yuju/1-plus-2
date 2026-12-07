@@ -33,3 +33,11 @@ Shared snapshots were restricted to their corresponding accepted component prefi
 From this folder, `shasum -a 256 -c SHA256SUMS` checks the delivered files. This command checks transport integrity only; it does not run Lean.
 
 The original root ZIP in this repository is preserved unchanged. Toolchains, `.olean` files, private credentials and large raw runtime logs are not included.
+
+## Additional baseline and evidence
+
+`baseline-numeric-project/` exposes the 16 Lean files and three project configuration files already contained in the original root ZIP, each verified against its original SHA256 manifest. This is a numeric-table baseline, not an additional completed Section 4 theorem.
+
+`packages/*/evidence/` contains path-minimized copies of historical acceptance JSON. Each copy identifies the hash of the original record; that original hash is **not** claimed to be the hash of the transformed copy. Published file hashes are in `SHA256SUMS`.
+
+`verify_archive.py` checks the delivered file hashes without running Lean. `SOURCE-IMPORT-INDEX.json` is a text-level navigation aid, not an import-closure or build certificate.

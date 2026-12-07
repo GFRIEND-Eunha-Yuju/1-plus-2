@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_coupled_base_q67/evidence/260431d2b6c5ef3e-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "260431d2b6c5ef3ef1d8775ca1cb0a1f7085c5b3711e0d6ae40dcf4c214dbaca",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_coupled_base_q67/evidence/6666dd40dfd1a991-PASS.json",
+    "original_sha256": "6666dd40dfd1a9914a3d14abaaa7b02ee714c4946efe980d076c1a852d3aede1",
+    "original_role": "receipt"
+  }
+]

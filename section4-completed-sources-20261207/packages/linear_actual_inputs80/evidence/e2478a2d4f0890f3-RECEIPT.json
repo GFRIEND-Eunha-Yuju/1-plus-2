@@ -1,0 +1,3874 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "e2478a2d4f0890f3f2c9a56a3a4a2385138cc7acf8a49863d1ee71a9380f888f",
+  "original_bytes": 164069,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/actual-input80-acceptance03-small/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "address_space_limit_kib": 16777216,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "body_graph_constants": 224916,
+    "claim": "Actual oddBin 1 top j BinCertificate for every 1<=j<=436 and j<=top; exact low prime lists plus checked-psi rational bounds. No free coefficient or survival budget. NOT an ordinary cell certificate.",
+    "dependencies_rebuilt": 0,
+    "dependency_files_pinned": 47057,
+    "dependency_manifest": {
+      "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/reports/acceptance03/dependency-pins-before.json",
+      "sha256": "5fa47f0580106dfc7093df8caf0c37210407fbd678def591621d8394ae7af495"
+    },
+    "elapsed_seconds": 1178.055,
+    "four_phase_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/reports/acceptance03/STATUS.json",
+    "full_receipt_sha256": "0db1bbf3795c74441db6f3b3f81aeb62da8a55a15a29eeeb203c949e18b82f6d",
+    "grh_reached": true,
+    "imported_modules_pinned": 11930,
+    "lib": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/lib",
+    "modules": [
+      "Section4Integration.LinearFiniteTable",
+      "Section4Integration.LinearFiniteCellData",
+      "Section4Integration.LinearFiniteInputs",
+      "Section4Integration.LinearBinFloor000",
+      "Section4Integration.LinearBinFloor001",
+      "Section4Integration.LinearBinInput001",
+      "Section4Integration.LinearBinFloor002",
+      "Section4Integration.LinearBinInput002",
+      "Section4Integration.LinearBinFloor003",
+      "Section4Integration.LinearBinInput003",
+      "Section4Integration.LinearBinFloor004",
+      "Section4Integration.LinearBinInput004",
+      "Section4Integration.LinearBinFloor005",
+      "Section4Integration.LinearBinInput005",
+      "Section4Integration.LinearBinFloor006",
+      "Section4Integration.LinearBinInput006",
+      "Section4Integration.LinearPrimeChunks",
+      "Section4Integration.LinearPrimePieces007G000",
+      "Section4Integration.LinearPrimePieces007G001",
+      "Section4Integration.LinearPrimePieces007G002",
+      "Section4Integration.LinearPrimePieces007G003",
+      "Section4Integration.LinearBinFloor007",
+      "Section4Integration.LinearPrimes007Chunked",
+      "Section4Integration.LinearIntegerMass",
+      "Section4Integration.LinearBinInput007Fixed",
+      "Section4Integration.LinearPrimePieces008G000",
+      "Section4Integration.LinearPrimePieces008G001",
+      "Section4Integration.LinearPrimePieces008G002",
+      "Section4Integration.LinearPrimePieces008G003",
+      "Section4Integration.LinearPrimePieces008G004",
+      "Section4Integration.LinearPrimePieces008G005",
+      "Section4Integration.LinearPrimePieces008G006",
+      "Section4Integration.LinearPrimePieces008G007",
+      "Section4Integration.LinearPrimePieces008G008",
+      "Section4Integration.LinearPrimePieces008G009",
+      "Section4Integration.LinearBinFloor008",
+      "Section4Integration.LinearPrimes008Chunked",
+      "Section4Integration.LinearBinInput008Fixed",
+      "Section4Integration.LinearPrimePieces009G000",
+      "Section4Integration.LinearPrimePieces009G001",
+      "Section4Integration.LinearPrimePieces009G002",
+      "Section4Integration.LinearPrimePieces009G003",
+      "Section4Integration.LinearPrimePieces009G004",
+      "Section4Integration.LinearPrimePieces009G005",
+      "Section4Integration.LinearPrimePieces009G006",
+      "Section4Integration.LinearPrimePieces009G007",
+      "Section4Integration.LinearPrimePieces009G008",
+      "Section4Integration.LinearPrimePieces009G009",
+      "Section4Integration.LinearPrimePieces009G010",
+      "Section4Integration.LinearPrimePieces009G011",
+      "Section4Integration.LinearPrimePieces009G012",
+      "Section4Integration.LinearPrimePieces009G013",
+      "Section4Integration.LinearPrimePieces009G014",
+      "Section4Integration.LinearPrimePieces009G015",
+      "Section4Integration.LinearPrimePieces009G016",
+      "Section4Integration.LinearPrimePieces009G017",
+      "Section4Integration.LinearPrimePieces009G018",
+      "Section4Integration.LinearPrimePieces009G019",
+      "Section4Integration.LinearPrimePieces009G020",
+      "Section4Integration.LinearPrimePieces009G021",
+      "Section4Integration.LinearPrimePieces009G022",
+      "Section4Integration.LinearPrimePieces009G023",
+      "Section4Integration.LinearPrimePieces009G024",
+      "Section4Integration.LinearPrimePieces009G025",
+      "Section4Integration.LinearPrimePieces009G026",
+      "Section4Integration.LinearBinFloor009",
+      "Section4Integration.LinearPrimes009Chunked",
+      "Section4Integration.LinearBinInput009Fixed",
+      "Section4Integration.LinearHighInputs025",
+      "Section4Integration.LinearHighInputs041",
+      "Section4Integration.LinearHighInputs057",
+      "Section4Integration.LinearHighInputs073",
+      "Section4Integration.LinearHighInputs089",
+      "Section4Integration.LinearHighInputs105",
+      "Section4Integration.LinearHighInputs121",
+      "Section4Integration.LinearHighInputs137",
+      "Section4Integration.LinearHighInputs153",
+      "Section4Integration.LinearHighInputs169",
+      "Section4Integration.LinearHighInputs185",
+      "Section4Integration.LinearHighInputs201",
+      "Section4Integration.LinearHighInputs217",
+      "Section4Integration.LinearHighInputs233",
+      "Section4Integration.LinearHighInputs249",
+      "Section4Integration.LinearHighInputs265",
+      "Section4Integration.LinearHighInputs281",
+      "Section4Integration.LinearHighInputs297",
+      "Section4Integration.LinearHighInputs313",
+      "Section4Integration.LinearHighInputs329",
+      "Section4Integration.LinearHighInputs345",
+      "Section4Integration.LinearHighInputs361",
+      "Section4Integration.LinearHighInputs377",
+      "Section4Integration.LinearHighInputs393",
+      "Section4Integration.LinearHighInputs409",
+      "Section4Integration.LinearHighInputs425",
+      "Section4Integration.LinearHighInputs436",
+      "Section4Integration.LinearAllActualInputs"
+    ],
+    "numerical_cells_certified": 0,
+    "owned_per_module": {
+      "AuditLinearActualInput": 2,
+      "Section4Integration.LinearAllActualInputs": 1,
+      "Section4Integration.LinearBinFloor000": 1,
+      "Section4Integration.LinearBinFloor001": 2,
+      "Section4Integration.LinearBinFloor002": 2,
+      "Section4Integration.LinearBinFloor003": 2,
+      "Section4Integration.LinearBinFloor004": 2,
+      "Section4Integration.LinearBinFloor005": 2,
+      "Section4Integration.LinearBinFloor006": 2,
+      "Section4Integration.LinearBinFloor007": 2,
+      "Section4Integration.LinearBinFloor008": 2,
+      "Section4Integration.LinearBinFloor009": 2,
+      "Section4Integration.LinearBinInput001": 11,
+      "Section4Integration.LinearBinInput002": 11,
+      "Section4Integration.LinearBinInput003": 11,
+      "Section4Integration.LinearBinInput004": 11,
+      "Section4Integration.LinearBinInput005": 11,
+      "Section4Integration.LinearBinInput006": 11,
+      "Section4Integration.LinearBinInput007Fixed": 8,
+      "Section4Integration.LinearBinInput008Fixed": 8,
+      "Section4Integration.LinearBinInput009Fixed": 8,
+      "Section4Integration.LinearFiniteCellData": 443,
+      "Section4Integration.LinearFiniteInputs": 28,
+      "Section4Integration.LinearFiniteTable": 10,
+      "Section4Integration.LinearHighInputs025": 32,
+      "Section4Integration.LinearHighInputs041": 32,
+      "Section4Integration.LinearHighInputs057": 32,
+      "Section4Integration.LinearHighInputs073": 32,
+      "Section4Integration.LinearHighInputs089": 32,
+      "Section4Integration.LinearHighInputs105": 32,
+      "Section4Integration.LinearHighInputs121": 32,
+      "Section4Integration.LinearHighInputs137": 32,
+      "Section4Integration.LinearHighInputs153": 32,
+      "Section4Integration.LinearHighInputs169": 32,
+      "Section4Integration.LinearHighInputs185": 32,
+      "Section4Integration.LinearHighInputs201": 32,
+      "Section4Integration.LinearHighInputs217": 32,
+      "Section4Integration.LinearHighInputs233": 32,
+      "Section4Integration.LinearHighInputs249": 32,
+      "Section4Integration.LinearHighInputs265": 32,
+      "Section4Integration.LinearHighInputs281": 32,
+      "Section4Integration.LinearHighInputs297": 32,
+      "Section4Integration.LinearHighInputs313": 32,
+      "Section4Integration.LinearHighInputs329": 32,
+      "Section4Integration.LinearHighInputs345": 32,
+      "Section4Integration.LinearHighInputs361": 32,
+      "Section4Integration.LinearHighInputs377": 32,
+      "Section4Integration.LinearHighInputs393": 32,
+      "Section4Integration.LinearHighInputs409": 32,
+      "Section4Integration.LinearHighInputs425": 32,
+      "Section4Integration.LinearHighInputs436": 22,
+      "Section4Integration.LinearIntegerMass": 20,
+      "Section4Integration.LinearPrimeChunks": 15,
+      "Section4Integration.LinearPrimePieces007G000": 24,
+      "Section4Integration.LinearPrimePieces007G001": 24,
+      "Section4Integration.LinearPrimePieces007G002": 24,
+      "Section4Integration.LinearPrimePieces007G003": 18,
+      "Section4Integration.LinearPrimePieces008G000": 24,
+      "Section4Integration.LinearPrimePieces008G001": 24,
+      "Section4Integration.LinearPrimePieces008G002": 24,
+      "Section4Integration.LinearPrimePieces008G003": 24,
+      "Section4Integration.LinearPrimePieces008G004": 24,
+      "Section4Integration.LinearPrimePieces008G005": 24,
+      "Section4Integration.LinearPrimePieces008G006": 24,
+      "Section4Integration.LinearPrimePieces008G007": 24,
+      "Section4Integration.LinearPrimePieces008G008": 24,
+      "Section4Integration.LinearPrimePieces008G009": 22,
+      "Section4Integration.LinearPrimePieces009G000": 24,
+      "Section4Integration.LinearPrimePieces009G001": 24,
+      "Section4Integration.LinearPrimePieces009G002": 24,
+      "Section4Integration.LinearPrimePieces009G003": 24,
+      "Section4Integration.LinearPrimePieces009G004": 24,
+      "Section4Integration.LinearPrimePieces009G005": 24,
+      "Section4Integration.LinearPrimePieces009G006": 24,
+      "Section4Integration.LinearPrimePieces009G007": 24,
+      "Section4Integration.LinearPrimePieces009G008": 24,
+      "Section4Integration.LinearPrimePieces009G009": 24,
+      "Section4Integration.LinearPrimePieces009G010": 24,
+      "Section4Integration.LinearPrimePieces009G011": 24,
+      "Section4Integration.LinearPrimePieces009G012": 24,
+      "Section4Integration.LinearPrimePieces009G013": 24,
+      "Section4Integration.LinearPrimePieces009G014": 24,
+      "Section4Integration.LinearPrimePieces009G015": 24,
+      "Section4Integration.LinearPrimePieces009G016": 24,
+      "Section4Integration.LinearPrimePieces009G017": 24,
+      "Section4Integration.LinearPrimePieces009G018": 24,
+      "Section4Integration.LinearPrimePieces009G019": 24,
+      "Section4Integration.LinearPrimePieces009G020": 24,
+      "Section4Integration.LinearPrimePieces009G021": 24,
+      "Section4Integration.LinearPrimePieces009G022": 24,
+      "Section4Integration.LinearPrimePieces009G023": 24,
+      "Section4Integration.LinearPrimePieces009G024": 24,
+      "Section4Integration.LinearPrimePieces009G025": 24,
+      "Section4Integration.LinearPrimePieces009G026": 20,
+      "Section4Integration.LinearPrimes007Chunked": 47,
+      "Section4Integration.LinearPrimes008Chunked": 121,
+      "Section4Integration.LinearPrimes009Chunked": 324
+    },
+    "parent_lib": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/rational-bin80/lib",
+    "parent_receipt_sha256": "06606ba49aba190be0178d7f65938097ebb0be31188f5938b777a8f319fa56aa",
+    "parent_status_sha256": "7e0acf7f084eb1fbff009c06d5910caa3db79691314c0eab7a4cfae88efe262a",
+    "remaining": [
+      "Gap recurrence through top416 (or higher), scaled count witnesses, outward-rounded fee/middle/square ledger, and original source-cell budget binding remain uncertified."
+    ],
+    "selected_dependencies_stable": true,
+    "source_stable": true,
+    "stages": [
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/ListLinearActualInputImports.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/00-parent-imports.log",
+        "maximum_rss_kib": 8189176,
+        "minimum_mem_available_kib": 1257538752,
+        "phase": null,
+        "seconds": 4.208,
+        "sha256": "cd73bc913c2d1dc99f15078fe140f0355e959c8654358dbd10fd076c49472a21",
+        "stage": "00-parent-imports"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearFiniteTable.olean",
+          "project/Section4Integration/LinearFiniteTable.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearFiniteTable.log",
+        "maximum_rss_kib": 2551564,
+        "minimum_mem_available_kib": 1258974600,
+        "phase": 1,
+        "seconds": 1.503,
+        "sha256": "c5aefaf12238e72f24b8bf9c742b386926cd6349dfe5f5e85524f56469cd3cd7",
+        "stage": "01-compile-LinearFiniteTable"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearFiniteCellData.olean",
+          "project/Section4Integration/LinearFiniteCellData.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearFiniteCellData.log",
+        "maximum_rss_kib": 2789616,
+        "minimum_mem_available_kib": 1259270504,
+        "phase": 1,
+        "seconds": 5.707,
+        "sha256": "386722b8d99899f0eaf8c896754245f15ff4baddf382fa924f704727777bdc88",
+        "stage": "01-compile-LinearFiniteCellData"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearFiniteInputs.olean",
+          "project/Section4Integration/LinearFiniteInputs.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearFiniteInputs.log",
+        "maximum_rss_kib": 8220468,
+        "minimum_mem_available_kib": 1259142876,
+        "phase": 1,
+        "seconds": 5.407,
+        "sha256": "32df80418ca89b6512213efcfafa514f1273794694ad16905793679eaae47ebf",
+        "stage": "01-compile-LinearFiniteInputs"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor000.olean",
+          "project/Section4Integration/LinearBinFloor000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor000.log",
+        "maximum_rss_kib": 8196340,
+        "minimum_mem_available_kib": 1259435996,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "fb769ebf58e8c790ba9c6255d65c2af0624fcb604fe028311ff97fd4067ef0b5",
+        "stage": "01-compile-LinearBinFloor000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor001.olean",
+          "project/Section4Integration/LinearBinFloor001.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor001.log",
+        "maximum_rss_kib": 8211840,
+        "minimum_mem_available_kib": 1258904300,
+        "phase": 1,
+        "seconds": 4.205,
+        "sha256": "ff3cc4e60a84d9f9b68676a13cdcf86abfc3acb94dea13228a50d72252868935",
+        "stage": "01-compile-LinearBinFloor001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput001.olean",
+          "project/Section4Integration/LinearBinInput001.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput001.log",
+        "maximum_rss_kib": 8203520,
+        "minimum_mem_available_kib": 1259301936,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "d35f2c1b737de3f68093f48028cc813b90b12e9b1ee32faf64448d0f3e1ee438",
+        "stage": "01-compile-LinearBinInput001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor002.olean",
+          "project/Section4Integration/LinearBinFloor002.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor002.log",
+        "maximum_rss_kib": 8213176,
+        "minimum_mem_available_kib": 1257776900,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "cb7dda7383db11f7b62ddc9bc8d704b7f3c8d38bcdcbb3e96362144b6631d331",
+        "stage": "01-compile-LinearBinFloor002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput002.olean",
+          "project/Section4Integration/LinearBinInput002.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput002.log",
+        "maximum_rss_kib": 8203648,
+        "minimum_mem_available_kib": 1257419784,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "2d3615bb48dc67d4aebe8c06d78089954815097b50b8d55d00f48aa78a7034f7",
+        "stage": "01-compile-LinearBinInput002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor003.olean",
+          "project/Section4Integration/LinearBinFloor003.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor003.log",
+        "maximum_rss_kib": 8213888,
+        "minimum_mem_available_kib": 1258434104,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "c1e2ca72286787a85cd472c7bde0bc47469404b524721ebd72baeabb7064a704",
+        "stage": "01-compile-LinearBinFloor003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput003.olean",
+          "project/Section4Integration/LinearBinInput003.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput003.log",
+        "maximum_rss_kib": 8206752,
+        "minimum_mem_available_kib": 1257256028,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "960cdc5268eb1cb8ed2f9922a2a004d1ddb12cb20e19a2fbb1ea1e3bc88de1ee",
+        "stage": "01-compile-LinearBinInput003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor004.olean",
+          "project/Section4Integration/LinearBinFloor004.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor004.log",
+        "maximum_rss_kib": 8212860,
+        "minimum_mem_available_kib": 1255181504,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "6b61d7c1beeaee24a5150eafb639212f215363da97b2254aa0da0bf4317676bb",
+        "stage": "01-compile-LinearBinFloor004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput004.olean",
+          "project/Section4Integration/LinearBinInput004.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput004.log",
+        "maximum_rss_kib": 8224880,
+        "minimum_mem_available_kib": 1257262368,
+        "phase": 1,
+        "seconds": 4.505,
+        "sha256": "3cbbace559a87a9881cd4452ccfaf75056f9b4ad831cc2e54c32138cd33e4d0b",
+        "stage": "01-compile-LinearBinInput004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor005.olean",
+          "project/Section4Integration/LinearBinFloor005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor005.log",
+        "maximum_rss_kib": 8211840,
+        "minimum_mem_available_kib": 1257468216,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "011f720ebed501edd7581fce22110dc54bd3f10e0d1533b22f37b9377abdbda0",
+        "stage": "01-compile-LinearBinFloor005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput005.olean",
+          "project/Section4Integration/LinearBinInput005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput005.log",
+        "maximum_rss_kib": 8342764,
+        "minimum_mem_available_kib": 1257408460,
+        "phase": 1,
+        "seconds": 4.806,
+        "sha256": "8870ae27912c0357caa06f29c5164d0ffcf5bb8535e93093956a6bf3265213cf",
+        "stage": "01-compile-LinearBinInput005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor006.olean",
+          "project/Section4Integration/LinearBinFloor006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor006.log",
+        "maximum_rss_kib": 8210820,
+        "minimum_mem_available_kib": 1257587012,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "9ccf3348be0420e729561ce0209049e8b02b49870c1265c7fb8a937b0bfdbdd4",
+        "stage": "01-compile-LinearBinFloor006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput006.olean",
+          "project/Section4Integration/LinearBinInput006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput006.log",
+        "maximum_rss_kib": 9522720,
+        "minimum_mem_available_kib": 1255791240,
+        "phase": 1,
+        "seconds": 10.511,
+        "sha256": "8ff0e46263d33df13cd74fa6e980e1a42beddfeb151aedda8d29d151a4f27e49",
+        "stage": "01-compile-LinearBinInput006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimeChunks.olean",
+          "project/Section4Integration/LinearPrimeChunks.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimeChunks.log",
+        "maximum_rss_kib": 2558748,
+        "minimum_mem_available_kib": 1258292412,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "5f14badf8574bda0671d29fa9ed6d47c6bca5b2cfe0c6f1ded7082faf1c6f3fe",
+        "stage": "01-compile-LinearPrimeChunks"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces007G000.olean",
+          "project/Section4Integration/LinearPrimePieces007G000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces007G000.log",
+        "maximum_rss_kib": 2555700,
+        "minimum_mem_available_kib": 1258276472,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "25db1869a2acfb9dae4a0755d7cc0e9c7c6c9f95e7788e7cea5303210f8049ad",
+        "stage": "01-compile-LinearPrimePieces007G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces007G001.olean",
+          "project/Section4Integration/LinearPrimePieces007G001.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces007G001.log",
+        "maximum_rss_kib": 2551608,
+        "minimum_mem_available_kib": 1258046064,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "a17bf80dc5197753cf3103931365f55253d4d8043769fcb8deb06c37733e052c",
+        "stage": "01-compile-LinearPrimePieces007G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces007G002.olean",
+          "project/Section4Integration/LinearPrimePieces007G002.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces007G002.log",
+        "maximum_rss_kib": 2553656,
+        "minimum_mem_available_kib": 1257786460,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "4821da9c0f17ce2511a88c84ef038efe08ec8100e55a784101eb19a287e16022",
+        "stage": "01-compile-LinearPrimePieces007G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces007G003.olean",
+          "project/Section4Integration/LinearPrimePieces007G003.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces007G003.log",
+        "maximum_rss_kib": 2549956,
+        "minimum_mem_available_kib": 1257813008,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "5f890671c5e27b0cba4bd2c27384ba43bf59bd81d83c9a7915f869265a629f60",
+        "stage": "01-compile-LinearPrimePieces007G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor007.olean",
+          "project/Section4Integration/LinearBinFloor007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor007.log",
+        "maximum_rss_kib": 8213392,
+        "minimum_mem_available_kib": 1257473400,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "2137c5f8ebf95681c4764ac85fac8fae3fb98f72a6d696b716f5933038eaf5be",
+        "stage": "01-compile-LinearBinFloor007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimes007Chunked.olean",
+          "project/Section4Integration/LinearPrimes007Chunked.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimes007Chunked.log",
+        "maximum_rss_kib": 8334744,
+        "minimum_mem_available_kib": 1257765364,
+        "phase": 1,
+        "seconds": 5.106,
+        "sha256": "bf4824a3d9bd63bf20f6b6ceee13b35d812b1f2655754931d1c23623aa68fa0c",
+        "stage": "01-compile-LinearPrimes007Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearIntegerMass.olean",
+          "project/Section4Integration/LinearIntegerMass.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearIntegerMass.log",
+        "maximum_rss_kib": 8213376,
+        "minimum_mem_available_kib": 1257196280,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "6428afabe0f25fe168957d995c8dfa7478dfc9446cf434994cfc3eca5cac60ee",
+        "stage": "01-compile-LinearIntegerMass"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput007Fixed.olean",
+          "project/Section4Integration/LinearBinInput007Fixed.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput007Fixed.log",
+        "maximum_rss_kib": 8204176,
+        "minimum_mem_available_kib": 1257103384,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "edab26279964132d7ffe6a741341c73a45952d4324ac7353450cabac13195124",
+        "stage": "01-compile-LinearBinInput007Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G000.olean",
+          "project/Section4Integration/LinearPrimePieces008G000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G000.log",
+        "maximum_rss_kib": 2567988,
+        "minimum_mem_available_kib": 1257879024,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "93c603be8a060746794e36e458678d9b190f3d5e8a18265f7a6fdab80b1f0a2c",
+        "stage": "01-compile-LinearPrimePieces008G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G001.olean",
+          "project/Section4Integration/LinearPrimePieces008G001.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G001.log",
+        "maximum_rss_kib": 2555712,
+        "minimum_mem_available_kib": 1257569492,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "8de39659641f2772bd82be435b24443ff0e207d00ae6116dd032ccb7d65dc6f2",
+        "stage": "01-compile-LinearPrimePieces008G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G002.olean",
+          "project/Section4Integration/LinearPrimePieces008G002.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G002.log",
+        "maximum_rss_kib": 2551604,
+        "minimum_mem_available_kib": 1257341456,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "12c144e80a971b6a2358dc01e5dd299aa606e3fe7e45733a17f4694799547871",
+        "stage": "01-compile-LinearPrimePieces008G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G003.olean",
+          "project/Section4Integration/LinearPrimePieces008G003.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G003.log",
+        "maximum_rss_kib": 2556308,
+        "minimum_mem_available_kib": 1257331388,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "82c97a06e5f6f4770f77bb6192ba4b5aeac0077215248b99d2410e34226dc686",
+        "stage": "01-compile-LinearPrimePieces008G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G004.olean",
+          "project/Section4Integration/LinearPrimePieces008G004.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G004.log",
+        "maximum_rss_kib": 2555708,
+        "minimum_mem_available_kib": 1257378228,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "e592828d7df9aa7a26b220137286631f92a207de45f4dc688d355d71370701f9",
+        "stage": "01-compile-LinearPrimePieces008G004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G005.olean",
+          "project/Section4Integration/LinearPrimePieces008G005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G005.log",
+        "maximum_rss_kib": 2555704,
+        "minimum_mem_available_kib": 1257356520,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "b76c749706c52e7ce81ae4473dd99ff1dcba422fca80dada92a1d93972386bde",
+        "stage": "01-compile-LinearPrimePieces008G005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G006.olean",
+          "project/Section4Integration/LinearPrimePieces008G006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G006.log",
+        "maximum_rss_kib": 2553656,
+        "minimum_mem_available_kib": 1257298476,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "c5c1a839c0349d66d70174a5dbff1aaff090856c416d47427216f26b22df9a56",
+        "stage": "01-compile-LinearPrimePieces008G006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G007.olean",
+          "project/Section4Integration/LinearPrimePieces008G007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G007.log",
+        "maximum_rss_kib": 2555708,
+        "minimum_mem_available_kib": 1257345840,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "e7aa1544f518bf161c55d2fd825799604c875b118317de28e0cac1e94b79c38b",
+        "stage": "01-compile-LinearPrimePieces008G007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G008.olean",
+          "project/Section4Integration/LinearPrimePieces008G008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G008.log",
+        "maximum_rss_kib": 2553656,
+        "minimum_mem_available_kib": 1257984300,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "977dc061c6d4a623545ceec6feeccf6a41043607789ccb18edf438389f048259",
+        "stage": "01-compile-LinearPrimePieces008G008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces008G009.olean",
+          "project/Section4Integration/LinearPrimePieces008G009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces008G009.log",
+        "maximum_rss_kib": 2549556,
+        "minimum_mem_available_kib": 1257927136,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "0c51f54fe64ec41ea6b9bc31b140b3332b06a406f15b700ab9aca99eda0668e5",
+        "stage": "01-compile-LinearPrimePieces008G009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor008.olean",
+          "project/Section4Integration/LinearBinFloor008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor008.log",
+        "maximum_rss_kib": 8215932,
+        "minimum_mem_available_kib": 1256961200,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "0fa4cc79b963d1bae2a233f53e7390107cadff2e81e302af09f9150ff665036a",
+        "stage": "01-compile-LinearBinFloor008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimes008Chunked.olean",
+          "project/Section4Integration/LinearPrimes008Chunked.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimes008Chunked.log",
+        "maximum_rss_kib": 8949256,
+        "minimum_mem_available_kib": 1255759368,
+        "phase": 1,
+        "seconds": 8.109,
+        "sha256": "a2d7e898770ee4c114d0f6eb6bbda24f21a4f2e3665004ab825ea088a2ad5892",
+        "stage": "01-compile-LinearPrimes008Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput008Fixed.olean",
+          "project/Section4Integration/LinearBinInput008Fixed.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput008Fixed.log",
+        "maximum_rss_kib": 8221036,
+        "minimum_mem_available_kib": 1257966252,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "0831cdfe69ed9b951cd037d91169a87d536af8c820d8d16da923c51326390fc1",
+        "stage": "01-compile-LinearBinInput008Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G000.olean",
+          "project/Section4Integration/LinearPrimePieces009G000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G000.log",
+        "maximum_rss_kib": 2592708,
+        "minimum_mem_available_kib": 1257676672,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "9f3871b06db0caea920c6c3716593fe11434054d4da8f12cfc64c35084b2711c",
+        "stage": "01-compile-LinearPrimePieces009G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G001.olean",
+          "project/Section4Integration/LinearPrimePieces009G001.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G001.log",
+        "maximum_rss_kib": 2557760,
+        "minimum_mem_available_kib": 1258182968,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "2a3edfea2c921e8f26186e68fc25446a4603ee0d87d4f3151552a8f52f44c6fd",
+        "stage": "01-compile-LinearPrimePieces009G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G002.olean",
+          "project/Section4Integration/LinearPrimePieces009G002.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G002.log",
+        "maximum_rss_kib": 2553664,
+        "minimum_mem_available_kib": 1257679480,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "a9a6b4ec863818bf0a489b13212a9db3bbb1f882fd84002cf56013f2b8d73813",
+        "stage": "01-compile-LinearPrimePieces009G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G003.olean",
+          "project/Section4Integration/LinearPrimePieces009G003.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G003.log",
+        "maximum_rss_kib": 2553656,
+        "minimum_mem_available_kib": 1257398344,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "2d306f4b1fe250a8adc112553e8f64f72f2679eb3d5ba0dd6ee23fe0c191cdd6",
+        "stage": "01-compile-LinearPrimePieces009G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G004.olean",
+          "project/Section4Integration/LinearPrimePieces009G004.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G004.log",
+        "maximum_rss_kib": 2557780,
+        "minimum_mem_available_kib": 1257808472,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "a7a514ea78eb2783ec00902c344216f64f24cdcd5f40ed441dbd50611ae648cb",
+        "stage": "01-compile-LinearPrimePieces009G004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G005.olean",
+          "project/Section4Integration/LinearPrimePieces009G005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G005.log",
+        "maximum_rss_kib": 2555708,
+        "minimum_mem_available_kib": 1258099420,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "7d003b9a0cf4930e3605bdc67098047256d613dcf16da92e504332fb89a3ff4a",
+        "stage": "01-compile-LinearPrimePieces009G005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G006.olean",
+          "project/Section4Integration/LinearPrimePieces009G006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G006.log",
+        "maximum_rss_kib": 2559812,
+        "minimum_mem_available_kib": 1258353400,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "9971353442ad960b26b7ca08d673f71c4d871280fd864cd0e4adc428a2636455",
+        "stage": "01-compile-LinearPrimePieces009G006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G007.olean",
+          "project/Section4Integration/LinearPrimePieces009G007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G007.log",
+        "maximum_rss_kib": 2555704,
+        "minimum_mem_available_kib": 1258408772,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "ee23c7438eff414972d9e017823f1165ce368d5a6c80181ef723055040dbf2b6",
+        "stage": "01-compile-LinearPrimePieces009G007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G008.olean",
+          "project/Section4Integration/LinearPrimePieces009G008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G008.log",
+        "maximum_rss_kib": 2557776,
+        "minimum_mem_available_kib": 1258351280,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "7317044b6b310e558033302e3915a84454747a0c3f44826b4e263690c2e5eb1b",
+        "stage": "01-compile-LinearPrimePieces009G008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G009.olean",
+          "project/Section4Integration/LinearPrimePieces009G009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G009.log",
+        "maximum_rss_kib": 2555712,
+        "minimum_mem_available_kib": 1257975296,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "94ed8700115fc57d9f649deb8d0fd102ba1fbe20069a6fc95ce993aa3d461738",
+        "stage": "01-compile-LinearPrimePieces009G009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G010.olean",
+          "project/Section4Integration/LinearPrimePieces009G010.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G010.log",
+        "maximum_rss_kib": 2559812,
+        "minimum_mem_available_kib": 1258232120,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "43770295b35673dbd4420d09f9aec3c85b6a70803b763aaabe731b2328dabc92",
+        "stage": "01-compile-LinearPrimePieces009G010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G011.olean",
+          "project/Section4Integration/LinearPrimePieces009G011.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G011.log",
+        "maximum_rss_kib": 2555704,
+        "minimum_mem_available_kib": 1257403804,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "c80cae12bf27f3cd8b521ab44f82141fb088ce7eaa5f035ae89a21eba5ff4ded",
+        "stage": "01-compile-LinearPrimePieces009G011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G012.olean",
+          "project/Section4Integration/LinearPrimePieces009G012.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G012.log",
+        "maximum_rss_kib": 2559804,
+        "minimum_mem_available_kib": 1257400808,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "f0b07adf44effa892de644388a3622d0ac5186c7165e6b0d06836eee994cb5c3",
+        "stage": "01-compile-LinearPrimePieces009G012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G013.olean",
+          "project/Section4Integration/LinearPrimePieces009G013.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G013.log",
+        "maximum_rss_kib": 2559804,
+        "minimum_mem_available_kib": 1258314480,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "797e06f04e5e7f018e201672f641be44afb7f00df0f410fc52cf3e54df1d402d",
+        "stage": "01-compile-LinearPrimePieces009G013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G014.olean",
+          "project/Section4Integration/LinearPrimePieces009G014.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G014.log",
+        "maximum_rss_kib": 2558348,
+        "minimum_mem_available_kib": 1258705320,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "3ff9b32981129d444d32efe273472dfb8e71c8585ebc11211c3b6908a3a99b52",
+        "stage": "01-compile-LinearPrimePieces009G014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G015.olean",
+          "project/Section4Integration/LinearPrimePieces009G015.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G015.log",
+        "maximum_rss_kib": 2555704,
+        "minimum_mem_available_kib": 1258184128,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "4e443e50f712f3354fea2fc39d94174269bd9ca5ed7d33b3d95e819b63c0cace",
+        "stage": "01-compile-LinearPrimePieces009G015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G016.olean",
+          "project/Section4Integration/LinearPrimePieces009G016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G016.log",
+        "maximum_rss_kib": 2559812,
+        "minimum_mem_available_kib": 1258557244,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "5dbf37e4d618cd72df717e2fd2cd280fe86e38fe6e86c4e981b34b9d3ff9afa9",
+        "stage": "01-compile-LinearPrimePieces009G016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G017.olean",
+          "project/Section4Integration/LinearPrimePieces009G017.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G017.log",
+        "maximum_rss_kib": 2559800,
+        "minimum_mem_available_kib": 1258741352,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "4373e82036005782a0c43ad1fc49bdf169702a0b0088c1d3864f5dbe56951dad",
+        "stage": "01-compile-LinearPrimePieces009G017"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G018.olean",
+          "project/Section4Integration/LinearPrimePieces009G018.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G018.log",
+        "maximum_rss_kib": 2559804,
+        "minimum_mem_available_kib": 1258049780,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "19c252b0fee8c8e44ea590c10442ad0b01c9d5e1ec2d47755907aa93bde3b923",
+        "stage": "01-compile-LinearPrimePieces009G018"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G019.olean",
+          "project/Section4Integration/LinearPrimePieces009G019.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G019.log",
+        "maximum_rss_kib": 2555792,
+        "minimum_mem_available_kib": 1257929160,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "61e38bd699315e3fcf61c7a3cd62dacd6494dfceb28b4735d19bb8dfdf09b099",
+        "stage": "01-compile-LinearPrimePieces009G019"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G020.olean",
+          "project/Section4Integration/LinearPrimePieces009G020.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G020.log",
+        "maximum_rss_kib": 2559196,
+        "minimum_mem_available_kib": 1258351232,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "062931296f4f85a410a9372be288d036c2d2d5cc38882cc00097b75197ca6cd3",
+        "stage": "01-compile-LinearPrimePieces009G020"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G021.olean",
+          "project/Section4Integration/LinearPrimePieces009G021.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G021.log",
+        "maximum_rss_kib": 2555700,
+        "minimum_mem_available_kib": 1258292456,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "a616891e86a13e306f4bd79bce6ef98d6725f2efd2d24db51baff236e56e6eba",
+        "stage": "01-compile-LinearPrimePieces009G021"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G022.olean",
+          "project/Section4Integration/LinearPrimePieces009G022.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G022.log",
+        "maximum_rss_kib": 2557752,
+        "minimum_mem_available_kib": 1258531344,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "c9ac6ac9809fb880970ee6492da433c07f9f7e0e3c8e7c9e91235ac6f676f1de",
+        "stage": "01-compile-LinearPrimePieces009G022"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G023.olean",
+          "project/Section4Integration/LinearPrimePieces009G023.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G023.log",
+        "maximum_rss_kib": 2559800,
+        "minimum_mem_available_kib": 1258812104,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "0b370f61ea79f5e9b455ad9c9f005cdbf81a6f7bba3c51be0a28b3387ca00b70",
+        "stage": "01-compile-LinearPrimePieces009G023"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G024.olean",
+          "project/Section4Integration/LinearPrimePieces009G024.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G024.log",
+        "maximum_rss_kib": 2557748,
+        "minimum_mem_available_kib": 1258860828,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "712c9e27b04fc42dba70f1326a4d3ee35b2b78693ac0b0c4b727d64d54703fb8",
+        "stage": "01-compile-LinearPrimePieces009G024"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G025.olean",
+          "project/Section4Integration/LinearPrimePieces009G025.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G025.log",
+        "maximum_rss_kib": 2559804,
+        "minimum_mem_available_kib": 1258320708,
+        "phase": 1,
+        "seconds": 1.803,
+        "sha256": "7f4b480f14b6559fd6c7309c6854fbd9c13031303189ee010b0f01b947857d28",
+        "stage": "01-compile-LinearPrimePieces009G025"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimePieces009G026.olean",
+          "project/Section4Integration/LinearPrimePieces009G026.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimePieces009G026.log",
+        "maximum_rss_kib": 2550592,
+        "minimum_mem_available_kib": 1258547540,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "39b2f7a2ca7786725c3cf98e04a290e0e668b6237d70d1fcfcfaf9f9cb6c56e8",
+        "stage": "01-compile-LinearPrimePieces009G026"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinFloor009.olean",
+          "project/Section4Integration/LinearBinFloor009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinFloor009.log",
+        "maximum_rss_kib": 8212880,
+        "minimum_mem_available_kib": 1257513168,
+        "phase": 1,
+        "seconds": 4.205,
+        "sha256": "a6d650a9e134d33cad1d4808611c5137698ebd7d65ba4200504ff652f50d5919",
+        "stage": "01-compile-LinearBinFloor009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearPrimes009Chunked.olean",
+          "project/Section4Integration/LinearPrimes009Chunked.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearPrimes009Chunked.log",
+        "maximum_rss_kib": 12392820,
+        "minimum_mem_available_kib": 1252301940,
+        "phase": 1,
+        "seconds": 24.324,
+        "sha256": "2e0f3595349bc35a9a3052090db11f0ac5ee6fe1938dcd58363efea5f97f5e56",
+        "stage": "01-compile-LinearPrimes009Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearBinInput009Fixed.olean",
+          "project/Section4Integration/LinearBinInput009Fixed.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearBinInput009Fixed.log",
+        "maximum_rss_kib": 8231500,
+        "minimum_mem_available_kib": 1257140928,
+        "phase": 1,
+        "seconds": 4.806,
+        "sha256": "bdc6cc172dc7b26f4403dffa884884b6dbb43dd3fe933694b3a931dd21eb306f",
+        "stage": "01-compile-LinearBinInput009Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs025.olean",
+          "project/Section4Integration/LinearHighInputs025.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs025.log",
+        "maximum_rss_kib": 8217608,
+        "minimum_mem_available_kib": 1256593556,
+        "phase": 1,
+        "seconds": 4.807,
+        "sha256": "6bfc18431f9b7944326e56b310de6dcca1def2dc96433ae3aefea714f6192291",
+        "stage": "01-compile-LinearHighInputs025"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs041.olean",
+          "project/Section4Integration/LinearHighInputs041.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs041.log",
+        "maximum_rss_kib": 8209276,
+        "minimum_mem_available_kib": 1257103180,
+        "phase": 1,
+        "seconds": 4.806,
+        "sha256": "0025f6d28c989086714814e45c1c8b9f3eb7acfa7ec8f72260daa0e2dd956a02",
+        "stage": "01-compile-LinearHighInputs041"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs057.olean",
+          "project/Section4Integration/LinearHighInputs057.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs057.log",
+        "maximum_rss_kib": 8213400,
+        "minimum_mem_available_kib": 1257870644,
+        "phase": 1,
+        "seconds": 4.806,
+        "sha256": "78503b8c2b27e23eead62b05bd02794b8fcfb25f147c696332cbadefd01e15a7",
+        "stage": "01-compile-LinearHighInputs057"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs073.olean",
+          "project/Section4Integration/LinearHighInputs073.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs073.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1257167304,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "5b46795e59353b40c5de9d8cb47404f01bc22dc3e4e10ea54a47b1445724def3",
+        "stage": "01-compile-LinearHighInputs073"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs089.olean",
+          "project/Section4Integration/LinearHighInputs089.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs089.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1256483540,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "025e3d4d1700a52b84ca40621fd2fd159f8e2b354a82b498fd545b7f8a5589eb",
+        "stage": "01-compile-LinearHighInputs089"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs105.olean",
+          "project/Section4Integration/LinearHighInputs105.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs105.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1256861700,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "e5e9b1aa407b8aa39cf1e422386c0af8dbd9c87df9e0a0d58a8995eae6481336",
+        "stage": "01-compile-LinearHighInputs105"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs121.olean",
+          "project/Section4Integration/LinearHighInputs121.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs121.log",
+        "maximum_rss_kib": 8196992,
+        "minimum_mem_available_kib": 1257763240,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "725327b4eadbbac625c462adab2f5265a9407a5b1749c52020d43b6882967e29",
+        "stage": "01-compile-LinearHighInputs121"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs137.olean",
+          "project/Section4Integration/LinearHighInputs137.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs137.log",
+        "maximum_rss_kib": 8201092,
+        "minimum_mem_available_kib": 1257206780,
+        "phase": 1,
+        "seconds": 4.205,
+        "sha256": "cb8c60ad571885ee3072917fc59ca5623892ae7b9e56fc1eb2ae1b72c050a0b8",
+        "stage": "01-compile-LinearHighInputs137"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs153.olean",
+          "project/Section4Integration/LinearHighInputs153.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs153.log",
+        "maximum_rss_kib": 8201092,
+        "minimum_mem_available_kib": 1256479092,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "faf77045bf97acf3bc1847626976ef8c993f4e5d2d907c75cff1e728994519ed",
+        "stage": "01-compile-LinearHighInputs153"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs169.olean",
+          "project/Section4Integration/LinearHighInputs169.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs169.log",
+        "maximum_rss_kib": 8201092,
+        "minimum_mem_available_kib": 1257178304,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "fe6ec06708c981d092ec2353637af726803f20d8304810e8d6c79c8555085ec7",
+        "stage": "01-compile-LinearHighInputs169"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs185.olean",
+          "project/Section4Integration/LinearHighInputs185.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs185.log",
+        "maximum_rss_kib": 8196992,
+        "minimum_mem_available_kib": 1257747960,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "dc616b78a1a4b8b22b575533e8e3dc37244a9c0770271843334cbb41f529dedf",
+        "stage": "01-compile-LinearHighInputs185"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs201.olean",
+          "project/Section4Integration/LinearHighInputs201.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs201.log",
+        "maximum_rss_kib": 8201100,
+        "minimum_mem_available_kib": 1256996320,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "41729db91d5ac5db17ff285f19c74676189806574bffdc2a7a2a8dae250708b4",
+        "stage": "01-compile-LinearHighInputs201"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs217.olean",
+          "project/Section4Integration/LinearHighInputs217.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs217.log",
+        "maximum_rss_kib": 8197024,
+        "minimum_mem_available_kib": 1256609268,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "ae643a7824d3ed77cde9e9f01e36e8d2055d917ddd99050528516103495843e7",
+        "stage": "01-compile-LinearHighInputs217"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs233.olean",
+          "project/Section4Integration/LinearHighInputs233.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs233.log",
+        "maximum_rss_kib": 8199408,
+        "minimum_mem_available_kib": 1256768900,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "c20a8b4477e086eca379f4a504a3bd3e8920d48954d0bead3ad060e3ae212cdf",
+        "stage": "01-compile-LinearHighInputs233"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs249.olean",
+          "project/Section4Integration/LinearHighInputs249.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs249.log",
+        "maximum_rss_kib": 8201092,
+        "minimum_mem_available_kib": 1256953612,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "08296b13722ecfb3a525c0cd760400831c6869a5ca2f615e89337f1bde470ad1",
+        "stage": "01-compile-LinearHighInputs249"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs265.olean",
+          "project/Section4Integration/LinearHighInputs265.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs265.log",
+        "maximum_rss_kib": 8201092,
+        "minimum_mem_available_kib": 1256217548,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "5fbb0b74ee6c3cf5a0a11a5244fde8ba10037fb5475c9d8dcdd0f2ae6b83cc8c",
+        "stage": "01-compile-LinearHighInputs265"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs281.olean",
+          "project/Section4Integration/LinearHighInputs281.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs281.log",
+        "maximum_rss_kib": 8196992,
+        "minimum_mem_available_kib": 1256754484,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "ad196f6d19068e227370a42e12a0f7f4357210f15e6972f8b4be2b74019acb85",
+        "stage": "01-compile-LinearHighInputs281"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs297.olean",
+          "project/Section4Integration/LinearHighInputs297.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs297.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1255897492,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "d684c4c9f7905f5f5d1bab85666635f63bbad0b39aff4217099e314a542d3f1e",
+        "stage": "01-compile-LinearHighInputs297"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs313.olean",
+          "project/Section4Integration/LinearHighInputs313.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs313.log",
+        "maximum_rss_kib": 8201096,
+        "minimum_mem_available_kib": 1256605520,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "405175314e60324792437d8659076a3401ea95087f56de30fa072b901bed8291",
+        "stage": "01-compile-LinearHighInputs313"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs329.olean",
+          "project/Section4Integration/LinearHighInputs329.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs329.log",
+        "maximum_rss_kib": 8199052,
+        "minimum_mem_available_kib": 1257069936,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "f27a88e889f5c8f31fe49cb2505ec715938a2a2541486de198b9dfaa3013a878",
+        "stage": "01-compile-LinearHighInputs329"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs345.olean",
+          "project/Section4Integration/LinearHighInputs345.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs345.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1256398004,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "b03d7b654c38e4656df96bb218fc0909cfe4a6ae95189868091240f5d1087ac5",
+        "stage": "01-compile-LinearHighInputs345"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs361.olean",
+          "project/Section4Integration/LinearHighInputs361.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs361.log",
+        "maximum_rss_kib": 8196996,
+        "minimum_mem_available_kib": 1255902580,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "30902238879ae9a513e604c2436c9ea023ab8f0f78cc4c39a5792a072095949f",
+        "stage": "01-compile-LinearHighInputs361"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs377.olean",
+          "project/Section4Integration/LinearHighInputs377.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs377.log",
+        "maximum_rss_kib": 8197180,
+        "minimum_mem_available_kib": 1255990096,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "f38dbb72fdf321ef997f39d3c9b608d08ac20fc5ff7e71b576b8d1b1d806da46",
+        "stage": "01-compile-LinearHighInputs377"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs393.olean",
+          "project/Section4Integration/LinearHighInputs393.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs393.log",
+        "maximum_rss_kib": 8201452,
+        "minimum_mem_available_kib": 1256141752,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "259030095688be62b91bdda8af4a5c961adcfe8f9a3a32f2bf44faaa810d349b",
+        "stage": "01-compile-LinearHighInputs393"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs409.olean",
+          "project/Section4Integration/LinearHighInputs409.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs409.log",
+        "maximum_rss_kib": 8202556,
+        "minimum_mem_available_kib": 1255278636,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "074db50cc6aafe4444055dc71ba5565bac6e744a519c95df7d58f913f40d4f4c",
+        "stage": "01-compile-LinearHighInputs409"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs425.olean",
+          "project/Section4Integration/LinearHighInputs425.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs425.log",
+        "maximum_rss_kib": 8199044,
+        "minimum_mem_available_kib": 1254805968,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "d11c1c7da6548bd9d2b90bf7a345fa5357f3640b6b2841e318e5eecd186152a9",
+        "stage": "01-compile-LinearHighInputs425"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearHighInputs436.olean",
+          "project/Section4Integration/LinearHighInputs436.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearHighInputs436.log",
+        "maximum_rss_kib": 8201604,
+        "minimum_mem_available_kib": 1253398684,
+        "phase": 1,
+        "seconds": 4.206,
+        "sha256": "aa48999403708ec9dc3f2c499312ba8af4dc87e446c8a3dc33dad4d869bae56d",
+        "stage": "01-compile-LinearHighInputs436"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearAllActualInputs.olean",
+          "project/Section4Integration/LinearAllActualInputs.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/01-compile-LinearAllActualInputs.log",
+        "maximum_rss_kib": 8239516,
+        "minimum_mem_available_kib": 1254011720,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "716140428079d0a5aa4de1a547150523c90d9e2f3288bd2c9b68c41346f4d1a4",
+        "stage": "01-compile-LinearAllActualInputs"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/AuditLinearActualInput.olean",
+          "audit/AuditLinearActualInput.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/02-compile-audit.log",
+        "maximum_rss_kib": 9636896,
+        "minimum_mem_available_kib": 1254002060,
+        "phase": 2,
+        "seconds": 87.683,
+        "sha256": "c0c23283420c775b2915f09f370269c48f360913066ecb6527b68d6c566f21b0",
+        "stage": "02-compile-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/CheckLinearActualInput.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/02-owned-recursive-audit.log",
+        "maximum_rss_kib": 9633972,
+        "minimum_mem_available_kib": 1258178524,
+        "phase": 2,
+        "seconds": 91.581,
+        "sha256": "e14637c5e6b000149464c0d95783e1b980ddfabbfccb7527d9e3e29f1b6a8002",
+        "stage": "02-owned-recursive-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearFiniteTable"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearFiniteTable.log",
+        "maximum_rss_kib": 2226436,
+        "minimum_mem_available_kib": 1259524652,
+        "phase": 3,
+        "seconds": 4.506,
+        "sha256": "03bb8dc45721db2a704d6aa835835aabbd43ff5509d039449f995d7c14de38b4",
+        "stage": "03-replay-LinearFiniteTable"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearFiniteCellData"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearFiniteCellData.log",
+        "maximum_rss_kib": 2231240,
+        "minimum_mem_available_kib": 1259488556,
+        "phase": 3,
+        "seconds": 4.506,
+        "sha256": "a6b84fff4eb566028cff7320835ed7c1f21dab7915bd71432bc0cd613e9f3a8b",
+        "stage": "03-replay-LinearFiniteCellData"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearFiniteInputs"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearFiniteInputs.log",
+        "maximum_rss_kib": 7632180,
+        "minimum_mem_available_kib": 1259537588,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "cb83aafe89f349ef293f75c0a569adfb8c67cabaab4a0361c97c9468acc809b1",
+        "stage": "03-replay-LinearFiniteInputs"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor000.log",
+        "maximum_rss_kib": 7633672,
+        "minimum_mem_available_kib": 1259457916,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "f426df809ed42f256464c301f0dc5b99288a12991c3a26c6fedfbb0aca45fab6",
+        "stage": "03-replay-LinearBinFloor000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor001"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor001.log",
+        "maximum_rss_kib": 7653524,
+        "minimum_mem_available_kib": 1259440148,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "4429f22473954349f4a447857bd23567a882f7d40cf5ab08b67d9634fe630200",
+        "stage": "03-replay-LinearBinFloor001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput001"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput001.log",
+        "maximum_rss_kib": 7633392,
+        "minimum_mem_available_kib": 1259464376,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "5042600854510fa3d3ac25dbaf35a96be251e927791b0824c72ad971401aa988",
+        "stage": "03-replay-LinearBinInput001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor002"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor002.log",
+        "maximum_rss_kib": 7653596,
+        "minimum_mem_available_kib": 1258952900,
+        "phase": 3,
+        "seconds": 6.607,
+        "sha256": "36c779bf1c767f7a79ac62a3146886ffba8cbce59e11ff27d959cad003b71005",
+        "stage": "03-replay-LinearBinFloor002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput002"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput002.log",
+        "maximum_rss_kib": 7636500,
+        "minimum_mem_available_kib": 1259405492,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "403f674d567b48b0c7039bafb939efa14e38123fc68b86b56de047954b7e6dbb",
+        "stage": "03-replay-LinearBinInput002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor003"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor003.log",
+        "maximum_rss_kib": 7653540,
+        "minimum_mem_available_kib": 1259382020,
+        "phase": 3,
+        "seconds": 7.355,
+        "sha256": "1ea2458e1ef83390ff5af5da95e8357ded89864437de457038d8696334e95dd9",
+        "stage": "03-replay-LinearBinFloor003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput003"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput003.log",
+        "maximum_rss_kib": 7639964,
+        "minimum_mem_available_kib": 1259241236,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "836a7e9f3cb507190633c68a781991f0488329e3c86342a260a71ab3ff2d1096",
+        "stage": "03-replay-LinearBinInput003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor004"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor004.log",
+        "maximum_rss_kib": 7650508,
+        "minimum_mem_available_kib": 1259217488,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "0b88ed1db03265a898c511c8aa5b5d4ce4825df7522dfa9014288250b0b0b2a4",
+        "stage": "03-replay-LinearBinFloor004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput004"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput004.log",
+        "maximum_rss_kib": 7660516,
+        "minimum_mem_available_kib": 1259260768,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "2236f6b6f80a9fee850d89982fbf45894d5385f815093c039a3cb75c0305fbe7",
+        "stage": "03-replay-LinearBinInput004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor005.log",
+        "maximum_rss_kib": 7653556,
+        "minimum_mem_available_kib": 1259076052,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "82b2af784f37f51a1521ff4f3715de5c9d48b6d625ba6fe6ec491695f54c6576",
+        "stage": "03-replay-LinearBinFloor005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput005.log",
+        "maximum_rss_kib": 7784236,
+        "minimum_mem_available_kib": 1259181320,
+        "phase": 3,
+        "seconds": 7.509,
+        "sha256": "89aa52bb1cfad0f77f5b168de02ba702040cfe416a70b5295aadc8088df997a3",
+        "stage": "03-replay-LinearBinInput005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor006.log",
+        "maximum_rss_kib": 7653612,
+        "minimum_mem_available_kib": 1259230160,
+        "phase": 3,
+        "seconds": 7.209,
+        "sha256": "62ee3530acb92059f54d4cfe9c5d0ba3972a521d4ed435cd87aac0244fd67c4d",
+        "stage": "03-replay-LinearBinFloor006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput006.log",
+        "maximum_rss_kib": 8983012,
+        "minimum_mem_available_kib": 1257829224,
+        "phase": 3,
+        "seconds": 13.213,
+        "sha256": "1c4161d31f24959961010ced9898d9bc3db1972867ecc9fcc4ed66fd04a553f4",
+        "stage": "03-replay-LinearBinInput006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimeChunks"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimeChunks.log",
+        "maximum_rss_kib": 2226880,
+        "minimum_mem_available_kib": 1259419344,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "7a6d4719b5afb039414c4af0af5fdb79494b02b9c939651b336221dba541df2e",
+        "stage": "03-replay-LinearPrimeChunks"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces007G000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces007G000.log",
+        "maximum_rss_kib": 2234660,
+        "minimum_mem_available_kib": 1259061744,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "20bafae51ca63881282573b2bec9c82b7e233ab90a7a7c65dcaa0503d9799ede",
+        "stage": "03-replay-LinearPrimePieces007G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces007G001"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces007G001.log",
+        "maximum_rss_kib": 2233296,
+        "minimum_mem_available_kib": 1259675900,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "74da7ab6f64bf06f8adde05e4435e8f83d7702ae1c11271fb49ce946f85f51b7",
+        "stage": "03-replay-LinearPrimePieces007G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces007G002"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces007G002.log",
+        "maximum_rss_kib": 2233296,
+        "minimum_mem_available_kib": 1259628680,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "bd9d990957f1c6b394d4d551c7b6c2d4d3d929f7957a3cf28a4f40f4c2d16df4",
+        "stage": "03-replay-LinearPrimePieces007G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces007G003"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces007G003.log",
+        "maximum_rss_kib": 2233296,
+        "minimum_mem_available_kib": 1259645172,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "d913ec54f80676cd2d00d9313ef75a57962451b07a72ececae3bf3285ea2ad63",
+        "stage": "03-replay-LinearPrimePieces007G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor007.log",
+        "maximum_rss_kib": 7653564,
+        "minimum_mem_available_kib": 1259172188,
+        "phase": 3,
+        "seconds": 7.212,
+        "sha256": "9db62eed609d643c65c1d1981c8e153af06beacb46a5c465f3e1b5462ba3fd6a",
+        "stage": "03-replay-LinearBinFloor007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimes007Chunked"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimes007Chunked.log",
+        "maximum_rss_kib": 7765040,
+        "minimum_mem_available_kib": 1259159860,
+        "phase": 3,
+        "seconds": 7.508,
+        "sha256": "846d2dfec3dfb6bb31180449be5c4a0ecb127fc3e8ce5ced3d78fc18a8a0bae8",
+        "stage": "03-replay-LinearPrimes007Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearIntegerMass"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearIntegerMass.log",
+        "maximum_rss_kib": 7633032,
+        "minimum_mem_available_kib": 1258751784,
+        "phase": 3,
+        "seconds": 6.607,
+        "sha256": "ba4b4500f6439406b37463839cb16eb1e09505ab70e7aa1f6a5ba97138686961",
+        "stage": "03-replay-LinearIntegerMass"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput007Fixed"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput007Fixed.log",
+        "maximum_rss_kib": 7644124,
+        "minimum_mem_available_kib": 1259211512,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "2d89365afae2e9d7874ea2204d94f3ddc565bcc3b35520374248a5d5acd530ae",
+        "stage": "03-replay-LinearBinInput007Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G000.log",
+        "maximum_rss_kib": 2249688,
+        "minimum_mem_available_kib": 1259666364,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "18af9728ce37c1ae548ad41a4bb240051efba3d7c8b98c1447a63c5a140b81e4",
+        "stage": "03-replay-LinearPrimePieces008G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G001"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G001.log",
+        "maximum_rss_kib": 2230188,
+        "minimum_mem_available_kib": 1259655028,
+        "phase": 3,
+        "seconds": 5.106,
+        "sha256": "aed90feca17d4259b8dffd80d461a4859cc138aae60aa0ba30a6d425b349c044",
+        "stage": "03-replay-LinearPrimePieces008G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G002"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G002.log",
+        "maximum_rss_kib": 2233292,
+        "minimum_mem_available_kib": 1259377680,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "7e93bc98f64620896afd12a6729dd86f310b5b1f76a148624c198bcd3f0144de",
+        "stage": "03-replay-LinearPrimePieces008G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G003"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G003.log",
+        "maximum_rss_kib": 2230360,
+        "minimum_mem_available_kib": 1258835156,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "1bbe6f3a43bffb49b699a46de99f98e4d27679deda714f2448a25e48f88e01cf",
+        "stage": "03-replay-LinearPrimePieces008G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G004"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G004.log",
+        "maximum_rss_kib": 2234660,
+        "minimum_mem_available_kib": 1258708648,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "e59e9e53119b8227cf4c6e3c91990f71ada415344fbe98a39b018a174df0811c",
+        "stage": "03-replay-LinearPrimePieces008G004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G005.log",
+        "maximum_rss_kib": 2235912,
+        "minimum_mem_available_kib": 1258536312,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "c4567f5e17d0c3a132f728720e73374c1dcdffc696e2a4fe2d19a18d67accac4",
+        "stage": "03-replay-LinearPrimePieces008G005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G006.log",
+        "maximum_rss_kib": 2233296,
+        "minimum_mem_available_kib": 1258302028,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "47d774f48d6c7e3cb1417c4d29adfb9c959c6281458ec39d17aaf36dd73ab4ad",
+        "stage": "03-replay-LinearPrimePieces008G006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G007.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1259000216,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "4365bf94172bc7a062c1b6e9be753b89632822b84b351cba35c36ab8b5a5abea",
+        "stage": "03-replay-LinearPrimePieces008G007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G008.log",
+        "maximum_rss_kib": 2234256,
+        "minimum_mem_available_kib": 1258864084,
+        "phase": 3,
+        "seconds": 5.107,
+        "sha256": "5644dd5e5afe9834c606e9e370a22b31a8a98b30782ff775ecaeb755838452a0",
+        "stage": "03-replay-LinearPrimePieces008G008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces008G009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces008G009.log",
+        "maximum_rss_kib": 2230184,
+        "minimum_mem_available_kib": 1258770576,
+        "phase": 3,
+        "seconds": 5.107,
+        "sha256": "8ab687e0d94f46aca7dab8f87d5638d31a89ff24e4794a2a10e7493989a7c161",
+        "stage": "03-replay-LinearPrimePieces008G009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor008.log",
+        "maximum_rss_kib": 7653576,
+        "minimum_mem_available_kib": 1257833852,
+        "phase": 3,
+        "seconds": 6.608,
+        "sha256": "58159228919803371b17ee4c91eac1b05d4b56c055a2c892bc9f20a4188c28f0",
+        "stage": "03-replay-LinearBinFloor008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimes008Chunked"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimes008Chunked.log",
+        "maximum_rss_kib": 8350088,
+        "minimum_mem_available_kib": 1257997576,
+        "phase": 3,
+        "seconds": 9.31,
+        "sha256": "e79a73a41764cb634924b43d28a30e63cf82930e236ba30fed853dc7a3d11960",
+        "stage": "03-replay-LinearPrimes008Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput008Fixed"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput008Fixed.log",
+        "maximum_rss_kib": 7652564,
+        "minimum_mem_available_kib": 1257733704,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "06918db5168eb4d966526e6244bc1ee04a220707ecbb9955398cb35187fdd3f7",
+        "stage": "03-replay-LinearBinInput008Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G000.log",
+        "maximum_rss_kib": 2278356,
+        "minimum_mem_available_kib": 1258402148,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "1dfb02213cd72173714015a0d76b079c3819bc2734e73afe3181b4fdacbf70d9",
+        "stage": "03-replay-LinearPrimePieces009G000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G001"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G001.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1258697408,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "7bf22fc4c6dfd9dce2b443121104120f6b73fb25868ab0b28669bb44a057f9e9",
+        "stage": "03-replay-LinearPrimePieces009G001"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G002"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G002.log",
+        "maximum_rss_kib": 2232648,
+        "minimum_mem_available_kib": 1258580052,
+        "phase": 3,
+        "seconds": 5.106,
+        "sha256": "bb14be04db714c7094694c0a957f0e511f4736c46523663aea08f051655002fe",
+        "stage": "03-replay-LinearPrimePieces009G002"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G003"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G003.log",
+        "maximum_rss_kib": 2234312,
+        "minimum_mem_available_kib": 1258805188,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "548188912edc6a139738d4d146637ec4ad783e6c6629605e525fde3f71776db4",
+        "stage": "03-replay-LinearPrimePieces009G003"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G004"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G004.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1258689244,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "17f69f3039cbb5e30d4d4efa53407024ff416b922b268abf60905ed06b738ed1",
+        "stage": "03-replay-LinearPrimePieces009G004"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G005.log",
+        "maximum_rss_kib": 2234968,
+        "minimum_mem_available_kib": 1258459644,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "befb5da8959b7a8f7aa89340e32733de8b88ec104740e6ea0022995d0dc3fa07",
+        "stage": "03-replay-LinearPrimePieces009G005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G006.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1257839892,
+        "phase": 3,
+        "seconds": 8.409,
+        "sha256": "0003672c6a65aa173c84c73c44e9c49691ddbfd98c3c6f8205d097ae7d361a79",
+        "stage": "03-replay-LinearPrimePieces009G006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G007.log",
+        "maximum_rss_kib": 2234264,
+        "minimum_mem_available_kib": 1257733176,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "5c7bb083897328c65808d0449f5448f38416c218413548e8a67b5cfc948d72e5",
+        "stage": "03-replay-LinearPrimePieces009G007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G008.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1257608024,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "1a2b6ff166181db452db4eb35b04cc063b7a6d422a29c51f24fdd67649c98254",
+        "stage": "03-replay-LinearPrimePieces009G008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G009.log",
+        "maximum_rss_kib": 2234256,
+        "minimum_mem_available_kib": 1259321820,
+        "phase": 3,
+        "seconds": 5.107,
+        "sha256": "6f36397b88503a474e4e01604ac178318d5d748adb6c27d5b0f8b3015e71fffb",
+        "stage": "03-replay-LinearPrimePieces009G009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G010"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G010.log",
+        "maximum_rss_kib": 2234288,
+        "minimum_mem_available_kib": 1259303728,
+        "phase": 3,
+        "seconds": 5.107,
+        "sha256": "0a49b74c03217355d334aed4cc963e125eba7a430a4192aa608a53d9ee147512",
+        "stage": "03-replay-LinearPrimePieces009G010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G011"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G011.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1259321900,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "42bc92d752788438c2037660aeb1e2196c2e7b9202f39125cc51997141c72c6c",
+        "stage": "03-replay-LinearPrimePieces009G011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G012"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G012.log",
+        "maximum_rss_kib": 2234660,
+        "minimum_mem_available_kib": 1259312076,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "7b51d8931563ab13381923359cf941011cd23719afda0fd4fc95f4ff7edf5004",
+        "stage": "03-replay-LinearPrimePieces009G012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G013"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G013.log",
+        "maximum_rss_kib": 2237480,
+        "minimum_mem_available_kib": 1258157280,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "d42b85c4ab517509ab5a7c8187f3425160016ce14a6a096fcd880fd7e85886bd",
+        "stage": "03-replay-LinearPrimePieces009G013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G014"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G014.log",
+        "maximum_rss_kib": 2234964,
+        "minimum_mem_available_kib": 1257378088,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "2e1e578d8f60739a8ab2d39387e4047981a8ec1698339b89f548610b0d602653",
+        "stage": "03-replay-LinearPrimePieces009G014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G015"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G015.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1258619188,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "2366380b80a98184e0e504f9966eae213317d182f202e410c3ed3d809442be92",
+        "stage": "03-replay-LinearPrimePieces009G015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G016.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1258584044,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "f6c0f76f783d4fca268f9675f5dde22a0a00b387130f3760a8d2d5a283557fd8",
+        "stage": "03-replay-LinearPrimePieces009G016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G017"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G017.log",
+        "maximum_rss_kib": 2234288,
+        "minimum_mem_available_kib": 1259191676,
+        "phase": 3,
+        "seconds": 5.107,
+        "sha256": "1ab1ec8b719d0b14b9c26b3ff2a1e74317fd424e653f641e70b8143404a10a57",
+        "stage": "03-replay-LinearPrimePieces009G017"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G018"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G018.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1258913400,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "5c004e0b29a3b4c18b7ab0e3f50e9f50b94e43effc33c6761aaec481262d2791",
+        "stage": "03-replay-LinearPrimePieces009G018"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G019"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G019.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1259330956,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "6a9eed398d0ca0848f2245c98c11d0dd044b5841b371e6eadeaf307f053517ee",
+        "stage": "03-replay-LinearPrimePieces009G019"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G020"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G020.log",
+        "maximum_rss_kib": 2238760,
+        "minimum_mem_available_kib": 1259025340,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "12331b43787a6810e46c0bfb556c682bd1b68daaeeb7a929d73152bccfbfafc5",
+        "stage": "03-replay-LinearPrimePieces009G020"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G021"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G021.log",
+        "maximum_rss_kib": 2236240,
+        "minimum_mem_available_kib": 1259343256,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "7f8a06d99f82cf59540d49bc1fefca2fc6af4f55f15cfc9000dfef6ce34a63ef",
+        "stage": "03-replay-LinearPrimePieces009G021"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G022"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G022.log",
+        "maximum_rss_kib": 2238748,
+        "minimum_mem_available_kib": 1258552356,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "67339bb53c3568c021bfa204b9c916294be09359ece659d5ba021f64375c6e3c",
+        "stage": "03-replay-LinearPrimePieces009G022"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G023"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G023.log",
+        "maximum_rss_kib": 2238760,
+        "minimum_mem_available_kib": 1258377344,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "2428e0d8ba832c0b47326d4bbd52b81cd74aca027eb63d5222866f7c698551ec",
+        "stage": "03-replay-LinearPrimePieces009G023"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G024"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G024.log",
+        "maximum_rss_kib": 2237396,
+        "minimum_mem_available_kib": 1258311372,
+        "phase": 3,
+        "seconds": 5.106,
+        "sha256": "97965c9befbddc52687d5803356df526258f5d9a2fbd248d3d10333ef985f03d",
+        "stage": "03-replay-LinearPrimePieces009G024"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G025"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G025.log",
+        "maximum_rss_kib": 2237436,
+        "minimum_mem_available_kib": 1259273816,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "edc4e289f333bd659aaa9f449d1cfdb2c7b310ce56cb4f0845ccfb919373581f",
+        "stage": "03-replay-LinearPrimePieces009G025"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimePieces009G026"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimePieces009G026.log",
+        "maximum_rss_kib": 2237392,
+        "minimum_mem_available_kib": 1257344492,
+        "phase": 3,
+        "seconds": 4.806,
+        "sha256": "412a68c242ed5d60ebd415d8908a529c9805d32f879dcf445d80a3b17276be4f",
+        "stage": "03-replay-LinearPrimePieces009G026"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinFloor009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinFloor009.log",
+        "maximum_rss_kib": 7653896,
+        "minimum_mem_available_kib": 1257362504,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "c4564c757a0cbbc8f42829520cf7296e7cb75f7505cfff866afdd6a8325bb576",
+        "stage": "03-replay-LinearBinFloor009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearPrimes009Chunked"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearPrimes009Chunked.log",
+        "maximum_rss_kib": 11724776,
+        "minimum_mem_available_kib": 1252691856,
+        "phase": 3,
+        "seconds": 21.921,
+        "sha256": "679a86d3a770d00f210e6aeff88589eb5b0268376c6906e5bf3cef2c7f96fb11",
+        "stage": "03-replay-LinearPrimes009Chunked"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearBinInput009Fixed"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearBinInput009Fixed.log",
+        "maximum_rss_kib": 7661216,
+        "minimum_mem_available_kib": 1256814888,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "c4c8c195c90563e3218ca8419bdae429120c52f023a59321fa3ef122729bec83",
+        "stage": "03-replay-LinearBinInput009Fixed"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs025"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs025.log",
+        "maximum_rss_kib": 7656400,
+        "minimum_mem_available_kib": 1257266696,
+        "phase": 3,
+        "seconds": 7.51,
+        "sha256": "f15418e782bf4416ca2c73f4ab4195e4521faf0f606b586cb60c59fbf942b1f3",
+        "stage": "03-replay-LinearHighInputs025"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs041"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs041.log",
+        "maximum_rss_kib": 7644136,
+        "minimum_mem_available_kib": 1258059660,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "487c9c7d69cffbf39a22b22202ce6e17937a10b80c802bd67bf100e7110c8c3e",
+        "stage": "03-replay-LinearHighInputs041"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs057"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs057.log",
+        "maximum_rss_kib": 7644148,
+        "minimum_mem_available_kib": 1258061148,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "39ed1cfc3d66007a69c416f807e937e7bf890dede844e2fcd8ae32c3e89bed77",
+        "stage": "03-replay-LinearHighInputs057"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs073"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs073.log",
+        "maximum_rss_kib": 7640788,
+        "minimum_mem_available_kib": 1257946736,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "0ea4c569fee0ee1f71177ee92f5784f282ad320a05d9c58bd77179a517593646",
+        "stage": "03-replay-LinearHighInputs073"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs089"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs089.log",
+        "maximum_rss_kib": 7639928,
+        "minimum_mem_available_kib": 1258761280,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "30878ff5d10588aa48cbaf032179791caa96027314a87dc0a3dc2afff293b501",
+        "stage": "03-replay-LinearHighInputs089"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs105"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs105.log",
+        "maximum_rss_kib": 7639908,
+        "minimum_mem_available_kib": 1257754116,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "38bc53e3d0153bce249340f783a79f97a4e7f153035d1542572fb6eea548ebb2",
+        "stage": "03-replay-LinearHighInputs105"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs121"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs121.log",
+        "maximum_rss_kib": 7639908,
+        "minimum_mem_available_kib": 1258278256,
+        "phase": 3,
+        "seconds": 6.907,
+        "sha256": "8a79c58d3b40c0aa6bea26251ed6a7f9465ceb03182c0162a15a685c6e80c5be",
+        "stage": "03-replay-LinearHighInputs121"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs137"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs137.log",
+        "maximum_rss_kib": 7639916,
+        "minimum_mem_available_kib": 1258332048,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "dbc3e34dd0508ebe76de8479b54c4a85788d9955f73fdaf7ad33352d6373f34d",
+        "stage": "03-replay-LinearHighInputs137"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs153"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs153.log",
+        "maximum_rss_kib": 7636808,
+        "minimum_mem_available_kib": 1258202932,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "6164410bfe29fe1a27920764a9aac808304bc09be2570a50853506fc23c7cff4",
+        "stage": "03-replay-LinearHighInputs153"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs169"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs169.log",
+        "maximum_rss_kib": 7639976,
+        "minimum_mem_available_kib": 1258650580,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "101873f3b75ecc3d10f451cf64c12c4ff08458c25ccd553c1e2bd76822ac4355",
+        "stage": "03-replay-LinearHighInputs169"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs185"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs185.log",
+        "maximum_rss_kib": 7639980,
+        "minimum_mem_available_kib": 1259456632,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "891df39ca7a1f84ec0b775aa156bc31d6bd683bbd57e15c95b21f3b36ccc0b0c",
+        "stage": "03-replay-LinearHighInputs185"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs201"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs201.log",
+        "maximum_rss_kib": 7640456,
+        "minimum_mem_available_kib": 1258880316,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "12dc6b76e6f0b8ca9d648b02a8aa3cf16e57a6daf9a0a377e9c3c6412e856cd1",
+        "stage": "03-replay-LinearHighInputs201"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs217"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs217.log",
+        "maximum_rss_kib": 7640284,
+        "minimum_mem_available_kib": 1259277436,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "7a0e724c47e953b39385e9b6f195ab691908e14bdfd56cb0d81e481582a3886a",
+        "stage": "03-replay-LinearHighInputs217"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs233"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs233.log",
+        "maximum_rss_kib": 7640004,
+        "minimum_mem_available_kib": 1258829112,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "651c13e0a931f04d0cafe4caa2cbcec7bd648ebb5152e27e3203e941ef8097ba",
+        "stage": "03-replay-LinearHighInputs233"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs249"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs249.log",
+        "maximum_rss_kib": 7640064,
+        "minimum_mem_available_kib": 1258072888,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "897c89fcbd295b65b4d142e51243ab4f22143d1109a402eac806bc14b681a6c3",
+        "stage": "03-replay-LinearHighInputs249"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs265"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs265.log",
+        "maximum_rss_kib": 7639948,
+        "minimum_mem_available_kib": 1257433596,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "5ea7613855f7a5b08d7d54244bd792fa02aa02447f9703e92fab1c9e6e129ca3",
+        "stage": "03-replay-LinearHighInputs265"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs281"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs281.log",
+        "maximum_rss_kib": 7639956,
+        "minimum_mem_available_kib": 1256866492,
+        "phase": 3,
+        "seconds": 6.908,
+        "sha256": "c1a6d7d8ec60699222277b44209eb843fc1a237248c5d510d86d0e16a2f95e18",
+        "stage": "03-replay-LinearHighInputs281"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs297"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs297.log",
+        "maximum_rss_kib": 7639956,
+        "minimum_mem_available_kib": 1257716536,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "74725ac39cd42f8c815dd3356491f1cfdf430c23bc1d220a812cb78a34b31af0",
+        "stage": "03-replay-LinearHighInputs297"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs313"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs313.log",
+        "maximum_rss_kib": 7640024,
+        "minimum_mem_available_kib": 1259126652,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "ac28dd42ee23d1947f5c4d25f2c730d4e98cc40c846ff98b32276f672b7f1bce",
+        "stage": "03-replay-LinearHighInputs313"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs329"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs329.log",
+        "maximum_rss_kib": 7640024,
+        "minimum_mem_available_kib": 1259330384,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "cea10704fbf1acd533948128edc359a4ec18d1efe1549fb334c77fe20ec7926a",
+        "stage": "03-replay-LinearHighInputs329"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs345"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs345.log",
+        "maximum_rss_kib": 7640036,
+        "minimum_mem_available_kib": 1259535852,
+        "phase": 3,
+        "seconds": 7.208,
+        "sha256": "84789f229d81dfedf2d8c72e4c21c4c52585283d2e6e168691b3a016a513d21c",
+        "stage": "03-replay-LinearHighInputs345"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs361"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs361.log",
+        "maximum_rss_kib": 7640040,
+        "minimum_mem_available_kib": 1259155596,
+        "phase": 3,
+        "seconds": 7.209,
+        "sha256": "eede6ba63bee58516a19bef84f931f6fd2bfb9e7a45d6a310126294499adab17",
+        "stage": "03-replay-LinearHighInputs361"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs377"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs377.log",
+        "maximum_rss_kib": 7640340,
+        "minimum_mem_available_kib": 1258173884,
+        "phase": 3,
+        "seconds": 7.21,
+        "sha256": "7dd8e1234b0e67ba2bbce6c37b0b2c3e03c6af705fbd7c67656c9f0ba2af0ce4",
+        "stage": "03-replay-LinearHighInputs377"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs393"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs393.log",
+        "maximum_rss_kib": 7640136,
+        "minimum_mem_available_kib": 1256460276,
+        "phase": 3,
+        "seconds": 6.909,
+        "sha256": "51a260eeab9241efd263d2a1ba7dbb0c526a108e3563ca5e1ed86e4bdd03fcff",
+        "stage": "03-replay-LinearHighInputs393"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs409"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs409.log",
+        "maximum_rss_kib": 7640536,
+        "minimum_mem_available_kib": 1256434152,
+        "phase": 3,
+        "seconds": 6.909,
+        "sha256": "255f15aadb078fe4f91b82cff2f4dc86cf3805b3f17f4fd3cc18db864aca411d",
+        "stage": "03-replay-LinearHighInputs409"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs425"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs425.log",
+        "maximum_rss_kib": 7639976,
+        "minimum_mem_available_kib": 1257715348,
+        "phase": 3,
+        "seconds": 6.608,
+        "sha256": "3f97a774127463d568d15e34a5e3df52ebc1d411f80853c04e9134bfec4b414c",
+        "stage": "03-replay-LinearHighInputs425"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearHighInputs436"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearHighInputs436.log",
+        "maximum_rss_kib": 7637276,
+        "minimum_mem_available_kib": 1258601112,
+        "phase": 3,
+        "seconds": 6.909,
+        "sha256": "4005eecfc44ed2e835536eb118627985424a82416074abbb5ff386961f8fbc86",
+        "stage": "03-replay-LinearHighInputs436"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearAllActualInputs"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/03-replay-LinearAllActualInputs.log",
+        "maximum_rss_kib": 7652548,
+        "minimum_mem_available_kib": 1260007416,
+        "phase": 3,
+        "seconds": 6.909,
+        "sha256": "e651ddb6eb4dd8253c72ca496d588af2e26f32f4e58546053823cb91371dc5e9",
+        "stage": "03-replay-LinearAllActualInputs"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "AuditLinearActualInput"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/actual-input80/logs/acceptance03/04-audit-replay.log",
+        "maximum_rss_kib": 7636056,
+        "minimum_mem_available_kib": 1260556580,
+        "phase": 4,
+        "seconds": 6.909,
+        "sha256": "4893db24ad6eaa124cdc9d1a9e58c04d074aa3d8fd8ba1243b5bd45c1cc90e61",
+        "stage": "04-audit-replay"
+      }
+    ],
+    "status": "PASS",
+    "total_owned": 2946,
+    "utc": "2026-12-05T03:23:10.040404+00:00",
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "579a51d244f5d63275a39ae7a29a4297ec2a9d354680093c58c1724bf6bb89de",
+  "original_bytes": 11487,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/character-conductor-products/received/FROZEN-RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "created_utc": "2026-12-04T20:23:54.818340+00:00",
+    "module": "Section4Integration.FirstCellConductorProducts",
+    "frozen_lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/lib",
+    "modules": [
+      "Section4Integration.FirstCellConductorProducts"
+    ],
+    "audit_module": "AuditFirstCellConductorProducts",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "source_sha256": "0f09d84036a3ac2c1cf2998211cc46afaa3d74a1e016ca634847900a04a969ed",
+    "main_olean_sha256": "8a103e75d9d983927e7f900b8cbc7207c3fc021c2ae5e58494bbd99c4da0f57b",
+    "audit_olean_sha256": "3885149c12cd82e5336003db8eef03318d2c1cfcf2b600f5938b68fe0a3419c9",
+    "owned_declarations_recursive_axiom_checked": 34,
+    "owned_module_counts": {
+      "Section4Integration.FirstCellConductorProducts": 34,
+      "AuditFirstCellConductorProducts": 0
+    },
+    "recursive_axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "new_axioms": 0,
+    "forbidden_proof_placeholders": 0,
+    "stages": [
+      {
+        "stage": "prepare-overlay",
+        "exit": 0,
+        "log": "logs/prepare-overlay.log",
+        "log_sha256": "8138d63e771a7a4d64dabd13ebf4ebc1e6f1ce6ce95c59d214a0608c6b3ecb28",
+        "resource": "reports/prepare-overlay.resource.json",
+        "resource_sha256": "4e839001f73c648602dfd11e2f394ae8266f308faf6f0e62da3fa1403f353b8a",
+        "elapsed_seconds": 71.048013,
+        "peak_rss_kb": 1334668
+      },
+      {
+        "stage": "snapshot-inputs",
+        "exit": 0,
+        "log": "logs/snapshot-inputs.log",
+        "log_sha256": "967dde2d19cb5f3d62958131947d70a34ba6fe2003b6aaab20cfa69b051dea09",
+        "resource": "reports/snapshot-inputs.resource.json",
+        "resource_sha256": "72dc1ac8e264c1f866a4aac3ce5528caa0f660566effe64f562b6f207a93d396",
+        "elapsed_seconds": 0.504855,
+        "peak_rss_kb": 88928
+      },
+      {
+        "stage": "compile-main",
+        "exit": 0,
+        "log": "logs/compile-main.log",
+        "log_sha256": "356df7183e450b9f365e9e1772d9190861ac02629766391edf1667bcef97bd40",
+        "resource": "reports/compile-main.resource.json",
+        "resource_sha256": "2b43a1fadfebcb811693f6f966ab3b2a500881a19bc867e7814bbd93384f1809",
+        "elapsed_seconds": 4.507291,
+        "peak_rss_kb": 8594628
+      },
+      {
+        "stage": "compile-audit",
+        "exit": 0,
+        "log": "logs/compile-audit.log",
+        "log_sha256": "aed678601ee3252167fbb801fe27d2222eb78fa935e276fbbc12126c0a09b4ef",
+        "resource": "reports/compile-audit.resource.json",
+        "resource_sha256": "8c7bee7ad05ace7fee756d7330828bb4b6a4a0b44046f510cb22315394047010",
+        "elapsed_seconds": 5.008231,
+        "peak_rss_kb": 8576288
+      },
+      {
+        "stage": "snapshot-artifacts",
+        "exit": 0,
+        "log": "logs/snapshot-artifacts.log",
+        "log_sha256": "87c46418d8d078ceb7bb735187a4b8adb231ed9d2c699e9cd954e6a3caab1957",
+        "resource": "reports/snapshot-artifacts.resource.json",
+        "resource_sha256": "24cb344a07300393a4267b93aa541e715ec9a4e242b7adf141906a663048cc92",
+        "elapsed_seconds": 0.504671,
+        "peak_rss_kb": 15360
+      },
+      {
+        "stage": "inspect-owned",
+        "exit": 0,
+        "log": "logs/inspect-owned.log",
+        "log_sha256": "13a12ba53eb8a77a34b075fc2c10a98c2a0434969addff2d8f0458db97310e89",
+        "resource": "reports/inspect-owned.resource.json",
+        "resource_sha256": "a673c6d6a34f46084d870fee758b515726b64b38a189d7f685f8428709ebc8cc",
+        "elapsed_seconds": 5.508086,
+        "peak_rss_kb": 8571300
+      },
+      {
+        "stage": "replay-main",
+        "exit": 0,
+        "log": "logs/replay-main.log",
+        "log_sha256": "7aef14b21bb6afcdbf942e9bc328dced6b4f8d8f2231647d3beb81ebdaac9fc6",
+        "resource": "reports/replay-main.resource.json",
+        "resource_sha256": "1a9ece9c94a1b1695015fbb158fc674920b7d327ce64fe2a3549063c69fc15dd",
+        "elapsed_seconds": 4.508085,
+        "peak_rss_kb": 8619924
+      },
+      {
+        "stage": "replay-audit",
+        "exit": 0,
+        "log": "logs/replay-audit.log",
+        "log_sha256": "a1ff5fb12c9ed725cfe899c69d1b8974d8f10747d4e6b7b066a06312029063a2",
+        "resource": "reports/replay-audit.resource.json",
+        "resource_sha256": "21e08370936c3f5d50f30606ad453d8adc5db9bb8c0973cf885b178db2593b74",
+        "elapsed_seconds": 4.50871,
+        "peak_rss_kb": 8619300
+      },
+      {
+        "stage": "verify-inputs",
+        "exit": 0,
+        "log": "logs/verify-inputs.log",
+        "log_sha256": "7baa87f5c7f5e684867fc8c072bf4acde58cc80c815a01bee5ead6c8784943f9",
+        "resource": "reports/verify-inputs.resource.json",
+        "resource_sha256": "05a08d1d6f2902ee4cde318a5db950679f1091c64e4d7aaa1eb7e45375211acf",
+        "elapsed_seconds": 0.504825,
+        "peak_rss_kb": 18432
+      },
+      {
+        "stage": "dependency-stability",
+        "exit": 0,
+        "log": "logs/dependency-stability.log",
+        "log_sha256": "f5aee1a657209567a0d480622329a13a2f152cb29793da12c279917b1e0abdc9",
+        "resource": "reports/dependency-stability.resource.json",
+        "resource_sha256": "4e757d2193fd442c06e600cfecfc3c9f23e89b2f6bb38a144b84fc92cbe72c0d",
+        "elapsed_seconds": 31.525708,
+        "peak_rss_kb": 1399372
+      }
+    ],
+    "parents": [
+      {
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-nonprincipal-q-scalars-20261205",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-nonprincipal-q-scalars-20261205/logs/acceptance-01/PASS.json",
+        "receipt_sha256": "fa137521b0f381ac08346e4aee61d2c4029d07824feaf5cbab74cc6898b94d83",
+        "main_artifact": "FirstCellQScalarCertificates.olean",
+        "main_sha256": "12faf4f147db77692db510fe8b3bc5f1e2ef4a283c0dee6e73ad3194447c6a9d",
+        "library_files": 109386
+      },
+      {
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/conductor-literals/normalized-ledger-wrapper/attempt01",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/conductor-literals/normalized-ledger-wrapper/attempt01/FROZEN-RECEIPT.json",
+        "receipt_sha256": "6dc1e2a55db99387902c7a64b79b5e3179b540cc80513a951e35488bc2fb410e",
+        "main_artifact": "Section4Integration/ConductorLiterals/NormalizedLedger.olean",
+        "main_sha256": "04b43a3d10c37dbd1d46da90d3828a482638d00ef9a5f2802be85e342cc6ae68",
+        "library_files": 109236
+      }
+    ],
+    "dependencies": {
+      "status": "PASS",
+      "source_routes": 218622,
+      "pinned_parent_paths": 655495,
+      "unique_dependencies": 109565,
+      "equal_collisions": 109141,
+      "unequal_collisions": 0,
+      "parent_hashes_and_routes_unchanged": true,
+      "development_only": false
+    },
+    "evidence": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/inputs.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/inputs.json",
+        "sha256": "d5c13ad9d5a390689c4dfdf37b7ea2ff991880ba5ec91e9f430da696921ad3dc"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/artifacts.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/artifacts.json",
+        "sha256": "596c7a94ef89c49721bc21d8bfb21fef1136389977be6941a426b0c5dccaad79"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/overlay.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/overlay.json",
+        "sha256": "6093c74224d41d4e2d7fd3edb2597e3623ef56667b8e3a44795bcb100b568a16"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/input-artifact-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/input-artifact-stability.json",
+        "sha256": "fba9d2a5f24dffddb429900b653dce9eb6508ce3682ad1d2c0ca7e61e982ff5a"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/dependency-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/dependency-stability.json",
+        "sha256": "6c29810448ba4a1bcc1860d5595e3e1c56d1c1690917bd88ac2b205dec7b1059"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/stages.tsv",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/stages.tsv",
+        "sha256": "60a787bad72c0ee57beabd75cd3cad3e6fbaf1f5ea9270202b3f617514d93ad9"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/exit.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/exit.txt",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/PASS.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01/reports/PASS.txt",
+        "sha256": "fc6ac57216dce4d79ac67e1ecf8887a30f913c65f49c8921c3b1e7cb083f68f0"
+      }
+    ],
+    "replay": {
+      "implementation": "Unmodified Lean.replayFromImports, separate Lean processes for the new main module and audit module.",
+      "targets": [
+        "Section4Integration.FirstCellConductorProducts",
+        "AuditFirstCellConductorProducts"
+      ],
+      "scope": "Exact target modules only; imported frozen parent modules are not replayed by these calls. No parent module rebuilt or replayed."
+    },
+    "scope": {
+      "actual_character_fibre": "FirstCellCharacterAverage.conductorFibre ds.prod",
+      "actual_coefficients": [
+        "ChenSections.SharedWindows.density ds.prod",
+        "ChenSections.SharedWindows.correction ds.prod"
+      ],
+      "exact_natural_products": [
+        "phi",
+        "primitiveCount",
+        "spacingNumerator"
+      ],
+      "hypotheses": [
+        "ds.Nodup",
+        "Section4.RosserArithmetic.PrimeTable ds"
+      ],
+      "actual_rows_wrapper": "All Fin 5, membership in NormalizedLedger.rows i only",
+      "caller_budget_assumptions": [],
+      "new_analytic_assumptions": [],
+      "character_enumeration": false,
+      "complete_cells_added": 0
+    },
+    "resources": {
+      "cpus": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "lean_jobs": 2,
+      "lean_heap_mib": 16384,
+      "address_space_gib": 24,
+      "nice": 10,
+      "timeout_seconds": 600,
+      "start_mem_available_gib": 288,
+      "reserved_mem_available_gib": 256
+    }
+  }
+}

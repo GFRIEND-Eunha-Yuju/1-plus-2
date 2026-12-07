@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/prime_bin_endpoint_floors252254/evidence/b85298df2a02d3d7-LOCAL-VERIFICATION.json",
+    "original_sha256": "b85298df2a02d3d749d2cdb716405de0535eb17fdd7569f692d6db7a9a35476a",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/prime_bin_endpoint_floors252254/evidence/0d3c97ea209eb63c-verification.json",
+    "original_sha256": "0d3c97ea209eb63cb0bb74560f9f8bdfe851c7293806b250c8989315b7179589",
+    "original_role": "receipt"
+  }
+]

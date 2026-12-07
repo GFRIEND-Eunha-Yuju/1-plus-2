@@ -1,0 +1,33 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "29eaef15409a078f1258862da48f1fea3fdf91b1e6789393280668ea3c7bccbd",
+  "original_bytes": 838,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-complete-triples/attempt03/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.FirstCellCompleteTriples",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-complete-triples/attempt03",
+    "receipt_sha256": "19cdba26fd6015b810ecc30dae69c20a99c75cfc58ef8b66c3e36ef0fcd64f0c",
+    "files_fetched": 32,
+    "bytes_fetched": 104640,
+    "sources_verified": 19,
+    "stage_logs_verified": 4,
+    "supplementary_files_verified": {},
+    "owned_module_counts": [
+      [
+        "Section4Integration.FirstCellCompleteTriples",
+        "8"
+      ],
+      [
+        "AuditFirstCellCompleteTriples",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_mean_euler01/evidence/010cfc257c35f0d8-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "010cfc257c35f0d88908803585162bc9dfd5b0efbecd39b5cad7ac850b47259c",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_mean_euler01/evidence/d5a4580944f37e90-FROZEN-RECEIPT.json",
+    "original_sha256": "d5a4580944f37e90690879c143b0d5fca1a624186920293f009bdb92f2bf241e",
+    "original_role": "receipt"
+  }
+]

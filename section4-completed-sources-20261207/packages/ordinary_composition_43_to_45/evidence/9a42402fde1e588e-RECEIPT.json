@@ -1,0 +1,71 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "9a42402fde1e588ef251e981593fb1f46faf8b156c5c331e87832d42f5004aa8",
+  "original_bytes": 2621,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-ordinary-composition45/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.RunOneOrdinaryComposition45",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-ordinary-composition45/attempt01",
+    "checked_at": "2026-12-04T20:43:40.374536+00:00",
+    "stages": [
+      {
+        "name": "compile-RunOneOrdinaryComposition45",
+        "exit": 0,
+        "log": "logs/compile-RunOneOrdinaryComposition45.log",
+        "log_sha256": "aa3be6aa4d699f00c509ed1a6aa9b38ea6391f4e21fcc4fbe53be87d1b9e1870"
+      },
+      {
+        "name": "audit-RunOneOrdinaryComposition45",
+        "exit": 0,
+        "log": "logs/audit-RunOneOrdinaryComposition45.log",
+        "log_sha256": "a8039c0ff31bd4c6d8abe3b690b2fa07ffad110d5214689374732f10e63bc9df"
+      },
+      {
+        "name": "replay-RunOneOrdinaryComposition45",
+        "exit": 0,
+        "log": "logs/replay-RunOneOrdinaryComposition45.log",
+        "log_sha256": "28f0941f98d8d8f675158f6d3d8ceee11d100a5f06b220ad413247d8f305b263"
+      },
+      {
+        "name": "replay-audit-RunOneOrdinaryComposition45",
+        "exit": 0,
+        "log": "logs/replay-audit-RunOneOrdinaryComposition45.log",
+        "log_sha256": "a4b382dddcf82590b863b48348fa87b8352c950341ffbeb93be65774945b4358"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneOrdinaryComposition45",
+        "2"
+      ],
+      [
+        "AuditRunOneOrdinaryComposition45",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 914543 dependency records stable",
+    "dependency_manifest_sha256": "154f4013a9e699e8159721938b6aa314b2855047d0d32c12c8479a4967a2a83e",
+    "source_stability": "PASS",
+    "artifact_sha256": "98e848fd6fd2d13d610d253800808a4529b22b5e7ec5a7cc67654f27b38da21e",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "3ca6021f65790c980b7696099b04623283955fbc2111284aa5a81b8847858e4f",
+    "artifact_manifest_sha256": "cacbdfa364f1741e615937f986164d384a57d7b15e6055992e3d96d9edb43294",
+    "parents_manifest_sha256": "a7a3bbb1c31030d37b16ed07a5b288470e1c67c61634b2523d083943e24da049",
+    "parent_file_sets_sha256": "bdd1a5d8f174f5620a3428de97124b755cbcff44a3c22ba0cbda34ccbe288c81",
+    "stage_manifest_sha256": "21be0dc3b93c2a8ba700f85da0c592a9998575124f2c781b07ba845d1d3b9bd1",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Actual ordinary lower minus middle reduction on 43 <= log N <= 45; no new cell numerical budget.",
+    "endpoint_source_cells": 0
+  }
+}

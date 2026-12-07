@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "7049326adcd0db70c03df549b45ac9ead7f26bafa3517a93440526efd8743b8e",
+  "original_bytes": 796,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/parametric-source-triples/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.ParametricSourceTriples",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/parametric-source-triples/attempt01",
+    "receipt_sha256": "863439f1f29d2cdf666e594dedf841f114eca02068dd43c69379fa32e91b74a7",
+    "files_fetched": 24,
+    "bytes_fetched": 35673,
+    "sources_verified": 11,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.ParametricSourceTriples",
+        "10"
+      ],
+      [
+        "AuditParametricSourceTriples",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

@@ -1,0 +1,552 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "7d382810e2cec0422d92500e0d6758d49d46ecba3175da3691c2ffee5c7dcfe7",
+  "original_bytes": 14335,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS70_99",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/ordinary70-99/reports/verification01/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "ordinary-tail44-v1",
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS70_99",
+    "completed_utc": "2026-12-05T16:46:39.362209+00:00",
+    "ordinary_source_indices": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "ordinary_source_cells_added": 30,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "parent_receipt_sha256": {
+      "base": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+      "earlier44": "8a7d861e46b2da13dcd0912ea4f7602dedc94afaf9a5ec7f761843c676072aef"
+    },
+    "frozen_parent_recompiled": false,
+    "frozen_parent_replayed": false,
+    "new_compile_count": 19,
+    "new_independent_replays": 19,
+    "owned_declarations": 457,
+    "private_declarations": 1,
+    "raw_closure": 229641,
+    "checked_grh_count": 1,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "module_summaries": [
+      [
+        "Tail44.Core",
+        "5",
+        "0"
+      ],
+      [
+        "Tail44.Endpoints",
+        "8",
+        "0"
+      ],
+      [
+        "Tail44.Inputs",
+        "4",
+        "0"
+      ],
+      [
+        "Tail44.Rows01",
+        "56",
+        "0"
+      ],
+      [
+        "Tail44.Rows02",
+        "56",
+        "0"
+      ],
+      [
+        "Tail44.Rows03",
+        "56",
+        "0"
+      ],
+      [
+        "Tail44.Rows04",
+        "56",
+        "0"
+      ],
+      [
+        "Tail44.Rows05",
+        "32",
+        "0"
+      ],
+      [
+        "Tail44.Rows06",
+        "26",
+        "0"
+      ],
+      [
+        "Tail44.Total",
+        "104",
+        "0"
+      ],
+      [
+        "Tail44.Ordinary",
+        "31",
+        "0"
+      ],
+      [
+        "Tail44.Witnesses01",
+        "3",
+        "0"
+      ],
+      [
+        "Tail44.Witnesses02",
+        "3",
+        "0"
+      ],
+      [
+        "Tail44.Witnesses03",
+        "3",
+        "0"
+      ],
+      [
+        "Tail44.Witnesses04",
+        "3",
+        "0"
+      ],
+      [
+        "Tail44.Witnesses05",
+        "3",
+        "0"
+      ],
+      [
+        "Tail44.Source",
+        "7",
+        "0"
+      ],
+      [
+        "AuditTail44",
+        "1",
+        "1"
+      ]
+    ],
+    "new_replays": [
+      {
+        "module": "Tail44.Core",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.01351152267307,
+        "minimum_available_kib": 1199160516,
+        "log": "logs/replay-Tail44.Core-01.log",
+        "log_sha256": "13fc6627ee550c7c3e36eb1001f04ee5f2d1e93eb9ed890ff1b917b545029194",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Core"
+        ]
+      },
+      {
+        "module": "Tail44.Endpoints",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 22.015123433899134,
+        "minimum_available_kib": 1191840008,
+        "log": "logs/replay-Tail44.Endpoints-01.log",
+        "log_sha256": "c97271bc35f57ca6b94dc870bdcac8659b4174919571ab578511030d85d46738",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Endpoints"
+        ]
+      },
+      {
+        "module": "Tail44.Inputs",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01395621197298,
+        "minimum_available_kib": 1189829836,
+        "log": "logs/replay-Tail44.Inputs-01.log",
+        "log_sha256": "4f144d4399c3361f11602b37397a2df613e773797eb22e8bd6d87b451d2d4d9b",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Inputs"
+        ]
+      },
+      {
+        "module": "Tail44.Rows01",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01453107316047,
+        "minimum_available_kib": 1196643944,
+        "log": "logs/replay-Tail44.Rows01-01.log",
+        "log_sha256": "9ea8bf0d76b54f9eba158361f97678b2e5456ce8f372ed67872fcc23d7a087e7",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows01"
+        ]
+      },
+      {
+        "module": "Tail44.Rows02",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.014710284769535,
+        "minimum_available_kib": 1193237072,
+        "log": "logs/replay-Tail44.Rows02-01.log",
+        "log_sha256": "49f034ae4e9d1deba94fd5a3a6f009d368d8662f53c9f64025bd5741a7f45643",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows02"
+        ]
+      },
+      {
+        "module": "Tail44.Rows03",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 22.01407659193501,
+        "minimum_available_kib": 1189326320,
+        "log": "logs/replay-Tail44.Rows03-01.log",
+        "log_sha256": "3c660f031a8d12c4ca1e1ebea6881e0c15581412ce33cc8df69e58ee26438d90",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows03"
+        ]
+      },
+      {
+        "module": "Tail44.Rows04",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01369632827118,
+        "minimum_available_kib": 1189972804,
+        "log": "logs/replay-Tail44.Rows04-01.log",
+        "log_sha256": "fe9238e53371f1cb5290026f1c6387a3b956064751bda665bf63686ad37a30ce",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows04"
+        ]
+      },
+      {
+        "module": "Tail44.Rows05",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.01398978382349,
+        "minimum_available_kib": 1196813496,
+        "log": "logs/replay-Tail44.Rows05-01.log",
+        "log_sha256": "5d3be6f87ad4adbc31413b348a025603f6a5f1a3b9bd6037e6af89aebced0a7d",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows05"
+        ]
+      },
+      {
+        "module": "Tail44.Rows06",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.013654241804034,
+        "minimum_available_kib": 1191703336,
+        "log": "logs/replay-Tail44.Rows06-01.log",
+        "log_sha256": "2c266401815db22e35c23f95e3a521eb8c07f535f92158e9d8a40c667f6fbaea",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Rows06"
+        ]
+      },
+      {
+        "module": "Tail44.Total",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01340757170692,
+        "minimum_available_kib": 1189967440,
+        "log": "logs/replay-Tail44.Total-01.log",
+        "log_sha256": "50c6d112755d48a1df10a9eeab124cc34cf1935130835ea0917b194fe7b6b303",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Total"
+        ]
+      },
+      {
+        "module": "Tail44.Ordinary",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.013082320336252,
+        "minimum_available_kib": 1189676156,
+        "log": "logs/replay-Tail44.Ordinary-01.log",
+        "log_sha256": "8f6d26c708074a036375a9a53a860e6ea60f87300ba019c0eae222899843a961",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Ordinary"
+        ]
+      },
+      {
+        "module": "Tail44.Witnesses01",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.013778860215098,
+        "minimum_available_kib": 1196520208,
+        "log": "logs/replay-Tail44.Witnesses01-01.log",
+        "log_sha256": "30604e3af03784874a5166a7012d9f22bdc6f2cea7dfbc159a4c163cbb51113c",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Witnesses01"
+        ]
+      },
+      {
+        "module": "Tail44.Witnesses02",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.012996120844036,
+        "minimum_available_kib": 1193389984,
+        "log": "logs/replay-Tail44.Witnesses02-01.log",
+        "log_sha256": "7784ff33fd23c133e185343b8f2ca086fe241f5c12d75da3a39719551d8c47f4",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Witnesses02"
+        ]
+      },
+      {
+        "module": "Tail44.Witnesses03",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.011778628919274,
+        "minimum_available_kib": 1191609716,
+        "log": "logs/replay-Tail44.Witnesses03-01.log",
+        "log_sha256": "bf4af92f32faf483aa2cae131e6fdbfa4be8735546cd34f9965f1de6625182fb",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Witnesses03"
+        ]
+      },
+      {
+        "module": "Tail44.Witnesses04",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01361728599295,
+        "minimum_available_kib": 1190539060,
+        "log": "logs/replay-Tail44.Witnesses04-01.log",
+        "log_sha256": "fef738ae62f9119769f0b33799ac4d1a2de98efdcedc607f0470d9c642de6781",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Witnesses04"
+        ]
+      },
+      {
+        "module": "Tail44.Witnesses05",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01406736811623,
+        "minimum_available_kib": 1192715352,
+        "log": "logs/replay-Tail44.Witnesses05-01.log",
+        "log_sha256": "d3ca69cbebdbd2f115e0c07d89ef855f2f180b6c0ead624a3824b68a2ca7c145",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Witnesses05"
+        ]
+      },
+      {
+        "module": "Tail44.Source",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.0127303567715,
+        "minimum_available_kib": 1193886856,
+        "log": "logs/replay-Tail44.Source-01.log",
+        "log_sha256": "ea65893c771a6548ca4b9f58497d583bbb1b48c790592d9359b0f248f3c0092b",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Tail44.Source"
+        ]
+      },
+      {
+        "module": "AuditTail44",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.01314979000017,
+        "minimum_available_kib": 1191735896,
+        "log": "logs/replay-AuditTail44-01.log",
+        "log_sha256": "b5ad4bd12f7019d6c217500a904c43f4b5cdf367a7e3677b3bf2722c69f074dc",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "AuditTail44"
+        ]
+      },
+      {
+        "module": "InspectTail44",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 20.01445171702653,
+        "minimum_available_kib": 1198458704,
+        "log": "logs/replay-InspectTail44-01.log",
+        "log_sha256": "1c23efef11e300d5d1f9555cd11819c69896f43d82114be74c53dfbea8ff8a30",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "InspectTail44"
+        ]
+      }
+    ],
+    "input_identity_postcheck": "PASS",
+    "api": "Section4.Tail44.paper_slice_ordinary_lower",
+    "source_contract": {
+      "schema": "tail44-exact-source-contract-v1",
+      "ordinary_source_indices": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99
+      ],
+      "source_strategy": "Original paperStrategy with actual yIndex 163 or 164, step 1/8 and zIndex 44; all six original cell fields",
+      "base_receipt_sha256": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+      "earlier44_receipt_sha256": "8a7d861e46b2da13dcd0912ea4f7602dedc94afaf9a5ec7f761843c676072aef",
+      "reused_window_input_sources": {
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows01.lean": "b91f647a8bb2c743cdff4e2518342cb7baed8dcfecd871e503cdcc17107d1166",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows02.lean": "012eb46f17ee3fc7df5add29e16d40a8c204ad0e465acf33a856af9e7e9632cd",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows03.lean": "ba9ab61cae73169269226e2ca4c3725cc8579cdb0dfb52368edb9e6bdb9e81cd",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows04.lean": "36e3bfdee01c43eab15372cba9806a2b9be2ca4b25f79f9947d26d78023ea747",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows05.lean": "3c1e92800b97c3626a0caad01a9bf26041f3230a77c020a539bc5d1c3e35b615",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows06.lean": "942b50a568d4a9e01c0f43dec64a3204579cd8f61b92e0326ec2e902639fec51"
+      },
+      "reused_windows": 45,
+      "new_tail_windows": [
+        [
+          162,
+          163
+        ],
+        [
+          162,
+          164
+        ]
+      ],
+      "method": "Outward rational coefficients A+B/S+C/S^2 and exact log enclosure proving each S <= sqrt N",
+      "sifted_lower": "9993/10000",
+      "full_square_deletion_upper": "39/10000",
+      "candidate_generation": "Decimal supplies floor candidates only; every candidate and exact original strategy is checked by the Lean kernel. No Decimal result is a proof premise.",
+      "final_api": "Section4.Tail44.paper_slice_ordinary_lower",
+      "free_numerical_premises": false,
+      "triples_source_cells_added": 0,
+      "complete_cells_added": 0,
+      "new_modules": [
+        "Tail44.Core",
+        "Tail44.Endpoints",
+        "Tail44.Inputs",
+        "Tail44.Rows01",
+        "Tail44.Rows02",
+        "Tail44.Rows03",
+        "Tail44.Rows04",
+        "Tail44.Rows05",
+        "Tail44.Rows06",
+        "Tail44.Total",
+        "Tail44.Ordinary",
+        "Tail44.Witnesses01",
+        "Tail44.Witnesses02",
+        "Tail44.Witnesses03",
+        "Tail44.Witnesses04",
+        "Tail44.Witnesses05",
+        "Tail44.Source",
+        "AuditTail44",
+        "InspectTail44"
+      ]
+    }
+  }
+}

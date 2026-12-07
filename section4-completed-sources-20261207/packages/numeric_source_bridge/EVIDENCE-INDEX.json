@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/numeric_source_bridge/evidence/608ed7da6ba5f852-LOCAL-VERIFICATION.json",
+    "original_sha256": "608ed7da6ba5f85255218c5fd1373aea8e815051ed315ecd1542f60789d49554",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/numeric_source_bridge/evidence/c8285a5c194c7675-RECEIPT.json",
+    "original_sha256": "c8285a5c194c76755f616e5376d7e2937e638416f8710d1eb364a889b4ab7086",
+    "original_role": "receipt"
+  }
+]

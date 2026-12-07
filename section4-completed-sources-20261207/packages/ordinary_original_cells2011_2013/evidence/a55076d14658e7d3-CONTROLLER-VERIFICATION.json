@@ -1,0 +1,527 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "a55076d14658e7d3dc854f00989b897d0d7b00c45ef3c269376a15187ed4dc1b",
+  "original_bytes": 21796,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_ORIGINAL_CELLS2011_2013_ORDINARY_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v33-20261205T163219779529Z/herschel-new-components-review/highrange-extension01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "code_sha256": {
+      "guard.py": "bb63a448b341e807290a067f3ca31847f9a9b9bb54abd4102a2be5fd15cbf664",
+      "test_highrange.py": "166e3aa8942b9a09f6c2a34ae0776a1d3eb902c7bc476a45438533bc49f8de52",
+      "verify_highrange.py": "dfc74537e42b57f8ad1e45e3b79abc3cd4259bf9fce5f05a4e2a4b4a860b1d5c"
+    },
+    "counts": {
+      "complete_increment": 0,
+      "current_exact_paths_checked_twice": 225,
+      "current_unique_object_paths": 36,
+      "direct_imports": 29,
+      "exact_API_contracts": 19,
+      "file_declaration_occurrences": 357,
+      "mathematical_modules": 18,
+      "narrow_anchors": 6,
+      "narrow_selected_objects": 35,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "new_modules": 19,
+      "ordinary_increment": 3,
+      "packet_files": 188,
+      "parent_manifest_downloads": 0,
+      "recorded_body_graph_constants": 283649,
+      "recorded_compilations": 19,
+      "recorded_independent_replays": 19,
+      "recursive_parent_object_scans": 0,
+      "remote_parent_manifests_read": 1,
+      "reused_count_projections": 416,
+      "reused_gap_projections": 64,
+      "shared_identical_equations": 4,
+      "triples_increment": 0,
+      "unique_owned": 353
+    },
+    "diagnostics": [
+      {
+        "compile_exit": 0,
+        "meaning": "Original LCNF ExplicitBoxing and cascading map/Option diagnostics retained; not a clean compile log. Proof evidence accepted via exit=0, fixed object, separate kernel replay, exact all-owned audit.",
+        "module": "Section4Integration.HighRange01Cell2011Certificate",
+        "original_log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/logs/cert201101/compile.log",
+        "panic_lines": 5,
+        "panic_markers": [
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.tryCorrectLetDeclType Lean.Compiler.LCNF.ExplicitBoxing:301:45: unreachable code has been reached",
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.visitLet Lean.Compiler.LCNF.ExplicitBoxing:336:45: unreachable code has been reached",
+          "PANIC at Std.DTreeMap.Internal.Impl.Const.get! Std.Data.DTreeMap.Internal.Queries:227:13: Key is not present in map",
+          "PANIC at Option.get! Init.Data.Option.BasicAux:22:14: value is none",
+          "PANIC at Std.DHashMap.Internal.AssocList.get! Std.Data.DHashMap.Internal.AssocList.Basic:163:11: key is not present in hash table"
+        ],
+        "replay_exit": 0
+      },
+      {
+        "compile_exit": 0,
+        "meaning": "Original LCNF ExplicitBoxing and cascading map/Option diagnostics retained; not a clean compile log. Proof evidence accepted via exit=0, fixed object, separate kernel replay, exact all-owned audit.",
+        "module": "Section4Integration.HighRange01Cell2012Certificate",
+        "original_log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/logs/cert201201/compile.log",
+        "panic_lines": 5,
+        "panic_markers": [
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.tryCorrectLetDeclType Lean.Compiler.LCNF.ExplicitBoxing:301:45: unreachable code has been reached",
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.visitLet Lean.Compiler.LCNF.ExplicitBoxing:336:45: unreachable code has been reached",
+          "PANIC at Std.DTreeMap.Internal.Impl.Const.get! Std.Data.DTreeMap.Internal.Queries:227:13: Key is not present in map",
+          "PANIC at Option.get! Init.Data.Option.BasicAux:22:14: value is none",
+          "PANIC at Std.DHashMap.Internal.AssocList.get! Std.Data.DHashMap.Internal.AssocList.Basic:163:11: key is not present in hash table"
+        ],
+        "replay_exit": 0
+      },
+      {
+        "compile_exit": 0,
+        "meaning": "Original LCNF ExplicitBoxing and cascading map/Option diagnostics retained; not a clean compile log. Proof evidence accepted via exit=0, fixed object, separate kernel replay, exact all-owned audit.",
+        "module": "Section4Integration.HighRange01Cell2013Certificate",
+        "original_log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/logs/cert201301/compile.log",
+        "panic_lines": 5,
+        "panic_markers": [
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.tryCorrectLetDeclType Lean.Compiler.LCNF.ExplicitBoxing:301:45: unreachable code has been reached",
+          "PANIC at _private.Lean.Compiler.LCNF.ExplicitBoxing.0.Lean.Compiler.LCNF.Code.explicitBoxing.visitLet Lean.Compiler.LCNF.ExplicitBoxing:336:45: unreachable code has been reached",
+          "PANIC at Std.DTreeMap.Internal.Impl.Const.get! Std.Data.DTreeMap.Internal.Queries:227:13: Key is not present in map",
+          "PANIC at Option.get! Init.Data.Option.BasicAux:22:14: value is none",
+          "PANIC at Std.DHashMap.Internal.AssocList.get! Std.Data.DHashMap.Internal.AssocList.Basic:163:11: key is not present in hash table"
+        ],
+        "replay_exit": 0
+      }
+    ],
+    "evidence_sha256": {
+      "API-CONTRACTS.json": "3284c67bbc8e7ad3c66e6df2aa0710b3ecf63e8e7af8a676280e5f1d03f02223",
+      "CURRENT-IDENTITIES.json": "40e7de4e78fbb99a78e2962ac7343b57d5787375920d487ee484a05332257963",
+      "RECORDED-PHASES.json": "bac3270c2bc78ba39e730ebe4b638fed3097f4c6e582999bcaf0dc4244683ee4",
+      "TESTS.json": "8f2894d2dbe74d8979e9d803f679fdc1c2aff51537c0a8667c69972923d28ea9",
+      "acceptance.resource.json": "6e47db242583ff9486d0d728a01172c82ff09322fb02cf06fac1307b54ed03e3"
+    },
+    "exclusions": [
+      "No Lean invocation or kernel replay",
+      "No v32 reacceptance",
+      "No parent binary recursive scan",
+      "No new triples/full-cell proof",
+      "No cells <=2010 or >=2015 claimed"
+    ],
+    "frozen_2014_reused_no_increment": true,
+    "inherited_projection_evidence": [
+      {
+        "current_check": "path resolution only; no projected/original binary rescan",
+        "receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/gap-projection01/PASS.json",
+        "reused_proof": "frozen constants/constNames/imports/isModule equality and fixed controller CV",
+        "selected_count": 64,
+        "sha256": "376bdbfc49856058f3e18044122cba7106edced2293a9561803ef542c1c003ff"
+      },
+      {
+        "current_check": "path resolution only; no projected/original binary rescan",
+        "receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/kernel-projection-evidence.json",
+        "reused_proof": "frozen constants/constNames/imports/isModule equality and fixed controller CV",
+        "selected_count": 416,
+        "sha256": "bbd4b70a0ebea525823272d488d7e036d6442e70b9d5e96839ea441123585f98"
+      }
+    ],
+    "ordinary_new_indices": [
+      2011,
+      2012,
+      2013
+    ],
+    "parent_pins": {
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/gap-projection01/PASS.json": "376bdbfc49856058f3e18044122cba7106edced2293a9561803ef542c1c003ff",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/gap-projection01/verify.log": "109edd22f65e5cb01952b876cd0006498c6bfe2884a7fdfac45e3e2ea35d855f",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/interfaces-acceptance01/RECEIPT.json": "619a27d987963aa071c487a0296023ebde04da32fc9c8caea73e103bc9d2646c",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-actual416-recovery01/reports/original-cell-acceptance01/RECEIPT.json": "3702eb62cbdf2ac2f14684ad4dffbcdc8cd80e7a89310e9202fb26d7c2f7f1e6",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/RECEIPT.json": "c29d9393cbda0390e4281192069f1a7a5011da10bc3f5aef11711d9b85f1bb6f",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/kernel-projection-evidence.json": "bbd4b70a0ebea525823272d488d7e036d6442e70b9d5e96839ea441123585f98",
+      "/data1/home/zhuty/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/reports/acceptance01/selected-imports.json": "7e9c6f0929159fdf94ed87968536636c1eb162e47348af942b7b04fe75293092",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/actual416-original-cell-review/reports/CONTROLLER-VERIFICATION.json": "a5d5dec988e519b20a29a67d8f745a88938eab6d2b915cfc2db14d17b16e959c",
+      "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-controller-20261204/count416-review01/reports/CONTROLLER-VERIFICATION.json": "09ec6392ed1cd5f210d3a2cb05305a1a347a5bd515fef9bd5387b273378fcbe9"
+    },
+    "real_scope": "Fixed archive and exact small manifest; source plus compiled API types; existing compile/replay/audit evidence; current new objects, direct imports, six narrow anchors and exact logs/resources before/after. Parent proof metadata reused, not rerun.",
+    "resource": {
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "conflicts": [],
+      "cpus": [
+        124,
+        125
+      ],
+      "ended_unix": 1796488032.5748432,
+      "error": null,
+      "global_maximum_used_fraction": 0.8,
+      "hostname": "ZhangLabCQMU-3",
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/highrange-extension01/lane124-125.lock",
+      "maximum_observed_used_fraction": 0.09519930328706294,
+      "maximum_rss_kib": 59040,
+      "memory_usage_definition": "(MemTotal - MemAvailable) / MemTotal",
+      "minimum_available_kib": 1194860184,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "nice": 10,
+      "pid": 889236,
+      "runtime_minimum_gib": 256,
+      "samples": 1118,
+      "seconds": 0.686083,
+      "started_unix": 1796488031.8887687,
+      "startup": {
+        "available_kib": 1195476328,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_gib": 320,
+      "status": "PASS"
+    },
+    "schema": "independent-controller-highrange-new-only-v1",
+    "section4_complete": false,
+    "source_archive": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/exports/highrange-extension01-new-only.tar.gz",
+    "source_archive_sha256": "a9bccf81c6b0ea3a15c7c6eccc3c7430d373adb7b41bcea5ec507e804f28a7f5",
+    "source_manifest_sha256": "75d784257060035f341501629c3e171ed80e884b067e394e50843f141c0494dd",
+    "source_package": {
+      "compressed_bytes": 117400,
+      "files": 188,
+      "raw_bytes": 811423
+    },
+    "source_receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/reports/acceptance01/RECEIPT.json",
+    "source_receipt_sha256": "6f6ffd49949d5b33a01d13c8df9fe47053e7ab6b5ba5bb706125fa3c63cc7e1e",
+    "source_verifier_executed": false,
+    "source_verifier_sha256": "3b08d79036c9e993d3c0c9e47dd664abca97a89129f691aa246a9ac6b2d9adf4",
+    "status": "PASS_ORIGINAL_CELLS2011_2013_ORDINARY_ONLY",
+    "tests": {
+      "count": 63,
+      "new_kernel_replays": 0,
+      "new_lean_invocations": 0,
+      "scope": "in-memory negative fixtures over new-only evidence; no old objects or parents read by tests",
+      "status": "PASS",
+      "tests": [
+        {
+          "name": "positive exact receipt",
+          "status": "PASS"
+        },
+        {
+          "name": "reject receipt ordinary_increment",
+          "reason": "receipt contract ordinary_increment",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt ordinary_source_cell_indices",
+          "reason": "receipt contract ordinary_source_cell_indices",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt triples_increment",
+          "reason": "receipt contract triples_increment",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt complete_increment",
+          "reason": "receipt contract complete_increment",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt fixed_top",
+          "reason": "receipt contract fixed_top",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt free_count_or_fee_budget_premises",
+          "reason": "receipt contract free_count_or_fee_budget_premises",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt checked_grh",
+          "reason": "receipt contract checked_grh",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt owned_declarations",
+          "reason": "receipt contract owned_declarations",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt new_independent_replays",
+          "reason": "receipt contract new_independent_replays",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject receipt allowed_axioms",
+          "reason": "receipt axioms",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject path ../x",
+          "reason": "unsafe relative path ../x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject path /tmp/x",
+          "reason": "unsafe relative path /tmp/x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject path a/../../x",
+          "reason": "unsafe relative path a/../../x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject path a\\x",
+          "reason": "unsafe relative path a\\x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject path a//x",
+          "reason": "noncanonical relative path a//x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source theorem x : True := by sorry",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source theorem x : True := by admit",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source axiom newFact : True",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source partial def x := 3",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source unsafe def x := 3",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source example : True := by native_decide",
+          "reason": "unsafe/admitted source",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source variable (freeBudget : True)",
+          "reason": "extra context/runtime override",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source run_cmd do pure ()",
+          "reason": "extra context/runtime override",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject source @[implemented_by unsafeAlternative] def x := 3",
+          "reason": "extra context/runtime override",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "resource startup rejects <320",
+          "status": "PASS"
+        },
+        {
+          "name": "resource rejects >80 percent even above256",
+          "status": "PASS"
+        },
+        {
+          "name": "resource rejects runtime <256",
+          "status": "PASS"
+        },
+        {
+          "name": "resource accepts exact80",
+          "status": "PASS"
+        },
+        {
+          "name": "all nineteen exact source contracts",
+          "status": "PASS"
+        },
+        {
+          "name": "reject extra free fee hypothesis",
+          "reason": "source API contract original_cells2011_2014_ordinary",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject omitted Even hypothesis",
+          "reason": "source API contract original_cells2011_2014_ordinary",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject lowered range lower endpoint",
+          "reason": "source API contract original_cells2011_2014_ordinary",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "positive exact audit and compiled APIs",
+          "status": "PASS"
+        },
+        {
+          "name": "reject missing final audit marker",
+          "reason": "audit marker HIGH_RANGE_01_ALL_OWNED_TRANSITIVELY_AUDITED",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject false selected equality",
+          "reason": "exact owned module set",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject missing four shared equations",
+          "reason": "identical shared equations",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject body graph count tamper",
+          "reason": "audit count BODY_GRAPH_CONSTANTS",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject unapproved body axiom",
+          "reason": "body graph axioms",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compiled API free hypothesis",
+          "reason": "compiled range API",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compiled ledger free hypothesis",
+          "reason": "compiled ledger/certificate API actual_main_fee_upper",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compiled ledger changed amount",
+          "reason": "compiled ledger/certificate API actual_main_fee_upper",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject no body traversal",
+          "reason": "auditor semantics let mut todo := owned",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject no recursor rhs traversal",
+          "reason": "auditor semantics todo := todo ++ rule.rhs.getUsedConstants",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject no exact file comparison",
+          "reason": "auditor semantics unless actual == ci do",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject audit panic",
+          "reason": "audit failure diagnostic",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "positive compile record",
+          "status": "PASS"
+        },
+        {
+          "name": "reject compile exit",
+          "reason": "nonzero/stopped phase",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compile stop_reason",
+          "reason": "nonzero/stopped phase",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compile nice",
+          "reason": "original run reserve",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compile minimum_mem_available_kib",
+          "reason": "original run reserve",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject compile affinity",
+          "reason": "original CPU lane",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject uncapped actual command",
+          "reason": "actual exact phase command",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject not-independent replay command",
+          "reason": "actual exact phase command",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "disclosed five diagnostics Section4Integration.HighRange01Cell2011Certificate",
+          "status": "PASS"
+        },
+        {
+          "name": "disclosed five diagnostics Section4Integration.HighRange01Cell2012Certificate",
+          "status": "PASS"
+        },
+        {
+          "name": "disclosed five diagnostics Section4Integration.HighRange01Cell2013Certificate",
+          "status": "PASS"
+        },
+        {
+          "name": "reject newly resealed unexplained panic",
+          "reason": "unexpected panic kind/count/order",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject archive symlink",
+          "reason": "archive link/special/sparse forbidden",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject archive traversal",
+          "reason": "unsafe relative path highrange-extension01-new-only/../x",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject archive binary",
+          "reason": "binary archive payload",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject archive oversize",
+          "reason": "oversize member",
+          "status": "PASS_REJECTED"
+        },
+        {
+          "name": "reject archive duplicate",
+          "reason": "duplicate archive member",
+          "status": "PASS_REJECTED"
+        }
+      ]
+    },
+    "triples_metadata_correction": {
+      "actual_meaning": "principal component only; not a proved triples bound",
+      "denominator": 1000000000,
+      "documents": {
+        "HANDOFF-DELIVERY01.md": "d106ab4650a43ed309a4831f53ee5c4e194e20aa2788fa190e07fcd419d707df",
+        "SOURCE-BRIDGE-ADDENDUM01.json": "44763c240b731d16af738a7105c019e8762c6625a3dbba5dba1389c305b730bc"
+      },
+      "pending_integer_numerators": {
+        "2011": 211912502,
+        "2012": 211994171,
+        "2013": 212163241
+      },
+      "pending_target": "positiveTripleSum (quadraticCell c) N (paperZ c) (paperY c) / normalizingMass (quadraticCell c) N (paperZ c) <= (c.principal+c.character+c.endpoint)/valueScale",
+      "receipt_field": "remaining_actual_triples_integer"
+    },
+    "triples_proved": false,
+    "unsafe_scope": "No new unsafe/partial/admitted source. Frozen parent proofs/contracts inherited from their fixed CVs; no fresh recursive parent audit claimed."
+  }
+}

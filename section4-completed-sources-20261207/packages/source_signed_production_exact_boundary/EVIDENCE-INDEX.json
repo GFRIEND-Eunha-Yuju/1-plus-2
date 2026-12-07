@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/source_signed_production_exact_boundary/evidence/0e583d4de3ee4d3e-RECEIPT.json",
+    "original_sha256": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/source_signed_production_exact_boundary/evidence/d9fd1754b0c70b92-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "d9fd1754b0c70b926c0d17aeecef1512d6657bc4d1ee6b25b6ed5b43096cd4f1",
+    "original_role": "controller_verification"
+  }
+]

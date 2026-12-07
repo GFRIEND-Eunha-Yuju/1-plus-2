@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_principal_fixed_carrier_reduction/evidence/ace9f5b03d6e9287-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "ace9f5b03d6e9287f972ce4a4268040a60c801837be119ed2da2941b0c2468bb",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_principal_fixed_carrier_reduction/evidence/fcfc54f35e6b13a0-PASS.json",
+    "original_sha256": "fcfc54f35e6b13a0baebf5dd7dc196b44330d73cc13c160896a27944991e7f4a",
+    "original_role": "receipt"
+  }
+]

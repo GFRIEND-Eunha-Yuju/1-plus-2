@@ -1,0 +1,261 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c6bfd78dc1cae0e2c77cee5ffbd87fd6eac5d19ea9a6cee5fe9b14fc679f6350",
+  "original_bytes": 11584,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-triple-cutoffs/received/FROZEN-RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "created_utc": "2026-12-04T20:04:35.665113+00:00",
+    "module": "Section4Integration.PaperTripleCutoffs",
+    "frozen_lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/lib",
+    "modules": [
+      "Section4Integration.PaperTripleCutoffs.Data",
+      "Section4Integration.PaperTripleCutoffs"
+    ],
+    "audit_module": "AuditPaperTripleCutoffs",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "source_sha256": "171cfc18a88fd12029739f3b3ea4d7cf314f19e3723faf621c1ab3adaf667b27",
+    "main_olean_sha256": "2a266ace5470664a3849cad337dd3db7ba708819dbb06a74b182defef2be8899",
+    "audit_olean_sha256": "7db21d87e383f8e283469a13d334657d982a8c6f8bc6583c4c39cc1b3adfc346",
+    "owned_declarations_recursive_axiom_checked": 71,
+    "owned_module_counts": {
+      "Section4Integration.PaperTripleCutoffs.Data": 46,
+      "Section4Integration.PaperTripleCutoffs": 25,
+      "AuditPaperTripleCutoffs": 0
+    },
+    "recursive_axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "new_axioms": 0,
+    "forbidden_proof_placeholders": 0,
+    "stages": [
+      {
+        "stage": "prepare-overlay",
+        "exit": 0,
+        "log": "logs/prepare-overlay.log",
+        "log_sha256": "8807201690ed266a375c8c4f91416b75383d32ad1f54c8139a804b608fb9ecdb",
+        "resource": "reports/prepare-overlay.resource.json",
+        "resource_sha256": "25e9576fecb5febd976165b81e6f654fd03d076af0e923c94b22467860856831",
+        "elapsed_seconds": 55.537376,
+        "peak_rss_kb": 411216
+      },
+      {
+        "stage": "snapshot-inputs",
+        "exit": 0,
+        "log": "logs/snapshot-inputs.log",
+        "log_sha256": "865b043969a31fcba0c1d84914a089584845cd302cf234e4d691c02ea93be492",
+        "resource": "reports/snapshot-inputs.resource.json",
+        "resource_sha256": "92a5a0288a74e2510d072c8d439214cb6c60d3962feddcf321305e0a5f61ae25",
+        "elapsed_seconds": 0.504755,
+        "peak_rss_kb": 88928
+      },
+      {
+        "stage": "compile-data",
+        "exit": 0,
+        "log": "logs/compile-data.log",
+        "log_sha256": "474ff418eadcc7d0c4c6372647b9ab0bc6693ee384ca0e4b6b0ccba8cae0f88d",
+        "resource": "reports/compile-data.resource.json",
+        "resource_sha256": "cdc95f566efcb188a695806e8eecb0ccb41fef642398bb1ab142229d2f9430b3",
+        "elapsed_seconds": 6.008564,
+        "peak_rss_kb": 3556852
+      },
+      {
+        "stage": "compile-main",
+        "exit": 0,
+        "log": "logs/compile-main.log",
+        "log_sha256": "8072e93190f53d06293b2244b4de10f9b2c3dddf9c6d235e837406c42988610c",
+        "resource": "reports/compile-main.resource.json",
+        "resource_sha256": "23e76881515456b63f3cfa4203b9129595bf9791d156874ea36d6a19cd6d6677",
+        "elapsed_seconds": 2.506234,
+        "peak_rss_kb": 3481816
+      },
+      {
+        "stage": "compile-audit",
+        "exit": 0,
+        "log": "logs/compile-audit.log",
+        "log_sha256": "2c93bd6ab84802af6020eb30ec8ea57699f9f1176757b62190fd72b226f9fa32",
+        "resource": "reports/compile-audit.resource.json",
+        "resource_sha256": "2657bf1e5dc5fa6a44354dba36f7186097b0cc05f0368b673f29e3f69e80444f",
+        "elapsed_seconds": 3.007093,
+        "peak_rss_kb": 3470124
+      },
+      {
+        "stage": "snapshot-artifacts",
+        "exit": 0,
+        "log": "logs/snapshot-artifacts.log",
+        "log_sha256": "4e041b93a8e3afebc9fbedea1196991adabc713688253ecaa4a560ee5680a3ba",
+        "resource": "reports/snapshot-artifacts.resource.json",
+        "resource_sha256": "962efda76fc03c306c936eb2bc1e27f1755edda7e2ae41d39ad8950bcc1c15c1",
+        "elapsed_seconds": 0.504524,
+        "peak_rss_kb": 15360
+      },
+      {
+        "stage": "inspect-owned",
+        "exit": 0,
+        "log": "logs/inspect-owned.log",
+        "log_sha256": "ea5e67e7ca8156dac970cd8cd32a967155a68a6ecac95a5b2c4ccc29c7ccad48",
+        "resource": "reports/inspect-owned.resource.json",
+        "resource_sha256": "6fae21621b5c90cabb849149db7369d5c4b286e227acc2a50828609eff51dd3b",
+        "elapsed_seconds": 3.006823,
+        "peak_rss_kb": 3467380
+      },
+      {
+        "stage": "replay-data",
+        "exit": 0,
+        "log": "logs/replay-data.log",
+        "log_sha256": "74709fa839348adf86a6bc618bceaf692d2aea20e3e3288d236eaf8ff2eb62db",
+        "resource": "reports/replay-data.resource.json",
+        "resource_sha256": "fd09b929be39dbdbc6376f3f98dc1cec6b639a93893f1832fc22199a97ea55d3",
+        "elapsed_seconds": 5.508221,
+        "peak_rss_kb": 3827380
+      },
+      {
+        "stage": "replay-main",
+        "exit": 0,
+        "log": "logs/replay-main.log",
+        "log_sha256": "b27047744650ba7a4c21b85e66c0bb72c963a404735e2fa9bc2626f27f58971d",
+        "resource": "reports/replay-main.resource.json",
+        "resource_sha256": "c9562dbcac02a3bfb6a8e30defea0bd543b2c695ac16836d69841b90a8d19606",
+        "elapsed_seconds": 2.506416,
+        "peak_rss_kb": 3743284
+      },
+      {
+        "stage": "replay-audit",
+        "exit": 0,
+        "log": "logs/replay-audit.log",
+        "log_sha256": "6a92f2861987709a498323a9672ae49a0a43d6295969479e4eab5a827f1fbf91",
+        "resource": "reports/replay-audit.resource.json",
+        "resource_sha256": "495ca9944c3ae9d97b2254ae01e380809a0f736fb8d4c99262a505fec4692472",
+        "elapsed_seconds": 2.506521,
+        "peak_rss_kb": 3736108
+      },
+      {
+        "stage": "verify-inputs",
+        "exit": 0,
+        "log": "logs/verify-inputs.log",
+        "log_sha256": "eb4e3ea78d1432b648355e138e94aeb8f5c7e53211a6951cdd73bfe2bbbc45ac",
+        "resource": "reports/verify-inputs.resource.json",
+        "resource_sha256": "178beeed5446ad64d81f34c265c6d6b01180ec1e63e59d6c2a886947cd4b08e2",
+        "elapsed_seconds": 0.505004,
+        "peak_rss_kb": 18432
+      },
+      {
+        "stage": "dependency-stability",
+        "exit": 0,
+        "log": "logs/dependency-stability.log",
+        "log_sha256": "b63db702de8ec46b1df1cf147e43b15736d52b1a828a888353b374ed3f88293f",
+        "resource": "reports/dependency-stability.resource.json",
+        "resource_sha256": "ce4f2122aeaab604dc3e34f98d3408f2165fe2aa51726bb4a6604afe029cffdc",
+        "elapsed_seconds": 74.540182,
+        "peak_rss_kb": 305336
+      }
+    ],
+    "parents": [
+      {
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/firstcell-square-scalars/attempt01",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/firstcell-square-scalars/attempt01/FROZEN-RECEIPT.json",
+        "receipt_sha256": "220e53d47c3fc40017095aea3511c43026e6c9c6ce766afb72d31284c5f05354",
+        "main_artifact": "Section4Integration/FirstCellSquareScalars.olean",
+        "main_sha256": "9e8f7eeb6a6b8761ed6808ed997b3e660e4f5753c8038b41483dca105bc866e4"
+      }
+    ],
+    "dependencies": {
+      "status": "PASS",
+      "source_routes": 109174,
+      "unique_dependencies": 109175,
+      "equal_collisions": 0,
+      "parent_hashes_and_routes_unchanged": true
+    },
+    "evidence": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/inputs.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/inputs.json",
+        "sha256": "bdfd07a38aa70695a99468feb7793459032333cfab50708cd0b58c0b904cbc1c"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/artifacts.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/artifacts.json",
+        "sha256": "24966fceeac7d3aad6625abfdddc652cd84d6a5e5f77ad15c138dfad48aa311c"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/overlay.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/overlay.json",
+        "sha256": "5d8a0ba1755f58a93f74932db17a8fac7f778906b5e6416ceea35b05ecf47a17"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/input-artifact-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/input-artifact-stability.json",
+        "sha256": "3a52fe46be0ea9230b641e604583d849859de19e2e5eaa06abce1d7516434f56"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/dependency-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/dependency-stability.json",
+        "sha256": "6f092b47eaed80d35b7aae7892591e30351c243f4d66f3293981caf6964cd94f"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/stages.tsv",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/stages.tsv",
+        "sha256": "24285d903e5c1dadb75e6d708bf74433c4afaa9a9d3377406d5235644950cd5b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/exit.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/exit.txt",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/PASS.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-triple-cutoffs/attempt01/reports/PASS.txt",
+        "sha256": "cc549468d7aa5d945be1d2a0e5d375fb552d1215281950531ee60c0060177bb2"
+      }
+    ],
+    "replay": {
+      "implementation": "Unmodified Lean.replayFromImports, a separate Lean process for each of the 2 new payload modules and the audit module.",
+      "targets": [
+        "Section4Integration.PaperTripleCutoffs.Data",
+        "Section4Integration.PaperTripleCutoffs",
+        "AuditPaperTripleCutoffs"
+      ],
+      "scope": "Exact target modules only; imported frozen parent modules are not replayed by these calls. No parent module rebuilt or replayed."
+    },
+    "classification": {
+      "requested_universal": "FALSE",
+      "total_paper_cells": 2019,
+      "passing": 1694,
+      "failing": 325,
+      "quadratic_total": 1295,
+      "quadratic_passing": 1295,
+      "linear_total": 724,
+      "linear_passing": 399,
+      "equalities": 58,
+      "kernel_finite_certificate": "decide +kernel over immutable paperStrategies and paperCells; source-lookup and real logarithm bridges",
+      "first_failure_zero_based_index": 1497,
+      "first_failure_run": 83,
+      "first_failure_index_in_run": 1,
+      "first_failure_gap": "1/8",
+      "last_failure_zero_based_index": 2018,
+      "last_failure_gap": "100",
+      "caller_analytic_assumptions": [],
+      "complete_cells_added": 0
+    },
+    "resources": {
+      "cpus": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "lean_jobs": 2,
+      "lean_heap_mib": 16384,
+      "address_space_gib": 24,
+      "nice": 10,
+      "timeout_seconds": 600,
+      "start_mem_available_gib": 288,
+      "reserved_mem_available_gib": 256
+    }
+  }
+}

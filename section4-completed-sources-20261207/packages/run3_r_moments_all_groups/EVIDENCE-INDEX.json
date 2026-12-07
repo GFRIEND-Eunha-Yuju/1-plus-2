@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run3_r_moments_all_groups/evidence/0cd12096bfad6c87-FROZEN-RECEIPT.json",
+    "original_sha256": "0cd12096bfad6c87589a53ae19c3df9ffed13c644d115e2569a1fcaaaf82a08d",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run3_r_moments_all_groups/evidence/33399079be1b6f70-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "33399079be1b6f70c8bdfbb1b8fe8de8763f513c2854cec48303512405ccb866",
+    "original_role": "controller_verification"
+  }
+]

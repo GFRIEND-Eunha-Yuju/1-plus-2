@@ -1,0 +1,229 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "2e13de5948e427101a5b81b791dc63ff1e9f984357ce3963912494ea69594ea1",
+  "original_bytes": 11688,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS041_043",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v57-20261206T115933314933Z/ordinary041-043/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS041_043",
+    "time_utc": "2026-12-06T11:34:51.764034+00:00",
+    "ordinary_source_indices": [
+      41,
+      42,
+      43
+    ],
+    "accepted_new_ordinary_cells": 3,
+    "checkpoint_registered": false,
+    "complete_cells_added": 0,
+    "triples_added": 0,
+    "two_sided_added": 0,
+    "unified_added": 0,
+    "Section4_complete": false,
+    "global_finite_gap_changed": false,
+    "Drive_status": "NOT_STARTED",
+    "gate": "NOT_RUN",
+    "mathematical_modules": 184,
+    "development_compiles": 184,
+    "formal_stages": 188,
+    "independent_replays": 186,
+    "owned": 38050,
+    "safe_roots": 38049,
+    "raw_nodes": 363323,
+    "per_root_classifications": {
+      "pure_zero_GRH": 37736,
+      "analytic_canonical_GRH": 313
+    },
+    "source_APIs": {
+      "Section4Integration.RunThreeSourceCell041.cell041_source_ordinary_lower": {
+        "full_raw_count": 329567,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical": "Section4Integration.CheckedGRH.manuscript_grh"
+      },
+      "Section4Integration.RunThreeSourceCell042.cell042_source_ordinary_lower": {
+        "full_raw_count": 341437,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical": "Section4Integration.CheckedGRH.manuscript_grh"
+      },
+      "Section4Integration.RunThreeSourceCell043.cell043_source_ordinary_lower": {
+        "full_raw_count": 355277,
+        "axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "canonical": "Section4Integration.CheckedGRH.manuscript_grh"
+      }
+    },
+    "contracts": [
+      {
+        "index": 41,
+        "theorem": "Section4Integration.RunThreeSourceCell041.cell041_source_ordinary_lower",
+        "exact_statement": "theorem cell041_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell041 N) :\n    (cell041.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell041) N (paperZ cell041) (paperY cell041) /\n        normalizingMass (quadraticCell cell041) N (paperZ cell041) := by",
+        "source_line": 14
+      },
+      {
+        "index": 42,
+        "theorem": "Section4Integration.RunThreeSourceCell042.cell042_source_ordinary_lower",
+        "exact_statement": "theorem cell042_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell042 N) :\n    (cell042.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell042) N (paperZ cell042) (paperY cell042) /\n        normalizingMass (quadraticCell cell042) N (paperZ cell042) := by",
+        "source_line": 14
+      },
+      {
+        "index": 43,
+        "theorem": "Section4Integration.RunThreeSourceCell043.cell043_source_ordinary_lower",
+        "exact_statement": "theorem cell043_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell043 N) :\n    (cell043.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell043) N (paperZ cell043) (paperY cell043) /\n        normalizingMass (quadraticCell cell043) N (paperZ cell043) := by",
+        "source_line": 14
+      }
+    ],
+    "alias_exception": {
+      "name": "Section4.RunThree4143Fold.counts._unsafe_rec",
+      "safe_base": "Section4.RunThree4143Fold.counts",
+      "raw_reachable": false,
+      "qualification": "Only safe proof roots classified; exact single compiler runtime alias is inventory-only, type/levels/owner checked by frozen no-output Lean inspection."
+    },
+    "canonical_transitive_GRH_theorems": [
+      "Section4Integration.CheckedGRH.manuscript_grh",
+      "New.grh",
+      "New.grh._proof_1_1",
+      "New.grh._proof_1_2",
+      "New.grh._proof_1_3",
+      "New.grh._proof_1_4",
+      "New.grh._proof_1_5",
+      "New.grh._proof_1_6"
+    ],
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "legacy_GRH_reachable": false,
+    "unsafe_partial_reachable": false,
+    "current_identity_checks_prior": 3954,
+    "unique_current_paths_prior": 2441,
+    "fresh_explicit_identity_checks": 455,
+    "packet_files": 1117,
+    "payload_files_hashed": 1113,
+    "direct_external_imports": 65,
+    "critical_anchors": 2,
+    "historical_failure_records": 51,
+    "new_inspection_attempts": {
+      "failed": 1,
+      "PASS": 1
+    },
+    "new_parent_math_compiles": 0,
+    "new_parent_math_replays": 0,
+    "new_kernel_replays": 0,
+    "parent_manifest_reads": 0,
+    "finite4096_reruns": 0,
+    "producer_pins": {
+      "producer_receipt_sha256": "5bdc830d2bd4ef03b7567e146ea941fd454d93084958e790fd6ba9583cd52fcd",
+      "producer_manifest_sha256": "0f1af2afd4bb7690236fbb2bc7b34e597ec6f31d01cfbd754db7782a3c27cf9e",
+      "producer_delivery_sha256": "d28a32eaf0dd104ca31218ad900c16b923295e03daeac4777ae502be6734aa96"
+    },
+    "historical_caveats_unchanged": [
+      "Current static tests, historical STATIC-TESTS, DELIVERY and manifest agree on2744bytes/SHA11752d3b1502d93c6d883d492d935534b1728c4b62dbe4b1e3ba98cd0a110464; alleged discrepancy resolved.",
+      "This review independently ran the pinned10 static tests (27 parser negatives); no unspecified external rerun is assumed.",
+      "All38050 owned declarations have allowed collectAxioms checks.38049 safe roots have one union raw closure and3 source APIs have independent canonical-GRH closures. The requested pure-helper per-root zero-GRH classification/evidence is absent.",
+      "One generated counts._unsafe_rec alias is checked for same type/levels and same owning module as a safe base; enumerated in owned axioms but excluded from safe raw roots.",
+      "51 historical development failures retained.3 enclosing failed runs include selected same-byte successful modules. No failed record was relabeled.",
+      "Historical688+batch+16GiB policy remains historical; current review uses627GiB inclusive ledger,1GiB AS/DATA,CPU34-35,nice10.",
+      "Two copied parent metadata files checked for presence only; not opened/rehashed. No inherited tree/manifest audit, no proof reruns, no object download.",
+      "No registration or coverage increase: v56 remains841/2019. Triples, complete cells, Section4/global gap and final/Drive status unchanged."
+    ],
+    "caveats": [
+      "Current static tests, historical STATIC-TESTS, DELIVERY and manifest agree on2744bytes/SHA11752d3b1502d93c6d883d492d935534b1728c4b62dbe4b1e3ba98cd0a110464; alleged discrepancy resolved.",
+      "This review independently ran the pinned10 static tests (27 parser negatives); no unspecified external rerun is assumed.",
+      "All38050 owned declarations have allowed collectAxioms checks.38049 safe roots have one union raw closure and3 source APIs have independent canonical-GRH closures. The requested pure-helper per-root zero-GRH classification/evidence is absent.",
+      "One generated counts._unsafe_rec alias is checked for same type/levels and same owning module as a safe base; enumerated in owned axioms but excluded from safe raw roots.",
+      "51 historical development failures retained.3 enclosing failed runs include selected same-byte successful modules. No failed record was relabeled.",
+      "Historical688+batch+16GiB policy remains historical; current review uses627GiB inclusive ledger,1GiB AS/DATA,CPU34-35,nice10.",
+      "Two copied parent metadata files checked for presence only; not opened/rehashed. No inherited tree/manifest audit, no proof reruns, no object download.",
+      "No registration or coverage increase: v56 remains841/2019. Triples, complete cells, Section4/global gap and final/Drive status unchanged.",
+      "The attempt01 per-helper absence is historical only: fresh no-output inspection attempt03 plus per-root graph verification attempt04 now closes it. No184 parent recompiles/replays were performed.",
+      "Attempt02 inspection failed on MessageData inference; attempt03 first graph policy failed on three fee_le roots. Original failures retained. Only these three demonstrably analytic groupedFee bounds were reclassified; all other policies unchanged.",
+      "37,736 pure roots (37,733 strict pure plus3 compiler-extracted pure auxiliaries) are zero-GRH.313 analytic roots reach canonical CheckedGRH and its7 transitive theorem helpers. These are not new axioms.",
+      "The one counts._unsafe_rec runtime alias is inventory-only, not reachable from any safe proof root. Do not report all38050 owned as safe proof roots.",
+      "Fresh graph verification is log-graph validation, not a new kernel replay. The current704GiB budget is inclusive; no historical resource record upgraded."
+    ],
+    "evidence": {
+      "prior_new_only": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt01/reports/CONTROLLER-VERIFICATION.json",
+        "bytes": 9708,
+        "sha256": "55b26393791bba219d6c9a1088c2ebed3068e0427b3d00843650e507a3bf59c9"
+      },
+      "inspection": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt03/reports/INSPECTION.json",
+        "bytes": 239231,
+        "sha256": "447465f29b8206ee22f23209b2f529f0e10d4d3cf23a33d1a8454d5d69ebee07"
+      },
+      "inspection_log": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt03/logs/inspection.log",
+        "bytes": 1557,
+        "sha256": "ac1a2b9de01c9cf0dfbfa1ca8efc00e616c503d01c6aca3beefc8c1572f46f0b"
+      },
+      "inspection_source": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt03/source/InspectOwned.lean",
+        "bytes": 4456,
+        "sha256": "be800d42c6185420ece623380d68faff96a9e83985b7e5b7a92ba7e7e40f2976"
+      },
+      "graph_verification": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt04/reports/GRAPH-VERIFICATION.json",
+        "bytes": 5012,
+        "sha256": "63fd8c37fc3948d73327ded0eff530237b62c052d1e5a87143446fb819983eea"
+      },
+      "per_root": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt04/reports/PER-ROOT.json",
+        "bytes": 11125627,
+        "sha256": "4eb223a1f046588ee2c12178d01f3269f4a5cd609639c84e7669fd207b36c27d"
+      },
+      "graph": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt03/reports/RAW-GRAPH.jsonl",
+        "bytes": 419880673,
+        "sha256": "d2176d5f3f238e2c767dadb001c40b9bebc0b175940532c2f9b726566ac0fdb2"
+      },
+      "tests": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt04/reports/FINAL-TESTS.json",
+        "bytes": 6684,
+        "sha256": "d5dcddfeb14aa6d58087ad60a28c101cb7e70716e1fe3e9b9f6fae7ce6056517"
+      },
+      "failed_inspection": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt02/reports/INSPECTION.json",
+        "bytes": 424682,
+        "sha256": "5db3a0a9d519ecf3f4e554a190baddced95652c5465411ee524f03c5485a8f60"
+      },
+      "failed_policy": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary041-043-review01/attempt03/reports/GRAPH-VERIFICATION.json",
+        "bytes": 4590,
+        "sha256": "a7453d5b117a8bacbaa7d1a341b99c98d57697108a7cd064ca4284287ac7f1f8"
+      }
+    },
+    "resource": {
+      "memory_before": {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1091924868
+      },
+      "memory_after": {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1094111436
+      },
+      "total_reserved_inclusive_GiB": 704,
+      "own_included_GiB": 17,
+      "seal_AS_DATA_GiB": 1,
+      "inspection_AS_DATA_GiB": 16,
+      "cpus": [
+        34,
+        35
+      ],
+      "nice": 10
+    }
+  }
+}

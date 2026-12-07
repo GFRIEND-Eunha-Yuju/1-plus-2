@@ -1,0 +1,265 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "16433ba7a6fbc82cf68ca2123b116eb827c11eceb0177526eeba840f6761103a",
+  "original_bytes": 10245,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS1994_2010",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v35-20261205T165548086961Z/highrange03-receive01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1994_2010",
+    "recorded_at": "2026-12-06T00:54:55.891823+08:00",
+    "generator_sha256": "05f4fb34d86fd8ecd7d020c630854cc01361562ba45ae8d724f25dfc00ec172f",
+    "ordinary_source_indices": [
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010
+    ],
+    "ordinary_source_cells_added": 17,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "original_compiles": 76,
+    "original_independent_replays": 76,
+    "new_lean_invocations": 0,
+    "new_replays": 0,
+    "frozen_parent_recompiled": false,
+    "frozen_parent_replayed": false,
+    "owned_declarations_by_packet": [
+      116,
+      1636
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "source_contract": {
+      "free_numerical_premises": false,
+      "original_cutoffs_and_targets": true
+    },
+    "packets": [
+      {
+        "key": "base2010",
+        "packet": "local://section4-workspace/work/controller/highrange03-receive01/base2010/highrange03-base2010-new-only",
+        "archive_sha256": "66f357cda4491f8cce7d26fa6962842744339e984d27d404026d97295d7b52a6",
+        "receipt_sha256": "6382a0566495107a582f8626f96bba0e19c3f6f9dea141f780c9658bc5c31c1e",
+        "manifest_sha256": "76cdf360375c7d90fbf4a822d9f21d036b26ce9e22e01b9560158aceb0a172cf",
+        "verifier_sha256": "449787d9f61e3702c5e2471a4088bc5b3ed7fab6dd221b344cdfc09ff5a794eb",
+        "original_indices": [
+          2010
+        ],
+        "original_compiles": 7,
+        "original_independent_replays": 7,
+        "owned_declarations": 116,
+        "body_graph_constants": 281384,
+        "api_free_numerical_premises": false,
+        "diagnostics": [
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2010Certificate",
+            "phase": "compile"
+          }
+        ],
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "remote": {
+          "complete_increment": 0,
+          "frozen_parent_object_rescans": 0,
+          "frozen_parent_replays": 0,
+          "modules": 7,
+          "narrow_selected_objects": 24,
+          "new_proof_execution": false,
+          "ordinary_increment": 1,
+          "owned_declarations": 116,
+          "packet": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-base2010",
+          "remote_new_modules": 7,
+          "status": "PASS_PACKET_AND_CURRENT_NARROW_REMOTE_IDENTITIES"
+        },
+        "remote_command": [
+          "ssh",
+          "-o",
+          "BatchMode=yes",
+          "-o",
+          "ConnectTimeout=5",
+          "-o",
+          "ControlMaster=auto",
+          "-o",
+          "ControlPath=/tmp/jj-main-s3-01a2414b.sock",
+          "-o",
+          "ControlPersist=600",
+          "zhuty@dot3",
+          "python3 -B dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-base2010/scripts/verify_new_only.py --remote"
+        ],
+        "remote_exit": 0
+      },
+      {
+        "key": "downrange1994_2009",
+        "packet": "local://section4-workspace/work/controller/highrange03-receive01/downrange1994_2009/highrange03-downrange1994_2009-new-only",
+        "archive_sha256": "ab54fbeac33e23e9c632b38907a6c7490560d2a48cead29471b8b846d7350fc0",
+        "receipt_sha256": "815e3baef41e7af7daff51a36f1e76a504ca3aab739fff2f2eab33a18e9c8bb3",
+        "manifest_sha256": "1e6dcbfba20831c4b5ffcc65c3ba80f80d6ae68dbc5f9ef09cea3ccad71c3991",
+        "verifier_sha256": "9cb48a3e65626e41c0f25bb90977eaf7daa1c948a50434c5c24edfaaf2364258",
+        "original_indices": [
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001,
+          2002,
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009
+        ],
+        "original_compiles": 69,
+        "original_independent_replays": 69,
+        "owned_declarations": 1636,
+        "body_graph_constants": 285380,
+        "api_free_numerical_premises": false,
+        "diagnostics": [
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1994Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1995Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1996Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1997Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1998Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell1999Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2000Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2001Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2002Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2003Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2004Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2005Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2006Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2007Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2008Certificate",
+            "phase": "compile"
+          },
+          {
+            "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+            "module": "Section4Integration.HighRange03Cell2009Certificate",
+            "phase": "compile"
+          }
+        ],
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "remote": {
+          "complete_increment": 0,
+          "frozen_parent_bulk_object_rescans": 0,
+          "frozen_parent_replays": 0,
+          "modules": 69,
+          "narrow_selected_objects": 101,
+          "new_proof_execution": false,
+          "ordinary_increment": 16,
+          "owned_declarations": 1636,
+          "packet": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-downrange1994_2009",
+          "remote_new_modules": 69,
+          "status": "PASS_PACKET_AND_CURRENT_NARROW_REMOTE_IDENTITIES"
+        },
+        "remote_command": [
+          "ssh",
+          "-o",
+          "BatchMode=yes",
+          "-o",
+          "ConnectTimeout=5",
+          "-o",
+          "ControlMaster=auto",
+          "-o",
+          "ControlPath=/tmp/jj-main-s3-01a2414b.sock",
+          "-o",
+          "ControlPersist=600",
+          "zhuty@dot3",
+          "python3 -B dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/reports/acceptance-downrange1994_2009/scripts/verify_new_only.py --remote"
+        ],
+        "remote_exit": 0
+      }
+    ],
+    "diagnostic_scope": "17 compile logs retain code-generation PANIC diagnostics; independent kernel replay and full owned declaration audit passed. No retrospective upgrading of frozen evidence."
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "06827d6eb7b7ef9e649fe86dd3e48db5e842fe1df8dc3f5b81bc9c6c3b299a5c",
+  "original_bytes": 776,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/cubic-source-triples/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.CubicSourceTriples",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/cubic-source-triples/attempt01",
+    "receipt_sha256": "d4e2be9a0ea231773765eac8fe1652304fdde5aae5c826e5e2d6120ce9204aed",
+    "files_fetched": 25,
+    "bytes_fetched": 35584,
+    "sources_verified": 12,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.CubicSourceTriples",
+        "10"
+      ],
+      [
+        "AuditCubicSourceTriples",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

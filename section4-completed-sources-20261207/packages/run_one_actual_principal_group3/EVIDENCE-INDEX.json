@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run_one_actual_principal_group3/evidence/18f06e332ab7e893-PASS.json",
+    "original_sha256": "18f06e332ab7e893a244e9a8b5d7ce27370768c8f60513c9702a68927e5056b1",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run_one_actual_principal_group3/evidence/11a05a88b393d38b-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "11a05a88b393d38bf963ce73c29004ae44258fbe99b451e67a1d97265dc0b276",
+    "original_role": "controller_verification"
+  }
+]

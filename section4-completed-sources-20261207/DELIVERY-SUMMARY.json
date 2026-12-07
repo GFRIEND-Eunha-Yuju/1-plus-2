@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "package_lean_files": 1405,
+  "unique_package_source_hashes": 1401,
+  "additional_numeric_baseline_lean_files": 16,
+  "total_lean_files": 1421,
+  "packages_with_some_sources": 62,
+  "packages_total": 151,
+  "source_collection_complete": false,
+  "standalone_build_verified": false,
+  "section4_complete": false,
+  "evidence_original_records_sha256_verified": 240,
+  "removed_obsolete_generated_paths": []
+}

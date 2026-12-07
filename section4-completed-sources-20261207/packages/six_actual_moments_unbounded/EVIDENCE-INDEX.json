@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/six_actual_moments_unbounded/evidence/7e93b6f0681923f9-LOCAL-VERIFICATION.json",
+    "original_sha256": "7e93b6f0681923f908e8642e38d1a1dbcf8602e959b937aea421310479b51281",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/six_actual_moments_unbounded/evidence/59ce7cbc11fa57f4-RECEIPT.json",
+    "original_sha256": "59ce7cbc11fa57f4b4f33233544793e7c5bc98f87c879cfdb6a62b2ecc5cfa90",
+    "original_role": "receipt"
+  }
+]

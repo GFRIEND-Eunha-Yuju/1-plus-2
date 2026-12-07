@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/first_cell_character_cover/evidence/b80bb18d3c8561ea-NONPRINCIPAL-CHARACTER-COVER-LOCAL-VERIFY-20261205.json",
+    "original_sha256": "b80bb18d3c8561ea892ea823e32c8dc6c240b7588d602382ae2f25c2723bd5c4",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/first_cell_character_cover/evidence/60b6b429aab2d06c-NONPRINCIPAL-CHARACTER-COVER-FROZEN-RECEIPT-20261205.json",
+    "original_sha256": "60b6b429aab2d06c541f5a8a9ac6169eccb0d907c0fbb22c628352a5d736871b",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,165 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "dc61e335953b2ea1d125792c93eac231e95862d0fd18e08f8ed88a315905bdb0",
+  "original_bytes": 7516,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELL040",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v55-20261206T081723466136Z/ordinary040/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELL040",
+    "time": "2026-12-06T08:11:33.108604+00:00",
+    "ordinary_source_indices": [
+      40
+    ],
+    "new_ordinary_cells": 1,
+    "triples_added": 0,
+    "complete_cells_added": 0,
+    "section4_complete": false,
+    "producer_receipt_sha256": "02438b49420016c6c19dffbaf55edaaece96f6ea304916531954b3aa4cd89f52",
+    "producer_manifest_sha256": "a1d9ff2c5c0ae4d26786cabda34fbcb0d74af55d273becb28551235f0c69b211",
+    "packet_files": 462,
+    "packet_new_files_hashed": 458,
+    "skipped_parent_files": [
+      "parents/producer-ordinary036-039-MANIFEST.json",
+      "parents/producer-ordinary036-039-RECEIPT.json"
+    ],
+    "mathematical_modules": 77,
+    "formal_stages": 81,
+    "independent_replays": 79,
+    "development_compile_records": 77,
+    "direct_guarded_compile_modules": [],
+    "owned": 25758,
+    "raw": {
+      "owned": 25758,
+      "safe_roots": 25756,
+      "raw_closure": 333547,
+      "aliases": {
+        "_private.source.RunThree4043GenericDirectedBounds.0.Section4Integration.RunThree4043GenericDirectedBounds.pairBound._unsafe_rec": "_private.source.RunThree4043GenericDirectedBounds.0.Section4Integration.RunThree4043GenericDirectedBounds.pairBound",
+        "_private.source.RunThree4043GenericDirectedBounds.0.Section4Integration.RunThree4043GenericDirectedBounds.sumBound._unsafe_rec": "_private.source.RunThree4043GenericDirectedBounds.0.Section4Integration.RunThree4043GenericDirectedBounds.sumBound"
+      },
+      "owned_names_sha256": "99a2f167ed32516c3d8d49d03871fc29c380e839696f98f9cfd033f4cdb78a82",
+      "contracts": [
+        "Section4Integration.RunThreeSourceCell040.cell040_source_ordinary_lower"
+      ]
+    },
+    "exact_contracts": [
+      {
+        "index": 40,
+        "theorem": "Section4Integration.RunThreeSourceCell040.cell040_source_ordinary_lower",
+        "exact_statement": "theorem cell040_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell040 N) :\n    (cell040.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell cell040) N (paperZ cell040) (paperY cell040) /\n        normalizingMass (quadraticCell cell040) N (paperZ cell040) := by",
+        "source_line": 14
+      }
+    ],
+    "direct_external_imports": 62,
+    "critical_original_objects": {
+      "Section4Integration.CheckedGRH": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/successor-ordinary4043-20261206/lib/Section4Integration/CheckedGRH.olean",
+        "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+        "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339"
+      },
+      "Section4Integration.OrdinaryQuadraticChecked": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/successor-ordinary4043-20261206/lib/Section4Integration/OrdinaryQuadraticChecked.olean",
+        "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4Integration/OrdinaryQuadraticChecked.olean",
+        "sha256": "cb773904cf5c5b1228d9879e69ac7d9e4111d33edf31f811bb488d9e1438beb1"
+      }
+    },
+    "current_identity_checks": 1392,
+    "unique_current_paths": 1022,
+    "historical_failure_records": 11,
+    "retained_style_warnings": 57,
+    "compiler_warning_categories": {
+      "semireducible-local-config": 42,
+      "unused-section-variable": 10,
+      "deprecated-if-pos": 1,
+      "deprecated-if-neg": 1,
+      "unnecessary-simpa": 1,
+      "unused-tactic-sequence": 1,
+      "unnecessary-tactic-sequence": 1
+    },
+    "tests": {
+      "status": "PASS",
+      "positive_tests": 9,
+      "negative_tests": 52,
+      "positive_cases": [
+        "fixed receipt scope and pins",
+        "456 new packet identities and exact file set; parent receipt excluded",
+        "62 direct pins and two original anchors",
+        "77 new source/object compile bindings and exact imports",
+        "verifier freezes all 78 module counts",
+        "81 formal stages and 25758 owned 25756 safe roots 333547 raw closure",
+        "original six fields strategy cutoff budgets and one exact source contract (41-43 identities only)",
+        "11 historical failures preserved; historical 688 plus batch reservation",
+        "negative fixtures reject scope type raw closure proof and forbidden I/O"
+      ],
+      "negative_cases": [
+        "receipt status",
+        "receipt original_indices",
+        "receipt ordinary_source_cells_added",
+        "receipt triples_source_cells_added",
+        "receipt complete_cells_certified",
+        "receipt numerical_budget_premises",
+        "receipt exact_contracts",
+        "receipt owned_count",
+        "receipt formal_stage_count",
+        "receipt independent_replay_stage_count",
+        "receipt new_mathematical_module_replay_count",
+        "receipt allowed_axioms",
+        "receipt raw_kernel_checked_grh",
+        "receipt raw_kernel_legacy_grh_reachable",
+        "receipt manifest_sha256",
+        "receipt producer_root",
+        "receipt modules",
+        "source40 (he : Even N)",
+        "source40 paperZ cell040",
+        "source40 paperCells[40]?",
+        "source40 ordinaryPrimeSum",
+        "raw roots=25756",
+        "raw total=333547",
+        "raw checked_grh_count=1",
+        "raw UNSAFE_PARTIAL_REACHABLE 0",
+        "raw NUMERICAL_BUDGET_PREMISES 0",
+        "raw Quot.sound",
+        "raw SAFE_BASE _private.source.RunThree4043GenericDirectedBounds.0.Section4Integration.RunThree4043GenericDirectedBounds.pairBound",
+        "raw EXACT_TYPE_CONTRACT Section4Integration.RunThreeSourceCell040.cell040_source_ordinary_lower",
+        "raw SELF_COUNT 0",
+        "stage exit",
+        "stage command",
+        "stage cpus",
+        "stage elapsed_s",
+        "stage reviewed_nonproof_diagnostics",
+        "proof by sorry",
+        "proof by native_decide",
+        "proof axiom unchecked : True",
+        "proof unsafe def q := 1",
+        "diagnostic file:1:1: warning: unknown warning",
+        "diagnostic file:1:1: error: mismatch",
+        "diagnostic PANIC",
+        "resource other_reserved_gib",
+        "resource new_reserved_gib",
+        "resource as_gib",
+        "resource lean_jobs",
+        "resource nice",
+        "resource remaining_after_reservations_gib",
+        "no inherited manifest read",
+        "no copied inherited manifest read",
+        "no inherited directory scan",
+        "no process execution"
+      ]
+    },
+    "caveats": [
+      "Historical producer resources retain recorded 688GiB shared, concurrent batch reservations and16GiB own; all20 admissions and13 recorded runtime minima checked.",
+      "Two generated _unsafe_rec runtime aliases have equal type/level safe bases in the same module; both aliases enumerated and axioms checked, excluded from safe raw proof roots. No unsafe/partial declaration reached by safe raw closure.",
+      "All 77 selected new mathematical compiles have same-byte source/object pins. The enclosing scalar040v1 run failed later; that failure remains preserved, not relabeled PASS.",
+      "Copied historical parent receipt and manifest are present in exact packet file set but not opened/rehashed; no parent manifest read or inherited tree scan.",
+      "Current identities plus existing compile/replay logs are reviewed; no Lean or kernel replays executed by this review.",
+      "Ordinary only: triples, complete cells, Section4 and global finite gap are not closed."
+    ],
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_manifest_reads": 0,
+    "parent_tree_scans": 0,
+    "objects_downloaded": 0,
+    "seconds": 2.2691814131103456
+  }
+}

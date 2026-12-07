@@ -1,0 +1,624 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "0a019e0fdabeef0c9a4a6c92da86fb296d03d75315b34a0a6835cec1b1fae6ae",
+  "original_bytes": 35928,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-middle211-221/packet/verification.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "completed_at": "2026-12-05T05:25:40.546346+00:00",
+    "run": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z",
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib",
+    "modules": [
+      "Section4.PlainMiddle167Inputs",
+      "Section4.PlainMiddle167",
+      "Section4.PlainOrdinary167Bands",
+      "Section4.PlainOrdinarySlice211",
+      "Section4.PlainMiddle167Audit"
+    ],
+    "phase_exit_codes": {
+      "main_compile": 0,
+      "audit_compile": 0,
+      "main_replay": 0,
+      "audit_replay": 0
+    },
+    "stages": [
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddle167Inputs.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib/Section4/PlainMiddle167Inputs.olean"
+        ],
+        "started_at": "2026-12-05T05:17:33.917253+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250605576,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 855832,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:17:40.340981+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_compile-Section4.PlainMiddle167Inputs-01.log",
+        "log_sha256": "ffdf4d02cd040a83bdf0d12bbf4cbe8af2b3e9c267ee6f2ec23559254cf815dc",
+        "mem_available_after_kib": 1247294740,
+        "max_rss_kib": 8796880,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddle167Inputs",
+        "source_sha256": "d31973625324c46e580344d73cebe4d2544b7ab08cf72a5c8548cefba6c97e11",
+        "artifact_sha256": "329f45de8fde028e120e421708bd397f10397df90d39e1c7c42fefb8d935fef5"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddle167.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib/Section4/PlainMiddle167.olean"
+        ],
+        "started_at": "2026-12-05T05:17:40.342178+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1247294740,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 856356,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:17:46.378977+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_compile-Section4.PlainMiddle167-01.log",
+        "log_sha256": "e0353d0ceb1f7d185a152f69006ed38bab6f34b9c93a68c21ffa3413bf76ff37",
+        "mem_available_after_kib": 1250883408,
+        "max_rss_kib": 8791468,
+        "phase": "main_compile",
+        "module": "Section4.PlainMiddle167",
+        "source_sha256": "6115ffbd2e0e8efdaf506887b6ac47a6108720b19c6b92fd8902bb9ca15ada30",
+        "artifact_sha256": "2f4a0e33643766ab7f8e5227d8c7b6e0b92fa78655c6977489a7e00f46ca3c4e"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainOrdinary167Bands.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib/Section4/PlainOrdinary167Bands.olean"
+        ],
+        "started_at": "2026-12-05T05:17:46.380103+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250883408,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 856455,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:17:52.146096+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_compile-Section4.PlainOrdinary167Bands-01.log",
+        "log_sha256": "0774a2de2707857da67c4ec0b0464e88a29456a8cd61c9b198dcfbab6dd0313a",
+        "mem_available_after_kib": 1251414660,
+        "max_rss_kib": 8783076,
+        "phase": "main_compile",
+        "module": "Section4.PlainOrdinary167Bands",
+        "source_sha256": "60d8fb61e89a68b11db0c3b1a16c3f7f2a26c95db0932a5dc9e5d9982394705b",
+        "artifact_sha256": "0009dfac95a68343f95156905d9569583cdf4f69951c4468c96fceec62f868eb"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainOrdinarySlice211.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib/Section4/PlainOrdinarySlice211.olean"
+        ],
+        "started_at": "2026-12-05T05:17:52.146999+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1251415164,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 856963,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:17:58.391335+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_compile-Section4.PlainOrdinarySlice211-01.log",
+        "log_sha256": "bffd73a1ed865f53dfaa125adb366be00050eaf20e014cbed1093f9606e14baa",
+        "mem_available_after_kib": 1246991560,
+        "max_rss_kib": 8847960,
+        "phase": "main_compile",
+        "module": "Section4.PlainOrdinarySlice211",
+        "source_sha256": "cad29939b8603e64767b6b7a7438d744ea57f9fe0f276ebae0ca274799e1a522",
+        "artifact_sha256": "eb19629f5b8cf7658b828dde6aaa745f4cf766f9d956cf1a71593233bdd374ad"
+      },
+      {
+        "command": [
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4/PlainMiddle167Audit.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib/Section4/PlainMiddle167Audit.olean"
+        ],
+        "started_at": "2026-12-05T05:17:58.392759+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1246987464,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 857055,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:18:37.212818+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/audit_compile-Section4.PlainMiddle167Audit-01.log",
+        "log_sha256": "e08dd2d07dc5e38ac6c73e2bf972627c93615ce44fb8c58ac2880414ecf2c054",
+        "mem_available_after_kib": 1250955332,
+        "max_rss_kib": 10255120,
+        "phase": "audit_compile",
+        "module": "Section4.PlainMiddle167Audit",
+        "source_sha256": "e11bb0a98c30a6f3e7e13eb53620adc70141cfcd341dc88d382dc249852582ef",
+        "artifact_sha256": "2b96558cedc72adf3a9ed1296711ebcea0cbc8f23e836aa3215075763291db01"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddle167Inputs"
+        ],
+        "started_at": "2026-12-05T05:18:37.213657+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1250955332,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 859027,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:19:25.450029+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_replay-Section4.PlainMiddle167Inputs-01.log",
+        "log_sha256": "1226d2e86b4b183a865a74cb96ddbd8204a1c20431dcaddddc31b9486a7134cc",
+        "mem_available_after_kib": 1246010668,
+        "max_rss_kib": 8160384,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddle167Inputs",
+        "source_sha256": "d31973625324c46e580344d73cebe4d2544b7ab08cf72a5c8548cefba6c97e11",
+        "artifact_sha256": "329f45de8fde028e120e421708bd397f10397df90d39e1c7c42fefb8d935fef5"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddle167"
+        ],
+        "started_at": "2026-12-05T05:19:25.451916+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1246008652,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 861461,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:20:13.175178+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_replay-Section4.PlainMiddle167-01.log",
+        "log_sha256": "e725fade199f1dff0571fd3499c469a11c477708f5be02d2c0f2265789215e66",
+        "mem_available_after_kib": 1247035352,
+        "max_rss_kib": 8143776,
+        "phase": "main_replay",
+        "module": "Section4.PlainMiddle167",
+        "source_sha256": "6115ffbd2e0e8efdaf506887b6ac47a6108720b19c6b92fd8902bb9ca15ada30",
+        "artifact_sha256": "2f4a0e33643766ab7f8e5227d8c7b6e0b92fa78655c6977489a7e00f46ca3c4e"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainOrdinary167Bands"
+        ],
+        "started_at": "2026-12-05T05:20:13.176768+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1247035352,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 863882,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:21:00.843170+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_replay-Section4.PlainOrdinary167Bands-01.log",
+        "log_sha256": "a76cd3b5aac44b4d6ebfec04149f7b9992724a048fb0065891e8a19597248971",
+        "mem_available_after_kib": 1248895636,
+        "max_rss_kib": 8143944,
+        "phase": "main_replay",
+        "module": "Section4.PlainOrdinary167Bands",
+        "source_sha256": "60d8fb61e89a68b11db0c3b1a16c3f7f2a26c95db0932a5dc9e5d9982394705b",
+        "artifact_sha256": "0009dfac95a68343f95156905d9569583cdf4f69951c4468c96fceec62f868eb"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainOrdinarySlice211"
+        ],
+        "started_at": "2026-12-05T05:21:00.844707+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1248895388,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 866272,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:21:48.668057+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/main_replay-Section4.PlainOrdinarySlice211-01.log",
+        "log_sha256": "9eb030a516f56ace8dc77d71b66340b1b5f6dfe22e01331ea667be5aeb5e10c8",
+        "mem_available_after_kib": 1248577760,
+        "max_rss_kib": 8209948,
+        "phase": "main_replay",
+        "module": "Section4.PlainOrdinarySlice211",
+        "source_sha256": "cad29939b8603e64767b6b7a7438d744ea57f9fe0f276ebae0ca274799e1a522",
+        "artifact_sha256": "eb19629f5b8cf7658b828dde6aaa745f4cf766f9d956cf1a71593233bdd374ad"
+      },
+      {
+        "command": [
+          "leanchecker",
+          "--verbose",
+          "Section4.PlainMiddle167Audit"
+        ],
+        "started_at": "2026-12-05T05:21:48.670047+00:00",
+        "supervisor_pid": 846149,
+        "host": "ZhangLabCQMU-3",
+        "mem_available_before_kib": 1248577760,
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            44,
+            45
+          ],
+          "threads": 2,
+          "timeout_seconds": 600
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/lib:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/batteries/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/Qq/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/aesop/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/proofwidgets/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/importGraph/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/LeanSearchClient/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/plausible/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/packages/mathlib/.lake/build/lib/lean:dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/lib/lean",
+        "process_pid": 868720,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T05:22:36.438350+00:00",
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/logs/audit_replay-Section4.PlainMiddle167Audit-01.log",
+        "log_sha256": "f6e4cf3626cb21421a6c07a3a9c9010fe6995b99fdcc301970ee26f389a16132",
+        "mem_available_after_kib": 1248126136,
+        "max_rss_kib": 8143780,
+        "phase": "audit_replay",
+        "module": "Section4.PlainMiddle167Audit",
+        "source_sha256": "e11bb0a98c30a6f3e7e13eb53620adc70141cfcd341dc88d382dc249852582ef",
+        "artifact_sha256": "2b96558cedc72adf3a9ed1296711ebcea0cbc8f23e836aa3215075763291db01"
+      }
+    ],
+    "owned_declarations": 29,
+    "body_graph_constants": 229607,
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_sha256": {
+      "Section4.PlainMiddle167Inputs": "d31973625324c46e580344d73cebe4d2544b7ab08cf72a5c8548cefba6c97e11",
+      "Section4.PlainMiddle167": "6115ffbd2e0e8efdaf506887b6ac47a6108720b19c6b92fd8902bb9ca15ada30",
+      "Section4.PlainOrdinary167Bands": "60d8fb61e89a68b11db0c3b1a16c3f7f2a26c95db0932a5dc9e5d9982394705b",
+      "Section4.PlainOrdinarySlice211": "cad29939b8603e64767b6b7a7438d744ea57f9fe0f276ebae0ca274799e1a522",
+      "Section4.PlainMiddle167Audit": "e11bb0a98c30a6f3e7e13eb53620adc70141cfcd341dc88d382dc249852582ef"
+    },
+    "source_and_dependency_postcheck": "PASS",
+    "tracked_dependencies": 460426,
+    "parent_library_files": 110108,
+    "dependency_evidence": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension211/runs/20261205T051733.852477Z/dependencies.json",
+    "dependency_evidence_sha256": "da8efc2cc4f947e64dbd7dca8fd8c0f9e0db74ff40ca07895935e4a869e62167",
+    "input_evidence_sha256": "8a2ed9f61c5a7191773a2300a7bfd0115185980d9db7f7ffde23a048b52b5f42",
+    "parent": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/middle-extension155/runs/20261205T045804.367362Z",
+      "verification_sha256": "aa935e553fb5c35eafc50bb278fbe3bb168e261e7296f873d0d5c7aee95f449c"
+    },
+    "checked_grh_reached": true,
+    "old_aggregate_grh_in_body_graph": false,
+    "old_grh_exact_type_body_levels_equal_to_checked_bridge": false,
+    "external_dependency_closure_replayed": false,
+    "parent_recompiled": false,
+    "parent_replayed": false,
+    "source_contract": {
+      "status": "GENERATED_REQUIRES_LEAN",
+      "ordinary_source_indices": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221
+      ],
+      "source_cells": [
+        [
+          15316,
+          15320,
+          171543142,
+          163872995,
+          7530992,
+          1
+        ],
+        [
+          15320,
+          15324,
+          171873440,
+          164213984,
+          7494469,
+          1
+        ],
+        [
+          15324,
+          15328,
+          172205019,
+          164532541,
+          7457595,
+          1
+        ],
+        [
+          15328,
+          15332,
+          172535693,
+          163271344,
+          9012098,
+          1
+        ],
+        [
+          15332,
+          15336,
+          172864629,
+          163598690,
+          8971413,
+          1
+        ],
+        [
+          15336,
+          15340,
+          173191998,
+          163941914,
+          8920830,
+          1
+        ],
+        [
+          15340,
+          15344,
+          173517656,
+          164265376,
+          8874780,
+          1
+        ],
+        [
+          15344,
+          15348,
+          173842256,
+          164595953,
+          8830696,
+          1
+        ],
+        [
+          15348,
+          15352,
+          174165712,
+          166085768,
+          7714197,
+          1
+        ],
+        [
+          15352,
+          15356,
+          174488158,
+          166417652,
+          7680455,
+          1
+        ],
+        [
+          15356,
+          15360,
+          174810548,
+          166746734,
+          7638647,
+          1
+        ]
+      ],
+      "source_provenance": [
+        {
+          "path": "local://section4-workspace/work/finite-agent/evidence/section4/base/Section4/CertificateData.lean",
+          "sha256": "109887139f4e5b572427cb1311c4ed0ca486bd0cf8a9c3234db1f93988a4201e"
+        },
+        {
+          "path": "local://section4-workspace/work/finite-agent/ordinary-coverage-audit/reports/acceptance01/audit/cells.json",
+          "sha256": "1f3a81af49609c67468495bb50a9519455af56c78d57a3ca9403b95abc87cc32"
+        }
+      ],
+      "apis": [
+        "Section4.PlainMiddle167Inputs.inputs_166_167",
+        "Section4.PlainMiddle167Inputs.bound_166_167",
+        "Section4.PlainMiddle167.middle_window_le",
+        "Section4.PlainMiddle167.source_middle_le",
+        "Section4.PlainMiddle167.ordinary_lower_of_sqrt",
+        "Section4.PlainOrdinary167Bands.ordinary_lower_band0",
+        "Section4.PlainOrdinary167Bands.ordinary_lower_band1",
+        "Section4.PlainOrdinarySlice211.source_ordinary_lower",
+        "Section4.PlainOrdinarySlice211.new_cells_exact",
+        "Section4.PlainOrdinarySlice211.new_cells_in_domain",
+        "Section4.PlainOrdinarySlice211.paper_slice_ordinary_lower"
+      ],
+      "bands": [
+        {
+          "start": 211,
+          "end": 217,
+          "lo_units": 15316,
+          "cap": 173568000,
+          "a": 33,
+          "b": 34,
+          "w": 9772000000000,
+          "value": "16574457296008340441998443/95491984000000000000000000",
+          "min_margin": "4912065538836441998443/95491984000000000000000000"
+        },
+        {
+          "start": 218,
+          "end": 221,
+          "lo_units": 15344,
+          "cap": 175063000,
+          "a": 23,
+          "b": 50,
+          "w": 10295000000000,
+          "value": "3710903549177589992842609/21197405000000000000000000",
+          "min_margin": "5373564949649992842609/21197405000000000000000000"
+        }
+      ],
+      "common": {
+        "z": "exp(11/2)",
+        "y": "exp(167/8)",
+        "step": "1/8",
+        "logN_upper": "60"
+      },
+      "coefficients": {
+        "A": "396201736690002139/500000000000000000",
+        "B": "287564856319",
+        "C": "94597123294005"
+      },
+      "new_window": {
+        "a": 166,
+        "b": 167,
+        "k": 69,
+        "la": 1027094726,
+        "ub": 1163850801,
+        "pa": 32048,
+        "pb": 34115,
+        "ell": "60060240602119/10000000000000000",
+        "m": "12119584205093/2000000000000000",
+        "c": 6645914,
+        "A": "1500803392025741/250000000000000000",
+        "B": 6481105461,
+        "C": 2232139316491
+      },
+      "main_lower": "9993/10000",
+      "all_square_deletion_strict": "39/10000",
+      "retained_windows": 47,
+      "new_windows": 1,
+      "lower_selector_witness": 232,
+      "logged_source_K": [
+        234,
+        235
+      ],
+      "parent_unmodified": true,
+      "external_dependency_closure_replayed": false
+    },
+    "kernel_checked_ordinary_cells": 11,
+    "ordinary_source_indices": [
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221
+    ],
+    "complete_cells_certified": 0,
+    "inherited_historical_AS_GiB": 48,
+    "own_AS_GiB": 16,
+    "lean_heap_MiB": 12288,
+    "lean_threads": 2,
+    "cpus": [
+      44,
+      45
+    ],
+    "remaining": [
+      "This receipt proves NEW ordinary only for original indices211..221; it reuses the frozen102..210 parents without recompilation or replay. The new actual support window166..167 has explicit mass, count and signed-character costs. All squares and actual unit/prime-power deletion are retained.",
+      "Fixed sourceZ=exp(11/2), sourceY=exp(167/8), logN<=60 and one of two directed lower-endpoint bands; index222 exceeds logN60 and is not covered.",
+      "The reused lower-selector witness is K232, not the original logged K234/K235. All are recorded; no selector equality is claimed.",
+      "No all-2019, complete-cell or independent global finite-gap claim. Imported external closure not independently replayed."
+    ]
+  }
+}

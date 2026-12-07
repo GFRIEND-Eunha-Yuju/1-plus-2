@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_fee_rational01/evidence/78e62ca006a9dacd-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "78e62ca006a9dacd91311274208c4008a49f0fe0fe32c34f7d36905b3a92dceb",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/run1_fee_rational01/evidence/0f8a181fcc2d18e5-FROZEN-RECEIPT.json",
+    "original_sha256": "0f8a181fcc2d18e5087e4b9bcd042ddf88c9e6f8f0c2a6992504941f2cddc9b7",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/run1_principal_numerical_q3_g0_bin66_wrapper08/evidence/b3db610e2752359a-RECEIPT.json",
+    "original_sha256": "b3db610e2752359a4dab498e971e81403c296866e2d0cf9cbc8716e2db797bb1",
+    "original_role": "receipt"
+  },
+  {
+    "archive_path": "packages/run1_principal_numerical_q3_g0_bin66_wrapper08/evidence/68eb31080a548a18-CONTROLLER-VERIFICATION.json",
+    "original_sha256": "68eb31080a548a18f8600862aceeb83cc1afabd9ec47b4eff31e0e49ecbf59ff",
+    "original_role": "controller_verification"
+  }
+]

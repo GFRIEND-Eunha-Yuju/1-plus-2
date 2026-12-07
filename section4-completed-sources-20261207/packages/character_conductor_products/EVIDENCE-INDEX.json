@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/character_conductor_products/evidence/9867282b20e85303-LOCAL-VERIFICATION.json",
+    "original_sha256": "9867282b20e85303c2740c4ba5db9ec63e8e7f717487f759e966642d51502a89",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/character_conductor_products/evidence/579a51d244f5d632-FROZEN-RECEIPT.json",
+    "original_sha256": "579a51d244f5d63275a39ae7a29a4297ec2a9d354680093c58c1724bf6bb89de",
+    "original_role": "receipt"
+  }
+]

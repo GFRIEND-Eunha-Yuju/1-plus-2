@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "d376a8d6e2190a5a96596c32db82f6335262f247114066c9ca5482ab5cb12fd3",
+  "original_bytes": 812,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-ordinary-composition45/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.RunOneOrdinaryComposition45",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-ordinary-composition45/attempt01",
+    "receipt_sha256": "9a42402fde1e588ef251e981593fb1f46faf8b156c5c331e87832d42f5004aa8",
+    "files_fetched": 25,
+    "bytes_fetched": 31857,
+    "sources_verified": 12,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneOrdinaryComposition45",
+        "2"
+      ],
+      [
+        "AuditRunOneOrdinaryComposition45",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

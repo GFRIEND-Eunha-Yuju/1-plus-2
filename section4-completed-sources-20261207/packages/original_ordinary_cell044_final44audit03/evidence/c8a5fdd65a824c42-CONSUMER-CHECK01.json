@@ -1,0 +1,129 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c8a5fdd65a824c4240ce99e71e567485aee5352a053bf3edb35fc748551e68e9",
+  "original_bytes": 4250,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELL044",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v59-20261207T015953565180Z/ordinary44/reports/CONSUMER-CHECK01.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELL044",
+    "accepted": true,
+    "coverage_increment": 0,
+    "checkpoint_modified": false,
+    "ready": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/READY.json",
+      "present": true,
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/READY.json",
+      "bytes": 11135,
+      "sha256": "1b63257962605a2590ba23250eb6bc7bbb42ab8e1e77374f57050b90bde87869"
+    },
+    "stage_states": {
+      "audit-compile": {
+        "status": "PASS",
+        "exit": 0,
+        "abort_reason": null
+      },
+      "audit-replay": {
+        "status": "PASS",
+        "exit": 0,
+        "abort_reason": null
+      },
+      "verify-compile": {
+        "status": "PASS",
+        "exit": 0,
+        "abort_reason": null
+      },
+      "verify-replay": {
+        "status": "PASS",
+        "exit": 0,
+        "abort_reason": null
+      }
+    },
+    "contract": {
+      "index": 44,
+      "cell": [
+        13312,
+        13376,
+        212006537,
+        188870881,
+        16615060,
+        1
+      ],
+      "log_N": [
+        "52",
+        "209/4"
+      ],
+      "ordinary_budget": "212006537/1000000000",
+      "paperZ": "Real.exp (39/8)",
+      "paperY": "Real.exp (144/8)",
+      "quadratic": true,
+      "root": "Section4Integration.Ordinary4468.cell044_source_ordinary_lower",
+      "premises": [
+        "N : Nat",
+        "Even N",
+        "InCell cell044 N"
+      ],
+      "conclusion": "(cell044.ordinary:Real)/valueScale <= ordinaryPrimeSum (quadraticCell cell044) N (paperZ cell044) (paperY cell044) / normalizingMass (quadraticCell cell044) N (paperZ cell044)"
+    },
+    "eligible_original_indices": [
+      44
+    ],
+    "source_modules": 61,
+    "owned_total_including_audit": 4778,
+    "analytic_roots_including_expected": 121,
+    "pure_zero_grh_roots": 4657,
+    "raw_nodes": {
+      "audit-compile": 356199,
+      "verify-compile": 356199
+    },
+    "exact_contracts": 13,
+    "stage_pids": [
+      1071943,
+      1115177,
+      1117855,
+      1174364
+    ],
+    "producer_verification": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/VERIFICATION.json",
+      "present": true,
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/VERIFICATION.json",
+      "bytes": 3296,
+      "sha256": "d40efcaa5de00b471c993bd92cd8aed964e50895010e80ba015fe47414e49076"
+    },
+    "frozen_inventory": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/FROZEN-INVENTORY.json",
+      "present": true,
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/final44audit03/reports/FROZEN-INVENTORY.json",
+      "bytes": 2416741,
+      "sha256": "83a1b8dc49e4dbf9a5d8502a9b9c907decd9ff7bb1465a1144e23e3e18cf1354"
+    },
+    "history_failures_preserved": true,
+    "scope": "New-only evidence acceptance, not Lean rerun; inherited proofs are reused, not rescanned. Checkpoint update is separate.",
+    "schema": "cell44-independent-receipt-consumer-v1",
+    "at": "2026-12-07T01:57:08.386243+00:00",
+    "consumer": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/independent-acceptance01/scripts/consume_final44_03.py",
+      "sha256": "ab0af952d2cfe16c7e1d9c5f740e1382dae30395200caf930f00e5d01c5031c4"
+    },
+    "resource": {
+      "own_GiB": 1,
+      "Lean_started": false,
+      "initial_memory": {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1062324264960
+      },
+      "final_memory": {
+        "MemTotal": 1352272199680,
+        "MemAvailable": 1061560782848
+      }
+    },
+    "tests_are_not_proof": true,
+    "current_pins": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary044-068-next01/attempt01/independent-acceptance01/reports/CONSUMER-CHECK01-CURRENT-PINS.json",
+      "count": 645,
+      "bytes": 209571,
+      "sha256": "8f8f9b1bf1fb5081c51dda3739c929e225ae2907c659dcffe9bd1dce282c665d"
+    }
+  }
+}

@@ -1,0 +1,2536 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "88623358aadbf588c34b2321b492e0b794bcc33e3f9e8c0d99156f74f6a5dfb5",
+  "original_bytes": 110026,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/production-gap02-acceptance01-small/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "address_space_limit_kib": 16777216,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "body_graph_constants": 226395,
+    "claim": "Tail-paid integer row inequalities for stages5..16, both parity states, every capacity0..2300; genuine normalizedGap induction from empty through stage16 using accepted prefix4, fixed top416. NOT a complete top416 gap or original cell certificate.",
+    "dependencies_rebuilt": 0,
+    "dependency_files_pinned": 47197,
+    "dependency_manifest": {
+      "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/reports/acceptance01/dependency-pins-before.json",
+      "sha256": "d6fe55e45a177096170f0de4b481a5d2b19fbee29d4cc47dfbadc5ff5b9dc9ed"
+    },
+    "elapsed_seconds": 991.62,
+    "four_phase_exit_codes": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "full_receipt": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/reports/acceptance01/STATUS.json",
+    "full_receipt_sha256": "a378b8d4e7089552dd10c8fb4f46b4fc690d961380ce45ab0cd3878d459e861e",
+    "grh_reached": true,
+    "imported_modules_pinned": 12069,
+    "lib": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/lib",
+    "modules": [
+      "Section4Integration.LinearProductionRows005",
+      "Section4Integration.LinearProductionBounds005",
+      "Section4Integration.LinearProductionCheck005False000",
+      "Section4Integration.LinearProductionCheck005True000",
+      "Section4Integration.LinearProductionStep005",
+      "Section4Integration.LinearProductionRows006",
+      "Section4Integration.LinearProductionBounds006",
+      "Section4Integration.LinearProductionCheck006False000",
+      "Section4Integration.LinearProductionCheck006True000",
+      "Section4Integration.LinearProductionStep006",
+      "Section4Integration.LinearProductionRows007",
+      "Section4Integration.LinearProductionBounds007",
+      "Section4Integration.LinearProductionCheck007False000",
+      "Section4Integration.LinearProductionCheck007True000",
+      "Section4Integration.LinearProductionStep007",
+      "Section4Integration.LinearProductionRows008",
+      "Section4Integration.LinearProductionBounds008",
+      "Section4Integration.LinearProductionCheck008False000",
+      "Section4Integration.LinearProductionCheck008True000",
+      "Section4Integration.LinearProductionStep008",
+      "Section4Integration.LinearProductionRows009",
+      "Section4Integration.LinearProductionBounds009",
+      "Section4Integration.LinearProductionCheck009False000",
+      "Section4Integration.LinearProductionCheck009True000",
+      "Section4Integration.LinearProductionStep009",
+      "Section4Integration.LinearProductionRows010",
+      "Section4Integration.LinearProductionBounds010",
+      "Section4Integration.LinearProductionCheck010False000",
+      "Section4Integration.LinearProductionCheck010True000",
+      "Section4Integration.LinearProductionStep010",
+      "Section4Integration.LinearProductionRows011",
+      "Section4Integration.LinearProductionBounds011",
+      "Section4Integration.LinearProductionCheck011False000",
+      "Section4Integration.LinearProductionCheck011True000",
+      "Section4Integration.LinearProductionStep011",
+      "Section4Integration.LinearProductionRows012",
+      "Section4Integration.LinearProductionBounds012",
+      "Section4Integration.LinearProductionCheck012False000",
+      "Section4Integration.LinearProductionCheck012True000",
+      "Section4Integration.LinearProductionStep012",
+      "Section4Integration.LinearProductionRows013",
+      "Section4Integration.LinearProductionBounds013",
+      "Section4Integration.LinearProductionCheck013False000",
+      "Section4Integration.LinearProductionCheck013True000",
+      "Section4Integration.LinearProductionStep013",
+      "Section4Integration.LinearProductionRows014",
+      "Section4Integration.LinearProductionBounds014",
+      "Section4Integration.LinearProductionCheck014False000",
+      "Section4Integration.LinearProductionCheck014True000",
+      "Section4Integration.LinearProductionStep014",
+      "Section4Integration.LinearProductionRows015",
+      "Section4Integration.LinearProductionBounds015",
+      "Section4Integration.LinearProductionCheck015False000",
+      "Section4Integration.LinearProductionCheck015True000",
+      "Section4Integration.LinearProductionStep015",
+      "Section4Integration.LinearProductionRows016",
+      "Section4Integration.LinearProductionBounds016",
+      "Section4Integration.LinearProductionCheck016False000",
+      "Section4Integration.LinearProductionCheck016True000",
+      "Section4Integration.LinearProductionStep016",
+      "Section4Integration.LinearProductionPrefix016"
+    ],
+    "numerical_cells_certified": 0,
+    "owned_per_module": {
+      "AuditLinearProductionPrefix016": 1,
+      "Section4Integration.LinearProductionBounds005": 6,
+      "Section4Integration.LinearProductionBounds006": 6,
+      "Section4Integration.LinearProductionBounds007": 6,
+      "Section4Integration.LinearProductionBounds008": 6,
+      "Section4Integration.LinearProductionBounds009": 6,
+      "Section4Integration.LinearProductionBounds010": 6,
+      "Section4Integration.LinearProductionBounds011": 6,
+      "Section4Integration.LinearProductionBounds012": 6,
+      "Section4Integration.LinearProductionBounds013": 6,
+      "Section4Integration.LinearProductionBounds014": 6,
+      "Section4Integration.LinearProductionBounds015": 6,
+      "Section4Integration.LinearProductionBounds016": 6,
+      "Section4Integration.LinearProductionCheck005False000": 36,
+      "Section4Integration.LinearProductionCheck005True000": 36,
+      "Section4Integration.LinearProductionCheck006False000": 36,
+      "Section4Integration.LinearProductionCheck006True000": 36,
+      "Section4Integration.LinearProductionCheck007False000": 36,
+      "Section4Integration.LinearProductionCheck007True000": 36,
+      "Section4Integration.LinearProductionCheck008False000": 36,
+      "Section4Integration.LinearProductionCheck008True000": 36,
+      "Section4Integration.LinearProductionCheck009False000": 36,
+      "Section4Integration.LinearProductionCheck009True000": 36,
+      "Section4Integration.LinearProductionCheck010False000": 36,
+      "Section4Integration.LinearProductionCheck010True000": 36,
+      "Section4Integration.LinearProductionCheck011False000": 36,
+      "Section4Integration.LinearProductionCheck011True000": 36,
+      "Section4Integration.LinearProductionCheck012False000": 36,
+      "Section4Integration.LinearProductionCheck012True000": 36,
+      "Section4Integration.LinearProductionCheck013False000": 36,
+      "Section4Integration.LinearProductionCheck013True000": 36,
+      "Section4Integration.LinearProductionCheck014False000": 36,
+      "Section4Integration.LinearProductionCheck014True000": 36,
+      "Section4Integration.LinearProductionCheck015False000": 36,
+      "Section4Integration.LinearProductionCheck015True000": 36,
+      "Section4Integration.LinearProductionCheck016False000": 36,
+      "Section4Integration.LinearProductionCheck016True000": 36,
+      "Section4Integration.LinearProductionPrefix016": 12,
+      "Section4Integration.LinearProductionRows005": 2,
+      "Section4Integration.LinearProductionRows006": 2,
+      "Section4Integration.LinearProductionRows007": 2,
+      "Section4Integration.LinearProductionRows008": 2,
+      "Section4Integration.LinearProductionRows009": 2,
+      "Section4Integration.LinearProductionRows010": 2,
+      "Section4Integration.LinearProductionRows011": 2,
+      "Section4Integration.LinearProductionRows012": 2,
+      "Section4Integration.LinearProductionRows013": 2,
+      "Section4Integration.LinearProductionRows014": 2,
+      "Section4Integration.LinearProductionRows015": 2,
+      "Section4Integration.LinearProductionRows016": 2,
+      "Section4Integration.LinearProductionStep005": 1,
+      "Section4Integration.LinearProductionStep006": 1,
+      "Section4Integration.LinearProductionStep007": 1,
+      "Section4Integration.LinearProductionStep008": 1,
+      "Section4Integration.LinearProductionStep009": 1,
+      "Section4Integration.LinearProductionStep010": 1,
+      "Section4Integration.LinearProductionStep011": 1,
+      "Section4Integration.LinearProductionStep012": 1,
+      "Section4Integration.LinearProductionStep013": 1,
+      "Section4Integration.LinearProductionStep014": 1,
+      "Section4Integration.LinearProductionStep015": 1,
+      "Section4Integration.LinearProductionStep016": 1
+    },
+    "parent_lib": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap01/lib",
+    "parent_receipt_sha256": "b1bbeffa1e09981b432fff0a21271d5fa1cad7fcedf49ae5391bbfb2e750a8ef",
+    "parent_status_sha256": "cbbb6ba51b3d7bc66bd186ea634aafffc9cdf4800b722f2d40537eb6149102e2",
+    "proof_ranges": {
+      "actual_gap_prefix": 16,
+      "capacity_closed": [
+        0,
+        2300
+      ],
+      "fixed_top": 416,
+      "integer_transition_stages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "parities": [
+        "false",
+        "true"
+      ]
+    },
+    "remaining": [
+      "Transitions17..415 and their from-empty composition remain unverified; accepted step416 is not yet an actual final gap bound.",
+      "Scaled-count/Euler witnesses, full half-middle and ALL-square rational ledger, and original source cell2014 budget payment remain."
+    ],
+    "selected_dependencies_stable": true,
+    "source_stable": true,
+    "stages": [
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/ListLinearProductionGapImports.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/00-parent-imports.log",
+        "maximum_rss_kib": 8204292,
+        "minimum_mem_available_kib": 1253610844,
+        "phase": null,
+        "seconds": 4.208,
+        "sha256": "cd99b9ce71f82631d3c275f7d1756af0eadd24d76f58fccba3cdec03c1c34746",
+        "stage": "00-parent-imports"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows005.olean",
+          "project/Section4Integration/LinearProductionRows005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows005.log",
+        "maximum_rss_kib": 2567680,
+        "minimum_mem_available_kib": 1257440320,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "47b4d02162c9206e3e2dba66f18e5c1c76e808818560847db242ce2bd406fef4",
+        "stage": "01-compile-LinearProductionRows005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds005.olean",
+          "project/Section4Integration/LinearProductionBounds005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds005.log",
+        "maximum_rss_kib": 8255980,
+        "minimum_mem_available_kib": 1255714668,
+        "phase": 1,
+        "seconds": 5.109,
+        "sha256": "0fab6d2d197c6e044c7c4a85b297f68326127a097e04fb5e81b7775bae0da511",
+        "stage": "01-compile-LinearProductionBounds005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck005False000.olean",
+          "project/Section4Integration/LinearProductionCheck005False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck005False000.log",
+        "maximum_rss_kib": 8269108,
+        "minimum_mem_available_kib": 1256181552,
+        "phase": 1,
+        "seconds": 9.312,
+        "sha256": "4c28caececcb87af6b1c4ea30f58a4335880bddeddb3fc266c3641b88339db18",
+        "stage": "01-compile-LinearProductionCheck005False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck005True000.olean",
+          "project/Section4Integration/LinearProductionCheck005True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck005True000.log",
+        "maximum_rss_kib": 8268648,
+        "minimum_mem_available_kib": 1256133500,
+        "phase": 1,
+        "seconds": 9.311,
+        "sha256": "643816d251733821b7f826af435876fdddc862f58c6e1e01289bae6321301109",
+        "stage": "01-compile-LinearProductionCheck005True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep005.olean",
+          "project/Section4Integration/LinearProductionStep005.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep005.log",
+        "maximum_rss_kib": 8212980,
+        "minimum_mem_available_kib": 1256697908,
+        "phase": 1,
+        "seconds": 4.506,
+        "sha256": "0f4baa8b2dd51751ae185b77c2513dbd135bdd9246b1d20327a0460104543c95",
+        "stage": "01-compile-LinearProductionStep005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows006.olean",
+          "project/Section4Integration/LinearProductionRows006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows006.log",
+        "maximum_rss_kib": 2572916,
+        "minimum_mem_available_kib": 1256267204,
+        "phase": 1,
+        "seconds": 1.805,
+        "sha256": "1fb9b7869161135684c3b6efff33656dfefcd61ba7fd4a24446f2c0abe3c86bd",
+        "stage": "01-compile-LinearProductionRows006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds006.olean",
+          "project/Section4Integration/LinearProductionBounds006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds006.log",
+        "maximum_rss_kib": 2615624,
+        "minimum_mem_available_kib": 1255695672,
+        "phase": 1,
+        "seconds": 2.404,
+        "sha256": "9704751a6c8ef63e16e1e3487ee512cba647f77ce645c72ae55b7fb66be320a9",
+        "stage": "01-compile-LinearProductionBounds006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck006False000.olean",
+          "project/Section4Integration/LinearProductionCheck006False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck006False000.log",
+        "maximum_rss_kib": 2629400,
+        "minimum_mem_available_kib": 1254782904,
+        "phase": 1,
+        "seconds": 6.309,
+        "sha256": "c6305f616f1279f2b10586e271be013f0562197f1625416df4de74a17936edf2",
+        "stage": "01-compile-LinearProductionCheck006False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck006True000.olean",
+          "project/Section4Integration/LinearProductionCheck006True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck006True000.log",
+        "maximum_rss_kib": 2629512,
+        "minimum_mem_available_kib": 1252968184,
+        "phase": 1,
+        "seconds": 6.309,
+        "sha256": "d9d82101482981606d1a9d664f5d5a1e8ab8edae963cab4eb5be909684cab75c",
+        "stage": "01-compile-LinearProductionCheck006True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep006.olean",
+          "project/Section4Integration/LinearProductionStep006.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep006.log",
+        "maximum_rss_kib": 2568976,
+        "minimum_mem_available_kib": 1253734408,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "7f795952858bc66bd321b008dc4fb552fbafa971911b37a64f8289116ce12f14",
+        "stage": "01-compile-LinearProductionStep006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows007.olean",
+          "project/Section4Integration/LinearProductionRows007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows007.log",
+        "maximum_rss_kib": 2590452,
+        "minimum_mem_available_kib": 1255381716,
+        "phase": 1,
+        "seconds": 2.104,
+        "sha256": "4491f7844b3ac44421154784cc20f5c7b54596c0caf016a59eca439ed0f2ca8b",
+        "stage": "01-compile-LinearProductionRows007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds007.olean",
+          "project/Section4Integration/LinearProductionBounds007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds007.log",
+        "maximum_rss_kib": 2623808,
+        "minimum_mem_available_kib": 1254942140,
+        "phase": 1,
+        "seconds": 2.405,
+        "sha256": "ce87c2fbbacbae18132637601944dd1bab4bfbb9c2688f837602153bd564d1bd",
+        "stage": "01-compile-LinearProductionBounds007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck007False000.olean",
+          "project/Section4Integration/LinearProductionCheck007False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck007False000.log",
+        "maximum_rss_kib": 2648796,
+        "minimum_mem_available_kib": 1254008208,
+        "phase": 1,
+        "seconds": 6.309,
+        "sha256": "4d8c27fc01837984fcadd97a68820907daa0f3d79a7cdf049a87ff6652b04962",
+        "stage": "01-compile-LinearProductionCheck007False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck007True000.olean",
+          "project/Section4Integration/LinearProductionCheck007True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck007True000.log",
+        "maximum_rss_kib": 2648800,
+        "minimum_mem_available_kib": 1253389672,
+        "phase": 1,
+        "seconds": 6.309,
+        "sha256": "cea5073a6d4f67604235528a249ff0ee0b25fd099064bac5ca04fdd356a30c3f",
+        "stage": "01-compile-LinearProductionCheck007True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep007.olean",
+          "project/Section4Integration/LinearProductionStep007.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep007.log",
+        "maximum_rss_kib": 2568984,
+        "minimum_mem_available_kib": 1255262060,
+        "phase": 1,
+        "seconds": 1.805,
+        "sha256": "fd4d9570aa8fd05c4ad94cf386f8251d7be9adb9b7cdd32f65932dc82d9e9032",
+        "stage": "01-compile-LinearProductionStep007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows008.olean",
+          "project/Section4Integration/LinearProductionRows008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows008.log",
+        "maximum_rss_kib": 2634488,
+        "minimum_mem_available_kib": 1255209160,
+        "phase": 1,
+        "seconds": 3.006,
+        "sha256": "a6ab314543397ad5e27c585981f0bf58ef990b0e2fb8e200e8607ca73ff41f9f",
+        "stage": "01-compile-LinearProductionRows008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds008.olean",
+          "project/Section4Integration/LinearProductionBounds008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds008.log",
+        "maximum_rss_kib": 2632472,
+        "minimum_mem_available_kib": 1254505044,
+        "phase": 1,
+        "seconds": 2.404,
+        "sha256": "660975ad826db9ab93f60a47a063d9960cd6b83382e08b5cc26fd3488ab71e64",
+        "stage": "01-compile-LinearProductionBounds008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck008False000.olean",
+          "project/Section4Integration/LinearProductionCheck008False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck008False000.log",
+        "maximum_rss_kib": 2652948,
+        "minimum_mem_available_kib": 1253175456,
+        "phase": 1,
+        "seconds": 7.211,
+        "sha256": "c95d5af5b598fba1544ca73459fddd7eceb0dadc14f1fbda41fd1095f85f3f75",
+        "stage": "01-compile-LinearProductionCheck008False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck008True000.olean",
+          "project/Section4Integration/LinearProductionCheck008True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck008True000.log",
+        "maximum_rss_kib": 2652940,
+        "minimum_mem_available_kib": 1254772980,
+        "phase": 1,
+        "seconds": 6.909,
+        "sha256": "2fbe030128faa1eaa4a2bfd1eb5b2be82e5dc1487b6de1459c2e14087c0f5600",
+        "stage": "01-compile-LinearProductionCheck008True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep008.olean",
+          "project/Section4Integration/LinearProductionStep008.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep008.log",
+        "maximum_rss_kib": 2571016,
+        "minimum_mem_available_kib": 1254583880,
+        "phase": 1,
+        "seconds": 1.805,
+        "sha256": "21764b0d7b3cc813071b58858c3fe021fa6275e3cbd87973bb538f29e04ee9b4",
+        "stage": "01-compile-LinearProductionStep008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows009.olean",
+          "project/Section4Integration/LinearProductionRows009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows009.log",
+        "maximum_rss_kib": 2673080,
+        "minimum_mem_available_kib": 1253196548,
+        "phase": 1,
+        "seconds": 3.906,
+        "sha256": "7aecfa4e27348c472bb6f1845312ed0e4360ed787aa447193c398b531273e844",
+        "stage": "01-compile-LinearProductionRows009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds009.olean",
+          "project/Section4Integration/LinearProductionBounds009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds009.log",
+        "maximum_rss_kib": 2669284,
+        "minimum_mem_available_kib": 1253194428,
+        "phase": 1,
+        "seconds": 2.706,
+        "sha256": "087d7fb7abfb05e46c45a28e9bf32e00c93187deda55cdc03dd1d27dd3c9b98e",
+        "stage": "01-compile-LinearProductionBounds009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck009False000.olean",
+          "project/Section4Integration/LinearProductionCheck009False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck009False000.log",
+        "maximum_rss_kib": 2648812,
+        "minimum_mem_available_kib": 1253529708,
+        "phase": 1,
+        "seconds": 7.511,
+        "sha256": "66763fdbc742cdd4653b4e7856943206b093d8b1588689b0f9945bd0b631e083",
+        "stage": "01-compile-LinearProductionCheck009False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck009True000.olean",
+          "project/Section4Integration/LinearProductionCheck009True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck009True000.log",
+        "maximum_rss_kib": 2648860,
+        "minimum_mem_available_kib": 1253043840,
+        "phase": 1,
+        "seconds": 7.812,
+        "sha256": "9e036a24f89cb2b7c155e337b263f018fa7471ccb8acf2acaf7cd88048f6d1c6",
+        "stage": "01-compile-LinearProductionCheck009True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep009.olean",
+          "project/Section4Integration/LinearProductionStep009.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep009.log",
+        "maximum_rss_kib": 2573080,
+        "minimum_mem_available_kib": 1253251816,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "db87d15c089e717070f458f7d5c51c5e217e00209b9fff66570a0c5e42bf958d",
+        "stage": "01-compile-LinearProductionStep009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows010.olean",
+          "project/Section4Integration/LinearProductionRows010.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows010.log",
+        "maximum_rss_kib": 2709240,
+        "minimum_mem_available_kib": 1255103148,
+        "phase": 1,
+        "seconds": 4.809,
+        "sha256": "fdb40ccdead5f16637b3fc7737c78b00fa2b6f7951105b8ccb9a79c351eb014c",
+        "stage": "01-compile-LinearProductionRows010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds010.olean",
+          "project/Section4Integration/LinearProductionBounds010.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds010.log",
+        "maximum_rss_kib": 2681584,
+        "minimum_mem_available_kib": 1254320752,
+        "phase": 1,
+        "seconds": 2.705,
+        "sha256": "55ea922a44f9f1a5ecb8ece459ba107e16a43e97dfdb4477d526a17f422e8597",
+        "stage": "01-compile-LinearProductionBounds010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck010False000.olean",
+          "project/Section4Integration/LinearProductionCheck010False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck010False000.log",
+        "maximum_rss_kib": 2652960,
+        "minimum_mem_available_kib": 1252940008,
+        "phase": 1,
+        "seconds": 8.411,
+        "sha256": "c2fea81b3acd39d6a3797a6a0548b841468553bde8962c93914e91106c0e7ff6",
+        "stage": "01-compile-LinearProductionCheck010False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck010True000.olean",
+          "project/Section4Integration/LinearProductionCheck010True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck010True000.log",
+        "maximum_rss_kib": 2650920,
+        "minimum_mem_available_kib": 1253753992,
+        "phase": 1,
+        "seconds": 8.111,
+        "sha256": "b6db1749087014774b16b21bbbca9770d1721b9f7fb5c5891f962471f4b9274d",
+        "stage": "01-compile-LinearProductionCheck010True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep010.olean",
+          "project/Section4Integration/LinearProductionStep010.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep010.log",
+        "maximum_rss_kib": 2573132,
+        "minimum_mem_available_kib": 1253360528,
+        "phase": 1,
+        "seconds": 1.806,
+        "sha256": "276031f2523771fc012d217f7f196f0750e5dae0a06e8bde53bc761513747042",
+        "stage": "01-compile-LinearProductionStep010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows011.olean",
+          "project/Section4Integration/LinearProductionRows011.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows011.log",
+        "maximum_rss_kib": 2734164,
+        "minimum_mem_available_kib": 1252534320,
+        "phase": 1,
+        "seconds": 5.409,
+        "sha256": "5d40a9005fefa2335e60bf263277101e523ab581171d6ac0d46b382cd11242e8",
+        "stage": "01-compile-LinearProductionRows011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds011.olean",
+          "project/Section4Integration/LinearProductionBounds011.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds011.log",
+        "maximum_rss_kib": 2689404,
+        "minimum_mem_available_kib": 1253363044,
+        "phase": 1,
+        "seconds": 3.005,
+        "sha256": "e182ae27cf878a2f440a5ee436a2dd41057517bc353544b109f34fe554e7ba95",
+        "stage": "01-compile-LinearProductionBounds011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck011False000.olean",
+          "project/Section4Integration/LinearProductionCheck011False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck011False000.log",
+        "maximum_rss_kib": 2652948,
+        "minimum_mem_available_kib": 1252750420,
+        "phase": 1,
+        "seconds": 8.412,
+        "sha256": "e2d2e4444115a6536a83b362ecc6b92b402e3ce92a209387318a99fb558e2047",
+        "stage": "01-compile-LinearProductionCheck011False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck011True000.olean",
+          "project/Section4Integration/LinearProductionCheck011True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck011True000.log",
+        "maximum_rss_kib": 2652944,
+        "minimum_mem_available_kib": 1252317540,
+        "phase": 1,
+        "seconds": 8.711,
+        "sha256": "06b596d459094d5c4507d76f188c624ca2dcc907ac96c4417bfc309f2089bd00",
+        "stage": "01-compile-LinearProductionCheck011True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep011.olean",
+          "project/Section4Integration/LinearProductionStep011.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep011.log",
+        "maximum_rss_kib": 2568980,
+        "minimum_mem_available_kib": 1254350752,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "f2fb5684059bbb8474499fbe66f4d8f28d4390b63499606a7bdd7e3afecea947",
+        "stage": "01-compile-LinearProductionStep011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows012.olean",
+          "project/Section4Integration/LinearProductionRows012.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows012.log",
+        "maximum_rss_kib": 2742024,
+        "minimum_mem_available_kib": 1252487376,
+        "phase": 1,
+        "seconds": 5.708,
+        "sha256": "0f66083267b50b633b5c6b900b950c2e655f8e526df5ec4828ac682bfccb2106",
+        "stage": "01-compile-LinearProductionRows012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds012.olean",
+          "project/Section4Integration/LinearProductionBounds012.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds012.log",
+        "maximum_rss_kib": 2691864,
+        "minimum_mem_available_kib": 1252093004,
+        "phase": 1,
+        "seconds": 3.006,
+        "sha256": "13a953b489eff0774493839392ac6bb842bd7590ff846a1e841b1d7e190effdb",
+        "stage": "01-compile-LinearProductionBounds012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck012False000.olean",
+          "project/Section4Integration/LinearProductionCheck012False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck012False000.log",
+        "maximum_rss_kib": 2653280,
+        "minimum_mem_available_kib": 1252032816,
+        "phase": 1,
+        "seconds": 9.012,
+        "sha256": "02e4d4c50d96aa42e73bbd762ca3333f07d3b0ed6d5516f5df0100bd6c000ffb",
+        "stage": "01-compile-LinearProductionCheck012False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck012True000.olean",
+          "project/Section4Integration/LinearProductionCheck012True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck012True000.log",
+        "maximum_rss_kib": 2652960,
+        "minimum_mem_available_kib": 1251949404,
+        "phase": 1,
+        "seconds": 9.014,
+        "sha256": "681d99a601824b2fcea265f874285fd2448b28cf7d4ce3337a9ac7d9ba328fa9",
+        "stage": "01-compile-LinearProductionCheck012True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep012.olean",
+          "project/Section4Integration/LinearProductionStep012.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep012.log",
+        "maximum_rss_kib": 2568976,
+        "minimum_mem_available_kib": 1254705336,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "1a84ca445db8b03fc22f951de0ce7e8ea6a8315d499f1d59165aa44427fb552e",
+        "stage": "01-compile-LinearProductionStep012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows013.olean",
+          "project/Section4Integration/LinearProductionRows013.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows013.log",
+        "maximum_rss_kib": 2748524,
+        "minimum_mem_available_kib": 1254570828,
+        "phase": 1,
+        "seconds": 5.709,
+        "sha256": "4289c229cde368143008b927eb9d9c79dc22ee3c1ba9dd15331b8b7d4590147b",
+        "stage": "01-compile-LinearProductionRows013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds013.olean",
+          "project/Section4Integration/LinearProductionBounds013.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds013.log",
+        "maximum_rss_kib": 2698560,
+        "minimum_mem_available_kib": 1253306736,
+        "phase": 1,
+        "seconds": 3.006,
+        "sha256": "7ae2e1d9c762c27008f0116ead5fa7d271934bec5c1fc4869b6ab1c2e4a9dbbe",
+        "stage": "01-compile-LinearProductionBounds013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck013False000.olean",
+          "project/Section4Integration/LinearProductionCheck013False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck013False000.log",
+        "maximum_rss_kib": 2654508,
+        "minimum_mem_available_kib": 1251990668,
+        "phase": 1,
+        "seconds": 8.713,
+        "sha256": "358db41dae64092ebd91ad19c4a441590f50b18f937703f24ecf4c5d1e562f02",
+        "stage": "01-compile-LinearProductionCheck013False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck013True000.olean",
+          "project/Section4Integration/LinearProductionCheck013True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck013True000.log",
+        "maximum_rss_kib": 2653276,
+        "minimum_mem_available_kib": 1252086508,
+        "phase": 1,
+        "seconds": 9.014,
+        "sha256": "bef03dfe78f7e9b117b41de8bcc6a5ea644e2291114b4b67fbb00bc5580985cd",
+        "stage": "01-compile-LinearProductionCheck013True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep013.olean",
+          "project/Section4Integration/LinearProductionStep013.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep013.log",
+        "maximum_rss_kib": 2569104,
+        "minimum_mem_available_kib": 1253443804,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "9608bfb4f16c1ec4c25238e2a1be9bab1cd99d6554c98e91e9c2f38eecc4f6ed",
+        "stage": "01-compile-LinearProductionStep013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows014.olean",
+          "project/Section4Integration/LinearProductionRows014.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows014.log",
+        "maximum_rss_kib": 2749824,
+        "minimum_mem_available_kib": 1251044112,
+        "phase": 1,
+        "seconds": 5.709,
+        "sha256": "e2d5f9f2ac63c9ea9620e54f792f0836a7d7da29aaf6ba59654cc45f1ca3df54",
+        "stage": "01-compile-LinearProductionRows014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds014.olean",
+          "project/Section4Integration/LinearProductionBounds014.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds014.log",
+        "maximum_rss_kib": 2702200,
+        "minimum_mem_available_kib": 1252091752,
+        "phase": 1,
+        "seconds": 3.005,
+        "sha256": "db8a8c2428d3dfedc44d98d49559da84d42941296fcb311e2c14c756b61ad452",
+        "stage": "01-compile-LinearProductionBounds014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck014False000.olean",
+          "project/Section4Integration/LinearProductionCheck014False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck014False000.log",
+        "maximum_rss_kib": 2652940,
+        "minimum_mem_available_kib": 1252513760,
+        "phase": 1,
+        "seconds": 8.711,
+        "sha256": "bdfb12fa582e8222bf64b4868407614c568d988c4961da90c91bd36a87056edd",
+        "stage": "01-compile-LinearProductionCheck014False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck014True000.olean",
+          "project/Section4Integration/LinearProductionCheck014True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck014True000.log",
+        "maximum_rss_kib": 2658468,
+        "minimum_mem_available_kib": 1252632504,
+        "phase": 1,
+        "seconds": 9.012,
+        "sha256": "587c10dea4d17335fd7e59a916f2201205cae0ac7bdac8a662a55348dd36cbd2",
+        "stage": "01-compile-LinearProductionCheck014True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep014.olean",
+          "project/Section4Integration/LinearProductionStep014.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep014.log",
+        "maximum_rss_kib": 2572040,
+        "minimum_mem_available_kib": 1253366488,
+        "phase": 1,
+        "seconds": 1.805,
+        "sha256": "80571d4c0b8fe9dbac940e142237070c0c5f538c20773d4c8c981aed8c6b24d4",
+        "stage": "01-compile-LinearProductionStep014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows015.olean",
+          "project/Section4Integration/LinearProductionRows015.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows015.log",
+        "maximum_rss_kib": 2751120,
+        "minimum_mem_available_kib": 1253428724,
+        "phase": 1,
+        "seconds": 5.708,
+        "sha256": "b8218dbe1d7796bb38e280dc8844720d28e62a9f2d4f507f0d15c4d7a2f3889f",
+        "stage": "01-compile-LinearProductionRows015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds015.olean",
+          "project/Section4Integration/LinearProductionBounds015.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds015.log",
+        "maximum_rss_kib": 2697604,
+        "minimum_mem_available_kib": 1254973432,
+        "phase": 1,
+        "seconds": 3.005,
+        "sha256": "f957957dd6aee4672c6fc45f1c1979bc58109ae8ba640c52ca1493a1706785c9",
+        "stage": "01-compile-LinearProductionBounds015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck015False000.olean",
+          "project/Section4Integration/LinearProductionCheck015False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck015False000.log",
+        "maximum_rss_kib": 2656424,
+        "minimum_mem_available_kib": 1252962336,
+        "phase": 1,
+        "seconds": 9.312,
+        "sha256": "9e72c894210ca649caaba79a23b0eb7f9406a15665e8b51e6ab0d7e9788d0ab0",
+        "stage": "01-compile-LinearProductionCheck015False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck015True000.olean",
+          "project/Section4Integration/LinearProductionCheck015True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck015True000.log",
+        "maximum_rss_kib": 2661676,
+        "minimum_mem_available_kib": 1255102500,
+        "phase": 1,
+        "seconds": 9.012,
+        "sha256": "75c92a454a6fb8c0fcf7be6442065d9b4f7c58bccb2bf73cf0188afaca9b470e",
+        "stage": "01-compile-LinearProductionCheck015True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep015.olean",
+          "project/Section4Integration/LinearProductionStep015.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep015.log",
+        "maximum_rss_kib": 2572036,
+        "minimum_mem_available_kib": 1255672424,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "c5e8c4ecec13165cf801b0740a064448fab67415ceb4028145bf77fa746fdcf2",
+        "stage": "01-compile-LinearProductionStep015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionRows016.olean",
+          "project/Section4Integration/LinearProductionRows016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionRows016.log",
+        "maximum_rss_kib": 2748616,
+        "minimum_mem_available_kib": 1253181852,
+        "phase": 1,
+        "seconds": 6.009,
+        "sha256": "5c5af8c401df32106151772cb89f2ce88b3bb8e7cf75d05bf3f4be97e674e4a6",
+        "stage": "01-compile-LinearProductionRows016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionBounds016.olean",
+          "project/Section4Integration/LinearProductionBounds016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionBounds016.log",
+        "maximum_rss_kib": 2701112,
+        "minimum_mem_available_kib": 1254884280,
+        "phase": 1,
+        "seconds": 3.006,
+        "sha256": "6d590704e79cfc4cd4392f31e728e39d816e0f58198f6f23d2e64354327aa686",
+        "stage": "01-compile-LinearProductionBounds016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck016False000.olean",
+          "project/Section4Integration/LinearProductionCheck016False000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck016False000.log",
+        "maximum_rss_kib": 2656372,
+        "minimum_mem_available_kib": 1253707808,
+        "phase": 1,
+        "seconds": 8.71,
+        "sha256": "3be343379ebc1701f9706a1dbd93539b6a990a8a31e6b44b906bfc18d8dd959e",
+        "stage": "01-compile-LinearProductionCheck016False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionCheck016True000.olean",
+          "project/Section4Integration/LinearProductionCheck016True000.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionCheck016True000.log",
+        "maximum_rss_kib": 2658608,
+        "minimum_mem_available_kib": 1251786080,
+        "phase": 1,
+        "seconds": 9.012,
+        "sha256": "cdc4ba9be4370ffd8b89bda6484beac472f95348e713f2082e16b42433c23d89",
+        "stage": "01-compile-LinearProductionCheck016True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionStep016.olean",
+          "project/Section4Integration/LinearProductionStep016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionStep016.log",
+        "maximum_rss_kib": 2571588,
+        "minimum_mem_available_kib": 1256876884,
+        "phase": 1,
+        "seconds": 1.804,
+        "sha256": "1300ef93451ae97d3f9c312b19bda41f5a81339942fdafe84d9c2ec6a3a9c665",
+        "stage": "01-compile-LinearProductionStep016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/Section4Integration/LinearProductionPrefix016.olean",
+          "project/Section4Integration/LinearProductionPrefix016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/01-compile-LinearProductionPrefix016.log",
+        "maximum_rss_kib": 8235084,
+        "minimum_mem_available_kib": 1254942336,
+        "phase": 1,
+        "seconds": 5.109,
+        "sha256": "311c46ca258729706759b96bc3b557884a035b270e48f9ba741a1af4031853c3",
+        "stage": "01-compile-LinearProductionPrefix016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "-o",
+          "lib/AuditLinearProductionPrefix016.olean",
+          "audit/AuditLinearProductionPrefix016.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/02-compile-audit.log",
+        "maximum_rss_kib": 8216140,
+        "minimum_mem_available_kib": 1254953452,
+        "phase": 2,
+        "seconds": 4.507,
+        "sha256": "6178ff36c8fd3569a77c98074912db99578cf6d846f9a604724ae505fb55c224",
+        "stage": "02-compile-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12288",
+          "audit/CheckLinearProductionGap.lean"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/02-owned-recursive-audit.log",
+        "maximum_rss_kib": 9657576,
+        "minimum_mem_available_kib": 1254500892,
+        "phase": 2,
+        "seconds": 72.678,
+        "sha256": "dadb3af3bc233794fa9cba0c8defca4669ce2fb9385e552759054aadedd32e66",
+        "stage": "02-owned-recursive-audit"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows005.log",
+        "maximum_rss_kib": 2237876,
+        "minimum_mem_available_kib": 1255137928,
+        "phase": 3,
+        "seconds": 6.608,
+        "sha256": "50a302345673202aa461d39474f89ab1691164f2780f0b8073348e2e74372a08",
+        "stage": "03-replay-LinearProductionRows005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds005.log",
+        "maximum_rss_kib": 7709084,
+        "minimum_mem_available_kib": 1255743908,
+        "phase": 3,
+        "seconds": 9.011,
+        "sha256": "713f2c8010ac693c948112bc3575c4c8a33327d9b7aa986767bdae0ac0980554",
+        "stage": "03-replay-LinearProductionBounds005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck005False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck005False000.log",
+        "maximum_rss_kib": 7720492,
+        "minimum_mem_available_kib": 1254847536,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "64bd3c3cb187d2e785b707610475f1dcf28b1dc31340fc79258341f79c60683c",
+        "stage": "03-replay-LinearProductionCheck005False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck005True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck005True000.log",
+        "maximum_rss_kib": 7718620,
+        "minimum_mem_available_kib": 1255113012,
+        "phase": 3,
+        "seconds": 13.517,
+        "sha256": "812719ba4e0edd644889175654a37b4d83afa144741363d4a894487a1afcba82",
+        "stage": "03-replay-LinearProductionCheck005True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep005"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep005.log",
+        "maximum_rss_kib": 7639256,
+        "minimum_mem_available_kib": 1255882208,
+        "phase": 3,
+        "seconds": 8.412,
+        "sha256": "2516e69f0947f493eddf33e423c7c39b7c00594c78ad58230ae59c18889d15d5",
+        "stage": "03-replay-LinearProductionStep005"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows006.log",
+        "maximum_rss_kib": 2237876,
+        "minimum_mem_available_kib": 1255688924,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "623e66f48d9cde34f91deed337021642061d167222ad657e14ac1f4503cbe5de",
+        "stage": "03-replay-LinearProductionRows006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds006.log",
+        "maximum_rss_kib": 2303436,
+        "minimum_mem_available_kib": 1256822148,
+        "phase": 3,
+        "seconds": 6.609,
+        "sha256": "301720dfeb18f0ded0ea76316df4b9b6d584acc424f5c8cb441b50404e3414a6",
+        "stage": "03-replay-LinearProductionBounds006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck006False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck006False000.log",
+        "maximum_rss_kib": 2320048,
+        "minimum_mem_available_kib": 1256448208,
+        "phase": 3,
+        "seconds": 10.814,
+        "sha256": "1a8b2889616114f695e986ba06352f2e228b27542a07a235099534575f06d619",
+        "stage": "03-replay-LinearProductionCheck006False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck006True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck006True000.log",
+        "maximum_rss_kib": 2317448,
+        "minimum_mem_available_kib": 1256057272,
+        "phase": 3,
+        "seconds": 10.513,
+        "sha256": "2ffe7e7fbe028f09f0387ef319f946dd4fe6c8f56a9990f72e719af22b01947f",
+        "stage": "03-replay-LinearProductionCheck006True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep006"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep006.log",
+        "maximum_rss_kib": 2241980,
+        "minimum_mem_available_kib": 1255986912,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "10ae2128a03420ff8e58a5e836a4605129250d0bbd410b142c6a9aa266932239",
+        "stage": "03-replay-LinearProductionStep006"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows007.log",
+        "maximum_rss_kib": 2234464,
+        "minimum_mem_available_kib": 1256377200,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "17496ca5090ea49eef045a8ada71bc67e1f9d10fa4c7a91deedc136d645bd8eb",
+        "stage": "03-replay-LinearProductionRows007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds007.log",
+        "maximum_rss_kib": 2332108,
+        "minimum_mem_available_kib": 1255335996,
+        "phase": 3,
+        "seconds": 6.909,
+        "sha256": "77aca13732c661e90849bd1b08891c880db57a634ee0de34755c43187ad1644a",
+        "stage": "03-replay-LinearProductionBounds007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck007False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck007False000.log",
+        "maximum_rss_kib": 2332340,
+        "minimum_mem_available_kib": 1256054268,
+        "phase": 3,
+        "seconds": 10.512,
+        "sha256": "d287d9c72edbded802b72c6e9b38574ec82397bd9cdda2e85afc5f17034d79aa",
+        "stage": "03-replay-LinearProductionCheck007False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck007True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck007True000.log",
+        "maximum_rss_kib": 2329460,
+        "minimum_mem_available_kib": 1255953424,
+        "phase": 3,
+        "seconds": 10.514,
+        "sha256": "5073a00edc1e8aadba3abef599da5d30fb0f9e587daa91671913fa9ab16427bf",
+        "stage": "03-replay-LinearProductionCheck007True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep007"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep007.log",
+        "maximum_rss_kib": 2241984,
+        "minimum_mem_available_kib": 1255958564,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "6d1390dc1465b58f2bfcef18f26160e9ba7ff0f17fc332bd634643acf6377d5b",
+        "stage": "03-replay-LinearProductionStep007"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows008.log",
+        "maximum_rss_kib": 2237880,
+        "minimum_mem_available_kib": 1255029524,
+        "phase": 3,
+        "seconds": 6.31,
+        "sha256": "0af5de65ec3777d4fbe8bbda317eb3da0845e318cd3482363c28a009cf22b718",
+        "stage": "03-replay-LinearProductionRows008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds008.log",
+        "maximum_rss_kib": 2319312,
+        "minimum_mem_available_kib": 1256623904,
+        "phase": 3,
+        "seconds": 6.61,
+        "sha256": "f80f1944c11543e05e2216d78a7b50fd1ce2433208dc47aaca91190ce47ab83e",
+        "stage": "03-replay-LinearProductionBounds008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck008False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck008False000.log",
+        "maximum_rss_kib": 2338852,
+        "minimum_mem_available_kib": 1255616776,
+        "phase": 3,
+        "seconds": 11.114,
+        "sha256": "88b5f8981431a9596608895f4fd57cd166b41c62f13fa796d5a1e7eb3fca20e5",
+        "stage": "03-replay-LinearProductionCheck008False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck008True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck008True000.log",
+        "maximum_rss_kib": 2335596,
+        "minimum_mem_available_kib": 1256560860,
+        "phase": 3,
+        "seconds": 11.113,
+        "sha256": "875907b43ccf841c9c93bcdf3e4860191ac82af7800884a02797e3fc7969fd5c",
+        "stage": "03-replay-LinearProductionCheck008True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep008"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep008.log",
+        "maximum_rss_kib": 2241980,
+        "minimum_mem_available_kib": 1256000524,
+        "phase": 3,
+        "seconds": 6.31,
+        "sha256": "9f6dde7d263bcaa002e39722cf89934930b2e327f5d302cbcc48434e18ad65a0",
+        "stage": "03-replay-LinearProductionStep008"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows009.log",
+        "maximum_rss_kib": 2241976,
+        "minimum_mem_available_kib": 1256735684,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "722073180453b7b69229e6037d1c3ce8a26a4edef4184b7a8761a19608546a37",
+        "stage": "03-replay-LinearProductionRows009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds009.log",
+        "maximum_rss_kib": 2352592,
+        "minimum_mem_available_kib": 1256296616,
+        "phase": 3,
+        "seconds": 7.209,
+        "sha256": "601be6514cc27a7fbf6d88e576759ffd3b5ff703b467b8feed2d997a5b64b171",
+        "stage": "03-replay-LinearProductionBounds009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck009False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck009False000.log",
+        "maximum_rss_kib": 2336864,
+        "minimum_mem_available_kib": 1256020116,
+        "phase": 3,
+        "seconds": 11.714,
+        "sha256": "4f025549f3eb107a01af8247d3b8671ea64bf105e8f1781108c5a44121ad4286",
+        "stage": "03-replay-LinearProductionCheck009False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck009True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck009True000.log",
+        "maximum_rss_kib": 2339144,
+        "minimum_mem_available_kib": 1256440632,
+        "phase": 3,
+        "seconds": 12.013,
+        "sha256": "8bd8fcd3d7aebb850e67aaeb0cbe2174c9f5d6205b4d9fee1ac99dffcd937cbf",
+        "stage": "03-replay-LinearProductionCheck009True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep009"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep009.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1257369844,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "61921fe1b9179fe088dd37f7efee3d5e4e00d546c0b8bd0dfd4450027148b8d3",
+        "stage": "03-replay-LinearProductionStep009"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows010"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows010.log",
+        "maximum_rss_kib": 2246072,
+        "minimum_mem_available_kib": 1256264756,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "21a3abb56452867ae121451be04397ec798cc2ab1fead0595b0faad95390bd75",
+        "stage": "03-replay-LinearProductionRows010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds010"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds010.log",
+        "maximum_rss_kib": 2396632,
+        "minimum_mem_available_kib": 1256770264,
+        "phase": 3,
+        "seconds": 7.21,
+        "sha256": "882c82f6942243432aa24c85acb36b1505091ec0ca545021f7589eba3ac96add",
+        "stage": "03-replay-LinearProductionBounds010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck010False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck010False000.log",
+        "maximum_rss_kib": 2340716,
+        "minimum_mem_available_kib": 1256054576,
+        "phase": 3,
+        "seconds": 12.615,
+        "sha256": "90fc9cf0aa4ddcd330746cfdf02663fa8807236d3a13ce230ad57dc7cbc69e91",
+        "stage": "03-replay-LinearProductionCheck010False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck010True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck010True000.log",
+        "maximum_rss_kib": 2341220,
+        "minimum_mem_available_kib": 1255673640,
+        "phase": 3,
+        "seconds": 12.314,
+        "sha256": "438a5265a6dfdb077a42093df583a54dd3777595fb49e4807696729ffb1f0f53",
+        "stage": "03-replay-LinearProductionCheck010True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep010"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep010.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1256178404,
+        "phase": 3,
+        "seconds": 6.007,
+        "sha256": "0321d3d7bfbd4d666db356b91b2b7bdc6c2e3677beb20cb864bd1b34bd3e9c38",
+        "stage": "03-replay-LinearProductionStep010"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows011"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows011.log",
+        "maximum_rss_kib": 2246072,
+        "minimum_mem_available_kib": 1256229944,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "b97e77529102e43d8bbd0f3bec3f29c011281a9f8c5694c19eac9d4c5859a620",
+        "stage": "03-replay-LinearProductionRows011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds011"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds011.log",
+        "maximum_rss_kib": 2404828,
+        "minimum_mem_available_kib": 1256015244,
+        "phase": 3,
+        "seconds": 7.209,
+        "sha256": "62ebcc3dccb62de1c7ecbe95d8b2fb0682830f943d69b7f543d106066e19dbdf",
+        "stage": "03-replay-LinearProductionBounds011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck011False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck011False000.log",
+        "maximum_rss_kib": 2344036,
+        "minimum_mem_available_kib": 1256412912,
+        "phase": 3,
+        "seconds": 12.915,
+        "sha256": "104aaa99a7e66937801d02b9cc35a35595d5bf44e3b2406262602339e3a631bf",
+        "stage": "03-replay-LinearProductionCheck011False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck011True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck011True000.log",
+        "maximum_rss_kib": 2341084,
+        "minimum_mem_available_kib": 1256564956,
+        "phase": 3,
+        "seconds": 12.614,
+        "sha256": "f6cf2758546acaf2093fdd19b521b0dc7584ad233ddad530d9ce479740815e6a",
+        "stage": "03-replay-LinearProductionCheck011True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep011"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep011.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1256011984,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "8296f2bcd2bb4a1894b72a825a9c84a724dcfbe8b28a1d6ebd79994404d89f78",
+        "stage": "03-replay-LinearProductionStep011"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows012"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows012.log",
+        "maximum_rss_kib": 2246076,
+        "minimum_mem_available_kib": 1256832920,
+        "phase": 3,
+        "seconds": 6.309,
+        "sha256": "f65c61d49c5582e213929d394202571be3cba15f8695e71ce49a0f73c271bc2d",
+        "stage": "03-replay-LinearProductionRows012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds012"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds012.log",
+        "maximum_rss_kib": 2404824,
+        "minimum_mem_available_kib": 1255935728,
+        "phase": 3,
+        "seconds": 7.509,
+        "sha256": "1a680133246cabcfad47cd234d4ad7b17be1ea166cdc2526264a1a9d18c26431",
+        "stage": "03-replay-LinearProductionBounds012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck012False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck012False000.log",
+        "maximum_rss_kib": 2344748,
+        "minimum_mem_available_kib": 1256226516,
+        "phase": 3,
+        "seconds": 12.914,
+        "sha256": "0d5f9381bb0a1a260f01333f160671a1d2174a0e36d57300cb30bcef21bf106c",
+        "stage": "03-replay-LinearProductionCheck012False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck012True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck012True000.log",
+        "maximum_rss_kib": 2342984,
+        "minimum_mem_available_kib": 1255876540,
+        "phase": 3,
+        "seconds": 13.216,
+        "sha256": "208408540e1351813175d97e93317bb47905b6294b9cf2a19aa8930cc805b770",
+        "stage": "03-replay-LinearProductionCheck012True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep012"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep012.log",
+        "maximum_rss_kib": 2240948,
+        "minimum_mem_available_kib": 1256360536,
+        "phase": 3,
+        "seconds": 6.007,
+        "sha256": "93e21eb486cc264b5889b1620a9a1977a135f702f35c16779b1dd45f87d31fbc",
+        "stage": "03-replay-LinearProductionStep012"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows013"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows013.log",
+        "maximum_rss_kib": 2246076,
+        "minimum_mem_available_kib": 1256002224,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "fa4d56d8d42ef09b47a7548b03cdcd7bacbb6d9e837b948c6e984c3533f027f4",
+        "stage": "03-replay-LinearProductionRows013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds013"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds013.log",
+        "maximum_rss_kib": 2404412,
+        "minimum_mem_available_kib": 1256107716,
+        "phase": 3,
+        "seconds": 7.511,
+        "sha256": "4cb300349a889d460ad155453158218bfbd77e8893fb67bf5af8b20b293c2070",
+        "stage": "03-replay-LinearProductionBounds013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck013False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck013False000.log",
+        "maximum_rss_kib": 2345052,
+        "minimum_mem_available_kib": 1255510240,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "e3d6b6707395e7a108bf08ee49e95c1da36673c4c440097c24c2d35ff92ed2ac",
+        "stage": "03-replay-LinearProductionCheck013False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck013True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck013True000.log",
+        "maximum_rss_kib": 2343396,
+        "minimum_mem_available_kib": 1254955216,
+        "phase": 3,
+        "seconds": 13.515,
+        "sha256": "d968f45238ba773f5c5d19b3db6ce85e7299bdb25dd2031fd43b3bceace74a53",
+        "stage": "03-replay-LinearProductionCheck013True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep013"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep013.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1255140152,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "1349f4c814a3038753c40300612df0a9bc9344b53b81dbeae35ac180387ba7f2",
+        "stage": "03-replay-LinearProductionStep013"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows014"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows014.log",
+        "maximum_rss_kib": 2246072,
+        "minimum_mem_available_kib": 1255157088,
+        "phase": 3,
+        "seconds": 6.007,
+        "sha256": "d056a20b2d5f5c773dbd7eb57f2ae10bf9c40a646ce4288987c2a3b218f4bb22",
+        "stage": "03-replay-LinearProductionRows014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds014"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds014.log",
+        "maximum_rss_kib": 2404820,
+        "minimum_mem_available_kib": 1255187632,
+        "phase": 3,
+        "seconds": 7.21,
+        "sha256": "268d6c41e30f09b1de80fd94524f5446e96ea7a6b7bee0e35aaaeff5a41bbafc",
+        "stage": "03-replay-LinearProductionBounds014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck014False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck014False000.log",
+        "maximum_rss_kib": 2346308,
+        "minimum_mem_available_kib": 1255082460,
+        "phase": 3,
+        "seconds": 13.515,
+        "sha256": "fa4af5b20a83995416302607fdc06b415d8a98707f74de871f0dda93b2bc6513",
+        "stage": "03-replay-LinearProductionCheck014False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck014True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck014True000.log",
+        "maximum_rss_kib": 2343400,
+        "minimum_mem_available_kib": 1255936112,
+        "phase": 3,
+        "seconds": 13.216,
+        "sha256": "3726fd7984a7f52cdce6796b811bc2015c8e8ad3ee8e97911fbc6843a0b12b35",
+        "stage": "03-replay-LinearProductionCheck014True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep014"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep014.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1256248700,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "3b5f16c7e879253b8d89a559ce40990e6ad40a757229c222ad3218f833260bc5",
+        "stage": "03-replay-LinearProductionStep014"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows015"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows015.log",
+        "maximum_rss_kib": 2246076,
+        "minimum_mem_available_kib": 1255945168,
+        "phase": 3,
+        "seconds": 6.007,
+        "sha256": "237d43ed3340e1d351dfeaae25749a7a3ebf2eb3b247c1326faaf8fbcf153b62",
+        "stage": "03-replay-LinearProductionRows015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds015"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds015.log",
+        "maximum_rss_kib": 2404824,
+        "minimum_mem_available_kib": 1254632288,
+        "phase": 3,
+        "seconds": 7.509,
+        "sha256": "25b80d8e6459b602b0cb1e3add1ae5eafe9ab77b426249278ecebc9928bfb634",
+        "stage": "03-replay-LinearProductionBounds015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck015False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck015False000.log",
+        "maximum_rss_kib": 2345896,
+        "minimum_mem_available_kib": 1254807876,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "8af0531b39b48de4f676408a15fb96c862b694bba58bc7bb8387c2b27fc6f32a",
+        "stage": "03-replay-LinearProductionCheck015False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck015True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck015True000.log",
+        "maximum_rss_kib": 2343400,
+        "minimum_mem_available_kib": 1255233688,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "c958b2a562ec7419b2fc29595cebb28e68c7288c7b4989d4f2a24ffd277aa65b",
+        "stage": "03-replay-LinearProductionCheck015True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep015"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep015.log",
+        "maximum_rss_kib": 2240952,
+        "minimum_mem_available_kib": 1255811296,
+        "phase": 3,
+        "seconds": 6.308,
+        "sha256": "7d04680144503a97af23875fb9ca1af9c72a70ad08f276d4500663c26f588ec6",
+        "stage": "03-replay-LinearProductionStep015"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionRows016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionRows016.log",
+        "maximum_rss_kib": 2246460,
+        "minimum_mem_available_kib": 1257234164,
+        "phase": 3,
+        "seconds": 6.009,
+        "sha256": "423a8dd605ffc95cf0e56f99ec42d2f661f36297c8b4b6896db6988f77f66d0e",
+        "stage": "03-replay-LinearProductionRows016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionBounds016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionBounds016.log",
+        "maximum_rss_kib": 2404844,
+        "minimum_mem_available_kib": 1255556804,
+        "phase": 3,
+        "seconds": 7.51,
+        "sha256": "c3c19c4df9322c6d39fc6cfac04ee3d4c4458f99f1ade8be992d27b112c42ce5",
+        "stage": "03-replay-LinearProductionBounds016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck016False000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck016False000.log",
+        "maximum_rss_kib": 2345896,
+        "minimum_mem_available_kib": 1255724724,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "93cceaf12ac92ebcc74f31d6654daefd5cc53224b1ae507aeb3a4bf8244ab346",
+        "stage": "03-replay-LinearProductionCheck016False000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionCheck016True000"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionCheck016True000.log",
+        "maximum_rss_kib": 2343396,
+        "minimum_mem_available_kib": 1254483720,
+        "phase": 3,
+        "seconds": 13.215,
+        "sha256": "bcbdceaedd9a58a0fc59a5cfe4eb79eeb8c0279ee7bac0523266b63a1953d377",
+        "stage": "03-replay-LinearProductionCheck016True000"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionStep016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionStep016.log",
+        "maximum_rss_kib": 2241340,
+        "minimum_mem_available_kib": 1256432784,
+        "phase": 3,
+        "seconds": 6.008,
+        "sha256": "a53d687cb70f692eba15f2460f9938493e3ddc73e491d783eb4aed696a84fc09",
+        "stage": "03-replay-LinearProductionStep016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "Section4Integration.LinearProductionPrefix016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/03-replay-LinearProductionPrefix016.log",
+        "maximum_rss_kib": 7655668,
+        "minimum_mem_available_kib": 1256332276,
+        "phase": 3,
+        "seconds": 8.411,
+        "sha256": "1ca47eb90de406e2b04ae32baf5cf38c0f967b4d5681bd17d35220e59eec122f",
+        "stage": "03-replay-LinearProductionPrefix016"
+      },
+      {
+        "command": [
+          "bash",
+          "scripts/run.sh",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "AuditLinearProductionPrefix016"
+        ],
+        "exit": 0,
+        "log": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-gap02/logs/acceptance01/04-audit-replay.log",
+        "maximum_rss_kib": 7655676,
+        "minimum_mem_available_kib": 1256009440,
+        "phase": 4,
+        "seconds": 8.41,
+        "sha256": "49b2029ba793bc85335fe4c1f25b49cc3d1f096489b0dc808e6180f0049807e0",
+        "stage": "04-audit-replay"
+      }
+    ],
+    "status": "PASS",
+    "total_owned": 985,
+    "utc": "2026-12-05T04:25:47.295459+00:00",
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)"
+  }
+}

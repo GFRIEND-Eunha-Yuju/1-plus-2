@@ -1,0 +1,30 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "9867282b20e85303c2740c4ba5db9ec63e8e7f717487f759e966642d51502a89",
+  "original_bytes": 983,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/character-conductor-products/received/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "checked_at": "2026-12-04T20:25:18.998379+00:00",
+    "module": "Section4Integration.FirstCellConductorProducts",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/character-conductor-products/attempt01",
+    "receipt_sha256": "579a51d244f5d63275a39ae7a29a4297ec2a9d354680093c58c1724bf6bb89de",
+    "stage_logs_verified": 10,
+    "stage_resources_verified": 10,
+    "source_archive_files_verified": 14,
+    "source_files_pinned_to_receipt": 6,
+    "owned_module_counts": {
+      "Section4Integration.FirstCellConductorProducts": 34,
+      "AuditFirstCellConductorProducts": 0
+    },
+    "bytes_fetched": 71523,
+    "remote_only_dependency_evidence": {
+      "reports/overlay.json": "6093c74224d41d4e2d7fd3edb2597e3623ef56667b8e3a44795bcb100b568a16"
+    },
+    "complete_cells_added": 0,
+    "scope": "Local transport and bounded source/evidence verification. Not a new proof replay. Large dependency overlay and binaries remain remote."
+  }
+}

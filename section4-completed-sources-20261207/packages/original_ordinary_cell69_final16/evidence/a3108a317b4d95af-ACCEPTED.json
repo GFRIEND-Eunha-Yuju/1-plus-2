@@ -1,0 +1,1744 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "a3108a317b4d95af57ad343bda639fb8169a3309bc4a91c981b6a12ca8ae220e",
+  "original_bytes": 97585,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELL69_ORDINARY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v64-20261207T064109208732Z/ordinary69/reports/ACCEPTED.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELL69_ORDINARY",
+    "schema": "gibbs-ordinary69-final16-review-v1",
+    "reviewed_at": "2026-12-07T06:36:50.028304+00:00",
+    "contract": {
+      "original_indices": [
+        69
+      ],
+      "six_fields": [
+        14912,
+        14976,
+        202884263,
+        172809452,
+        11087088,
+        1
+      ],
+      "interval": [
+        "233/4",
+        "117/2"
+      ],
+      "cutoffs": [
+        "exp(11/2)",
+        "exp(81/4)"
+      ],
+      "budget": "202884263/1000000000",
+      "final_theorem": "Ordinary69.Cell69SourceClosure02.original_index_source_ordinary_lower",
+      "theorem_signature": "theorem original_index_source_ordinary_lower (c : Cell)\n    (hc : paperCells[69]? = some c) (N : ℕ) (he : Even N)\n    (hcell : InCell c N) :\n    (c.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell c) N (paperZ c) (paperY c) /\n        normalizingMass (quadraticCell c) N (paperZ c)",
+      "extra_numerical_premises": false
+    },
+    "raw": {
+      "owned": 85,
+      "owned_by_module": {
+        "Ordinary69.Prefix64ActualWindow": 1,
+        "Ordinary69.Prefix64MiddleClosure02": 7,
+        "Ordinary69.Cell69SourceClosure02": 18,
+        "CheckOrdinary69FinalClosure03": 59
+      },
+      "private_routes": 57,
+      "exact_contracts": 56,
+      "raw_roots": 128,
+      "raw_nodes": 318104,
+      "pure_zero_GRH": 108,
+      "analytic_canonical8": 20,
+      "canonical_baseline_nodes": 219983,
+      "allowed_axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "canonical_names": [
+        "New.grh",
+        "New.grh._proof_1_1",
+        "New.grh._proof_1_2",
+        "New.grh._proof_1_3",
+        "New.grh._proof_1_4",
+        "New.grh._proof_1_5",
+        "New.grh._proof_1_6",
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ],
+      "policies": {
+        "_private.CheckOrdinary69FinalClosure03.0.ordinary69FinalClosure03ExactContracts": "ZERO_GRH",
+        "Section4.InCell": "ZERO_GRH",
+        "Section4.arithSieveCoefficient": "ZERO_GRH",
+        "Section4.endpointScale": "ZERO_GRH",
+        "Section4.nat_pos_of_log_ge_43": "ZERO_GRH",
+        "Section4.normalizingMass": "ZERO_GRH",
+        "Section4.normalizingMass_pos": "ZERO_GRH",
+        "Section4.ordinaryPrimeSum": "ZERO_GRH",
+        "Section4.primeCandidates": "ZERO_GRH",
+        "Section4.primeWeight": "ZERO_GRH",
+        "Section4.quadraticCell": "ZERO_GRH",
+        "Section4.rawArithSieveCoefficient": "ZERO_GRH",
+        "Section4.valueScale": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.actual_ordinary_lower": "CANONICAL8",
+        "Ordinary69.Cell69SourceClosure02.cell69": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_at_original_index": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_cutoffs": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_mem_paperCells": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_source_ordinary_lower": "CANONICAL8",
+        "Ordinary69.Cell69SourceClosure02.cell69_strategy": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.fixed_budget_margin": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.original_index_source_ordinary_lower": "CANONICAL8",
+        "Ordinary69.HybridSource.actual_middle_le_window": "ZERO_GRH",
+        "Ordinary69.HybridSource.summand": "ZERO_GRH",
+        "Ordinary69.Prefix64ActualWindow.actual_prefix_upper": "CANONICAL8",
+        "Ordinary69.Prefix64Level3_000.finite_source_sum": "CANONICAL8",
+        "Ordinary69.Prefix64MiddleClosure02.actual_full_window_upper": "CANONICAL8",
+        "Ordinary69.Prefix64MiddleClosure02.actual_middle_upper": "CANONICAL8",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound": "ZERO_GRH",
+        "Ordinary69.Prefix64Window.window_integer_range": "ZERO_GRH",
+        "Ordinary69.Prefix64Window.window_source_subset": "ZERO_GRH",
+        "Ordinary69.PrimePsi.primeWindow": "ZERO_GRH",
+        "Ordinary69.PrimePsi.sourceWindow": "ZERO_GRH",
+        "Ordinary69.PrimePsi.source_window_split": "ZERO_GRH",
+        "Ordinary69.RescaledSifted.normalized_sifted_lower_999462": "CANONICAL8",
+        "Ordinary69.SquareAssembly.headWeight": "ZERO_GRH",
+        "Ordinary69.SquareAssembly.normalized_square_add_deletion_lt": "CANONICAL8",
+        "Ordinary69.SquareAssembly.squareDeletionBound": "ZERO_GRH",
+        "Ordinary69.Tail65.actual_half_normalized_tail_le": "CANONICAL8",
+        "Section4.Cell.Contains": "ZERO_GRH",
+        "Section4.OrdinaryLowerParametric.middleDebit": "ZERO_GRH",
+        "Section4.OrdinaryLowerParametric.squareDebit": "ZERO_GRH",
+        "Section4.Strategy.paperStrategy": "ZERO_GRH",
+        "Section4.Strategy.paperY": "ZERO_GRH",
+        "Section4.Strategy.paperZ": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.deletionLoss": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.ordinaryPrimeSum_ge_raw_sub_deletion": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.rawComplements": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.rawScore": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.shape": "ZERO_GRH",
+        "Section4Integration.OrdinaryCorrections.shapeCap": "ZERO_GRH",
+        "Section4Integration.OrdinaryProgressions.rawScore_eq_siftedA": "ZERO_GRH",
+        "Section4Integration.OrdinaryProgressions.siftedA": "ZERO_GRH",
+        "Section4Integration.OrdinaryProgressions.sourceWeight": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_actual_middle": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_actual_ordinary": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_arithSieveCoefficient": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_cell_cutoffs": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_cell_index": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_cell_mem": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_cell_source": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_cell_strategy": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_contains": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_deletionLoss": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_endpointScale": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_fixed_budget_margin": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_full_window": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_headWeight": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_inCell": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_index_source": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_level3": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_mass_pos": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_middleBound": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_middleDebit": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_middle_source": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_normalized_raw_identity": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_normalizingMass": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_ordinaryPrimeSum": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_original69": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_paperStrategy": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_paperY": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_paperZ": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_positive_N": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_prefix": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_primeCandidates": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_primeWeight": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_primeWindow": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_quadraticCell": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_rawArithSieveCoefficient": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_rawComplements": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_rawScore": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_raw_source_identity": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_raw_source_lower": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_shape": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_shapeCap": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_sifted": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_siftedA": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_sourceWeight": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_sourceWindow": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_split": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_square": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_squareDebit": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_squareDeletionBound": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_strategy_step": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_strategy_y": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_strategy_z": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_summand": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_tail": "CANONICAL8",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_valueScale": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_window_range": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.expected_window_subset": "ZERO_GRH",
+        "_private.CheckOrdinary69FinalClosure03.0.Ordinary69.FinalClosure03ContractCheck.literal_six_fields": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_at_original_index._proof_1": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_mem_paperCells._proof_1": "ZERO_GRH",
+        "Ordinary69.Cell69SourceClosure02.cell69_strategy._proof_1": "ZERO_GRH",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound._proof_1": "ZERO_GRH",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound._proof_2": "ZERO_GRH",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound._proof_3": "ZERO_GRH",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound._proof_4": "ZERO_GRH",
+        "Ordinary69.Prefix64MiddleClosure02.middleBound.eq_1": "ZERO_GRH",
+        "Ordinary69.SquareAssembly.squareDeletionBound.eq_1": "ZERO_GRH",
+        "Section4.Strategy.SourceStrategy.step": "ZERO_GRH",
+        "Section4.Strategy.SourceStrategy.y": "ZERO_GRH",
+        "Section4.Strategy.SourceStrategy.z": "ZERO_GRH",
+        "Section4.Strategy.paperY.eq_1": "ZERO_GRH",
+        "Section4.Strategy.paperZ.eq_1": "ZERO_GRH",
+        "Section4.Strategy.SourceStrategy.step.eq_1": "ZERO_GRH",
+        "Section4.Strategy.SourceStrategy.y.eq_1": "ZERO_GRH"
+      }
+    },
+    "stages": [
+      {
+        "stage": 1,
+        "kind": "compile-new",
+        "module": "Ordinary69.Prefix64ActualWindow",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.process.json",
+          "bytes": 5283,
+          "sha256": "f046ff2b42e291ed13f231ff8ffce1cd3b5901b5eda9e605cbb70ff6efeb169b"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/OUTPUT-01.json",
+          "bytes": 2545,
+          "sha256": "7f225496a7135cf9debf0245cd0d5f6859d1049c32ff41222ae9de12b465e3ad"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "exit": 0,
+        "seconds": 113.05182596109807,
+        "pid": 882226
+      },
+      {
+        "stage": 2,
+        "kind": "exact-replay-new",
+        "module": "Ordinary69.Prefix64ActualWindow",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.process.json",
+          "bytes": 3912,
+          "sha256": "59fd3b4586ba762b73761382aa3cfd11ea378fe125472b6a593f010561cb974e"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/OUTPUT-01.json",
+          "bytes": 2545,
+          "sha256": "7f225496a7135cf9debf0245cd0d5f6859d1049c32ff41222ae9de12b465e3ad"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.log",
+          "bytes": 101,
+          "sha256": "5ac1b0cf7974420a4adaf7c75dc0c114e144d2c2c95f413d9455e887ef1e4a6d"
+        },
+        "exit": 0,
+        "seconds": 114.46231507416815,
+        "pid": 956589
+      },
+      {
+        "stage": 3,
+        "kind": "compile-new",
+        "module": "Ordinary69.Prefix64MiddleClosure02",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.process.json",
+          "bytes": 5322,
+          "sha256": "767b264ffb66847bdb1b1e95fe41dc999d478fca44b9a42d67045b341f1b801b"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-03.json",
+          "bytes": 2609,
+          "sha256": "8336ee345881266c31f6f7c62af026017bdf51d9bf3d0348bc53a550ef147105"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.log",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "exit": 0,
+        "seconds": 118.72507922211662,
+        "pid": 1594643
+      },
+      {
+        "stage": 4,
+        "kind": "exact-replay-new",
+        "module": "Ordinary69.Prefix64MiddleClosure02",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.process.json",
+          "bytes": 3932,
+          "sha256": "2b605e44fdc2d35008c684f616e05ea04e6f99ded799429470184824a92b7eea"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-03.json",
+          "bytes": 2609,
+          "sha256": "8336ee345881266c31f6f7c62af026017bdf51d9bf3d0348bc53a550ef147105"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.log",
+          "bytes": 107,
+          "sha256": "ff7d913b734706e6c3145630a4b16c77a5ea5ffc04b952d21858828e733df4ad"
+        },
+        "exit": 0,
+        "seconds": 120.47890696115792,
+        "pid": 1650864
+      },
+      {
+        "stage": 5,
+        "kind": "compile-new",
+        "module": "Ordinary69.Cell69SourceClosure02",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.process.json",
+          "bytes": 5324,
+          "sha256": "312809c55f11af971928b73ec0e2a55ecdb6d51264513b0c4ac04c31b9e68962"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-05.json",
+          "bytes": 2592,
+          "sha256": "4552cb3d1745bdd7e5ca29d692eda200afc8090cd314f1f7c811d10c08711e04"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.log",
+          "bytes": 1368,
+          "sha256": "1b57897b9d958655ac6b06d1039c37090c39b42109eff017cd8d769f07d774be"
+        },
+        "exit": 0,
+        "seconds": 176.89969467697665,
+        "pid": 1761905
+      },
+      {
+        "stage": 6,
+        "kind": "exact-replay-new",
+        "module": "Ordinary69.Cell69SourceClosure02",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.process.json",
+          "bytes": 3930,
+          "sha256": "de87e135774651aab880ef53d092534cc62cf9d968a234c07c6366d38da5b7d8"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-05.json",
+          "bytes": 2592,
+          "sha256": "4552cb3d1745bdd7e5ca29d692eda200afc8090cd314f1f7c811d10c08711e04"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.log",
+          "bytes": 103,
+          "sha256": "cf51e6a1713e76b1d8d4b8abbcbff51113eff1fddbceb8fce739dc92552ab0c1"
+        },
+        "exit": 0,
+        "seconds": 122.25863447692245,
+        "pid": 1847469
+      },
+      {
+        "stage": 7,
+        "kind": "compile-new",
+        "module": "CheckOrdinary69FinalClosure03",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.process.json",
+          "bytes": 5327,
+          "sha256": "986f4a015ad2a1e7d3d84ad9ffc3d97bb816230cfad73580b47a64178281a3f2"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/OUTPUT-07.json",
+          "bytes": 2566,
+          "sha256": "347c82f04b425e53970433c1db079db6cde5793dc8911e31357875ed91010274"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.log",
+          "bytes": 47179,
+          "sha256": "88b7e2a5f77d29dae76626aa2eafdb9da49ba6e552745e7e6a2bc064f3ec93be"
+        },
+        "exit": 0,
+        "seconds": 235.8436127807945,
+        "pid": 4068390
+      },
+      {
+        "stage": 8,
+        "kind": "exact-replay-new",
+        "module": "CheckOrdinary69FinalClosure03",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.process.json",
+          "bytes": 3928,
+          "sha256": "c2e677e8c647fd742aca91b49ee53033494e46867411ba0f5d93ce2c2b00eee8"
+        },
+        "frozen_output": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/OUTPUT-07.json",
+          "bytes": 2566,
+          "sha256": "347c82f04b425e53970433c1db079db6cde5793dc8911e31357875ed91010274"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.log",
+          "bytes": 97,
+          "sha256": "63b46069c9407830a456b4188d43314f8b8aa73eb275b6fe63ff631a9c11e9f6"
+        },
+        "exit": 0,
+        "seconds": 133.02897379687056,
+        "pid": 4159847
+      },
+      {
+        "stage": 9,
+        "kind": "nooutput-final-meta-audit",
+        "module": "VerifyOrdinary69FinalClosure03",
+        "process": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.process.json",
+          "bytes": 4970,
+          "sha256": "fadde9ea42c84979c9e2859f56ef02a606a45b388c6a8180897adbe521e14ba8"
+        },
+        "source": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+          "bytes": 27729,
+          "sha256": "24be3fe8efc04d48b42efa08587eee7a6c71d272ee0156436f36b825a2d6d1ff"
+        },
+        "audit": {
+          "contract_count": 56,
+          "canonical_roots": 20,
+          "zero_grh_roots": 108,
+          "canonical_root": "Section4Integration.CheckedGRH.manuscript_grh",
+          "allowed_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "verification": "Pinned verifier checked raw types, values, constructors, ownership and per-root closure"
+        },
+        "log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.log",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.log",
+          "bytes": 60681,
+          "sha256": "f61f48aa4a97a844e2e2852978a6c33e2355f4d69480ee65f12c404a4f4d4df5"
+        },
+        "exit": 0,
+        "seconds": 211.34250554908067,
+        "pid": 352907
+      }
+    ],
+    "sources": {
+      "Ordinary69.Prefix64ActualWindow": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/source/Ordinary69/Prefix64ActualWindow.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/source/Ordinary69/Prefix64ActualWindow.lean",
+        "bytes": 971,
+        "sha256": "ed4cb92bd1644927a39bd75d7a1ce71dec028458e242d6547e49c4eab2bbb015"
+      },
+      "Ordinary69.Prefix64MiddleClosure02": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Prefix64MiddleClosure02.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Prefix64MiddleClosure02.lean",
+        "bytes": 2341,
+        "sha256": "d6853a78a1c6cec1189614569cff941f3c39edb616eaaae4e523f941806c6eec"
+      },
+      "Ordinary69.Cell69SourceClosure02": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "bytes": 5036,
+        "sha256": "e3b04ff00aa08dc013c7a635c027ad2b6046448b1f0bb962c343397e507078d7"
+      },
+      "CheckOrdinary69FinalClosure03": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/source/CheckOrdinary69FinalClosure03.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/source/CheckOrdinary69FinalClosure03.lean",
+        "bytes": 39326,
+        "sha256": "2e1fea8fe9eefe9f2c347000caf8d8e531391b185a771b37dac050a16d6c95b8"
+      },
+      "VerifyOrdinary69FinalClosure03": {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+        "bytes": 27729,
+        "sha256": "24be3fe8efc04d48b42efa08587eee7a6c71d272ee0156436f36b825a2d6d1ff"
+      }
+    },
+    "objects": {
+      "Ordinary69.Prefix64ActualWindow": {
+        "object": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+          "bytes": 16656,
+          "sha256": "a4d116c64e27b81b6b196cb6f1ef20be41e8038a947ebb9195cb9aa38c338d72"
+        },
+        "sidecars": [
+          {
+            "suffix": ".olean.private",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean.private"
+          },
+          {
+            "suffix": ".olean.server",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean.server"
+          },
+          {
+            "suffix": ".ir",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.ir"
+          },
+          {
+            "suffix": ".ir.sig",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.ir.sig"
+          }
+        ]
+      },
+      "Ordinary69.Prefix64MiddleClosure02": {
+        "object": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+          "bytes": 41488,
+          "sha256": "ecea7f9869516947ffe9c312792cf5ef0e6e672cc8cd1499904f0bc99bb28c0e"
+        },
+        "sidecars": [
+          {
+            "suffix": ".olean.private",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean.private"
+          },
+          {
+            "suffix": ".olean.server",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean.server"
+          },
+          {
+            "suffix": ".ir",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.ir"
+          },
+          {
+            "suffix": ".ir.sig",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.ir.sig"
+          }
+        ]
+      },
+      "Ordinary69.Cell69SourceClosure02": {
+        "object": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+          "bytes": 426792,
+          "sha256": "f1ba198932efea5a073627a0a60541a34a4a074c07cf97ee2b12e8fdd136caae"
+        },
+        "sidecars": [
+          {
+            "suffix": ".olean.private",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean.private"
+          },
+          {
+            "suffix": ".olean.server",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean.server"
+          },
+          {
+            "suffix": ".ir",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.ir"
+          },
+          {
+            "suffix": ".ir.sig",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.ir.sig"
+          }
+        ]
+      },
+      "CheckOrdinary69FinalClosure03": {
+        "object": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+          "bytes": 932208,
+          "sha256": "0f3ddf44d97695091cad3578657e7bdcf23048505bfd2ef4fdd1cffbce2612ab"
+        },
+        "sidecars": [
+          {
+            "suffix": ".olean.private",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean.private"
+          },
+          {
+            "suffix": ".olean.server",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean.server"
+          },
+          {
+            "suffix": ".ir",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.ir"
+          },
+          {
+            "suffix": ".ir.sig",
+            "state": "ABSENT",
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.ir.sig"
+          }
+        ]
+      }
+    },
+    "observations": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/reports/CURRENT01.json",
+        "bytes": 28511,
+        "sha256": "c41efed7a1ec48b25b59337ac36c98fc27fdc6d472c1704cf17b3c87a137b235"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/reports/CURRENT02.json",
+        "bytes": 11240,
+        "sha256": "7cd8bba9b6bec770e58d809a54107b21ed28657b2ffe9173accfd5d8563d608a"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/reports/CURRENT03.json",
+        "bytes": 1810,
+        "sha256": "41e5e58275775c9a092e90f3dca2d3972420aa6f170836e35763ff9b63417bdd"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/reports/DIRECT-SNAPSHOT06.json",
+        "bytes": 57992,
+        "sha256": "da505de7e94439fa3b1d32827e3dbf5fc69a571c1b428ac2dd283358b480df6d"
+      }
+    ],
+    "current_new_only_checks": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/RESULT.json",
+        "bytes": 23047,
+        "sha256": "aa0bb7d062afc98bc87c1ed1934e074486090f346dac7552ea700c52ad619d7b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/reports/MAIN-FINAL16-GATE.json",
+        "bytes": 22089,
+        "sha256": "82d283ea042ad497af36b9c17ee21e69da57b64f5bb5c9dab53b4758ad591466"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.process.json",
+        "bytes": 5283,
+        "sha256": "f046ff2b42e291ed13f231ff8ffce1cd3b5901b5eda9e605cbb70ff6efeb169b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.process.json",
+        "bytes": 3912,
+        "sha256": "59fd3b4586ba762b73761382aa3cfd11ea378fe125472b6a593f010561cb974e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.process.json",
+        "bytes": 5322,
+        "sha256": "767b264ffb66847bdb1b1e95fe41dc999d478fca44b9a42d67045b341f1b801b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.process.json",
+        "bytes": 3932,
+        "sha256": "2b605e44fdc2d35008c684f616e05ea04e6f99ded799429470184824a92b7eea"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.process.json",
+        "bytes": 5324,
+        "sha256": "312809c55f11af971928b73ec0e2a55ecdb6d51264513b0c4ac04c31b9e68962"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.process.json",
+        "bytes": 3930,
+        "sha256": "de87e135774651aab880ef53d092534cc62cf9d968a234c07c6366d38da5b7d8"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.process.json",
+        "bytes": 5327,
+        "sha256": "986f4a015ad2a1e7d3d84ad9ffc3d97bb816230cfad73580b47a64178281a3f2"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.process.json",
+        "bytes": 3928,
+        "sha256": "c2e677e8c647fd742aca91b49ee53033494e46867411ba0f5d93ce2c2b00eee8"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.process.json",
+        "bytes": 4970,
+        "sha256": "fadde9ea42c84979c9e2859f56ef02a606a45b388c6a8180897adbe521e14ba8"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage01-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/logs/stage02-replay.log",
+        "bytes": 101,
+        "sha256": "5ac1b0cf7974420a4adaf7c75dc0c114e144d2c2c95f413d9455e887ef1e4a6d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage03-compile.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage04-replay.log",
+        "bytes": 107,
+        "sha256": "ff7d913b734706e6c3145630a4b16c77a5ea5ffc04b952d21858828e733df4ad"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage05-compile.log",
+        "bytes": 1368,
+        "sha256": "1b57897b9d958655ac6b06d1039c37090c39b42109eff017cd8d769f07d774be"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/logs/stage06-replay.log",
+        "bytes": 103,
+        "sha256": "cf51e6a1713e76b1d8d4b8abbcbff51113eff1fddbceb8fce739dc92552ab0c1"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage07-compile.log",
+        "bytes": 47179,
+        "sha256": "88b7e2a5f77d29dae76626aa2eafdb9da49ba6e552745e7e6a2bc064f3ec93be"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage08-replay.log",
+        "bytes": 97,
+        "sha256": "63b46069c9407830a456b4188d43314f8b8aa73eb275b6fe63ff631a9c11e9f6"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/logs/stage09-final-nooutput.log",
+        "bytes": 60681,
+        "sha256": "f61f48aa4a97a844e2e2852978a6c33e2355f4d69480ee65f12c404a4f4d4df5"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/OUTPUT-01.json",
+        "bytes": 2545,
+        "sha256": "7f225496a7135cf9debf0245cd0d5f6859d1049c32ff41222ae9de12b465e3ad"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-03.json",
+        "bytes": 2609,
+        "sha256": "8336ee345881266c31f6f7c62af026017bdf51d9bf3d0348bc53a550ef147105"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-05.json",
+        "bytes": 2592,
+        "sha256": "4552cb3d1745bdd7e5ca29d692eda200afc8090cd314f1f7c811d10c08711e04"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/OUTPUT-07.json",
+        "bytes": 2566,
+        "sha256": "347c82f04b425e53970433c1db079db6cde5793dc8911e31357875ed91010274"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "bytes": 5036,
+        "sha256": "e3b04ff00aa08dc013c7a635c027ad2b6046448b1f0bb962c343397e507078d7"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/source/Ordinary69/Prefix64ActualWindow.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/source/Ordinary69/Prefix64ActualWindow.lean",
+        "bytes": 971,
+        "sha256": "ed4cb92bd1644927a39bd75d7a1ce71dec028458e242d6547e49c4eab2bbb015"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Prefix64MiddleClosure02.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Prefix64MiddleClosure02.lean",
+        "bytes": 2341,
+        "sha256": "d6853a78a1c6cec1189614569cff941f3c39edb616eaaae4e523f941806c6eec"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/source/Ordinary69/Cell69SourceClosure02.lean",
+        "bytes": 5036,
+        "sha256": "e3b04ff00aa08dc013c7a635c027ad2b6046448b1f0bb962c343397e507078d7"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/source/CheckOrdinary69FinalClosure03.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/source/CheckOrdinary69FinalClosure03.lean",
+        "bytes": 39326,
+        "sha256": "2e1fea8fe9eefe9f2c347000caf8d8e531391b185a771b37dac050a16d6c95b8"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair16/runs/final01/source/VerifyOrdinary69FinalClosure03.lean",
+        "bytes": 27729,
+        "sha256": "24be3fe8efc04d48b42efa08587eee7a6c71d272ee0156436f36b825a2d6d1ff"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-closure-prep03/reports/CONTRACTS.json",
+        "bytes": 14654,
+        "sha256": "b25c838d31062547721b9510ab9b7a1c2a498992b37a79fc6d113744090cb34f"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+        "bytes": 932208,
+        "sha256": "0f3ddf44d97695091cad3578657e7bdcf23048505bfd2ef4fdd1cffbce2612ab"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Init.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean",
+        "bytes": 5632,
+        "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean.olean",
+        "bytes": 5960,
+        "sha256": "33890de9576dd549fbf7156dc134fbb2f5f95aada57eabfc95bb4415cad254a1"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/CoreM.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/CoreM.olean",
+        "bytes": 742120,
+        "sha256": "3b4d9f4468f1e9b29da45dfab69dbfa48a6d00a78430b5c503f2c23b86a19209"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Replay.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Replay.olean",
+        "bytes": 66104,
+        "sha256": "e9e293533250653bd938f32f8c30b8936cdd354d10f0157577cead18f1a3d602"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Util/CollectAxioms.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+        "bytes": 39272,
+        "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+        "bytes": 426792,
+        "sha256": "f1ba198932efea5a073627a0a60541a34a4a074c07cf97ee2b12e8fdd136caae"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+        "bytes": 16656,
+        "sha256": "a4d116c64e27b81b6b196cb6f1ef20be41e8038a947ebb9195cb9aa38c338d72"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Level3_000.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/source-tail141-277-dot3-01/recovery-levels14-01/units/Prefix64Level3_000/main/Prefix64Level3_000/lib/Ordinary69/Prefix64Level3_000.olean",
+        "bytes": 122368,
+        "sha256": "08d8bff3ae5c43bd5af1c340833ec2873604f8ca8bd9bd4aeeb2ed4bbfcc736d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+        "bytes": 41488,
+        "sha256": "ecea7f9869516947ffe9c312792cf5ef0e6e672cc8cd1499904f0bc99bb28c0e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Window.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-build02/lib/Ordinary69/Prefix64Window.olean",
+        "bytes": 193880,
+        "sha256": "dfc31f81aa30eaf26fd8b8597d3ab7fa829208cab3f2587848320679ad53497b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/RescaledSifted.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-sifted24/attempt01/lib/Ordinary69/RescaledSifted.olean",
+        "bytes": 384344,
+        "sha256": "3c11e1e23fcc855d01cf896f6afa0d59857d397e0706a241c3c97adee3ea87cb"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/SquareAssembly.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-square-assembly56/attempts/Ordinary69.SquareAssembly/03/lib/Ordinary69/SquareAssembly.olean",
+        "bytes": 292888,
+        "sha256": "2c3403317bb85a2568ce77829b787e56befc4fc78cc21195a276a9bd01603408"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4/StrategyResults.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean",
+        "bytes": 31216,
+        "sha256": "8d6cebd183a987d5c66905b56631c949169b6b6d411aeac38ede363ba612b65b"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4Integration/CheckedGRH.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+        "bytes": 4976,
+        "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Tail65Structural06Main.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-hybrid-tail65/structural06/attempts/Tail65Structural06Main/01/lib/Tail65Structural06Main.olean",
+        "bytes": 702216,
+        "sha256": "1115b2875cc9ced016538a7e2de0cc263df0b86615d53e3e41a6bfe5065ce832"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+        "bytes": 16656,
+        "sha256": "a4d116c64e27b81b6b196cb6f1ef20be41e8038a947ebb9195cb9aa38c338d72"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+        "bytes": 41488,
+        "sha256": "ecea7f9869516947ffe9c312792cf5ef0e6e672cc8cd1499904f0bc99bb28c0e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+        "bytes": 426792,
+        "sha256": "f1ba198932efea5a073627a0a60541a34a4a074c07cf97ee2b12e8fdd136caae"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+        "bytes": 932208,
+        "sha256": "0f3ddf44d97695091cad3578657e7bdcf23048505bfd2ef4fdd1cffbce2612ab"
+      }
+    ],
+    "accepted_parent_bindings": [
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.Cell69SourceClosure02",
+          "Lean.Util.CollectAxioms"
+        ],
+        "isModule": false,
+        "module": "CheckOrdinary69FinalClosure03",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+            "bytes": 932208,
+            "sha256": "0f3ddf44d97695091cad3578657e7bdcf23048505bfd2ef4fdd1cffbce2612ab"
+          },
+          "frozen_output": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/OUTPUT-07.json",
+            "bytes": 2566,
+            "sha256": "347c82f04b425e53970433c1db079db6cde5793dc8911e31357875ed91010274"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/CheckOrdinary69FinalClosure03.olean",
+          "bytes": 932208,
+          "sha256": "0f3ddf44d97695091cad3578657e7bdcf23048505bfd2ef4fdd1cffbce2612ab"
+        }
+      },
+      {
+        "imports": [
+          "Init.Prelude",
+          "Init.Notation",
+          "Init.Tactics",
+          "Init.TacticsExtra",
+          "Init.ByCases",
+          "Init.RCases",
+          "Init.Core",
+          "Init.Control",
+          "Init.WF",
+          "Init.WFComputable",
+          "Init.WFTactics",
+          "Init.Data",
+          "Init.System",
+          "Init.Util",
+          "Init.Dynamic",
+          "Init.ShareCommon",
+          "Init.MetaTypes",
+          "Init.Meta",
+          "Init.NotationExtra",
+          "Init.SimpLemmas",
+          "Init.PropLemmas",
+          "Init.Hints",
+          "Init.Conv",
+          "Init.Guard",
+          "Init.Simproc",
+          "Init.CbvSimproc",
+          "Init.SizeOfLemmas",
+          "Init.BinderPredicates",
+          "Init.Ext",
+          "Init.Omega",
+          "Init.MacroTrace",
+          "Init.Grind",
+          "Init.GrindInstances",
+          "Init.Sym",
+          "Init.While",
+          "Init.Syntax",
+          "Init.Internal",
+          "Init.Try",
+          "Init.Try",
+          "Init.BinderNameHint",
+          "Init.Task",
+          "Init.MethodSpecsSimp",
+          "Init.LawfulBEqTactics",
+          "Init.LetFun"
+        ],
+        "isModule": true,
+        "module": "Init",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Init.olean",
+        "tooling_route_only": true,
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Init.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Init.olean",
+          "bytes": 5632,
+          "sha256": "84ffd94782b2f2f65408dee401a4332bfa7c3274abc7b1040cea7d7a307314f5"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Lean.Data",
+          "Lean.Compiler",
+          "Lean.Environment",
+          "Lean.Modifiers",
+          "Lean.ProjFns",
+          "Lean.Runtime",
+          "Lean.ResolveName",
+          "Lean.Attributes",
+          "Lean.Parser",
+          "Lean.ReducibilityAttrs",
+          "Lean.Elab",
+          "Lean.Class",
+          "Lean.LocalContext",
+          "Lean.MetavarContext",
+          "Lean.AuxRecursor",
+          "Lean.Meta",
+          "Lean.Util",
+          "Lean.Structure",
+          "Lean.PrettyPrinter",
+          "Lean.CoreM",
+          "Lean.ReservedNameAction",
+          "Lean.InternalExceptionId",
+          "Lean.Server",
+          "Lean.ScopedEnvExtension",
+          "Lean.DocString",
+          "Lean.DeclarationRange",
+          "Lean.LoadDynlib",
+          "Lean.Widget",
+          "Lean.Log",
+          "Lean.Linter",
+          "Lean.SubExpr",
+          "Lean.LabelAttribute",
+          "Lean.AutoDecl",
+          "Lean.AddDecl",
+          "Lean.Replay",
+          "Lean.PrivateName",
+          "Lean.LibrarySuggestions",
+          "Lean.Namespace",
+          "Lean.EnvExtension",
+          "Lean.ErrorExplanation",
+          "Lean.DefEqAttrib",
+          "Lean.Shell",
+          "Lean.ExtraModUses",
+          "Lean.OriginalConstKind",
+          "Lean.PostprocessTraces"
+        ],
+        "isModule": true,
+        "module": "Lean",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean.olean",
+        "tooling_route_only": true,
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean.olean",
+          "bytes": 5960,
+          "sha256": "33890de9576dd549fbf7156dc134fbb2f5f95aada57eabfc95bb4415cad254a1"
+        }
+      },
+      {
+        "imports": [
+          "Lean.Util.RecDepth",
+          "Lean.ResolveName",
+          "Lean.Language.Basic",
+          "Init.While",
+          "Lean.Compiler.NoncomputableAttr"
+        ],
+        "isModule": true,
+        "module": "Lean.CoreM",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/CoreM.olean",
+        "tooling_route_only": true,
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/CoreM.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/CoreM.olean",
+          "bytes": 742120,
+          "sha256": "3b4d9f4468f1e9b29da45dfab69dbfa48a6d00a78430b5c503f2c23b86a19209"
+        }
+      },
+      {
+        "imports": [
+          "Lean.CoreM",
+          "Lean.AddDecl",
+          "Lean.Util.FoldConsts"
+        ],
+        "isModule": true,
+        "module": "Lean.Replay",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Replay.olean",
+        "tooling_route_only": true,
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Replay.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Replay.olean",
+          "bytes": 66104,
+          "sha256": "e9e293533250653bd938f32f8c30b8936cdd354d10f0157577cead18f1a3d602"
+        }
+      },
+      {
+        "imports": [
+          "Lean.MonadEnv"
+        ],
+        "isModule": true,
+        "module": "Lean.Util.CollectAxioms",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Util/CollectAxioms.olean",
+        "tooling_route_only": true,
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Lean/Util/CollectAxioms.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+          "bytes": 39272,
+          "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.Prefix64MiddleClosure02",
+          "Ordinary69.RescaledSifted",
+          "Ordinary69.SquareAssembly",
+          "Section4.StrategyResults"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.Cell69SourceClosure02",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+            "bytes": 426792,
+            "sha256": "f1ba198932efea5a073627a0a60541a34a4a074c07cf97ee2b12e8fdd136caae"
+          },
+          "frozen_output": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-05.json",
+            "bytes": 2592,
+            "sha256": "4552cb3d1745bdd7e5ca29d692eda200afc8090cd314f1f7c811d10c08711e04"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Cell69SourceClosure02.olean",
+          "bytes": 426792,
+          "sha256": "f1ba198932efea5a073627a0a60541a34a4a074c07cf97ee2b12e8fdd136caae"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.Prefix64Level3_000",
+          "Ordinary69.Prefix64Window"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.Prefix64ActualWindow",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+            "bytes": 16656,
+            "sha256": "a4d116c64e27b81b6b196cb6f1ef20be41e8038a947ebb9195cb9aa38c338d72"
+          },
+          "frozen_output": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/OUTPUT-01.json",
+            "bytes": 2545,
+            "sha256": "7f225496a7135cf9debf0245cd0d5f6859d1049c32ff41222ae9de12b465e3ad"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64ActualWindow.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-runtime08/runs/closure01/view/Ordinary69/Prefix64ActualWindow.olean",
+          "bytes": 16656,
+          "sha256": "a4d116c64e27b81b6b196cb6f1ef20be41e8038a947ebb9195cb9aa38c338d72"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.BinAssemblySafe",
+          "Ordinary69.Prefix64Level2_000",
+          "Ordinary69.Prefix64Level2_001"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.Prefix64Level3_000",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Level3_000.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/source-tail141-277-dot3-01/recovery-levels14-01/units/Prefix64Level3_000/main/Prefix64Level3_000/lib/Ordinary69/Prefix64Level3_000.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/source-tail141-277-dot3-01/recovery-levels14-01/units/Prefix64Level3_000/main/Prefix64Level3_000/lib/Ordinary69/Prefix64Level3_000.olean",
+            "bytes": 122368,
+            "sha256": "08d8bff3ae5c43bd5af1c340833ec2873604f8ca8bd9bd4aeeb2ed4bbfcc736d"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/source-tail141-277-dot3-01/recovery-levels14-01/units/Prefix64Level3_000/reports/Prefix64Level3_000-ACCEPTED.json",
+            "bytes": 9545708,
+            "sha256": "63d48e5740ee438594b1b588dce19e1e711beb96676c32a07909647d422f7d0f"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Level3_000.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-two-cells17-31/source-tail141-277-dot3-01/recovery-levels14-01/units/Prefix64Level3_000/main/Prefix64Level3_000/lib/Ordinary69/Prefix64Level3_000.olean",
+          "bytes": 122368,
+          "sha256": "08d8bff3ae5c43bd5af1c340833ec2873604f8ca8bd9bd4aeeb2ed4bbfcc736d"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.Prefix64ActualWindow",
+          "Tail65Structural06Main"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.Prefix64MiddleClosure02",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+            "bytes": 41488,
+            "sha256": "ecea7f9869516947ffe9c312792cf5ef0e6e672cc8cd1499904f0bc99bb28c0e"
+          },
+          "frozen_output": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/OUTPUT-03.json",
+            "bytes": 2609,
+            "sha256": "8336ee345881266c31f6f7c62af026017bdf51d9bf3d0348bc53a550ef147105"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair09/runs/continuation01/view/Ordinary69/Prefix64MiddleClosure02.olean",
+          "bytes": 41488,
+          "sha256": "ecea7f9869516947ffe9c312792cf5ef0e6e672cc8cd1499904f0bc99bb28c0e"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.PrimePsi",
+          "Ordinary69EndpointBounds"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.Prefix64Window",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Window.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-build02/lib/Ordinary69/Prefix64Window.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-build02/lib/Ordinary69/Prefix64Window.olean",
+            "bytes": 193880,
+            "sha256": "dfc31f81aa30eaf26fd8b8597d3ab7fa829208cab3f2587848320679ad53497b"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-upgrade02/reports/ACCEPTED.json",
+            "bytes": 93802,
+            "sha256": "bc932a7e22c2964ecd17eaad79b373dc90e0dc65a2b89159137d87e9832bea14"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/Prefix64Window.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-build02/lib/Ordinary69/Prefix64Window.olean",
+          "bytes": 193880,
+          "sha256": "dfc31f81aa30eaf26fd8b8597d3ab7fa829208cab3f2587848320679ad53497b"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Ordinary69.Head13Sifted",
+          "Ordinary69.Scale"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.RescaledSifted",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/RescaledSifted.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-sifted24/attempt01/lib/Ordinary69/RescaledSifted.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-sifted24/attempt01/lib/Ordinary69/RescaledSifted.olean",
+            "bytes": 384344,
+            "sha256": "3c11e1e23fcc855d01cf896f6afa0d59857d397e0706a241c3c97adee3ea87cb"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-sifted24/exact-upgrade08/run/reports/RECEIPT.json",
+            "bytes": 8265,
+            "sha256": "3258249db13fc4c66369e1ddbe9d9636528f6fbb199172827b7f3fadfda053db"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/RescaledSifted.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-sifted24/attempt01/lib/Ordinary69/RescaledSifted.olean",
+          "bytes": 384344,
+          "sha256": "3c11e1e23fcc855d01cf896f6afa0d59857d397e0706a241c3c97adee3ea87cb"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Section4.OrdinaryLowerParametric",
+          "Ordinary69.ActualPrimeRange",
+          "Ordinary69.Tail",
+          "Ordinary69.CompleteBinSum",
+          "Ordinary69.BinNormalization"
+        ],
+        "isModule": false,
+        "module": "Ordinary69.SquareAssembly",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/SquareAssembly.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/SquareAssembly.olean",
+            "bytes": 292888,
+            "sha256": "2c3403317bb85a2568ce77829b787e56befc4fc78cc21195a276a9bd01603408"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-closure-prep03/reports/remote-inputs-square01/reports/RECEIPT.json",
+            "bytes": 17685,
+            "sha256": "4c9f69b9abbc1bd6ee0567dd3493b8fe532723dbb0ba7a24c1e68fecdf3d2a5f"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Ordinary69/SquareAssembly.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-square-assembly56/attempts/Ordinary69.SquareAssembly/03/lib/Ordinary69/SquareAssembly.olean",
+          "bytes": 292888,
+          "sha256": "2c3403317bb85a2568ce77829b787e56befc4fc78cc21195a276a9bd01603408"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Section4.StrategyData"
+        ],
+        "isModule": false,
+        "module": "Section4.StrategyResults",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4/StrategyResults.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean",
+            "bytes": 31216,
+            "sha256": "8d6cebd183a987d5c66905b56631c949169b6b6d411aeac38ede363ba612b65b",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary1969-review01/attempt01/reports/ACCEPTED.json",
+            "bytes": 33986,
+            "sha256": "56affb18b7beb8a10b70572b490d54beb356c838450537e1b901e1d30f999211"
+          },
+          "authenticated_observation": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary1969-review01/attempt01/inputs/CURRENT03.json",
+            "bytes": 57764,
+            "sha256": "6df78127d511ec20e07fda0c772569e87357c314c20e2b6ccf5282733f8dad2e"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4/StrategyResults.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean",
+          "bytes": 31216,
+          "sha256": "8d6cebd183a987d5c66905b56631c949169b6b6d411aeac38ede363ba612b65b"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Main",
+          "ChenSections.GRHHypotheses"
+        ],
+        "isModule": false,
+        "module": "Section4Integration.CheckedGRH",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4Integration/CheckedGRH.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-formal14/lib/Section4Integration/CheckedGRH.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+            "bytes": 4976,
+            "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/window-exact-upgrade02/reports/ACCEPTED.json",
+            "bytes": 93802,
+            "sha256": "bc932a7e22c2964ecd17eaad79b373dc90e0dc65a2b89159137d87e9832bea14"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Section4Integration/CheckedGRH.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+          "bytes": 4976,
+          "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339"
+        }
+      },
+      {
+        "imports": [
+          "Init",
+          "Init",
+          "Tail65Structural06Block00",
+          "Tail65Structural06Block01",
+          "Tail65Structural06Block02",
+          "Tail65Structural06Block03",
+          "Tail65Structural06Block04",
+          "Tail65Structural06Block05",
+          "Tail65Structural06Block06",
+          "Tail65Structural06Block07",
+          "Tail65Structural06Block08",
+          "Tail65Structural06Block09",
+          "Tail65Structural06Block10",
+          "Tail65Structural06Block11",
+          "Tail65Structural06Block12",
+          "Tail65Structural06Block13",
+          "Tail65Structural06Block14",
+          "Tail65Structural06Block15",
+          "Tail65Structural06Block16",
+          "Tail65Structural06Block17",
+          "Tail65Structural06Block18",
+          "Tail65Structural06Block19",
+          "Tail65Structural06Block20",
+          "Tail65Structural06Block21",
+          "Tail65Structural06Block22",
+          "Tail65Structural06Block23",
+          "Tail65Structural06Block24",
+          "Tail65Structural06Block25",
+          "EndpointThetaActual",
+          "Ordinary69EndpointBounds"
+        ],
+        "isModule": false,
+        "module": "Tail65Structural06Main",
+        "olean": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Tail65Structural06Main.olean",
+        "accepted_binding": {
+          "pin": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-hybrid-tail65/structural06/attempts/Tail65Structural06Main/01/lib/Tail65Structural06Main.olean",
+            "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-hybrid-tail65/structural06/attempts/Tail65Structural06Main/01/lib/Tail65Structural06Main.olean",
+            "bytes": 702216,
+            "sha256": "1115b2875cc9ced016538a7e2de0cc263df0b86615d53e3e41a6bfe5065ce832"
+          },
+          "accepted_receipt": {
+            "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-hybrid-tail65/structural-audit-recovery09/reports/RECEIPT.json",
+            "bytes": 11560,
+            "sha256": "789145e93140166c6f6400fdebc68c71221981749d370e8184b8910ebdf4a94a"
+          }
+        },
+        "current": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/view/Tail65Structural06Main.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-hybrid-tail65/structural06/attempts/Tail65Structural06Main/01/lib/Tail65Structural06Main.olean",
+          "bytes": 702216,
+          "sha256": "1115b2875cc9ced016538a7e2de0cc263df0b86615d53e3e41a6bfe5065ce832"
+        }
+      }
+    ],
+    "producer_result": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/inputs/RESULT.json",
+      "bytes": 23047,
+      "sha256": "aa0bb7d062afc98bc87c1ed1934e074486090f346dac7552ea700c52ad619d7b"
+    },
+    "producer_gate": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/inputs/MAIN-FINAL16-GATE.json",
+      "bytes": 22089,
+      "sha256": "82d283ea042ad497af36b9c17ee21e69da57b64f5bb5c9dab53b4758ad591466"
+    },
+    "tests": {
+      "status": "PASS",
+      "positive_tests": 1,
+      "negative_tests": 12,
+      "negative_cases": [
+        "six_fields",
+        "budget",
+        "exit",
+        "replay_marker",
+        "pure_contamination",
+        "private_route",
+        "legacy",
+        "new_axiom",
+        "missing_canonical",
+        "extra_premise",
+        "wrong_parent",
+        "missing_final"
+      ]
+    },
+    "verifier": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-final16-review01/scripts/review.py",
+      "bytes": 19156,
+      "sha256": "757b6c67a1a55da00e4e2c47608e790aa70a2014a72f16685f23dfdc9077321c"
+    },
+    "resource": {
+      "AS_DATA_GiB": 1,
+      "nice": 10,
+      "named_prepaid": true,
+      "admission_own_GiB": 1,
+      "memory": [
+        {
+          "time": 1796625409.930996,
+          "floor": 274877906944,
+          "MemTotal": 1352272199680,
+          "MemAvailable": 964598996992
+        },
+        {
+          "time": 1796625410.0287178,
+          "floor": 274877906944,
+          "MemTotal": 1352272199680,
+          "MemAvailable": 964469264384
+        }
+      ]
+    },
+    "coverage_delta": {
+      "ordinary": [
+        69
+      ],
+      "triples": [],
+      "two_sided": [],
+      "unified": [],
+      "complete_cells": 0
+    },
+    "limitations": [
+      "No new parent dependency-tree traversal or parent replay; named previously accepted direct parents reused.",
+      "Producer64GiB AS/DATA48GiB heap; reviewer1GiB. Not16GiB historical execution.",
+      "Sampled native runtime only; continuous_native_closure_verified=false. Terminal /proc/io PermissionError and sampling gaps preserved, wait4 exit0 authenticated.",
+      "Final verifier is a no-output meta inspection with explicit runtime/input-identity trust boundary, not a ninth kernel replay.",
+      "SOURCE_ONLY comments/contracts are historical; later fixed source pins and actual stage receipts determine execution status.",
+      "Earlier failed stage09 and snapshot01–05 remain unmodified."
+    ],
+    "preserved_failed_stage09": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-prefix64/final-repair14/runs/continuation01/logs/stage09-final-nooutput.process.json",
+      "bytes": 5046,
+      "sha256": "324e433ddfd84e1e8d40195e8e9e2eb6957949df5a5effd0ca76ba0e4dc09ec1"
+    },
+    "producer_resource_samples": [
+      {
+        "pid": 882226,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1121066483712,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false,
+        "terminal_proc_sample_race": {
+          "path": "/proc/882226/io",
+          "error_type": "PermissionError",
+          "errno": 13,
+          "error_filename": "/proc/882226/io",
+          "started": "2026-12-07T01:36:16.962259+00:00",
+          "started_command_seconds": 8.923076575156301,
+          "max_recheck_seconds": 10.0,
+          "wait4_polls": 11,
+          "exit_observed": 0,
+          "outcome": "WAIT4_EXIT_OBSERVED",
+          "sampling_suspended": true,
+          "continuous_native_closure_verified": false,
+          "exit_observation_method": "wait4(WNOHANG)",
+          "ended": "2026-12-07T01:36:17.214599+00:00",
+          "elapsed_seconds": 0.25234461994841695,
+          "sampling_gaps": {
+            "io": {
+              "last_success_command_seconds": 8.515052654780447,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.6603685403242707
+            },
+            "maps": {
+              "last_success_command_seconds": 8.67265486298129,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.5027663321234286
+            }
+          },
+          "sampling_gap_end": "END_OF_TERMINAL_OBSERVATION_NOT_CONTINUOUS_MONITORING"
+        }
+      },
+      {
+        "pid": 956589,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1040743776256,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false
+      },
+      {
+        "pid": 1594643,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1093902770176,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false,
+        "terminal_proc_sample_race": {
+          "path": "/proc/1594643/io",
+          "error_type": "PermissionError",
+          "errno": 13,
+          "error_filename": "/proc/1594643/io",
+          "started": "2026-12-07T02:24:43.639420+00:00",
+          "started_command_seconds": 10.03294481197372,
+          "max_recheck_seconds": 10.0,
+          "wait4_polls": 34,
+          "exit_observed": 0,
+          "outcome": "WAIT4_EXIT_OBSERVED",
+          "sampling_suspended": true,
+          "continuous_native_closure_verified": false,
+          "exit_observation_method": "wait4(WNOHANG)",
+          "ended": "2026-12-07T02:24:44.472517+00:00",
+          "elapsed_seconds": 0.8331066071987152,
+          "sampling_gaps": {
+            "io": {
+              "last_success_command_seconds": 9.536812760867178,
+              "no_successful_sample": false,
+              "unobserved_seconds": 1.3292386583052576
+            },
+            "maps": {
+              "last_success_command_seconds": 9.782500265166163,
+              "no_successful_sample": false,
+              "unobserved_seconds": 1.0835511540062726
+            }
+          },
+          "sampling_gap_end": "END_OF_TERMINAL_OBSERVATION_NOT_CONTINUOUS_MONITORING"
+        }
+      },
+      {
+        "pid": 1650864,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1092526948352,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false
+      },
+      {
+        "pid": 1761905,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1060744552448,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false,
+        "terminal_proc_sample_race": {
+          "path": "/proc/1761905/io",
+          "error_type": "PermissionError",
+          "errno": 13,
+          "error_filename": "/proc/1761905/io",
+          "started": "2026-12-07T02:36:12.577451+00:00",
+          "started_command_seconds": 24.74452598579228,
+          "max_recheck_seconds": 10.0,
+          "wait4_polls": 25,
+          "exit_observed": 0,
+          "outcome": "WAIT4_EXIT_OBSERVED",
+          "sampling_suspended": true,
+          "continuous_native_closure_verified": false,
+          "exit_observation_method": "wait4(WNOHANG)",
+          "ended": "2026-12-07T02:36:13.183466+00:00",
+          "elapsed_seconds": 0.6060403939336538,
+          "sampling_gaps": {
+            "io": {
+              "last_success_command_seconds": 24.243228581734,
+              "no_successful_sample": false,
+              "unobserved_seconds": 1.1073377979919314
+            },
+            "maps": {
+              "last_success_command_seconds": 24.493813103064895,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.8567532766610384
+            }
+          },
+          "sampling_gap_end": "END_OF_TERMINAL_OBSERVATION_NOT_CONTINUOUS_MONITORING"
+        }
+      },
+      {
+        "pid": 1847469,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1116556775424,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false
+      },
+      {
+        "pid": 4068390,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1045703905280,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false,
+        "terminal_proc_sample_race": {
+          "path": "/proc/4068390/io",
+          "error_type": "PermissionError",
+          "errno": 13,
+          "error_filename": "/proc/4068390/io",
+          "started": "2026-12-07T05:06:57.188176+00:00",
+          "started_command_seconds": 111.21971075702459,
+          "max_recheck_seconds": 10.0,
+          "wait4_polls": 16,
+          "exit_observed": 0,
+          "outcome": "WAIT4_EXIT_OBSERVED",
+          "sampling_suspended": true,
+          "continuous_native_closure_verified": false,
+          "exit_observation_method": "wait4(WNOHANG)",
+          "ended": "2026-12-07T05:06:57.566898+00:00",
+          "elapsed_seconds": 0.3787570898421109,
+          "sampling_gaps": {
+            "io": {
+              "last_success_command_seconds": 110.83505126368254,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.7634165831841528
+            },
+            "maps": {
+              "last_success_command_seconds": 110.96915692090988,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.6293109259568155
+            }
+          },
+          "sampling_gap_end": "END_OF_TERMINAL_OBSERVATION_NOT_CONTINUOUS_MONITORING"
+        }
+      },
+      {
+        "pid": 4159847,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1057516392448,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false
+      },
+      {
+        "pid": 352907,
+        "own_GiB": 64,
+        "heap_MiB": 49152,
+        "minimum_available": 1020911165440,
+        "total_memory": 1352272199680,
+        "continuous_native_closure_verified": false,
+        "terminal_proc_sample_race": {
+          "path": "/proc/352907/io",
+          "error_type": "PermissionError",
+          "errno": 13,
+          "error_filename": "/proc/352907/io",
+          "started": "2026-12-07T05:39:50.535988+00:00",
+          "started_command_seconds": 143.7892243657261,
+          "max_recheck_seconds": 10.0,
+          "wait4_polls": 22,
+          "exit_observed": 0,
+          "outcome": "WAIT4_EXIT_OBSERVED",
+          "sampling_suspended": true,
+          "continuous_native_closure_verified": false,
+          "exit_observation_method": "wait4(WNOHANG)",
+          "ended": "2026-12-07T05:39:51.065366+00:00",
+          "elapsed_seconds": 0.5294034392572939,
+          "sampling_gaps": {
+            "io": {
+              "last_success_command_seconds": 143.26421102695167,
+              "no_successful_sample": false,
+              "unobserved_seconds": 1.0544167780317366
+            },
+            "maps": {
+              "last_success_command_seconds": 143.5384785537608,
+              "no_successful_sample": false,
+              "unobserved_seconds": 0.7801492512226105
+            }
+          },
+          "sampling_gap_end": "END_OF_TERMINAL_OBSERVATION_NOT_CONTINUOUS_MONITORING"
+        }
+      }
+    ],
+    "section4_complete": false,
+    "global_gap": "OPEN",
+    "Drive": "NOT_STARTED",
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "objects_downloaded": 0
+  }
+}

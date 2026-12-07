@@ -1,0 +1,210 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "197534ea6c585bacddf385419c42af610921c6980a5d9a7a5d2d1d5b5aa49658",
+  "original_bytes": 7492,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_PAID_LEAF_ASSEMBLY_NOT_PRINCIPAL_BUDGET",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v32-20261205T161414517349Z/herschel-new-components-review/accepted-q3g0-leaves01/reports/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "accepted-q3g0-leaves-controller-new-only-v1",
+    "status": "PASS_NEW_ONLY_PAID_LEAF_ASSEMBLY_NOT_PRINCIPAL_BUDGET",
+    "verified_at_utc": "2026-12-05T16:10:16.236370+00:00",
+    "source_receipt_sha256": "aac0e9f7299b4a940666d1809cff3b3a65f6ec4ec9dcca6a90d7ca2d1bd3ddfb",
+    "source_manifest_sha256": "d79da8976573d24860ea239ecadfb1a1cdf7f09ba26bfb2c0b8797189c248dcd",
+    "source_receipt_local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/accepted-q3g0-leaves01-small01/reports/PASS.json",
+    "source_receipt_remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/accepted-q3g0-leaves01/reports/PASS.json",
+    "first_three_cv_sha256": "0725a7840fc25526da2c82698d97571a32dfc7bbac0e9f8851f919d7937187f6",
+    "counts": {
+      "modules": 3,
+      "existing_compile_stages": 3,
+      "existing_independent_replay_stages": 3,
+      "existing_final_verifier_stages": 1,
+      "owned_declarations": 34,
+      "private_declarations": 0,
+      "public_apis": 15,
+      "package_files": 40,
+      "external_direct_import_modules": 11,
+      "direct_import_companions": 3,
+      "frozen_parent_receipts": 12,
+      "current_unique_paths_checked_twice": 137,
+      "current_bytes_per_pass": 4990631
+    },
+    "existing_raw_closure": {
+      "declarations": 45746,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_grh_count": 0,
+      "checked_grh_reachable": []
+    },
+    "before_after_identities_equal": true,
+    "new_lean_invocations": 0,
+    "new_independent_replays": 0,
+    "parent_target_tree_rescans": 0,
+    "complete_new_cells": 0,
+    "principal_budget_discharged": false,
+    "mathematical_contracts": {
+      "source_index": 1,
+      "quarter": 3,
+      "group": 0,
+      "paid_qbins": [
+        4,
+        6,
+        8,
+        11,
+        13,
+        16,
+        20,
+        22,
+        23,
+        24,
+        25,
+        27
+      ],
+      "log_interval": [
+        "1383/32",
+        "173/4"
+      ],
+      "same_d": true,
+      "hd": "d = true ↔ 67 ∣ N",
+      "hb": "log (N : ℝ) ≤ 173/4",
+      "paid_case_true_false": [
+        "236742539172362225589586802750500020445255342289267881001/7763810918291764050721625507450887612152099609375000000000",
+        "455266061628516672162161085724666860756752782270998570217331/13351166842489070245890955330979709730364227294921875000000000"
+      ],
+      "unchanged_allowance": "222259034526633/1250000000000000",
+      "unpaid_allowance_true_false": [
+        "18299506495762005266113005594641291051882322409476821325859/124220974692668224811546008119214201794433593750000000000000",
+        "30698686402303617484386705598069228302656641578469439273007079/213618669479825123934255285295675355685827636718750000000000000"
+      ],
+      "unpaid_allowance_is_proven_bound": false,
+      "remaining_formal_slots": {
+        "group0": 100,
+        "groups1_to4": 448,
+        "total": 548,
+        "includes_zero_slots": true
+      },
+      "full_principal_link": "An actualTotal paid-plus-remainder assembly. The inherited principal≤actualTotal API additionally requires real hc, hN, ha, hb for quarter3.",
+      "numeric_leaf_recomputed": false,
+      "parent_table_reevaluated": false,
+      "complete_new_cells": 0,
+      "principal_budget_discharged": false
+    },
+    "supplied_validator_result": {
+      "status": "PINNED_PACKAGE_AND_RECORDED_EVIDENCE_MATCH",
+      "files": 40,
+      "receipt_sha256": "aac0e9f7299b4a940666d1809cff3b3a65f6ec4ec9dcca6a90d7ca2d1bd3ddfb",
+      "manifest_sha256": "d79da8976573d24860ea239ecadfb1a1cdf7f09ba26bfb2c0b8797189c248dcd",
+      "owned_modules": 3,
+      "owned_declarations": 34,
+      "stages": 7,
+      "reused_successful_compiles": 0,
+      "public_theorems": [
+        "TripleRun1AcceptedQ3G0Leaves435.soc011_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc013_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc016_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc020_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc022_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc023_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc024_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc025_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.soc027_term_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.paidActual_eq",
+        "TripleRun1AcceptedQ3G0Leaves435.paid_terms_le_case",
+        "TripleRun1AcceptedQ3G0Leaves435.actualTotal_split",
+        "TripleRun1AcceptedQ3G0Leaves435.actualTotal_le_paid_remainder",
+        "TripleRun1AcceptedQ3G0Leaves435.paidCase_true_exact",
+        "TripleRun1AcceptedQ3G0Leaves435.paidCase_false_exact"
+      ],
+      "not_a_new_kernel_replay": true,
+      "original_target_met": false
+    },
+    "tests": {
+      "status": "PASS",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "verifier_sha256": "f66bb17000335f2a0179b25019482c327732c66532a2fb1816e7aec344a038d1",
+      "test_code_sha256": "87bec2c7354b78d0552b69cd96578c5c68b7d5d592e0b5dde047fe416a8d93b7",
+      "new_lean_invocations": 0,
+      "new_independent_replays": 0
+    },
+    "unanchored_export_provenance_only": [
+      "provenance/package_incremental02.py",
+      "provenance/verify_small_package02.py"
+    ],
+    "scope": "New assembly sources, original compile/replay/raw-owned audit and current new objects/direct imports. Frozen parent receipts reused without parent replays or recursive target scans.",
+    "supporting_reports": {
+      "API-CONTRACTS.json": {
+        "sha256": "df9ede429d3d4f74daacb865cc3e19d4d79d311213ec3ea2b29923055d44bf36",
+        "bytes": 19646
+      },
+      "STAGE-EVIDENCE.json": {
+        "sha256": "b727dbe229a5903ed09790a7fa691e912bab2bb78a42721e4da0704f01c7b68f",
+        "bytes": 7020
+      },
+      "DIRECT-IMPORTS.json": {
+        "sha256": "d309e8c5c7cb6abead95f722b2c447ffe876a09fcd15ba506d912b71967ee3f5",
+        "bytes": 32333
+      },
+      "CURRENT-IDENTITIES.json": {
+        "sha256": "34afb34ff758fb8498810fa33c35f22c0de2f4f1712c792ce78a50f3e6a50152",
+        "bytes": 80950
+      },
+      "controller.resource.json": {
+        "sha256": "a4977093047e64fd118dfe0b07c9e6d2e3a37fea63f1a0620e603b23f483e902",
+        "bytes": 854
+      },
+      "TESTS.json": {
+        "sha256": "b83e84c93aebd354fd6c26b8acc88c055dc983d74af66d22b73b72e659be97ac",
+        "bytes": 310
+      },
+      "TESTS.log": {
+        "sha256": "e508f391f2b94bfe337767a0b5cced82e04596911f6292c3dd5a99c19d96b768",
+        "bytes": 2917
+      },
+      "tests.resource.json": {
+        "sha256": "17ef06f53543ed4bb9b982dfa18f7d87c4a3631ca13f424e51a7459f516ca38f",
+        "bytes": 852
+      }
+    },
+    "controller_resources": {
+      "hostname": "ZhangLabCQMU-3",
+      "pid": 640209,
+      "started_unix": 1796487015.9455736,
+      "ended_unix": 1796487016.2366498,
+      "elapsed_seconds": 0.2910764217376709,
+      "cpus": [
+        124,
+        125
+      ],
+      "nice": 10,
+      "AS_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "DATA_bytes": [
+        4294967296,
+        4294967296
+      ],
+      "startup": {
+        "available_kib": 1197575416,
+        "total_kib": 1320578320
+      },
+      "startup_minimum_kib": 335544320,
+      "runtime_minimum_kib": 268435456,
+      "observed_minimum_available_kib": 1197068652,
+      "samples": 589,
+      "peak_self_rss_kib": 21504,
+      "startup_conflicts": [],
+      "lock": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/accepted-q3g0-leaves01/lane124-125.lock",
+      "status": "PASS",
+      "error": null,
+      "new_lean_invocations": 0,
+      "new_kernel_replays": 0
+    }
+  }
+}

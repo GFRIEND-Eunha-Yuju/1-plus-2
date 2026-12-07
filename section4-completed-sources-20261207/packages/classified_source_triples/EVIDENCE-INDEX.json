@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/classified_source_triples/evidence/a8d1c10350d248a6-LOCAL-VERIFICATION.json",
+    "original_sha256": "a8d1c10350d248a6bedacbbb4f21eb9642c3becad657efe353232c14ca1b4bcf",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/classified_source_triples/evidence/038b9971a6b6eed5-RECEIPT.json",
+    "original_sha256": "038b9971a6b6eed565ab6e09369105cd02533ff926699ff80140a3f9d7269b2c",
+    "original_role": "receipt"
+  }
+]

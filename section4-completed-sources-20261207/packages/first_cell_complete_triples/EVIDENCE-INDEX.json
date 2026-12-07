@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/first_cell_complete_triples/evidence/29eaef15409a078f-LOCAL-VERIFICATION.json",
+    "original_sha256": "29eaef15409a078f1258862da48f1fea3fdf91b1e6789393280668ea3c7bccbd",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/first_cell_complete_triples/evidence/19cdba26fd6015b8-RECEIPT.json",
+    "original_sha256": "19cdba26fd6015b810ecc30dae69c20a99c75cfc58ef8b66c3e36ef0fcd64f0c",
+    "original_role": "receipt"
+  }
+]

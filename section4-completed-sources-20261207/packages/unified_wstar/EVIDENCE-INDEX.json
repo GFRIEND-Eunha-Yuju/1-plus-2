@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/unified_wstar/evidence/41fe3af10ed812fe-LOCAL-VERIFICATION.json",
+    "original_sha256": "41fe3af10ed812fea9067bb1f12738ca60d9f6ea4aeb3954ca7dcb14643728f7",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/unified_wstar/evidence/99612256d5ed65f2-FROZEN-RECEIPT.json",
+    "original_sha256": "99612256d5ed65f223dd60862b935572b3154663cb54b3ef7b1c259dc391cb80",
+    "original_role": "receipt"
+  }
+]

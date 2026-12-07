@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/source_weight_double_ramp/evidence/e51b7ddbcff88ae9-LOCAL-VERIFICATION.json",
+    "original_sha256": "e51b7ddbcff88ae93d70c6d77948caa1c79a1077329a387179e6eca407bf31f9",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/source_weight_double_ramp/evidence/64b6d9dad1bd1c11-RECEIPT.json",
+    "original_sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1",
+    "original_role": "receipt"
+  }
+]

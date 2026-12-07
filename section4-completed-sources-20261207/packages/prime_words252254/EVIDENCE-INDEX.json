@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/prime_words252254/evidence/935be5868f5903e5-LOCAL-VERIFICATION.json",
+    "original_sha256": "935be5868f5903e50a57296085c553bec727a5264ce8f5fa3f2953268e9e85ae",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/prime_words252254/evidence/eff7ecfaf1eb6fd0-verification.json",
+    "original_sha256": "eff7ecfaf1eb6fd076c2cd5287199cba9fe46748c4b2b2bb69ad153430a65824",
+    "original_role": "receipt"
+  }
+]

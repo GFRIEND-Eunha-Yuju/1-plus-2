@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "7e93b6f0681923f908e8642e38d1a1dbcf8602e959b937aea421310479b51281",
+  "original_bytes": 776,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/six-moment-unbounded/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.SixMomentUnbounded",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/six-moment-unbounded/attempt01",
+    "receipt_sha256": "59ce7cbc11fa57f4b4f33233544793e7c5bc98f87c879cfdb6a62b2ecc5cfa90",
+    "files_fetched": 25,
+    "bytes_fetched": 44705,
+    "sources_verified": 12,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.SixMomentUnbounded",
+        "32"
+      ],
+      [
+        "AuditSixMomentUnbounded",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c8285a5c194c76755f616e5376d7e2937e638416f8710d1eb364a889b4ab7086",
+  "original_bytes": 6768,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/numeric-source-bridge/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.NumericSourceBridge",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/numeric-source-bridge/attempt01",
+    "checked_at": "2026-12-04T21:03:02.462488+00:00",
+    "stages": [
+      {
+        "name": "compile-OrdinarySourceParameters",
+        "exit": 0,
+        "log": "logs/compile-OrdinarySourceParameters.log",
+        "log_sha256": "c49866e74f75c1840de4a7b3bf869e2ba8a8f1b874891d685a48b5f0c5e06d8f"
+      },
+      {
+        "name": "compile-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-ParametricSourceTriples.log",
+        "log_sha256": "2e0e1f227bc13dcef3f865c7ffd539ff5e11f77c653073158b1c7051a1812ae4"
+      },
+      {
+        "name": "compile-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-CubicSourceTriples.log",
+        "log_sha256": "9cb95584ccbfa1d23c91863732bb1839a8f032c521923fcbdc4566c85776b894"
+      },
+      {
+        "name": "compile-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-ClassifiedSourceTriples.log",
+        "log_sha256": "6fa8a2fc0943cbe7b5bd1a7d4696c0dba2ef21628f2348145707bf4e9b239b8f"
+      },
+      {
+        "name": "compile-PaperNormalizedAssembly",
+        "exit": 0,
+        "log": "logs/compile-PaperNormalizedAssembly.log",
+        "log_sha256": "2748b68a067f273612bfab96fedd06fbea86ecff25a7bf14507e3593b720fcc9"
+      },
+      {
+        "name": "compile-PaperSignedSmoothing",
+        "exit": 0,
+        "log": "logs/compile-PaperSignedSmoothing.log",
+        "log_sha256": "9e040ed6df3c52d7c61919544c7d8d8fedfffee82d50303fd9e8cf565a120a4b"
+      },
+      {
+        "name": "compile-NumericSourceBridge",
+        "exit": 0,
+        "log": "logs/compile-NumericSourceBridge.log",
+        "log_sha256": "f51dbd6763328efdc531df94d422b5c340ee03eb2b7d0a4bdcc6cdca20d1dad7"
+      },
+      {
+        "name": "audit-NumericSourceBridge",
+        "exit": 0,
+        "log": "logs/audit-NumericSourceBridge.log",
+        "log_sha256": "52ca3d3cef22e65b53d5c4d2d5163b2ed97a8006dbb6d0bc36fba66eabc6e8b2"
+      },
+      {
+        "name": "replay-OrdinarySourceParameters",
+        "exit": 0,
+        "log": "logs/replay-OrdinarySourceParameters.log",
+        "log_sha256": "6c20a46a728598db71e292d989276920a256ebfb29555d56151cdfd98ee5422c"
+      },
+      {
+        "name": "replay-ParametricSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-ParametricSourceTriples.log",
+        "log_sha256": "9afcb9603c2ab888125a6f822c7e0c2df558fecf4ad04f0bdf12711ce93629d7"
+      },
+      {
+        "name": "replay-CubicSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-CubicSourceTriples.log",
+        "log_sha256": "bdb859385c8af855f7027884670782dd3d9264b2f3499e592e80ca27f36fd391"
+      },
+      {
+        "name": "replay-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-ClassifiedSourceTriples.log",
+        "log_sha256": "669fb60d019e16ded87890a6b2d9581eef83e8ca9cd7766bd935ca26dc1da560"
+      },
+      {
+        "name": "replay-PaperNormalizedAssembly",
+        "exit": 0,
+        "log": "logs/replay-PaperNormalizedAssembly.log",
+        "log_sha256": "883166cdaf34c5ef1c75b7efd63767b89b55adc34c203fa26210186039b61941"
+      },
+      {
+        "name": "replay-PaperSignedSmoothing",
+        "exit": 0,
+        "log": "logs/replay-PaperSignedSmoothing.log",
+        "log_sha256": "6c66391b232054df340f1c6f63b4d1b9bee237f50e24312ac893a4e7c8571d1e"
+      },
+      {
+        "name": "replay-NumericSourceBridge",
+        "exit": 0,
+        "log": "logs/replay-NumericSourceBridge.log",
+        "log_sha256": "2513bce911855f0a042a0d7fd516ec863284e5233b2155c7f4d05193f5747985"
+      },
+      {
+        "name": "replay-audit-NumericSourceBridge",
+        "exit": 0,
+        "log": "logs/replay-audit-NumericSourceBridge.log",
+        "log_sha256": "1a5207a65f93af4b4492e41944e1225d8ba9aa4837465e6b3e5efbe93a98efa9"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.OrdinarySourceParameters",
+        "51"
+      ],
+      [
+        "Section4Integration.ParametricSourceTriples",
+        "10"
+      ],
+      [
+        "Section4Integration.CubicSourceTriples",
+        "9"
+      ],
+      [
+        "Section4Integration.ClassifiedSourceTriples",
+        "78"
+      ],
+      [
+        "Section4Integration.PaperNormalizedAssembly",
+        "36"
+      ],
+      [
+        "Section4Integration.PaperSignedSmoothing",
+        "92"
+      ],
+      [
+        "Section4Integration.NumericSourceBridge",
+        "4"
+      ],
+      [
+        "AuditNumericSourceBridge",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 329161 dependency records stable",
+    "dependency_manifest_sha256": "a3eb75d7430a12db656c1026450c706a31e80b7382ab4b90ee884c4a1701758b",
+    "source_stability": "PASS",
+    "artifact_sha256": "50a8f4a6cb32c5968dc41b3fc56baf287c2422c54ca0d2b2724375e0c3a7bed3",
+    "replay_scope": "Each of seven recompiled modules and the audit replayed independently with replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "d76d048cb4eb82a64189f7e03622852e05be5feec50c2d343c3d22a5034f76ae",
+    "artifact_manifest_sha256": "1d99cebbb5b927b0952085b157acc4a2f62ac809144236cd630640e86a1b8ac3",
+    "parents_manifest_sha256": "aeb3a1947f3af449d43e8abebfca4aa92f1a9e2611f6c0ed61d33ee740bdd9ce",
+    "parent_file_sets_sha256": "3df323510316ab3871d26b93d55724077df4dd6e45e1800939ce9cc007731ee9",
+    "stage_manifest_sha256": "a3c575c836fdffd6162a91d7c9dc431b12ee6f3cc4d3c48df43466899d09cb4e",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "modules": [
+      "Section4Integration.OrdinarySourceParameters",
+      "Section4Integration.ParametricSourceTriples",
+      "Section4Integration.CubicSourceTriples",
+      "Section4Integration.ClassifiedSourceTriples",
+      "Section4Integration.PaperNormalizedAssembly",
+      "Section4Integration.PaperSignedSmoothing",
+      "Section4Integration.NumericSourceBridge"
+    ],
+    "source_rebase_only": true,
+    "known_diagnostics": {
+      "compile-OrdinarySourceParameters": [
+        "source/Section4Integration/OrdinarySourceParameters.lean:142:50: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead"
+      ],
+      "compile-ClassifiedSourceTriples": [
+        "source/Section4Integration/ClassifiedSourceTriples.lean:356:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead",
+        "source/Section4Integration/ClassifiedSourceTriples.lean:365:42: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead"
+      ]
+    },
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Six source-only bridges rebuilt unchanged against the exact numerical M2 parent; genuine double-ramp identities transported through the source normalization. Long-long remainder retained. No free numerical budget is discharged and no paper cell is added.",
+    "endpoint_source_cells": 0
+  }
+}

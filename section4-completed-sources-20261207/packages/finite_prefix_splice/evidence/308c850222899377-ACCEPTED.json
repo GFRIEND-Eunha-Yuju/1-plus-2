@@ -1,0 +1,310 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "308c85022289937731734f09eb76704da60d9611fe209c1f06e1764339e74154",
+  "original_bytes": 10883,
+  "original_role": "accepted_review",
+  "original_recorded_status": "PASS_NEW_ONLY_FINITE_PREFIX_SPLICE",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-prefix-splice-review01/reports/ACCEPTED.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_NEW_ONLY_FINITE_PREFIX_SPLICE",
+    "accepted": true,
+    "time_utc": "2026-12-07T06:46:02.836911+00:00",
+    "producer_result": {
+      "path": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/reports/RESULT-SPLICE01.json",
+      "sha256": "96dbbefdac6dd576e3bf5eae751a94857ed193ca5aaa9c79351bdfa905788293"
+    },
+    "producer_final": {
+      "path": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/FINAL.json",
+      "sha256": "de59a5978c796f30fc47c4d1ff4ccc36704bd4f36f6e5fe9589d6021f92893d2"
+    },
+    "contract": {
+      "roots": [
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo",
+        "Section4.FiniteImport.binaryGoldbachThrough_564394714112",
+        "Section4.FiniteImport.finiteChenThrough_564394714112"
+      ],
+      "expanded_type": "forall N:Nat, Even N -> 4 <= N -> N <= 564394714112 -> Section4.HasRepresentation N",
+      "free_hypotheses": [],
+      "closed_prefix": 564394714112,
+      "previous_closed_prefix": 564386325504,
+      "new_even_count": 4194304
+    },
+    "raw": {
+      "roots": [
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo",
+        "Section4.FiniteImport.binaryGoldbachThrough_564394714112",
+        "Section4.FiniteImport.finiteChenThrough_564394714112"
+      ],
+      "definitions": [
+        "Section4.BinaryGoldbachThrough",
+        "Section4.FiniteChenThrough",
+        "Section4.HasRepresentation",
+        "Section4.GoodComplement"
+      ],
+      "owned": [
+        "Section4.FiniteImport.binaryGoldbachThrough_564394714112",
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo._proof_2",
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo._proof_1",
+        "Section4.FiniteImport.finiteChenThrough_564394714112",
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo",
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo._proof_3"
+      ],
+      "types": 161401,
+      "values": 160819,
+      "constructors": 287,
+      "GRH": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "source_sha256": "ca53360b8959550879feb09571febbd68b47fc0afeff583325d5f2ea4b5be1cd",
+    "raw_source_sha256": "79036a2acfec01a49fd2979988a15be6f58d70d563f3286689711898907308e1",
+    "object_sha256": "32f5d41bdcdac92beaecccbfd47449d15e7b53a62515b040546be1e05f7422bc",
+    "stages": [
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "-o",
+          "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/lib/FinitePrefix435/ProductPrefix564394714112.olean",
+          "-i",
+          "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/lib/FinitePrefix435/ProductPrefix564394714112.ilean",
+          "FinitePrefix435/ProductPrefix564394714112.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/source",
+        "end": "2026-12-07T13:55:58.636985+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:55:58.743361+08:00",
+          "ids": [
+            3529806
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/logs/01-compile.log",
+        "log_sha256": "ea071986968bbbca974a72825bd63b517d33d26872da32ad983cbb4722c4a698",
+        "max_rss_kB": 4784952,
+        "max_sample_gap_seconds": 0.20181178580969572,
+        "memory_admission": {
+          "at": "2026-12-07T13:55:47.569696+08:00",
+          "available_bytes": 829148504064,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 497362280448,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 824955408384,
+        "name": "compile",
+        "pgid": 3529806,
+        "pid": 3529806,
+        "sampled_peaks_bytes": {
+          "VmData": 8745816064,
+          "VmHWM": 4887998464,
+          "VmRSS": 4887998464,
+          "VmSize": 9177350144
+        },
+        "seconds": 11.066181,
+        "sid": 3529806,
+        "stage": 1,
+        "start": "2026-12-07T13:55:47.570855+08:00",
+        "status": "PASS",
+        "system_seconds": 2.374094,
+        "user_seconds": 1.998905
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/leanchecker",
+          "-v",
+          "FinitePrefix435.ProductPrefix564394714112"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/source",
+        "end": "2026-12-07T13:56:13.856525+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:56:13.960578+08:00",
+          "ids": [
+            3530236
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/logs/02-replay.log",
+        "log_sha256": "1ead8ae84ec8481be6b9c65f7718623a6f6f7f5fd306c3ef5c76be2ca4c25b48",
+        "max_rss_kB": 4301844,
+        "max_sample_gap_seconds": 0.210366350132972,
+        "memory_admission": {
+          "at": "2026-12-07T13:56:02.371926+08:00",
+          "available_bytes": 949920804864,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 618134581248,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 942653992960,
+        "name": "replay",
+        "pgid": 3530236,
+        "pid": 3530236,
+        "sampled_peaks_bytes": {
+          "VmData": 8678092800,
+          "VmHWM": 4405088256,
+          "VmRSS": 4405088256,
+          "VmSize": 9055174656
+        },
+        "seconds": 11.48269,
+        "sid": 3530236,
+        "stage": 2,
+        "start": "2026-12-07T13:56:02.373884+08:00",
+        "status": "PASS",
+        "system_seconds": 9.308966,
+        "user_seconds": 1.9656699999999998
+      },
+      {
+        "command": [
+          "dot1://home/section4_zenodo_24603388_20261204/integration-upstream/toolchains/lean-4.35.0-linux/bin/lean",
+          "-j4",
+          "-M24576",
+          "--tstack=64000",
+          "-DElab.async=false",
+          "-DmaxRecDepth=60000",
+          "-DmaxHeartbeats=8000000",
+          "FinitePrefix435/ProductPrefix564394714112Raw.lean"
+        ],
+        "cwd": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/source",
+        "end": "2026-12-07T13:56:31.530086+08:00",
+        "exit_code": 0,
+        "failure": null,
+        "group_drain": {
+          "at": "2026-12-07T13:56:31.644918+08:00",
+          "ids": [
+            3530834
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "guard_failure": null,
+        "log": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/logs/03-raw.log",
+        "log_sha256": "f750a745a712327cf9d004353ed5bc18d40093a16971e9ecb69c877ccd81b818",
+        "max_rss_kB": 4807212,
+        "max_sample_gap_seconds": 0.20163647457957268,
+        "memory_admission": {
+          "at": "2026-12-07T13:56:17.648256+08:00",
+          "available_bytes": 933976010752,
+          "floor_denominator": 5,
+          "floor_numerator": 1622821642240,
+          "pass_guard": true,
+          "reservation_bytes": 331786223616,
+          "residual_bytes": 602189787136,
+          "total_bytes": 1622821642240
+        },
+        "minimum_MemAvailable_bytes": 900976431104,
+        "name": "raw",
+        "pgid": 3530834,
+        "pid": 3530834,
+        "sampled_peaks_bytes": {
+          "VmData": 8778776576,
+          "VmHWM": 4918513664,
+          "VmRSS": 4918513664,
+          "VmSize": 9177432064
+        },
+        "seconds": 13.879842,
+        "sid": 3530834,
+        "stage": 3,
+        "start": "2026-12-07T13:56:17.650304+08:00",
+        "status": "PASS",
+        "system_seconds": 1.710186,
+        "user_seconds": 12.151111
+      }
+    ],
+    "direct_routes": [
+      {
+        "path": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/lib/FinitePrefix435/ProductPrefix564386325504.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/product-prefix435/project/.lake/build/lib/lean/FinitePrefix435/ProductPrefix564386325504.olean",
+        "bytes": 69872,
+        "sha256": "4f968cab8aa961ff1859f3d9e8d8b3cef06d9e37b78cbf3b0bad68c957ad3a04"
+      },
+      {
+        "path": "dot1://home/results/finite-prefix-next01/prefix-splice-main01/run01/lib/FinitePrefix435/ProductNext564386325506.olean",
+        "resolved": "dot1://home/results/finite-prefix-next01/run04/lib/FinitePrefix435/ProductNext564386325506.olean",
+        "bytes": 23536,
+        "sha256": "635f08336d5ceb2a6b3f548627096a7cbb4a807267c8b9cef204516df4189fdf"
+      },
+      {
+        "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "resolved": "dot1://home/section4_zenodo_24603388_20261204/continuation-port435/checkpoints/port435-frozen29-20261204/project/.lake/build/lib/lean/Section4/FiniteCover.olean",
+        "bytes": 822272,
+        "sha256": "61acc3242c21697d957e059f29acde2837a82587076f585b60bc1aaeede25337"
+      }
+    ],
+    "current_identity_count": 76,
+    "prior_lowpilot_acceptance_sha256": "541ba0c9d9f93598ac1e0e9f1980ce23c8e5a5c2714acabfdfdd804d9235da97",
+    "history": [
+      "Old prefix and low pilot proofs reused read-only, no replay",
+      "Actual producer CPU48-51/j4/nice19/heap24GiB/AS-DATA32GiB/33GiB reservation retained",
+      "Previous run04 had only arithmetic/logical splice; this artifact supplies actual unconditional composed prefix theorem",
+      "Existing older donor historical caveats inherited, not upgraded"
+    ],
+    "tests": {
+      "positive": 1,
+      "negative": 14,
+      "rejected": [
+        "bound",
+        "root",
+        "parent_changed",
+        "source",
+        "raw_source",
+        "exit",
+        "replaytarget",
+        "own",
+        "GRH",
+        "axiom",
+        "drain",
+        "history",
+        "runtime",
+        "object"
+      ]
+    },
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "checkpoint_modified": false,
+    "global_gap": "OPEN",
+    "resources": {
+      "control_GiB": 1,
+      "future_Lean_GiB": 0,
+      "samples": [
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 952255315968
+        },
+        {
+          "MemTotal": 1622821642240,
+          "MemAvailable": 952244736000
+        }
+      ],
+      "no_old704_debit": true
+    },
+    "operations": {
+      "Lean_invocations": 0,
+      "replays": 0,
+      "inherited_tree_scans": 0,
+      "parent_manifest_reads": 0,
+      "object_downloads": 0
+    }
+  }
+}

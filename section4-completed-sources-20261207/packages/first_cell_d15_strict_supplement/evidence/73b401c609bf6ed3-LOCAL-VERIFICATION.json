@@ -1,0 +1,35 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "73b401c609bf6ed36c904b828ce5b6a326a4152ac99bd2fef76c3c8da63eb297",
+  "original_bytes": 1463,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/d15-joint-reconciled/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "receipt_sha256": "77b04c481d9ba5648b3b606859d36ea837c11c2becba3c81787f5268f3f63b0e",
+    "receipt_relative": "reports/SUPPLEMENT.json",
+    "recorded_at": "2026-12-05T00:18:26.877568+00:00",
+    "files_verified": 7,
+    "collected_files": {
+      "remote-identities.sha256": "18efaa377522f6db02b82e3654eaae5ba55b80b1e925a090d7ef766b65fc4667",
+      "source/InspectD15ImportedOwned435.lean": "5d43cfce695b187e399545f1e6e225a6c785e55c8352127b95a3757ea8828613",
+      "logs/replay.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "logs/compile.log": "dd68c13448d94d5c4c4054eb70ba9454a1207cfd21ed686f792c571ea5ebf8fa",
+      "logs/replay.log": "3a00adf5b9e484d35425fbf8cf0dee3645f1839da8292e8f9ae673dcedadc58f",
+      "logs/compile.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "reports/SUPPLEMENT.json": "77b04c481d9ba5648b3b606859d36ea837c11c2becba3c81787f5268f3f63b0e"
+    },
+    "ordinary_source_cells_added": 0,
+    "complete_paper_cells_added": 0,
+    "does_not_replay_proofs": true,
+    "scope": "Source/receipt/log transport and exact remote identities only; not a new proof replay.",
+    "legacy_verification": "local://section4-workspace/work/controller/d15-joint/accepted/LOCAL-VERIFICATION.json",
+    "legacy_verification_sha256": "6c0bef3caadd7194e1143407813d66a57baec6dbd007cf3c5f384881eb749ea5",
+    "strict_joint_subwindow_indices": [
+      15
+    ],
+    "source_cell_zero_based": 0
+  }
+}

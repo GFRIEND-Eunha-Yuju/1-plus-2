@@ -1,0 +1,37 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "935be5868f5903e50a57296085c553bec727a5264ce8f5fa3f2953268e9e85ae",
+  "original_bytes": 2610,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-tail1115/words-formal01/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "scope": "Verified compact transport evidence only, not a new kernel replay or closure replay.",
+    "receipt_sha256": "eff7ecfaf1eb6fd076c2cd5287199cba9fe46748c4b2b2bb69ad153430a65824",
+    "files_verified": {
+      "verification.json": "eff7ecfaf1eb6fd076c2cd5287199cba9fe46748c4b2b2bb69ad153430a65824",
+      "inputs.json": "21abd5efeffa62f6b158dec42b094f86b0aa35eae8721f504407d6bb7ac320ed",
+      "source/Section4/RunOneLateWord252.lean": "0fc1af6f777f9f301846ad37ea1b447466334f702f777a15005d7eb51fdf0dec",
+      "source/Section4/RunOneLateWord253.lean": "82dfb9e860882dc5f66315765c72af5e27eb5c926ff39732c04692c1e7981c0b",
+      "source/Section4/RunOneLateWord254.lean": "c0b68640c4edac8a66c7d9cf20bfede3e42ed47c7565f577e795be82eb3ea793",
+      "source/Section4/RunOneMoments252To254.lean": "8808be30c2e7371d94f2876f59d5f759920b9bc6995bfa630a1475b551f55021",
+      "source/AuditRunOneNewPrimeWords252254.lean": "bbf061711fe162ad79b6c2b5f10997aa7cbed890163c52a78ebda820dccc2c7a",
+      "source/InspectRunOneNewPrimeWords252254.lean": "ac2a820a0d16315057847d749a68bf8e785d79a5affd4bc40ab6232887e8116c",
+      "logs/main_compile-Section4.RunOneLateWord252-01.log": "4acd030f2ae38303b1a8f6134e8bb97b74f9aaaa966a3141f6b9b66d3f742f2a",
+      "logs/main_compile-Section4.RunOneLateWord253-01.log": "e71aed5fe7005e25c628184e51aa00ccbf7ad9e694b90ad0b12f7d4acee7660a",
+      "logs/main_compile-Section4.RunOneLateWord254-01.log": "cae18d912dbf4c2c05ddb5e0474e23e023733fdb9f4ecbe8f34cf087dbdb53be",
+      "logs/main_compile-Section4.RunOneMoments252To254-01.log": "2c2fb3f5df0ba15fed7e3e94eb672c0892e54832e76eac3447c20b8436675aa2",
+      "logs/audit_compile-AuditRunOneNewPrimeWords252254-01.log": "b5706c0797af577d30e79ca4f8148a17816975dd9a119251bb833cb24d607c77",
+      "logs/main_replay-Section4.RunOneLateWord252-01.log": "9d87804b90903d338896116a341654c768f1c229b4ef712886a4ab937b289abe",
+      "logs/main_replay-Section4.RunOneLateWord253-01.log": "6d39665267b42988360d61ec1916362c2a5ebf71345cc68780d1169cba5a2120",
+      "logs/main_replay-Section4.RunOneLateWord254-01.log": "ab30fad9b561e589b37e4b776e23aa02589ece3ae3106194ea1470106c0ce232",
+      "logs/main_replay-Section4.RunOneMoments252To254-01.log": "4273b0be30922f2ebd8a82444cf441c6896709b19b3399f0b1de9f1c315a20eb",
+      "logs/audit_replay-AuditRunOneNewPrimeWords252254-01.log": "bec16ca7aeffafc04d4cc60318d4078391616910cd777ad689da1131cc0f7780"
+    },
+    "source_cell_count": 0,
+    "remote_run": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/words-formal01/runs/20261205T005839.941258Z",
+    "bytes_fetched": 948537
+  }
+}

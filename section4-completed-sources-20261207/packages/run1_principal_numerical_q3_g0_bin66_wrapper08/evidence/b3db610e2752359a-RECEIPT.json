@@ -1,0 +1,122 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b3db610e2752359a4dab498e971e81403c296866e2d0cf9cbc8716e2db797bb1",
+  "original_bytes": 6409,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/bin066/reports/bin066/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "api_contract": {
+      "case_api": "TripleRun1ThinBin066Contribution435.case_normalized_retainedContribution_le",
+      "case_caps_true_false": [
+        "4338028175244365818766742333746089931/2655635355706323307228088378906250000000",
+        "47344649128351990358344865286354697381/29211988912769556379508972167968750000000"
+      ],
+      "column_upper": "1664114543895619185359/500000000000000000000000",
+      "complete_new_cells": 0,
+      "grid": [
+        112,
+        512
+      ],
+      "group": 0,
+      "hb": "log (N:ℝ) ≤ 173/4",
+      "hd": "d = true ↔ 67 ∣ N",
+      "log_window": [
+        "1383/32",
+        "173/4"
+      ],
+      "mass_evidence": {
+        "inheritance": "Previously accepted CV + source-owner hash; direct mass object matches current exact import.",
+        "olean_sha256": "5de1b0cacb0c6b02b4a6cef72b518441cbc28f7dd9da41c51b7d9e78f9adeea4",
+        "owner_receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/checked01/reports/PASS.json",
+        "owner_receipt_sha256": "9507b0c656b9a3e73050f8213bcc57c0c9a417c5d519cc887404daa4be6e564b",
+        "scope": "Only this direct import source/owner receipt, no recursive owner scan",
+        "source": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/checked01/source/TripleRun1QMassGroup0435.lean",
+        "source_sha256": "424e951c67d5f822fd9bd336c71233b707a31e0432273b1e4b553a518f55507f"
+      },
+      "mass_true_false": [
+        "86901175638851846144/11486621432323593881325",
+        "948427604260769234944/126352835755559532694575"
+      ],
+      "negative_upper_rows": 1,
+      "new_lean_invocations": 0,
+      "original_resource_evidence": {
+        "model": "observed_spawn_and_serialized_admission",
+        "observed_spawn_recorded": true
+      },
+      "principal_budget_discharged": false,
+      "q_interval": [
+        "40293/7168",
+        "20229/3584"
+      ],
+      "qbin": 66,
+      "quarter": 3,
+      "retained_object": "fixedWeight * retainedQMass / eulerProduct",
+      "same_d": true,
+      "signed_sum_upper_integer": 3328229087791238370718,
+      "source_index": 1,
+      "table_rows": 513,
+      "thin_kernel_calls": 17,
+      "zero_rows": 88
+    },
+    "complete_new_cells": 0,
+    "controller_verification": {
+      "local_path": "local://section4-workspace/work/controller/herschel-new-components-review/bin066-wrapper08-receive01/reports/bin066/CONTROLLER-VERIFICATION.json",
+      "remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/bin066-wrapper08-receive01/reports/bin066/CONTROLLER-VERIFICATION.json",
+      "sha256": "68eb31080a548a18f8600862aceeb83cc1afabd9ec47b4eff31e0e49ecbf59ff"
+    },
+    "counts": {
+      "current_bytes_per_pass": 123499993,
+      "current_unique_paths_checked_twice": 532,
+      "direct_import_modules": 5,
+      "existing_compile_stages": 22,
+      "existing_final_audit_stages": 1,
+      "existing_fresh_compile_stages": 3,
+      "existing_independent_replay_stages": 22,
+      "existing_reused_compile_stages": 19,
+      "modules": 22,
+      "own_small_input_records": 186,
+      "owned_declarations": 1232,
+      "package_files": 188,
+      "packages": 1,
+      "parent_manifest_records_reparsed": 0,
+      "parent_target_files_rescanned": 0,
+      "private_declarations": 1172,
+      "public_apis": 7
+    },
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "Replay LEAN_PATH root/order is inherited from hash-bound producer driver/guard, not a separately observed historical process environment.",
+      "Prior FAILED transaction remains FAILED; only its explicitly pinned 19 successful compile stages are reused. Its own small before.json is hashed without traversing its targets.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "Only q3/g0/bin66 is reviewed. It has no reachable CheckedGRH and is a pure numerical leaf. No principal total, low012/g1 or other batch is accepted here.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "Original bin66 guards (including 19 resumed compile stages from CPU160-161) evidence 320/256 GiB with observed spawn and 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ],
+    "new_independent_replays": 0,
+    "new_lean_invocations": 0,
+    "new_owned_audit_runs": 0,
+    "parent_target_tree_rescans": 0,
+    "principal_budget_discharged": false,
+    "reused_compile_scope": "Exactly 19 successful compile stages from the explicitly pinned FAILED prior transaction; 3 new compile stages, all 22 independent replays and final owned/raw audit are from wrapper08. The old transaction remains FAILED.",
+    "schema": "bin066-controller-sealed-receipt-v1",
+    "scope": "Exact new source/APIs and signed rational table arithmetic; fixed original compile/replay/all-owned/raw audit logs; current new objects and exact direct inputs only. Shared sealed parent receipts/contracts inherited, no parent lists/indexes scanned. No original proof process run.",
+    "source_delivery_sha256": "ad45c32c4272e1d2dc1f69ea8b0c121d0d052020c637bfd83f98e854a33936c3",
+    "source_manifest_sha256": "c20955ae377891d32be2c4d8223470533e3baf5e29b196bb8455793e24a2d789",
+    "source_receipt": {
+      "local_path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/recovery01/reports/thin066-wrapper08-small01/reports/PASS.json",
+      "remote_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/thin066-wrapper08/reports/PASS.json",
+      "sha256": "9c6817d75f7a9015c28df48cbaaa647d5cf6988c283c2e6093a724a277f31e95"
+    },
+    "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+    "tests": {
+      "errors": 0,
+      "failures": 0,
+      "status": "PASS",
+      "tests_run": 96
+    },
+    "verified_at_utc": "2026-12-05T17:24:21.750602+00:00"
+  }
+}

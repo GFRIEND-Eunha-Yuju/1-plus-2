@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "41f11ad42d20d731ae93a95f3fb25bf8bc8836063ca2ad96cfc58729d1909efb",
+  "original_bytes": 829,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-principal-reduction/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.FirstCellPrincipalWindowReduction",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-principal-reduction/attempt01",
+    "receipt_sha256": "6d66937d27c0cb4b3640f051797fd64cf0b90ea7473ab1df02962dbc031fa6bf",
+    "files_fetched": 26,
+    "bytes_fetched": 35244,
+    "sources_verified": 13,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.FirstCellPrincipalWindowReduction",
+        "5"
+      ],
+      [
+        "AuditFirstCellPrincipalWindowReduction",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

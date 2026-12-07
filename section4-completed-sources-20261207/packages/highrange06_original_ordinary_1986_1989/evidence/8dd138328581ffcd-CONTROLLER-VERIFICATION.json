@@ -1,0 +1,899 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "8dd138328581ffcd6efe41f0538881168ca587c6a91fb4671f92c8934dcb7cd1",
+  "original_bytes": 61355,
+  "original_role": "controller_verification",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS1986_1989",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/highrange06/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "highrange06-independent-review-v1",
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1986_1989",
+    "utc": "2026-12-06T01:49:04.550329+00:00",
+    "packet": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/reports/acceptance-downrange1986_1989",
+    "pins": {
+      "RECEIPT.json": "b5d7fc9fc4ecf4c08c0c084b7539d72e936ea3ad4fb2bb64cbf822ac2439030a",
+      "FILES.json": "3faad4cd24614498fe2923856449394cdf766058f8750432b7712c85f4c6812f",
+      "scripts/verify_new_only.py": "a12d72e34984f79398d1907f396fa4bd13db9d3326abaada9d6ceee456f2df89"
+    },
+    "archive_sha256": "f883e4c4b280695e4cec17ebee0af01956f03311f805f2ff5c8d7df46c1a0a29",
+    "ordinary_source_cell_indices": [
+      1986,
+      1987,
+      1988,
+      1989
+    ],
+    "ordinary_source_cells_added": 4,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "section4_complete": false,
+    "finite_gap": "OPEN",
+    "drive_upload": "NOT_STARTED",
+    "accepted_compilations": 18,
+    "accepted_independent_replays": 18,
+    "owned_declarations": 375,
+    "body_graph_constants": 272330,
+    "api_checks": 53,
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "diagnostics": [
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1986Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1987Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1988Certificate",
+        "phase": "compile"
+      },
+      {
+        "meaning": "Runtime code-generation panic text retained; exit 0, independent kernel replay and all-owned axiom audit separately passed.",
+        "module": "Section4Integration.HighRange06Cell1989Certificate",
+        "phase": "compile"
+      }
+    ],
+    "full_audit_filter_exact": true,
+    "current_identity_checks": [
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage294.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage294.lean",
+        "sha256": "570f1597a3d796edd2c2e7bcf3d3afbb80f08056268e0583f8bc1c26f99abfbf",
+        "bytes": 1883
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage294.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage294.olean",
+        "sha256": "df8ae2e0771421d1a64ad558ab58c3b89a07f9510f94a3a1b4ba036f2527af1b",
+        "bytes": 27360
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage294/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage294/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage294/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage294/replay.log",
+        "sha256": "f1409adebd0d01488ea40b18aaa7fb90b0d71eb64cc789c6ffe78ae7cf1a197a",
+        "bytes": 50
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Certificate.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Certificate.lean",
+        "sha256": "5a303c549431d42a107940f00b88fff87b4edf21b62ef269da235b32cb0db0f9",
+        "bytes": 28197
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Certificate.olean",
+        "sha256": "ef1d16d6e0e3f4a789bf92ee16f267cb128c6f6166a08d37a7d4b3a7a7e8c185",
+        "bytes": 3785824
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Certificate/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Certificate/compile.log",
+        "sha256": "39a2327f7c7bf8e8942c884d95fb1ff25ffa76625a4e5ac83766248ec992818c",
+        "bytes": 113091
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Certificate/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Certificate/replay.log",
+        "sha256": "ff00ea41792302de19684edaed574eef44f9707b0540c463e0991d847fbb851c",
+        "bytes": 61
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Data.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Data.lean",
+        "sha256": "adc4fd7654545827151160facc7e2fa8e4c9706f30a9736a314f2567f8b849c7",
+        "bytes": 1497
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Data.olean",
+        "sha256": "12a6fd97eafbd8db3a5cea258265ae52429bfd79de0e532d6156e2b167f37051",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Data/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Data/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Data/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Data/replay.log",
+        "sha256": "7501ce801b02bf2e80f2e4a0b66347a7ca2762e4a87292f6a167fa3a051dd159",
+        "bytes": 54
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Final.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1986Final.lean",
+        "sha256": "2a39b8a48fe160036dad750e1893fa58d65aa05fd637bdc22231240ea29591ab",
+        "bytes": 6932
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Final.olean",
+        "sha256": "2f42e9a2ea956cb2269b2478c764730d8cd09c413292da4b99833e70f57df530",
+        "bytes": 549496
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Final/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Final/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Final/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1986Final/replay.log",
+        "sha256": "54f83c66d9dd9842606869fb51a05ca9b765d0dc7b96b72c46f4dc1c031bb34d",
+        "bytes": 55
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage298.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage298.lean",
+        "sha256": "14e6fb314c868a1a638ef4339700440b5e8ac11d0d074963ab4a7850bfc71932",
+        "bytes": 2055
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage298.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage298.olean",
+        "sha256": "d692b159b4262ea2721c20cd81bdcdab1e4ab4a31f5bba6ec1920fcda02407e3",
+        "bytes": 30272
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage298/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage298/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage298/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage298/replay.log",
+        "sha256": "6a002946b19d19c0f1a976abeae023cf174ee58ad2a2bdd5f30b94471b0b903d",
+        "bytes": 50
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Certificate.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Certificate.lean",
+        "sha256": "33aecc6109466525b07b15e1fb4a0a2e8c6dbc5985fab489625523873d00deb9",
+        "bytes": 28430
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Certificate.olean",
+        "sha256": "43ffc6125827142519efb99e3e5745d7518059fee46a0f0c9671a1a7fc7624de",
+        "bytes": 3821408
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Certificate/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Certificate/compile.log",
+        "sha256": "e20b4df9c3a72699a8a5e0722823963cc2525346732e32c370b95085c9596c8f",
+        "bytes": 113091
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Certificate/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Certificate/replay.log",
+        "sha256": "894d24babbe348d8d729842f816b6b0312ceb00d13e57e972ad263e20aad1d86",
+        "bytes": 61
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Data.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Data.lean",
+        "sha256": "004e283a4899a4e58a2acf247609801302c2542ea6575a0d0c6d1d3376d0ac54",
+        "bytes": 1497
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Data.olean",
+        "sha256": "fef547dd430650264a6323c573436c71b4cfbc54da28392a1ad1ff050c20098b",
+        "bytes": 102904
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Data/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Data/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Data/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Data/replay.log",
+        "sha256": "ad85578700d66ed74f57100b117d758d79562c1b1c3af734746b6509ef5c5919",
+        "bytes": 54
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Final.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1987Final.lean",
+        "sha256": "08ef9911fd46de530b6b419a5631ef3520877ccf4bbac376c2b5a5215ac56515",
+        "bytes": 6930
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Final.olean",
+        "sha256": "03c6ca4cde9566725738ecad43d68437a18548689422add8568ce6f1e5c45190",
+        "bytes": 546504
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Final/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Final/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Final/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1987Final/replay.log",
+        "sha256": "a1f29635cb62f5e68f0deb2290000b75a619805c48d66b9d1a431e3e21f7227e",
+        "bytes": 55
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage302.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage302.lean",
+        "sha256": "36a4232ef728f7b71071fb3d814d53bbebb4e489a48426da47ada5148b0dd610",
+        "bytes": 2227
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage302.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage302.olean",
+        "sha256": "e9774216ff7751ca566e5f036c81dafb8b1db6b1265a69ac3e31739db548c966",
+        "bytes": 33184
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage302/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage302/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage302/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage302/replay.log",
+        "sha256": "1bd17f86710066700c437ab6b3feab5d3ce00437fdcc862fd3035c6e068e07d1",
+        "bytes": 50
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Certificate.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Certificate.lean",
+        "sha256": "839a32cea3c213b357df3d5bede8157b806c9278392ed3bfababc110146e3072",
+        "bytes": 28744
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Certificate.olean",
+        "sha256": "d0cdbba0a407573abd3b880a302e16bb577ee560f75b94c121d27865fa1d65e7",
+        "bytes": 3865888
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Certificate/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Certificate/compile.log",
+        "sha256": "f2520a6ef868d895889e45477630066da16b9e198188493cccb461af0875be45",
+        "bytes": 113091
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Certificate/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Certificate/replay.log",
+        "sha256": "c50d5b45fef2c036466bdf854973f976aa6b5bdedf0a76ffb03484a0dbf49639",
+        "bytes": 61
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Data.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Data.lean",
+        "sha256": "16c74445016ea037e25333cf04e924c0f6c5595782458c9b759bc31ddf2cd3e2",
+        "bytes": 1497
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Data.olean",
+        "sha256": "e86c481bb48736527d1d27001e8f130036abe48b47ef7c2d7217ab4c626fdf52",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Data/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Data/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Data/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Data/replay.log",
+        "sha256": "252f8aabf12b8f1dea91a475a28e13b02dfa200c121cfa75c78b6421c5b89ec1",
+        "bytes": 54
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Final.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1988Final.lean",
+        "sha256": "eba46323f06cc8b98fc22cf3780cf38a2b25671ab632a1375beb51976d358818",
+        "bytes": 6930
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Final.olean",
+        "sha256": "51d1c206c5736f79330144455b150539e3a736d6875bd77c411d6f33977de53b",
+        "bytes": 551968
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Final/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Final/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Final/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1988Final/replay.log",
+        "sha256": "5ab4cf8953bf020090f6dfa690de414bae777b9d1f565e43d17771e0cc1b1869",
+        "bytes": 55
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage306.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Stage306.lean",
+        "sha256": "47b43ddb02ebe655a5c8f56c9c3c68bdc7a9abdae54828aa9702ab362e6a29a6",
+        "bytes": 1711
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage306.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage306.olean",
+        "sha256": "7a58ec00d1d6e4e4768cdc5b5b2a84ae97e4898e0a290215a69151495546c2b3",
+        "bytes": 24448
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage306/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage306/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage306/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Stage306/replay.log",
+        "sha256": "e7ab1c26977878395e6ffc06b4f85d3c3067f62f4d63959220f2a81878f66170",
+        "bytes": 50
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Certificate.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Certificate.lean",
+        "sha256": "a3b182a94cc642a77918d8333689ea032ca111d3952009c519db20bc109529ff",
+        "bytes": 29057
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Certificate.olean",
+        "sha256": "987aaf132b0749431e7021f906800c4045157abac21b42fd4e4290de2fd07e47",
+        "bytes": 3910368
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Certificate/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Certificate/compile.log",
+        "sha256": "d3acdb9df952dd9bb9ae663b43d862ea40b41d1e0c97a1257f1c8f8c9769a209",
+        "bytes": 113091
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Certificate/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Certificate/replay.log",
+        "sha256": "7b9b0ef8e090148ce20c4187c77f18195eda17c0df5e1ba67703a9dfe130f383",
+        "bytes": 61
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Data.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Data.lean",
+        "sha256": "326c3f8012df5a5b347969d17fbd044f09fff3e5fc03c4f590f774ee67e2393d",
+        "bytes": 1497
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Data.olean",
+        "sha256": "504f38f92b8a9a061154ec84795defee052d1daa29595117e692ffcdf2f84d9c",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Data/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Data/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Data/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Data/replay.log",
+        "sha256": "c998dc22fbfadc6147ade9771e396590325e0f2eba5e519791c128dafe466ad6",
+        "bytes": 54
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Final.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06Cell1989Final.lean",
+        "sha256": "933bd09eac96a74f234d9db1bc20a86fb77594932fbf615c0d18613e668f176d",
+        "bytes": 6932
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Final.olean",
+        "sha256": "6fc10c8c86d19384a8128de71f03535586bdbe58d70bb64002524ef2064387e7",
+        "bytes": 553536
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Final/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Final/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Final/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06Cell1989Final/replay.log",
+        "sha256": "6354e6919829204dcbb9b652dbdf67f572ab65fc15010a0ba0ab5eebeba2386d",
+        "bytes": 55
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06OriginalRange.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/HighRange06OriginalRange.lean",
+        "sha256": "54a8c983580e26f0f9a559262257f84ad96eef275a984c3bd2a5cfd8b630751c",
+        "bytes": 1549
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06OriginalRange.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06OriginalRange.olean",
+        "sha256": "4a249d29cddfda373d6bdc704213c48bd7dcb89d661e44428efa67eabcc72294",
+        "bytes": 33184
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06OriginalRange/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06OriginalRange/compile.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06OriginalRange/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/run01-HighRange06OriginalRange/replay.log",
+        "sha256": "c7b1d6597bbca8c67dedcebcb6988d941e1bc72ca1c0eed4950fa734ab4363a4",
+        "bytes": 55
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/AuditHighRange06.lean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/project/Section4Integration/AuditHighRange06.lean",
+        "sha256": "71ac2f02c1a50d2065fe84fbe671016cbcccd82624d478e12967652d956adaba",
+        "bytes": 13192
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/AuditHighRange06.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/AuditHighRange06.olean",
+        "sha256": "290170983588d071ca213adaaadbd3939db7fbe86f89c0b6f2f6ea4c91da4d5d",
+        "bytes": 5672
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/compile.log",
+        "sha256": "12d199e4d6b1a4ac729750cab9d9ad74af933ac28f9863126add04aaad48ab99",
+        "bytes": 821542
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/replay.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/replay.log",
+        "sha256": "c80d353e03543917ed451b1575de61fb4f2f45fc9380e0da3b8d2a266bb8b259",
+        "bytes": 47
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/compile.log",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/logs/audit-downrange1986_1989-01/compile.log",
+        "sha256": "12d199e4d6b1a4ac729750cab9d9ad74af933ac28f9863126add04aaad48ab99",
+        "bytes": 821542
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/reports/selected-imports-downrange1986_1989.tsv",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/reports/selected-imports-downrange1986_1989.tsv",
+        "sha256": "c81773561d3ea7dc614a2cc8b2c0521954d429bc695e09ce1609e076f5c496fe",
+        "bytes": 2601694
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Lean/Util/CollectAxioms.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean",
+        "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e",
+        "bytes": 39272
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Mathlib/Data/Finset/Sum.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Sum.olean",
+        "sha256": "f540684a3cf4087663d42e32e89fa52b7b8f31f6e587fb8fc9a06f25dcccadb5",
+        "bytes": 135136
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4/StrategyResults.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean",
+        "sha256": "8d6cebd183a987d5c66905b56631c949169b6b6d411aeac38ede363ba612b65b",
+        "bytes": 31216
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange01Stages.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Stages.olean",
+        "sha256": "5a113721f8616e9409cb201d0dc4e801913339b3382e4646536bbdee6776e289",
+        "bytes": 81840
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange03TightBin.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightBin.olean",
+        "sha256": "752a502acb6be0d36e7c9765107c9f925b3da2408a0c61383e72ad128a5dd335",
+        "bytes": 330984
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange05Error.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/view/Section4Integration/HighRange05Error.olean",
+        "sha256": "eed02c6697c19af0419772889e222fc7fb31c14b9541536398f894024130adab",
+        "bytes": 208384
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Certificate.olean",
+        "sha256": "ef1d16d6e0e3f4a789bf92ee16f267cb128c6f6166a08d37a7d4b3a7a7e8c185",
+        "bytes": 3785824
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Data.olean",
+        "sha256": "12a6fd97eafbd8db3a5cea258265ae52429bfd79de0e532d6156e2b167f37051",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1986Final.olean",
+        "sha256": "2f42e9a2ea956cb2269b2478c764730d8cd09c413292da4b99833e70f57df530",
+        "bytes": 549496
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Certificate.olean",
+        "sha256": "43ffc6125827142519efb99e3e5745d7518059fee46a0f0c9671a1a7fc7624de",
+        "bytes": 3821408
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Data.olean",
+        "sha256": "fef547dd430650264a6323c573436c71b4cfbc54da28392a1ad1ff050c20098b",
+        "bytes": 102904
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1987Final.olean",
+        "sha256": "03c6ca4cde9566725738ecad43d68437a18548689422add8568ce6f1e5c45190",
+        "bytes": 546504
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Certificate.olean",
+        "sha256": "d0cdbba0a407573abd3b880a302e16bb577ee560f75b94c121d27865fa1d65e7",
+        "bytes": 3865888
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Data.olean",
+        "sha256": "e86c481bb48736527d1d27001e8f130036abe48b47ef7c2d7217ab4c626fdf52",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1988Final.olean",
+        "sha256": "51d1c206c5736f79330144455b150539e3a736d6875bd77c411d6f33977de53b",
+        "bytes": 551968
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Certificate.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Certificate.olean",
+        "sha256": "987aaf132b0749431e7021f906800c4045157abac21b42fd4e4290de2fd07e47",
+        "bytes": 3910368
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Data.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Data.olean",
+        "sha256": "504f38f92b8a9a061154ec84795defee052d1daa29595117e692ffcdf2f84d9c",
+        "bytes": 103040
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Cell1989Final.olean",
+        "sha256": "6fc10c8c86d19384a8128de71f03535586bdbe58d70bb64002524ef2064387e7",
+        "bytes": 553536
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06OriginalRange.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06OriginalRange.olean",
+        "sha256": "4a249d29cddfda373d6bdc704213c48bd7dcb89d661e44428efa67eabcc72294",
+        "bytes": 33184
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage294.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage294.olean",
+        "sha256": "df8ae2e0771421d1a64ad558ab58c3b89a07f9510f94a3a1b4ba036f2527af1b",
+        "bytes": 27360
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage298.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage298.olean",
+        "sha256": "d692b159b4262ea2721c20cd81bdcdab1e4ab4a31f5bba6ec1920fcda02407e3",
+        "bytes": 30272
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage302.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage302.olean",
+        "sha256": "e9774216ff7751ca566e5f036c81dafb8b1db6b1265a69ac3e31739db548c966",
+        "bytes": 33184
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage306.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange06Stage306.olean",
+        "sha256": "7a58ec00d1d6e4e4768cdc5b5b2a84ae97e4898e0a290215a69151495546c2b3",
+        "bytes": 24448
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4/Concrete.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/Concrete.olean",
+        "sha256": "41685b442e81c821c185097a04756d90f43c531569ff337cb436682a0441f409",
+        "bytes": 235624
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/CheckedGRH.olean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean",
+        "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339",
+        "bytes": 4976
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/CountRecovery416Final.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/kernel-lib/Section4Integration/CountRecovery416Final.olean",
+        "sha256": "652e67c4416f18eb3c09348d56d4669139b83db3c653e92f78359d36b3a936ac",
+        "bytes": 88608
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/LinearProductionEulerSource.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/lib/Section4Integration/LinearProductionEulerSource.olean",
+        "sha256": "a2000ff89dc91bc824ea4b2393833fee2b88ad4b611a9280cf5c2e7385680614",
+        "bytes": 193560
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/LinearHighCorrections.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/high-corrections80/lib/Section4Integration/LinearHighCorrections.olean",
+        "sha256": "ce463cb273389343cf8e59b68575d71e25c298d76dcf74b39b1f95dc0373fe2c",
+        "bytes": 696384
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/Linear80ReservedCell.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/reserved-cell80/lib/Section4Integration/Linear80ReservedCell.olean",
+        "sha256": "8025ded5d7650038422fadc0c28941743032001d205dac5b896eb42249a63f56",
+        "bytes": 1513952
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange01Error.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Error.olean",
+        "sha256": "2ad4a6323027ef8b33552019e9b59819961d0a9f86dbd1550c3ac9f1c6f20f3f",
+        "bytes": 350752
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange01Euler.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Euler.olean",
+        "sha256": "b07134d7f1f9b7a881941a9c2cc8fcdeb58c9c2c04ca0dbd333a89283322eb7d",
+        "bytes": 81592
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange01Scale.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Scale.olean",
+        "sha256": "9ae2313f6f69601798158e7abd23940e5bf1571994f51a4d68ca5a1ce8984444",
+        "bytes": 280880
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange03TailBounds.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TailBounds.olean",
+        "sha256": "24bf69d5c7d3686fae3f7ecae1a72598c5114be4bd2def492ce744e6b8415c8a",
+        "bytes": 696888
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange03TightError.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightError.olean",
+        "sha256": "768d82642d90881405a8605f0700dc13abfcd72c91b359a42b16a2e532dfa0b3",
+        "bytes": 247024
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange03TightRational.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightRational.olean",
+        "sha256": "a7877bf345a0d4f0038addaeefb81e6f395df258ff282c90163a7294809d6fc5",
+        "bytes": 304688
+      },
+      {
+        "path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension06/view/Section4Integration/HighRange05Scale.olean",
+        "resolved": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/view/Section4Integration/HighRange05Scale.olean",
+        "sha256": "3b967b6d71eca622e343b48221f322180436c5623a505ac8dba8747da1616e4b",
+        "bytes": 186800
+      }
+    ],
+    "inherited_reference": {
+      "schema": "highrange06-inherited-narrow-reference-v1",
+      "basis": {
+        "controller_review": "local://section4-workspace/work/controller/highrange05-review/attempt01/reports/CONTROLLER-VERIFICATION.json",
+        "sha256": "c417838615b3f7725ad599750550d7d54657ef027f896a476a19795fb81e9e5d",
+        "policy": "Only previously accepted exact current identities and their accepted narrow references; no inherited manifest reads or projection upgrades."
+      },
+      "identities": [
+        {
+          "module": "Lean.Util.CollectAxioms",
+          "sha256": "dd9af656e6d42c262715c601abdf9200f750bedb81e0e099e21e4f851ae7596e",
+          "bytes": 39272,
+          "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/toolchain/lib/lean/Lean/Util/CollectAxioms.olean"
+        },
+        {
+          "module": "Mathlib.Data.Finset.Sum",
+          "sha256": "f540684a3cf4087663d42e32e89fa52b7b8f31f6e587fb8fc9a06f25dcccadb5",
+          "bytes": 135136,
+          "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-primitive-triangular435/dependencies/packages/mathlib/.lake/build/lib/lean/Mathlib/Data/Finset/Sum.olean"
+        },
+        {
+          "module": "Section4.StrategyResults",
+          "sha256": "8d6cebd183a987d5c66905b56631c949169b6b6d411aeac38ede363ba612b65b",
+          "bytes": 31216,
+          "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/StrategyResults.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange01Stages",
+          "sha256": "5a113721f8616e9409cb201d0dc4e801913339b3382e4646536bbdee6776e289",
+          "bytes": 81840,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Stages.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange03TightBin",
+          "sha256": "752a502acb6be0d36e7c9765107c9f925b3da2408a0c61383e72ad128a5dd335",
+          "bytes": 330984,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightBin.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange05Error",
+          "sha256": "eed02c6697c19af0419772889e222fc7fb31c14b9541536398f894024130adab",
+          "bytes": 208384,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/view/Section4Integration/HighRange05Error.olean"
+        },
+        {
+          "module": "Section4.Concrete",
+          "sha256": "41685b442e81c821c185097a04756d90f43c531569ff337cb436682a0441f409",
+          "bytes": 235624,
+          "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-ordinary-quadratic435/frozen/lib/Section4/Concrete.olean"
+        },
+        {
+          "module": "Section4Integration.CheckedGRH",
+          "sha256": "6f358dc90d10e5fe272951d204b3bfdec57e6f3db119fc299e3eaae89954f339",
+          "bytes": 4976,
+          "resolved_path": "dot3://home/section4_zenodo_24603388_20261204/work/continuation-source-poisson435/lib/Section4Integration/CheckedGRH.olean"
+        },
+        {
+          "module": "Section4Integration.CountRecovery416Final",
+          "sha256": "652e67c4416f18eb3c09348d56d4669139b83db3c653e92f78359d36b3a936ac",
+          "bytes": 88608,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-count416-recovery01/kernel-lib/Section4Integration/CountRecovery416Final.olean"
+        },
+        {
+          "module": "Section4Integration.LinearProductionEulerSource",
+          "sha256": "a2000ff89dc91bc824ea4b2393833fee2b88ad4b611a9280cf5c2e7385680614",
+          "bytes": 193560,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/production-euler416/lib/Section4Integration/LinearProductionEulerSource.olean"
+        },
+        {
+          "module": "Section4Integration.LinearHighCorrections",
+          "sha256": "ce463cb273389343cf8e59b68575d71e25c298d76dcf74b39b1f95dc0373fe2c",
+          "bytes": 696384,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/high-corrections80/lib/Section4Integration/LinearHighCorrections.olean"
+        },
+        {
+          "module": "Section4Integration.Linear80ReservedCell",
+          "sha256": "8025ded5d7650038422fadc0c28941743032001d205dac5b896eb42249a63f56",
+          "bytes": 1513952,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/reserved-cell80/lib/Section4Integration/Linear80ReservedCell.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange01Error",
+          "sha256": "2ad4a6323027ef8b33552019e9b59819961d0a9f86dbd1550c3ac9f1c6f20f3f",
+          "bytes": 350752,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Error.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange01Euler",
+          "sha256": "b07134d7f1f9b7a881941a9c2cc8fcdeb58c9c2c04ca0dbd333a89283322eb7d",
+          "bytes": 81592,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Euler.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange01Scale",
+          "sha256": "9ae2313f6f69601798158e7abd23940e5bf1571994f51a4d68ca5a1ce8984444",
+          "bytes": 280880,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension01/view/Section4Integration/HighRange01Scale.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange03TailBounds",
+          "sha256": "24bf69d5c7d3686fae3f7ecae1a72598c5114be4bd2def492ce744e6b8415c8a",
+          "bytes": 696888,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TailBounds.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange03TightError",
+          "sha256": "768d82642d90881405a8605f0700dc13abfcd72c91b359a42b16a2e532dfa0b3",
+          "bytes": 247024,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightError.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange03TightRational",
+          "sha256": "a7877bf345a0d4f0038addaeefb81e6f395df258ff282c90163a7294809d6fc5",
+          "bytes": 304688,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension03/view/Section4Integration/HighRange03TightRational.olean"
+        },
+        {
+          "module": "Section4Integration.HighRange05Scale",
+          "sha256": "3b967b6d71eca622e343b48221f322180436c5623a505ac8dba8747da1616e4b",
+          "bytes": 186800,
+          "resolved_path": "dot3://home/finite-agent-ordinary-linear-bridge-20261205/finite-cell80/highrange-extension05/view/Section4Integration/HighRange05Scale.olean"
+        }
+      ]
+    },
+    "inherited_policy": "Reuse accepted top416/count/gap projections at their existing evidence level; no historical evidence upgrade. Fixed current identities only.",
+    "historical_proof_resources": {
+      "minimum_available_kib": 1049326616,
+      "max_rss_kib": 11694872,
+      "max_vms_kib": 15964924
+    },
+    "review_resources": {
+      "start_available_kib": 1105237900,
+      "end_available_kib": 1104402536,
+      "address_limit_GiB": 1
+    },
+    "tests": {
+      "status": "PASS",
+      "negative_tests": 22,
+      "cases": [
+        "ordinary_increment",
+        "ordinary_source_cell_indices",
+        "complete_increment",
+        "triples_increment",
+        "section4_complete",
+        "checked_grh",
+        "allowed_axioms",
+        "diagnostics",
+        "cutoff_or_budget_changes",
+        "free_count_or_fee_budget_premises",
+        "new_compilations",
+        "new_independent_replays",
+        "parent_replays",
+        "open_items",
+        "audit_missing",
+        "grh_missing",
+        "audit_panic",
+        "bad_axiom",
+        "path_/x.json",
+        "path_../x.json",
+        "path_x.olean",
+        "path_a/../x.json"
+      ],
+      "new_lean_invocations": 0
+    },
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_manifest_reads": 0,
+    "parent_tree_scans": 0,
+    "olean_downloads": 0,
+    "generator_sha256": "591e754ec76a2e186030d92ba208b5d3555ee09f43442295c1ebbaeebf6a7894"
+  }
+}

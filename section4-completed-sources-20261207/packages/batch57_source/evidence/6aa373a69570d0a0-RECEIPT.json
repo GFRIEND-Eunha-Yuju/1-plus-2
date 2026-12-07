@@ -1,0 +1,99 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "6aa373a69570d0a07b74ff568c41144cf25a5e39bfaed16cb25857bff05e5fd6",
+  "original_bytes": 4010,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/batch57-ordinary-source/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.RunOneSourceCells005006007",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/batch57-ordinary-source/attempt02",
+    "checked_at": "2026-12-05T01:10:45.583363+00:00",
+    "stages": [
+      {
+        "name": "compile-RunOneSourceCells005006007",
+        "exit": 0,
+        "log": "logs/compile-RunOneSourceCells005006007.log",
+        "log_sha256": "58713d1318a762cc4af60fecb75cdc1bda9d639b361bb8ca16e61ebc57a9e38c"
+      },
+      {
+        "name": "audit-RunOneSourceCells005006007",
+        "exit": 0,
+        "log": "logs/audit-RunOneSourceCells005006007.log",
+        "log_sha256": "f3d031d88b2a065b3ad6af80f1724169966094e95c525e5ac37f2c1d6b45f787"
+      },
+      {
+        "name": "replay-RunOneSourceCells005006007",
+        "exit": 0,
+        "log": "logs/replay-RunOneSourceCells005006007.log",
+        "log_sha256": "25db5e146193bea3faf6f50f22fcf0b327837ccdb136ce8f20643c1547a3ecc2"
+      },
+      {
+        "name": "replay-audit-RunOneSourceCells005006007",
+        "exit": 0,
+        "log": "logs/replay-audit-RunOneSourceCells005006007.log",
+        "log_sha256": "fa3a6221aabbfa3104e893ba1cb413be89eb889fb3ee7888761cad401e4e2ec6"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.RunOneSourceCells005006007",
+        "42"
+      ],
+      [
+        "AuditRunOneSourceCells005006007",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 585096 dependency records stable",
+    "dependency_manifest_sha256": "722dfdd768c360f7d8d675fc240411e3e4a89026f4464936c2070efde5983194",
+    "source_stability": "PASS",
+    "artifact_sha256": "eca644ce1827ecb8f44bbde5e873129628af7f14ae4f23300298362049c60fdd",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "supplementary_files": {
+      "reports/review-seal_reviewed_receipt.py": "b944708129503e3744703186b6759d7e759033367f3789e8f53af0752773b1c0",
+      "reports/review-lint_contract.py": "c6eabdcde84cef75187dc3ef793e0a8757c2fd89cfd80c491b3ce7c71bf2020e",
+      "reports/LINTER-REVIEW.json": "2fe00c1b1aa5e820f3e8b8dc8be095bcb8e47eb5a8552631ecd1614d14252761"
+    },
+    "linter_review": {
+      "schema": "exact-hash-pinned-linter-review-v1",
+      "reviewed_source_lines": [
+        59,
+        147
+      ],
+      "diagnostic_count": 4,
+      "diagnostic_classes": [
+        "linter.unnecessarySeqFocus",
+        "linter.unusedTactic"
+      ],
+      "disposition": "Accepted only these exact four redundant tactic-sequencing diagnostics; no errors or arbitrary warnings accepted.",
+      "proof_or_log_mutated": false,
+      "compile_log_sha256": "58713d1318a762cc4af60fecb75cdc1bda9d639b361bb8ca16e61ebc57a9e38c",
+      "original_sealer_sha256": "7f3c441f742ae664bca719506df32ddf0e664dff401004cdb61665377c6ceb84",
+      "proof_source_sha256": "5d36ce401f70c2dbb80298e915cc3c981031b01ecdf759ca8e68ca4da5dc6de4",
+      "scope": "Sealing metadata review only; the original four successful stages and postcheck remain the evidence."
+    },
+    "ordinary_source_cells_added": 3,
+    "source_cells_zero_based": [
+      5,
+      6,
+      7
+    ],
+    "parent_symlinks_manifest_sha256": "709d03f705f5044f95fcb80b63f7f7b40e71d6fbba0043b174a14a57ce927852",
+    "source_manifest_sha256": "7d6a69ae8394da17059c3d04292659af4dfb08b5f62439a286158f03fdb0379f",
+    "artifact_manifest_sha256": "0a66f1f8af918b81e3fbc6b39242949dab97391312bcd80041a517db6add744d",
+    "parents_manifest_sha256": "04919e74c9c2814d9bba9c24dd4c86b0a5b858fe547daf24ceae816633a66665",
+    "parent_file_sets_sha256": "fb54bfac2ef5dd926160329b10dccd08f6797b9497d30a00bfa2f75fb983793f",
+    "stage_manifest_sha256": "0597b34c3944128cbec52d32f9df74ee22e177f646d2fc55c81507016e674560",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Exact ordinary_lower fields for original zero-based paper cells 5, 6 and 7, with their full closed intervals, cutoffs, denominators and printed lower budgets; no numerical premise."
+  }
+}

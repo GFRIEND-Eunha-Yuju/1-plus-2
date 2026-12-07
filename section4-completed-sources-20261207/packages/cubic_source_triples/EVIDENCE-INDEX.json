@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/cubic_source_triples/evidence/06827d6eb7b7ef9e-LOCAL-VERIFICATION.json",
+    "original_sha256": "06827d6eb7b7ef9e649fe86dd3e48db5e842fe1df8dc3f5b81bc9c6c3b299a5c",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/cubic_source_triples/evidence/d4e2be9a0ea23177-RECEIPT.json",
+    "original_sha256": "d4e2be9a0ea231773765eac8fe1652304fdde5aae5c826e5e2d6120ce9204aed",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "608ed7da6ba5f85255218c5fd1373aea8e815051ed315ecd1542f60789d49554",
+  "original_bytes": 1235,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/numeric-source-bridge/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.NumericSourceBridge",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/numeric-source-bridge/attempt01",
+    "receipt_sha256": "c8285a5c194c76755f616e5376d7e2937e638416f8710d1eb364a889b4ab7086",
+    "files_fetched": 49,
+    "bytes_fetched": 223776,
+    "sources_verified": 24,
+    "stage_logs_verified": 16,
+    "owned_module_counts": [
+      [
+        "Section4Integration.OrdinarySourceParameters",
+        "51"
+      ],
+      [
+        "Section4Integration.ParametricSourceTriples",
+        "10"
+      ],
+      [
+        "Section4Integration.CubicSourceTriples",
+        "9"
+      ],
+      [
+        "Section4Integration.ClassifiedSourceTriples",
+        "78"
+      ],
+      [
+        "Section4Integration.PaperNormalizedAssembly",
+        "36"
+      ],
+      [
+        "Section4Integration.PaperSignedSmoothing",
+        "92"
+      ],
+      [
+        "Section4Integration.NumericSourceBridge",
+        "4"
+      ],
+      [
+        "AuditNumericSourceBridge",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

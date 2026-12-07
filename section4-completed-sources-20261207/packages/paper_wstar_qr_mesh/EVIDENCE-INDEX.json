@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/paper_wstar_qr_mesh/evidence/e39064b7e9b2a50e-LOCAL-VERIFICATION.json",
+    "original_sha256": "e39064b7e9b2a50ecbcd6a690914a3b49cdb6e3ae4d402ee57b80bc20433bdc4",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/paper_wstar_qr_mesh/evidence/b247000103d13a27-FROZEN-RECEIPT.json",
+    "original_sha256": "b247000103d13a27d30e4f97b3686c250328cc6882e136864fcb66fff20cfccb",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b2629d92d3bfd8cc2647d972e2e081cab5090a83ae0108e59e1ba4a907a60a01",
+  "original_bytes": 2747,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/thirdcell-ordinary-source/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.ThirdCellOrdinarySource",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/thirdcell-ordinary-source/attempt01",
+    "checked_at": "2026-12-04T20:16:22.443316+00:00",
+    "stages": [
+      {
+        "name": "compile-ThirdCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/compile-ThirdCellOrdinarySource.log",
+        "log_sha256": "facdfba306b8a6b0e30cfbe26f4224a733fa4dd8d69d2cdc18bffb57346d80ca"
+      },
+      {
+        "name": "audit-ThirdCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/audit-ThirdCellOrdinarySource.log",
+        "log_sha256": "e30310fb5d8189c81915f1103aced68b2aafacfda73444736e0927fea75979cc"
+      },
+      {
+        "name": "replay-ThirdCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/replay-ThirdCellOrdinarySource.log",
+        "log_sha256": "4a41b524a62ed0dc4c1a7b8e73a8c692c936940d1ca905b039d764d4c8b842f0"
+      },
+      {
+        "name": "replay-audit-ThirdCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/replay-audit-ThirdCellOrdinarySource.log",
+        "log_sha256": "8212113d5d6f149c3ee5583df044663854dc03385f9a34ade70ddd68dbb1be87"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.ThirdCellOrdinarySource",
+        "15"
+      ],
+      [
+        "AuditThirdCellOrdinarySource",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 474687 dependency records stable",
+    "dependency_manifest_sha256": "2c47153cc94ab4e8f574f47aea9cb79557456cedb0f674097c81380d622b04dc",
+    "source_stability": "PASS",
+    "artifact_sha256": "ff7fc13255cabfe4f246a5e1599e1e16f54eb2db0c0b2a4b8ccd1f1dbc201798",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "ordinary_source_cells_added": 1,
+    "source_cell_zero_based": 2,
+    "parent_symlinks_manifest_sha256": "5cbe1ab43900aed838631309d5aa95d6652c925edd86fb9c078717003a1d39ef",
+    "source_manifest_sha256": "af2e6669f4c90cd74f6e160690b0947cc3868ef3bfada25d11096bdfbe925f76",
+    "artifact_manifest_sha256": "8092679547de34436041fe59c869cfdcdce7fb80ebf94f72038c9f4f8f168b98",
+    "parents_manifest_sha256": "68f718312bb806075a07306e4a77b8070e83c2a7613aa7124885ed47249785c1",
+    "parent_file_sets_sha256": "d7a0c8072088ae365283bbcfcadd5f4a99c624d5fd3707a230d5983e82a09b63",
+    "stage_manifest_sha256": "37248e66281171273db6d67e905036bd9c55d768615c1ee2504fff18ae46a80f",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Exact ordinary_lower field for original zero-based paper cell 2, with its full closed interval, cutoffs, denominator and printed lower budget; no numerical premise."
+  }
+}

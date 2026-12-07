@@ -1,0 +1,1260 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "18f06e332ab7e893a244e9a8b5d7ce27370768c8f60513c9702a68927e5056b1",
+  "original_bytes": 67865,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/coarse-g3-actual24-small01/reports/PASS.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "at": "2026-12-06T01:02:12.350115+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24",
+    "modules": [
+      "TripleRun1CoarseG3Actual435",
+      "AuditRun1CoarseG3Actual24435",
+      "InspectRun1CoarseG3Actual24435"
+    ],
+    "owned_counts": {
+      "TripleRun1CoarseG3Actual435": {
+        "total": 117,
+        "private": 62
+      },
+      "AuditRun1CoarseG3Actual24435": {
+        "total": 0,
+        "private": 0
+      },
+      "InspectRun1CoarseG3Actual24435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "exporting": false,
+    "new_owned_axioms": 0,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "raw_kernel_closure": {
+      "declarations": 261915,
+      "axioms": "[propext, Classical.choice, Quot.sound]",
+      "checked_grh_count": 1,
+      "checked_grh_reachable": [
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ]
+    },
+    "CheckedGRH": "Raw type/body closure checked; genuine inherited definitions and any hypotheses are preserved.",
+    "stages": [
+      {
+        "module": "TripleRun1CoarseG3Actual435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 34.70677924156189,
+        "maximumRSS_kB": 9148932,
+        "log_sha256": "9b7ae5222305288005122b07d33a4edee8821bafc18ee53ac4da14725a5dab0a",
+        "resource_sha256": "18e865f5d230403473880eb2d05e62fe64f5ad87cd72d7b16be05d824e17d3e4",
+        "source_sha256": "f8de3718c6cbd7e12bfefa54b002557974ba1c8fc29de8e9f3f7e739bc8dc986",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/lib/TripleRun1CoarseG3Actual435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/source/TripleRun1CoarseG3Actual435.lean"
+          ],
+          "started": 1796518085.250549,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1093924444,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.12,
+              "memory": 1.88
+            },
+            "swap": [
+              30731369,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1079622656,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 9153840,
+          "sampled_max_individual_VmPeak_kB": 14596556,
+          "pid": 146283,
+          "own_process_group": 146283,
+          "own_session": 146283,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 146283,
+              "pgid": 146283,
+              "sid": 146283,
+              "start_ticks": 239826891,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 146284,
+              "pgid": 146284,
+              "sid": 146283,
+              "start_ticks": 239826891,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2164,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 146285,
+              "pgid": 146284,
+              "sid": 146283,
+              "start_ticks": 239826891,
+              "state": "S",
+              "comm": "lean",
+              "rss_kB": 9109604,
+              "vmpeak_kB": 14596556,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518116.542858,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518118.747503,
+          "elapsed_seconds": 33.49695444107056,
+          "swap_after": [
+            30731375,
+            103607220
+          ],
+          "maximumRSS_kB": 9148932
+        },
+        "olean_sha256": "e62fddcd7eb110fcd00c1a0bac8698e0172361ff1d8ce5182f7debe2bde1d206"
+      },
+      {
+        "module": "AuditRun1CoarseG3Actual24435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 84.31260085105896,
+        "maximumRSS_kB": 10532756,
+        "log_sha256": "2e3b6140449b5dcab57644afa5b0c94e1abaa87196fabb6ed624c7d64ea17612",
+        "resource_sha256": "8731b37aa309c26950c81a465366b5157f722a711d0bf1ac7547965957cf614d",
+        "source_sha256": "ea20b035ee7e0d1db69abe930850b81790a114f518e1818556e6f9f103566f4f",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/lib/AuditRun1CoarseG3Actual24435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/source/AuditRun1CoarseG3Actual24435.lean"
+          ],
+          "started": 1796518119.968669,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1090639588,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.17,
+              "memory": 0.24
+            },
+            "swap": [
+              30731375,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1080429268,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 10520416,
+          "sampled_max_individual_VmPeak_kB": 14599948,
+          "pid": 156166,
+          "own_process_group": 156166,
+          "own_session": 156166,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 156166,
+              "pgid": 156166,
+              "sid": 156166,
+              "start_ticks": 239830354,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 156173,
+              "pgid": 156173,
+              "sid": 156166,
+              "start_ticks": 239830354,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2168,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 156177,
+              "pgid": 156173,
+              "sid": 156166,
+              "start_ticks": 239830354,
+              "state": "S",
+              "comm": "lean",
+              "rss_kB": 10477692,
+              "vmpeak_kB": 14599948,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518197.465054,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518203.0674121,
+          "elapsed_seconds": 83.0987434387207,
+          "swap_after": [
+            30731392,
+            103607220
+          ],
+          "maximumRSS_kB": 10532756
+        },
+        "olean_sha256": "a07385274675afa06ddde4ef4ca6c1c4aec5ef86680a3f42c96629e29a408376"
+      },
+      {
+        "module": "InspectRun1CoarseG3Actual24435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 90.57009530067444,
+        "maximumRSS_kB": 10529476,
+        "log_sha256": "5e97b1a48bf45f34453c462410839180a198a34f43146fc2f5ce93cd561ba50b",
+        "resource_sha256": "d5eeb80e77d92dac0cb13d4e7cb78f9ad7e045ed50a0611b54829a27049dad5c",
+        "source_sha256": "b16d4cc4b191ee509e19162cd8183f240841715545d6bd0a7603b7f6e4d64252",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "-o",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/lib/InspectRun1CoarseG3Actual24435.olean",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/source/InspectRun1CoarseG3Actual24435.lean"
+          ],
+          "started": 1796518205.4568691,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1100016720,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.51,
+              "memory": 0.75
+            },
+            "swap": [
+              30731392,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1079415416,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 10539512,
+          "sampled_max_individual_VmPeak_kB": 14599896,
+          "pid": 177967,
+          "own_process_group": 177967,
+          "own_session": 177967,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 177967,
+              "pgid": 177967,
+              "sid": 177967,
+              "start_ticks": 239838916,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 177968,
+              "pgid": 177968,
+              "sid": 177967,
+              "start_ticks": 239838920,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2168,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 177969,
+              "pgid": 177968,
+              "sid": 177967,
+              "start_ticks": 239838921,
+              "state": "S",
+              "comm": "lean",
+              "rss_kB": 10380856,
+              "vmpeak_kB": 14599896,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518283.649854,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518293.63954,
+          "elapsed_seconds": 88.18267107009888,
+          "swap_after": [
+            30731413,
+            103607220
+          ],
+          "maximumRSS_kB": 10529476
+        },
+        "olean_sha256": "115f7cc8c853a1430a26305112487da3555325cda46752da0db02294aed7f94b"
+      },
+      {
+        "module": "TripleRun1CoarseG3Actual435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 174.30762386322021,
+        "maximumRSS_kB": 8436436,
+        "log_sha256": "efd7d69277107b2d49d3752c79259327956c8bc4b5bb93bcfbeddca2e66c179f",
+        "resource_sha256": "eb50f9b41ea96b98b82b954423812e2326b263d95f38f2b1003cc351317c4802",
+        "source_sha256": "f8de3718c6cbd7e12bfefa54b002557974ba1c8fc29de8e9f3f7e739bc8dc986",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "TripleRun1CoarseG3Actual435"
+          ],
+          "started": 1796518306.4661386,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1081282180,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.14,
+              "memory": 0.77
+            },
+            "swap": [
+              30731421,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1073013912,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 8441388,
+          "sampled_max_individual_VmPeak_kB": 14511972,
+          "pid": 202354,
+          "own_process_group": 202354,
+          "own_session": 202354,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 202354,
+              "pgid": 202354,
+              "sid": 202354,
+              "start_ticks": 239849003,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 202355,
+              "pgid": 202355,
+              "sid": 202354,
+              "start_ticks": 239849004,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2168,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 202356,
+              "pgid": 202355,
+              "sid": 202354,
+              "start_ticks": 239849004,
+              "state": "S",
+              "comm": "leanchecker",
+              "rss_kB": 8386132,
+              "vmpeak_kB": 14511972,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518462.3644342,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518467.95173,
+          "elapsed_seconds": 161.48559165000916,
+          "swap_after": [
+            30731466,
+            103607220
+          ],
+          "maximumRSS_kB": 8436436
+        },
+        "olean_sha256": "e62fddcd7eb110fcd00c1a0bac8698e0172361ff1d8ce5182f7debe2bde1d206"
+      },
+      {
+        "module": "AuditRun1CoarseG3Actual24435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 166.17934274673462,
+        "maximumRSS_kB": 8383260,
+        "log_sha256": "81ee7da420ee294874b264c2967122d049616f1b239c8f953ff7b12c6e4bb502",
+        "resource_sha256": "e3adf1ef4c7ce416807d6720d53abb6828a92c5d16f5067ed68f91d00d2f549d",
+        "source_sha256": "ea20b035ee7e0d1db69abe930850b81790a114f518e1818556e6f9f103566f4f",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "AuditRun1CoarseG3Actual24435"
+          ],
+          "started": 1796518469.2371264,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1108823944,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.0,
+              "memory": 1.5
+            },
+            "swap": [
+              30731466,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1066874148,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 8388964,
+          "sampled_max_individual_VmPeak_kB": 14512040,
+          "pid": 245454,
+          "own_process_group": 245454,
+          "own_session": 245454,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 245454,
+              "pgid": 245454,
+              "sid": 245454,
+              "start_ticks": 239865286,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1552,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 245455,
+              "pgid": 245455,
+              "sid": 245454,
+              "start_ticks": 239865290,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2168,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 245456,
+              "pgid": 245455,
+              "sid": 245454,
+              "start_ticks": 239865290,
+              "state": "S",
+              "comm": "leanchecker",
+              "rss_kB": 2364564,
+              "vmpeak_kB": 11836220,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518626.339006,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518634.1381245,
+          "elapsed_seconds": 164.90099835395813,
+          "swap_after": [
+            30731521,
+            103607220
+          ],
+          "maximumRSS_kB": 8383260
+        },
+        "olean_sha256": "a07385274675afa06ddde4ef4ca6c1c4aec5ef86680a3f42c96629e29a408376"
+      },
+      {
+        "module": "InspectRun1CoarseG3Actual24435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 172.10237455368042,
+        "maximumRSS_kB": 8378132,
+        "log_sha256": "3fc44f23cef4e8c46d26779f425f5af2d9e5261115ca7688ba33b6ad8bed9c12",
+        "resource_sha256": "06344b9cee1fbde0f0b406fa452886008002f88facd0c9477509484860875f7d",
+        "source_sha256": "b16d4cc4b191ee509e19162cd8183f240841715545d6bd0a7603b7f6e4d64252",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+            "--verbose",
+            "InspectRun1CoarseG3Actual24435"
+          ],
+          "started": 1796518636.9510188,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1082711792,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.28,
+              "memory": 0.31
+            },
+            "swap": [
+              30731521,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1066150360,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 8389344,
+          "sampled_max_individual_VmPeak_kB": 14511980,
+          "pid": 289658,
+          "own_process_group": 289658,
+          "own_session": 289658,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 289658,
+              "pgid": 289658,
+              "sid": 289658,
+              "start_ticks": 239882052,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 289659,
+              "pgid": 289659,
+              "sid": 289658,
+              "start_ticks": 239882052,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2164,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 289660,
+              "pgid": 289659,
+              "sid": 289658,
+              "start_ticks": 239882053,
+              "state": "S",
+              "comm": "leanchecker",
+              "rss_kB": 1510592,
+              "vmpeak_kB": 7952156,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518794.3503194,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518806.2685156,
+          "elapsed_seconds": 169.3174970149994,
+          "swap_after": [
+            30731568,
+            103607220
+          ],
+          "maximumRSS_kB": 8378132
+        },
+        "olean_sha256": "115f7cc8c853a1430a26305112487da3555325cda46752da0db02294aed7f94b"
+      },
+      {
+        "module": "VerifyRun1CoarseG3Actual24435",
+        "mode": "verify",
+        "exit": 0,
+        "seconds": 123.48536992073059,
+        "log_sha256": "4a59a5be5d8edbd61ec7168a8906d8524a85b252e96fbec7e236d2ad3b7e5a94",
+        "resource_sha256": "c811fe1da95640de182fa7c41ff79cb41b2dc0deece22b560e722b52e05fe7a8",
+        "source_sha256": "3af1954acf2b6762e235903fb127bd415832d4d8fdff8c769d3119a7de2ac663",
+        "resource": {
+          "command": [
+            "/usr/bin/time",
+            "-v",
+            "timeout",
+            "--signal=TERM",
+            "--kill-after=10",
+            "1200",
+            "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+            "-j2",
+            "-M12288",
+            "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/verification/VerifyRun1CoarseG3Actual24435.lean"
+          ],
+          "started": 1796518807.6616528,
+          "limits": {
+            "cpus": [
+              68,
+              69
+            ],
+            "j": 2,
+            "heap_MiB": 12288,
+            "AS_GiB": 16,
+            "DATA_GiB": 16,
+            "nice": 10,
+            "timeout_s": 1200
+          },
+          "gate": {
+            "MemTotal_kB": 1320578320,
+            "MemAvailable_kB": 1070006788,
+            "startup_minimum_kB": 335544320,
+            "runtime_floor_kB": 268435456,
+            "reserved_process_AS_kB": 16777216,
+            "guard_sha256": "2b6cf7626bdd44d3a78cdf2351c32325b8a171f1c3ee47f0b81c4a55d8902626",
+            "psi_full_avg10": {
+              "io": 0.01,
+              "memory": 0.82
+            },
+            "swap": [
+              30731568,
+              103607220
+            ],
+            "policy": "User-authorized global 80% memory ceiling; per-process 16/12 GiB unchanged. Global memory PSI is observed, not a proxy for available memory. Keep hard available-memory floors, IO PSI<5, stable swap, CPU isolation and serialized admission. Never replace a running task."
+          },
+          "minimum_MemAvailable_kB": 1063598192,
+          "status": "EXITED",
+          "admission_serialized": true,
+          "sampling_scope": "isolated same-user session including timeout child process groups",
+          "sampled_max_session_RSS_kB": 10531220,
+          "sampled_max_individual_VmPeak_kB": 14600012,
+          "pid": 334182,
+          "own_process_group": 334182,
+          "own_session": 334182,
+          "observed_spawn": {
+            "cpus": [
+              68,
+              69
+            ],
+            "nice": 10,
+            "limits": "Limit                     Soft Limit           Hard Limit           Units     \nMax cpu time              unlimited            unlimited            seconds   \nMax file size             unlimited            unlimited            bytes     \nMax data size             17179869184          17179869184          bytes     \nMax stack size            16777216             16777216             bytes     \nMax core file size        0                    0                    bytes     \nMax resident set          unlimited            unlimited            bytes     \nMax processes             5157515              5157515              processes \nMax open files            1024                 1048576              files     \nMax locked memory         169034022912         169034022912         bytes     \nMax address space         17179869184          17179869184          bytes     \nMax file locks            unlimited            unlimited            locks     \nMax pending signals       5157515              5157515              signals   \nMax msgqueue size         819200               819200               bytes     \nMax nice priority         0                    0                    \nMax realtime priority     0                    0                    \nMax realtime timeout      unlimited            unlimited            us        \n"
+          },
+          "last_sampled_processes": [
+            {
+              "pid": 334182,
+              "pgid": 334182,
+              "sid": 334182,
+              "start_ticks": 239899123,
+              "state": "S",
+              "comm": "time",
+              "rss_kB": 1556,
+              "vmpeak_kB": 2696,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 334183,
+              "pgid": 334183,
+              "sid": 334182,
+              "start_ticks": 239899123,
+              "state": "S",
+              "comm": "timeout",
+              "rss_kB": 2164,
+              "vmpeak_kB": 6124,
+              "cpus": "68-69"
+            },
+            {
+              "pid": 334184,
+              "pgid": 334183,
+              "sid": 334182,
+              "start_ticks": 239899124,
+              "state": "S",
+              "comm": "lean",
+              "rss_kB": 10342172,
+              "vmpeak_kB": 14600012,
+              "cpus": "68-69"
+            }
+          ],
+          "observed_at": 1796518918.2424464,
+          "subprocess_returncode": 0,
+          "exit": 0,
+          "ended": 1796518929.7557092,
+          "elapsed_seconds": 122.09405636787415,
+          "swap_after": [
+            30731597,
+            103607220
+          ],
+          "maximumRSS_kB": 10533396
+        }
+      }
+    ],
+    "dependency_records": 73,
+    "frozen_parent_records_revalidated": 0,
+    "before_sha256": "7fa74b953a9924e280d8842c338d4a26b5a2a3538f50ebd0ad2a6e10af0a41f6",
+    "after_sha256": "7fa74b953a9924e280d8842c338d4a26b5a2a3538f50ebd0ad2a6e10af0a41f6",
+    "artifacts": {
+      "TripleRun1CoarseG3Actual435": {
+        "source": "f8de3718c6cbd7e12bfefa54b002557974ba1c8fc29de8e9f3f7e739bc8dc986",
+        "olean": "e62fddcd7eb110fcd00c1a0bac8698e0172361ff1d8ce5182f7debe2bde1d206"
+      },
+      "AuditRun1CoarseG3Actual24435": {
+        "source": "ea20b035ee7e0d1db69abe930850b81790a114f518e1818556e6f9f103566f4f",
+        "olean": "a07385274675afa06ddde4ef4ca6c1c4aec5ef86680a3f42c96629e29a408376"
+      },
+      "InspectRun1CoarseG3Actual24435": {
+        "source": "b16d4cc4b191ee509e19162cd8183f240841715545d6bd0a7603b7f6e4d64252",
+        "olean": "115f7cc8c853a1430a26305112487da3555325cda46752da0db02294aed7f94b"
+      }
+    },
+    "parents": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/reports/PASS.json",
+        "sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/reports/PASS.json",
+        "sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/reports/PASS.json",
+        "sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/reports/PASS.json",
+        "sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/reports/PASS.json",
+        "sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+      }
+    ],
+    "dependency_contract": {
+      "schema": "frozen-parent-plus-direct-imports-v1",
+      "inherited_transitive_dependencies": "Reused sealed parent PASS; not rehashed in each consumer",
+      "import_search": [
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01",
+          "sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655"
+        },
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01",
+          "sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/thin01",
+          "sha256": "78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37"
+        },
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01",
+          "sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01",
+          "sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01",
+          "sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        }
+      ],
+      "contracts": [
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655/CONTRACT.json",
+          "sha256": "3f3623cdabe98c04a82056f49ee6f4e95b3158236adab1bb01fcd56c92080d51"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba/CONTRACT.json",
+          "sha256": "10df2342e36f375ccd24ffc2c78ff58c440184ae5a43c66aa1f7d440dae3be7a"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37/CONTRACT.json",
+          "sha256": "357465b922724600c7553d102e663cff90b307643db283a1f94600f86effc9da"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa/CONTRACT.json",
+          "sha256": "410dff802b3681454e5726ca1ba0c29354aae1072c78f80c11c5f84efb28c1f8"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9/CONTRACT.json",
+          "sha256": "40817545df304ddbc4146a444f713f4612b638ca76e8c60c648530533b48ac7e"
+        },
+        {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/shared-parents03/2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e/CONTRACT.json",
+          "sha256": "971acc40e1ca565d43ec01c2d4bf00b3bf2c84c8e4b956a40f2b8ff8b85b50c7"
+        }
+      ],
+      "direct_imports": [
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K001435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K001435.olean",
+          "bytes": 556160,
+          "sha256": "197cae3936288a93ebdbaf4286831dda6873a827deb2d8109358b91d7257ee9e",
+          "module": "TripleRun1CoarseG3FullM28N512K001435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K002435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K002435.olean",
+          "bytes": 556336,
+          "sha256": "104d09075b3301734ac97047e87a121ded1e0294e1c2f2d843c65c948c281a57",
+          "module": "TripleRun1CoarseG3FullM28N512K002435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K003435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K003435.olean",
+          "bytes": 556336,
+          "sha256": "a76695e9c31e6c2d52a3a7bbd8bea46b1a0107680d1ed8ffe870c7df832972b3",
+          "module": "TripleRun1CoarseG3FullM28N512K003435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K004435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K004435.olean",
+          "bytes": 556216,
+          "sha256": "7fe1ad55bffb9c5dc8170d178068425df1da5efa296c68013ee121ab839e82f1",
+          "module": "TripleRun1CoarseG3FullM28N512K004435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K005435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K005435.olean",
+          "bytes": 556256,
+          "sha256": "c30d6288ebdd4f3ebc70e90e1ae1c1e4088d896fdcee62fa9fdbb9645cbc8e20",
+          "module": "TripleRun1CoarseG3FullM28N512K005435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K006435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K006435.olean",
+          "bytes": 555328,
+          "sha256": "edada1b697344e8671a5567927ca431eaabe740ca3e92d3e858cb6b9522ce9f2",
+          "module": "TripleRun1CoarseG3FullM28N512K006435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K007435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k001-007-01/lib/TripleRun1CoarseG3FullM28N512K007435.olean",
+          "bytes": 555248,
+          "sha256": "eeb8b6803b9f97164ebfbfef158b7a28f93164e51eeae5d84229ca3ee0e4e23a",
+          "module": "TripleRun1CoarseG3FullM28N512K007435",
+          "parent_receipt_sha256": "5e329b1d3eea6c990e4a80331b7bf0a6b9e7e3920c6468205e15fe569e7994ba"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K008435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K008435.olean",
+          "bytes": 555168,
+          "sha256": "bb3efc6988005ad5f9eec62c55266ea310aa4049134074a240bf0c97dd731532",
+          "module": "TripleRun1CoarseG3FullM28N512K008435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K009435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K009435.olean",
+          "bytes": 555248,
+          "sha256": "e25feb7fef68eb29ae0cb3a2241638366bef389334c314e120568bcd49ecd5f3",
+          "module": "TripleRun1CoarseG3FullM28N512K009435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K010435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K010435.olean",
+          "bytes": 555328,
+          "sha256": "1382d9f758941b43d376cf4f434e8431e54d93e1d4eef03dd0f9c3cb7d6d3504",
+          "module": "TripleRun1CoarseG3FullM28N512K010435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K011435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K011435.olean",
+          "bytes": 555328,
+          "sha256": "ae9ba4fbbcdc03f65290fbc7be72f00cf6f22320fabb909e2ae3c435bd460b8c",
+          "module": "TripleRun1CoarseG3FullM28N512K011435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K012435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K012435.olean",
+          "bytes": 556336,
+          "sha256": "afda317e384380cca8e230aa2abb7c89c04a0bb53b57de80d707bc62a56b23b5",
+          "module": "TripleRun1CoarseG3FullM28N512K012435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K013435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K013435.olean",
+          "bytes": 555328,
+          "sha256": "84b27ee716ff3c64fea1c2dfd348149bd0cf0c48224d70221ee248e0872c0a07",
+          "module": "TripleRun1CoarseG3FullM28N512K013435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K014435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k008-014-01/lib/TripleRun1CoarseG3FullM28N512K014435.olean",
+          "bytes": 556256,
+          "sha256": "1082712fdddf340d0999a6ced81524b977c018f1b455d8c32156eda63033c3fc",
+          "module": "TripleRun1CoarseG3FullM28N512K014435",
+          "parent_receipt_sha256": "3a7dffd875a828977e8e8248e9cb09223c3803c54e6bfeb100d6820f6781e2fa"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K015435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K015435.olean",
+          "bytes": 555248,
+          "sha256": "073d774233811b187038ff6627d2f5878a287ec6649c5171154a600110af10bd",
+          "module": "TripleRun1CoarseG3FullM28N512K015435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K016435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K016435.olean",
+          "bytes": 555248,
+          "sha256": "0e034073fc873eb825ab73cad90fb7676b955b85344a100ebafa45eace79985e",
+          "module": "TripleRun1CoarseG3FullM28N512K016435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K017435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K017435.olean",
+          "bytes": 555248,
+          "sha256": "d469c888c90464fe019c345bfe5ccdbdc327dd6f5f83f2f46dce7dc61c6afaf2",
+          "module": "TripleRun1CoarseG3FullM28N512K017435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K018435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K018435.olean",
+          "bytes": 556256,
+          "sha256": "9b162c4f574665d5d15d1a9c0057142d50fb25471451091fe9ae4f39fdd5fb13",
+          "module": "TripleRun1CoarseG3FullM28N512K018435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K019435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K019435.olean",
+          "bytes": 556336,
+          "sha256": "2e36bd6dfb07ce27d4328eac6ffe36044b29d994ca05ab4d8d5eb3d9afb19bae",
+          "module": "TripleRun1CoarseG3FullM28N512K019435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K020435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K020435.olean",
+          "bytes": 556256,
+          "sha256": "4fffbe28454749fff8e07b7538f027bf56eb3453f37faad6d2ca942d65fc44da",
+          "module": "TripleRun1CoarseG3FullM28N512K020435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K021435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k015-021-01/lib/TripleRun1CoarseG3FullM28N512K021435.olean",
+          "bytes": 555168,
+          "sha256": "afdcc07576e3b9ccccd139254af934256ab36e194bd8885741b798afed7b3ec8",
+          "module": "TripleRun1CoarseG3FullM28N512K021435",
+          "parent_receipt_sha256": "c5ce0112ad574e18b42fa8b9698e1c4ec25a08dd824016f07daecc18b41c9db9"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K022435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K022435.olean",
+          "bytes": 555248,
+          "sha256": "88b3a2b5bdd628d53837da29f4f37fc1bb37f8bc8a0466132ee377630d96fc14",
+          "module": "TripleRun1CoarseG3FullM28N512K022435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K023435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K023435.olean",
+          "bytes": 555328,
+          "sha256": "1cc0e79cec0c6fbc0c23f123c9eeeb373a8bafcb2e793d2c6fbf1b519c140964",
+          "module": "TripleRun1CoarseG3FullM28N512K023435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K024435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K024435.olean",
+          "bytes": 555248,
+          "sha256": "4721f51e10546e6218391337f7b4216f71d1e6472943b7fe698db653947c2919",
+          "module": "TripleRun1CoarseG3FullM28N512K024435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K025435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K025435.olean",
+          "bytes": 555248,
+          "sha256": "dc95426aaff7a67eae805d4b793b5bb30cd4af3bed0527f53df67d10ca13586b",
+          "module": "TripleRun1CoarseG3FullM28N512K025435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K026435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K026435.olean",
+          "bytes": 556336,
+          "sha256": "aa761f8e143031d12ced1468d2f55ae6b0b4b2e28a78ec1cd3b9077415f56054",
+          "module": "TripleRun1CoarseG3FullM28N512K026435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K027435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K027435.olean",
+          "bytes": 556296,
+          "sha256": "fdc027afd221d43879063bdd34b6a78a2323c62abae92a4b3ff87ddda180c0bf",
+          "module": "TripleRun1CoarseG3FullM28N512K027435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K028435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-full28-n512-k022-028-01/lib/TripleRun1CoarseG3FullM28N512K028435.olean",
+          "bytes": 554480,
+          "sha256": "3010d126a1d6ccad831c3eddde7d42be8d45f3e578f33493999d26e32ee25520",
+          "module": "TripleRun1CoarseG3FullM28N512K028435",
+          "parent_receipt_sha256": "2e55f8a3f420cfa4f26cf861f33c4275cc5dd4a767f96449c86155d510db468e"
+        },
+        {
+          "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/lib/TripleRun1AllMassTable435.olean",
+          "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/lib/TripleRun1AllMassTable435.olean",
+          "bytes": 127864,
+          "sha256": "a260948219aca62a3a8690fca81f78f69330f985d992f1cbeaf29f0294bb2518",
+          "module": "TripleRun1AllMassTable435",
+          "parent_receipt_sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655"
+        }
+      ],
+      "parent_tree_scans": 0,
+      "parent_lean_runs": 0,
+      "new_owned_recursive_audit": true,
+      "new_owned_independent_kernel_replay": true
+    },
+    "public_theorems": [
+      "TripleRun1CoarseG3Actual435.actual_column_le",
+      "TripleRun1CoarseG3Actual435.caseCap_exact",
+      "TripleRun1CoarseG3Actual435.retainedEnvelope_ratio_le",
+      "TripleRun1CoarseG3Actual435.groupPrincipal_div_le",
+      "TripleRun1CoarseG3Actual435.normalized_group_principal_le_case",
+      "TripleRun1CoarseG3Actual435.normalized_group_principal_le"
+    ],
+    "all_emitted_modules_audited": [
+      "TripleRun1CoarseG3Actual435",
+      "AuditRun1CoarseG3Actual24435",
+      "InspectRun1CoarseG3Actual24435"
+    ],
+    "final_verifier": {
+      "file": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/coarse-g3-actual24/verification/VerifyRun1CoarseG3Actual24435.lean",
+      "sha256": "3af1954acf2b6762e235903fb127bd415832d4d8fdff8c769d3119a7de2ac663",
+      "emits_object": false
+    },
+    "parents_recompiled": [],
+    "parents_replayed": [],
+    "source_index": 1,
+    "cpus": [
+      68,
+      69
+    ],
+    "scope": "Actual original index1 group3, full original log interval, original 112 fine mass bins, common d. No additional numerical premise. Not the whole principal.",
+    "numeric_summary": {
+      "source_index": 1,
+      "group": 3,
+      "full_log_interval": [
+        "345/8",
+        "173/4"
+      ],
+      "qparts": 28,
+      "rparts": 512,
+      "fine_mass_qparts": 112,
+      "case_true_false_cap": "17034409001233662010192156881642246683631/4000000000000000000000000000000000000000000",
+      "source_sha256": "f8de3718c6cbd7e12bfefa54b002557974ba1c8fc29de8e9f3f7e739bc8dc986",
+      "paid_quarters": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "unchanged_target": "222259034526633/1250000000000000",
+    "original_target_met": false,
+    "complete_new_paperCells": 0,
+    "finiteBridge_four_certificates": false,
+    "remaining_obligations": [
+      "Original groups0--2 on all four quarters with a common d",
+      "Explicit original total assembly",
+      "Exact unchanged total allowance comparison"
+    ],
+    "claim": "The listed component statements are formally accepted; not the complete original principal budget or a complete Section4 cell."
+  }
+}

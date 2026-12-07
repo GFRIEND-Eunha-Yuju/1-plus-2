@@ -1,0 +1,218 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182",
+  "original_bytes": 6760,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_SOURCE_SIGNED_PRODUCTION_BRIDGE_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "signed-production-regrouping-acceptance-v1",
+    "status": "PASS_SOURCE_SIGNED_PRODUCTION_BRIDGE_ONLY",
+    "utc": "2026-12-05T17:56:01.275955+00:00",
+    "source_sha256": {
+      "source/SignedProductionRegrouping.lean": "5851b081508a7353f6a01c5fec86e8258b657350f4345c79f0edef6a19a962b9",
+      "source/audit/AuditSignedProductionRegrouping.lean": "e344fc559ca04e3c225371138502cd2c1689ceef08c4cfc27fe3e1cf20e54066",
+      "source/audit/InspectSignedProductionRegrouping.lean": "8ee7b13d0e6c1ac9bb8943e21ade2584cd78f14d8f86b9a9d57947b2610b0a9f"
+    },
+    "manifest": "reports/OWNED-MANIFEST.json",
+    "manifest_sha256": "f1cf0b89a89e332f8456b96c08d0de225ea7d322c4b3dc7494e1b35be450142e",
+    "accepted_stages": [
+      {
+        "report_sha256": "26eee4928c7087e3a38976e10bf8013b55acdb9fc1bc9ceffc7242fb3d0f5f07",
+        "stage": "main03",
+        "exit": 0,
+        "reason": null,
+        "seconds": 7.514213105663657,
+        "minimum_available_kib": 1120554048,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1132051024,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "cf3d1c16e2eff2fc20c96d0a75b4270606518599ac914985b32215fd1ae2ee0e",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "3d3ae308f25e0cf6a8af2e7ae80406f169e47ce20dbe3de9030a9b91577a3655",
+        "stage": "audit02",
+        "exit": 0,
+        "reason": null,
+        "seconds": 11.018497146200389,
+        "minimum_available_kib": 1108711236,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1109969728,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "503a93b9ad78f53bd0ac7ad7c92991699d05e79d6a71be237980ff23bfe8c4bb",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "77a0e39127f5f1b762106ffa988b5534b7c09c8ac5459d572bb167c9f3a7d1db",
+        "stage": "inspect01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 12.020092203747481,
+        "minimum_available_kib": 1101103272,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1102890920,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "8c454a3c9f08afec0db25d4a2f485220bacc7838adb90fed2a7587af9f64599d",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "60353426d37b9f6f2863124d14d350c05c8b227ac714f527ed4952771202dbc8",
+        "stage": "replay-main01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 14.019373475108296,
+        "minimum_available_kib": 1113091400,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1139887916,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "f673ae46887b967ba583276ce5577370fdb223ad6bd77c0423c7b010e4b0e439",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "44d15a7a93457b585e4a616456138a5965602b757d970088e38267c8d353e1ad",
+        "stage": "replay-audit01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 14.522193774115294,
+        "minimum_available_kib": 1131923392,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1131697692,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "c0d20dc139e6bbbed280957712bad8255e255ed499ee72765d880e34a184762a",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      },
+      {
+        "report_sha256": "c86012463551d1dde3a5e36ccd73d66606e0619f1092625b91ceae8b13a234a6",
+        "stage": "replay-inspect01",
+        "exit": 0,
+        "reason": null,
+        "seconds": 14.021717388182878,
+        "minimum_available_kib": 1106704532,
+        "after": {
+          "MemTotal": 1320578320,
+          "MemAvailable": 1113648608,
+          "SwapTotal": 41943036,
+          "SwapFree": 24026680
+        },
+        "pins_stable": true,
+        "log_sha256": "c92a8dfd8e92bfed65a710bc417d53c4cea12b41b57031e01ec137172e7ae397",
+        "cpus": [
+          32,
+          33
+        ],
+        "heap_mib": 12288,
+        "as_gib": 16
+      }
+    ],
+    "owned_counts": [
+      {
+        "module": "SignedProductionRegrouping",
+        "total": 80,
+        "private": 0
+      },
+      {
+        "module": "AuditSignedProductionRegrouping",
+        "total": 7,
+        "private": 7
+      }
+    ],
+    "raw_kernel_closure": {
+      "roots": 87,
+      "declarations": 41365,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_grh_count": 0,
+      "unsafe_partial": 0,
+      "inspector_self_owned": 0
+    },
+    "parent_receipt": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+      "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+    },
+    "main_compile": "main03 reused, not recompiled after success",
+    "accepted_compilations": 3,
+    "independent_replays": 3,
+    "all_stage_inputs_stable": true,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "failed_attempts_preserved": [
+      "audit01: namespace-resolution failure rejected by axiom audit; compiled source snapshot retained",
+      "source01/source02: development elaboration failures retained"
+    ],
+    "actual_source_preserved": [
+      "original Bool weight selector",
+      "original paper cell and both cutoffs",
+      "normalizingMass",
+      "signed integerUpper at integer N-q*r*s",
+      "all four original families and 1/4,1/6,1/2 factors",
+      "Coprime N and both ramp wings"
+    ],
+    "corrections_retained": [
+      "literal long plateau minus shifted complementary long ramp",
+      "long-long nonnegative remainder",
+      "all-large short-short /12 remainder"
+    ],
+    "remaining_obligations": [
+      "construct admissible pair widths and same-table recipes for numeric instantiations",
+      "bound full signed production including literal-boundary mass",
+      "connect principal/character numeric expressions and original budgets",
+      "finish other source cells and final global finite gap"
+    ],
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "complete_cells_increment": 0,
+    "principal_budget_increment": 0,
+    "grh_requirement": "No GRH for this finite algebraic bridge; analytic parents retain their own CheckedGRH requirements.",
+    "scope": "Exact source to full signed-kernel production identity and upper bound. Not an identification with q-only principal numeric expressions and not a complete source cell."
+  }
+}

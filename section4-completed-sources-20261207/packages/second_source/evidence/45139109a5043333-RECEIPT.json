@@ -1,0 +1,72 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "45139109a504333319bc9fe1280d1b44cd9a955f7e528b8a95a8b623a6cb5977",
+  "original_bytes": 2759,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/secondcell-ordinary-source/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.SecondCellOrdinarySource",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/secondcell-ordinary-source/attempt01",
+    "checked_at": "2026-12-04T19:55:55.713834+00:00",
+    "stages": [
+      {
+        "name": "compile-SecondCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/compile-SecondCellOrdinarySource.log",
+        "log_sha256": "03f43e88541b65bf2d56245f0351ad552cdfc2f1277c2f7088a6a08ad9f73ac1"
+      },
+      {
+        "name": "audit-SecondCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/audit-SecondCellOrdinarySource.log",
+        "log_sha256": "7a406a5560e3fb1a3a1d06a069015076f44dda00a867359cb48e550417dafec5"
+      },
+      {
+        "name": "replay-SecondCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/replay-SecondCellOrdinarySource.log",
+        "log_sha256": "528ad0998c5c71d2dea425c5033254112fb5fb5a576ee3aea81e5f5960faf4a2"
+      },
+      {
+        "name": "replay-audit-SecondCellOrdinarySource",
+        "exit": 0,
+        "log": "logs/replay-audit-SecondCellOrdinarySource.log",
+        "log_sha256": "f537c05bc46b25bae16480faaea5029ceee89143aa6aae6a2ca87186fff23dc9"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.SecondCellOrdinarySource",
+        "15"
+      ],
+      [
+        "AuditSecondCellOrdinarySource",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 474559 dependency records stable",
+    "dependency_manifest_sha256": "ae490180adcc9bea0548f1770b231167ac4a619504da0ce1e8ec8528e9854e4d",
+    "source_stability": "PASS",
+    "artifact_sha256": "0d92abc19ddf9c2bbae89c22cbeaab753eefb9ed987142c1e15e613723789c70",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "ordinary_source_cells_added": 1,
+    "source_cell_zero_based": 1,
+    "parent_symlinks_manifest_sha256": "5b740733166f1ca90e857a67aae69469e7b0083897a0b767aa974e923ec22439",
+    "source_manifest_sha256": "18edb64949755cc7254f5fa6bb3763814bd129d1bb70181fcdefa5a1a0628d86",
+    "artifact_manifest_sha256": "8c35a5e4e13d3a7db111319e9b2b7ba1baf86c9cefb478c432da76c34075d163",
+    "parents_manifest_sha256": "397ae8bc72fc02e829a9e6dd9adac84c44c00fc73ffdbb34aee724dd3e60b640",
+    "parent_file_sets_sha256": "962087b7135ba7ebd4e0099c2dc160e3e45dc16b3ab3a2ebe9fb5ea4ab9c1434",
+    "stage_manifest_sha256": "05807949823b0d888bad90e15b82a36eec60335642895e535287e9305c7e1680",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Exact ordinary_lower field for original zero-based paper cell 1, with its full closed interval, cutoffs, denominator and printed lower budget; no numerical premise."
+  }
+}

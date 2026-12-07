@@ -1,0 +1,70 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "038b9971a6b6eed565ab6e09369105cd02533ff926699ff80140a3f9d7269b2c",
+  "original_bytes": 2753,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/classified-source-triples-aligned/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.ClassifiedSourceTriples",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/classified-source-triples/attempt02",
+    "checked_at": "2026-12-04T20:56:41.752713+00:00",
+    "stages": [
+      {
+        "name": "compile-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/compile-ClassifiedSourceTriples.log",
+        "log_sha256": "58f690cb843f476f6bd02069af3818f5bb92256da03d075e350fd1b6f0cf49d5"
+      },
+      {
+        "name": "audit-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/audit-ClassifiedSourceTriples.log",
+        "log_sha256": "ff5349486f7d113c0682708162aed9d8a9c0d6d15ed05a5f59af477be3f7b1d9"
+      },
+      {
+        "name": "replay-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-ClassifiedSourceTriples.log",
+        "log_sha256": "650969c84520b2a356361df1865b48572ac65610bd6019408f8e48e1030c69b2"
+      },
+      {
+        "name": "replay-audit-ClassifiedSourceTriples",
+        "exit": 0,
+        "log": "logs/replay-audit-ClassifiedSourceTriples.log",
+        "log_sha256": "c9fddcc9b6430d22a73cc81304e86b107534b6b62e90d2ebb34d003bced2a73b"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.ClassifiedSourceTriples",
+        "80"
+      ],
+      [
+        "AuditClassifiedSourceTriples",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 1293956 dependency records stable",
+    "dependency_manifest_sha256": "2e0d81c10b71beb462d5c6b438f45910fad65fea3b8e9c0ae5515b5d895158ef",
+    "source_stability": "PASS",
+    "artifact_sha256": "6354387c5e371b27a6b0caa4b76fe2a831acea2df87865dc6f66df1875223b9f",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "ddfc7b1ed15b2eae52c70ccbda1336edf118a8da907bc96f401e75966d9f8b63",
+    "artifact_manifest_sha256": "834eaaf36ed16a5c23e757fcb5a20b8673acff3d134d90e606929acbc3419bd6",
+    "parents_manifest_sha256": "19008bf2f45c5ebd9e7af093758ba452d24dafbb413805ac288b481a9090cbb5",
+    "parent_file_sets_sha256": "4bab4fd9d7486feaca02e7b4f03587c8bc7d44a2e61f1eb940a2255b7dda01c5",
+    "stage_manifest_sha256": "f4bc3799144a8198ac545c4685f73d2326fc6ef4febbef8a0c7b17e569f8aeb1",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Actual-source two-family reduction on the 1694 certified passing cells, including all 1295 quadratic cells; the other 325 cells retain all four families. Classification is discharged by the pinned paper-cell theorem, not a free cubic-cap assumption. No numerical principal or character budget is asserted."
+  }
+}

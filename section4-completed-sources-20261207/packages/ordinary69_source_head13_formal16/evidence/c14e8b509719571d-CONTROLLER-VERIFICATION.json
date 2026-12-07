@@ -1,0 +1,355 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c14e8b509719571d9cd5d3456b0d8d4f9acbde477d9b6690014d3eadc6845246",
+  "original_bytes": 15527,
+  "original_role": "review",
+  "original_recorded_status": "PASS_SOURCE_HEAD13_SIFTED_COMPONENT_ONLY",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/head13/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS_SOURCE_HEAD13_SIFTED_COMPONENT_ONLY",
+    "recorded_at": "2026-12-06T02:44:54.358057+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16",
+    "provenance": {
+      "main": "attempt02",
+      "audit": "attempt05",
+      "verify": "attempt05"
+    },
+    "failed_attempts_preserved": [
+      {
+        "attempt": "attempt02",
+        "stage": "compile-audit",
+        "reason": "Missing weightedAmplitude namespace and exact-type elaboration failure; successfully compiled and replayed main preserved."
+      },
+      {
+        "attempt": "attempt03",
+        "stage": "setup",
+        "reason": "Missing reports directory; preserved; no successful main rerun."
+      },
+      {
+        "attempt": "attempt04",
+        "stage": "compile-audit",
+        "reason": "Still missing namespace; exact audit scope was not accepted. Mathematical main unchanged in attempt05."
+      }
+    ],
+    "api": "Ordinary69.Head13Sifted.normalized_sifted_lower_99945",
+    "type_contract": {
+      "row232": [
+        22914435808,
+        8736456120160
+      ],
+      "lower_amplitude_A": "716076119/180",
+      "lower_amplitude_B": "54602850751/576",
+      "sifted_lower": "99945/100000",
+      "logN": [
+        "233/4",
+        "60"
+      ],
+      "source_object": "siftedA true N (Real.exp (11/2)) 1 / normalizingMass true N (Real.exp (11/2))",
+      "numerical_budget_premises": 0
+    },
+    "owned_declarations": 11,
+    "source_apis": 5,
+    "compiles": 3,
+    "independent_kernel_replays": 3,
+    "inventories": {
+      "audit": {
+        "owned_counts": {
+          "Ordinary69.Head13Sifted": 5
+        },
+        "owned_declarations": [
+          "Ordinary69.Head13Sifted.actual_grouped_fee_le",
+          "Ordinary69.Head13Sifted.lower_amplitude_le",
+          "Ordinary69.Head13Sifted.normalized_sifted_lower_99945",
+          "Ordinary69.Head13Sifted.row232",
+          "Ordinary69.Head13Sifted.sifted_lower_99945"
+        ],
+        "self_declarations": [
+          "head13SiftedExpectedTypes",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_actual_grouped_fee_le",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_lower_amplitude_le",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_normalized_sifted_lower_99945",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_row232",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_sifted_lower_99945"
+        ],
+        "raw_roots": 11,
+        "raw_declarations": 225693,
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      },
+      "verify": {
+        "owned_counts": {
+          "Ordinary69.Head13Sifted": 5,
+          "AuditOrdinary69Head13Sifted": 6
+        },
+        "owned_declarations": [
+          "Ordinary69.Head13Sifted.actual_grouped_fee_le",
+          "Ordinary69.Head13Sifted.lower_amplitude_le",
+          "Ordinary69.Head13Sifted.normalized_sifted_lower_99945",
+          "Ordinary69.Head13Sifted.row232",
+          "Ordinary69.Head13Sifted.sifted_lower_99945",
+          "head13SiftedExpectedTypes",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_actual_grouped_fee_le",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_lower_amplitude_le",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_normalized_sifted_lower_99945",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_row232",
+          "_private.AuditOrdinary69Head13Sifted.0.expected_sifted_lower_99945"
+        ],
+        "self_declarations": [],
+        "raw_roots": 11,
+        "raw_declarations": 225693,
+        "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+        "allowed_axioms": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "checked_grh": "Section4Integration.CheckedGRH.manuscript_grh",
+    "unpaid": [
+      "middle",
+      "squares",
+      "prime_power_deletion",
+      "ordinary_budget"
+    ],
+    "ordinary_source_cells_added": 0,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "cutoff_or_budget_changes": false,
+    "section4_complete": false,
+    "negative_tests": [
+      {
+        "test": "failed-status",
+        "status": "REJECTED"
+      },
+      {
+        "test": "nonzero-exit",
+        "status": "REJECTED"
+      },
+      {
+        "test": "runner-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "source-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "canonical-grh-changed",
+        "status": "REJECTED"
+      },
+      {
+        "test": "borrowed-drift",
+        "status": "REJECTED"
+      },
+      {
+        "test": "unreserved-start",
+        "status": "REJECTED"
+      },
+      {
+        "test": "runtime-floor",
+        "status": "REJECTED"
+      },
+      {
+        "test": "over80percent",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-cpus",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-command",
+        "status": "REJECTED"
+      },
+      {
+        "test": "changed-output",
+        "status": "REJECTED"
+      },
+      {
+        "test": "missing-contract",
+        "status": "REJECTED"
+      },
+      {
+        "test": "extra-owned",
+        "status": "REJECTED"
+      },
+      {
+        "test": "legacy-grh",
+        "status": "REJECTED"
+      },
+      {
+        "test": "extra-axiom",
+        "status": "REJECTED"
+      },
+      {
+        "test": "inflated-cells",
+        "status": "REJECTED"
+      },
+      {
+        "test": "closure-count",
+        "status": "REJECTED"
+      }
+    ],
+    "current_identity_checks": 26,
+    "inputs": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/source/Ordinary69/Head13Sifted.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/source/Ordinary69/Head13Sifted.lean",
+        "bytes": 3927,
+        "sha256": "f9c2f34a86424c22b078bf11ae8581b62a2cca80f60fa148834c2057cd065b5c"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/scripts/run_stage.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/scripts/run_stage.py",
+        "bytes": 7713,
+        "sha256": "eda0021bedf9a926ac602106a345cc706057a0a7a9344a2fe4af0930013dbdac"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/scripts/setup.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/scripts/setup.py",
+        "bytes": 1225,
+        "sha256": "c37360ce2e35915d4896abce076c00b0711adfd33e88c47c2f6df692e4c22b02"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/Ordinary69/Head13Sifted.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/Ordinary69/Head13Sifted.lean",
+        "bytes": 3927,
+        "sha256": "f9c2f34a86424c22b078bf11ae8581b62a2cca80f60fa148834c2057cd065b5c"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/AuditOrdinary69Head13Sifted.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/AuditOrdinary69Head13Sifted.lean",
+        "bytes": 6977,
+        "sha256": "7c276cb00e5865d2f5d4341ee4d16f104dd8c088f26dd065d020c4fb659a9495"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/VerifyOrdinary69Head13Sifted.lean",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/source/VerifyOrdinary69Head13Sifted.lean",
+        "bytes": 4417,
+        "sha256": "a8587d4c6a7d959ee55462f0f8b32a9401713833da40cd05cc96047e2771c5e9"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/scripts/run_stage.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/scripts/run_stage.py",
+        "bytes": 7900,
+        "sha256": "462700d5d17b220ddf394114d731467bb553497a0abb2f328cfdf9604cdccb3d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/scripts/setup.py",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/scripts/setup.py",
+        "bytes": 2242,
+        "sha256": "7f48313bb721170f4db04e663fc573a7fb5ddd22c00082d6ccc0175f24a35c00"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/reports/compile-main.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/reports/compile-main.json",
+        "bytes": 10849,
+        "sha256": "86b2f3d3b91d42509d154a15ec7ba2c40c241edbf0793408e787a3fc4bd7141d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/logs/compile-main.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/logs/compile-main.log",
+        "bytes": 1297,
+        "sha256": "d4862df0b6d012d90e162031f568252b26ca2b31c109c3a0b45a30d4a860981f"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/reports/replay-main.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/reports/replay-main.json",
+        "bytes": 10865,
+        "sha256": "9c27aa15b37506afb8c27f39b2a8cb85895b725af2fdb7f70801329a7c1be1ec"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/logs/replay-main.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt02/logs/replay-main.log",
+        "bytes": 925,
+        "sha256": "a66c604391fc4e916de463c3401a68d1f01ffff46b28bb7f3bb414a6f24dc18a"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/compile-audit.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/compile-audit.json",
+        "bytes": 11794,
+        "sha256": "bd2815805e3e4287af4418666589a49e9164bfb0f06624b7942a3670d2b7b81d"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/compile-audit.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/compile-audit.log",
+        "bytes": 3177,
+        "sha256": "b8e40ee32e6659672d641ba9e8ad484dfbff824f17841a8d4dda137cd3d641d2"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/replay-audit.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/replay-audit.json",
+        "bytes": 11812,
+        "sha256": "5dda0285cc3a32dc1ab925a88e7f7590ac23357e253ec2d57f41a1fe842be5ec"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/replay-audit.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/replay-audit.log",
+        "bytes": 932,
+        "sha256": "d32bfe6ba28d006c0cb54555f6714987efe2dfa1f27d9c6e835a8cf8022a2512"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/compile-verify.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/compile-verify.json",
+        "bytes": 11802,
+        "sha256": "927445262c6546b8c56b0a7a437064e376d474ad8ca41b53e0e811cad52f4239"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/compile-verify.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/compile-verify.log",
+        "bytes": 3396,
+        "sha256": "b6eb39235bcea8328ae3d5b2140027c3c26475023514e7d5c8e3d68f3102be66"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/replay-verify.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/reports/replay-verify.json",
+        "bytes": 11819,
+        "sha256": "70ab7871e52423fe1673d4deb59d1ba02e1f714463c2c8044b144b31e8dd8867"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/replay-verify.log",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/attempt05/logs/replay-verify.log",
+        "bytes": 934,
+        "sha256": "8aaae271a5a2cc86cd09ff6b29345bb7824259ece601b50d2318f9998d81995a"
+      }
+    ],
+    "new_lean_invocations": 0,
+    "new_kernel_replays": 0,
+    "parent_tree_scans": 0,
+    "parent_manifest_reads": 0,
+    "memory_samples": [
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1082059560
+      },
+      {
+        "MemTotal": 1320578320,
+        "MemAvailable": 1081740048
+      }
+    ],
+    "seconds": 0.08253605430945754,
+    "verifier": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/acceptance01/scripts/verify.py",
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/acceptance01/scripts/verify.py",
+      "bytes": 12082,
+      "sha256": "a82653bae787f04bbcfc3cf2c49f8c19e21e523e7e2618e4c8e7a557a53ab753"
+    },
+    "config": {
+      "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/acceptance01/config.json",
+      "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary69-head13-formal16/acceptance01/config.json",
+      "bytes": 2754,
+      "sha256": "f7c008faa53fb3049fa75aa054a0ea63d68504e5f458e0b4a488518f63064b2b"
+    }
+  }
+}

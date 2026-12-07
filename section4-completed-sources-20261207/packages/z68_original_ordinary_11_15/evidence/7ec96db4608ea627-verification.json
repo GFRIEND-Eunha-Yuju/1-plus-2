@@ -1,0 +1,821 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "7ec96db4608ea6276bdfe8d70af994574fea68a8361a91812fe0d7f690193fac",
+  "original_bytes": 32471,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/run-one-tail1115/z68-transport01/accepted/verification.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "run": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z",
+    "lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+    "completed_at": "2026-12-05T02:56:48.146261+00:00",
+    "modules": [
+      "Section4Integration.RunOneSourceCells011015Data",
+      "Section4Integration.RunOneSourceCells011015Ordinary",
+      "Section4Integration.RunOneZ68CapCell011",
+      "Section4Integration.RunOneZ68CapCell012",
+      "Section4Integration.RunOneZ68CapCell013",
+      "Section4Integration.RunOneZ68CapCell014",
+      "Section4Integration.RunOneZ68CapCell015",
+      "AuditRunOneZ68Source1115"
+    ],
+    "stages": [
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneSourceCells011015Data",
+        "source_sha256": "c4093ee0ed6c15291a24fdae812d531ebabe3ede3ed68272f5a81c92e108bb36",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneSourceCells011015Data.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneSourceCells011015Data.olean"
+        ],
+        "started_at": "2026-12-05T02:48:27.609583+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 387981,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:31.612995+00:00",
+        "seconds": 4.003,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneSourceCells011015Data-01.log",
+        "log_sha256": "f5ad40a0ae4ed356bb9db5c3b1d8c0a7a93fedd693e4eed660668882481b39be",
+        "minimum_available_kib": 1253239924,
+        "artifact_sha256": "0976446fc8f123b8aa2431e66f430193ad13b43c218f0d0eb09dfa7933617e7d",
+        "max_rss_kib": 3604040
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneSourceCells011015Ordinary",
+        "source_sha256": "27eaec8fa62468cefa6077950dc41d0f574899724fddffcaccd6ef719896dace",
+        "command": [
+          "taskset",
+          "-c",
+          "90,91",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneSourceCells011015Ordinary.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneSourceCells011015Ordinary.olean"
+        ],
+        "started_at": "2026-12-05T02:48:42.637911+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            90,
+            91
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388774,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:47.641935+00:00",
+        "seconds": 5.004,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneSourceCells011015Ordinary-01.log",
+        "log_sha256": "5a8284751e0e3aa5e1fb635dcc82367cac72d2ea0902a85cdfde83db43559ec0",
+        "minimum_available_kib": 1252991340,
+        "artifact_sha256": "0b0e09b6953038b788227759603f3e6affe32c68ddc526f5bd8dbe98c3c34936",
+        "max_rss_kib": 8829896
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneZ68CapCell011",
+        "source_sha256": "b4e443dd65dad1fe1dc562e9a99248af8a18ff55b673ba35c641f2ff6d805991",
+        "command": [
+          "taskset",
+          "-c",
+          "90,91",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneZ68CapCell011.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneZ68CapCell011.olean"
+        ],
+        "started_at": "2026-12-05T02:48:31.618389+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            90,
+            91
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388058,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:37.625194+00:00",
+        "seconds": 6.006,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneZ68CapCell011-01.log",
+        "log_sha256": "64b98cc3d5be003797f5ca0633f0e9553f0bb71ecb46435727ae8588503f06d2",
+        "minimum_available_kib": 1250610112,
+        "artifact_sha256": "966d1c8de213481068cba4deaada3a7cfc832f2a08d5b0f790aa0a59c3b554ab",
+        "max_rss_kib": 8374056
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneZ68CapCell012",
+        "source_sha256": "e7171ed6fe1665224d88a2df7c1f0542ccae94700da19ad82e8f4b4a3aab2530",
+        "command": [
+          "taskset",
+          "-c",
+          "92,93",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneZ68CapCell012.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneZ68CapCell012.olean"
+        ],
+        "started_at": "2026-12-05T02:48:31.618098+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            92,
+            93
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388055,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:37.625907+00:00",
+        "seconds": 6.007,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneZ68CapCell012-01.log",
+        "log_sha256": "d7695936614d86c48f97621ab48b6da3659a7ff264e54575812b317a52de26b4",
+        "minimum_available_kib": 1250610112,
+        "artifact_sha256": "8085ffe22e3ab4314fd12c2b1b657673ea1b089431acd202952ff972328a4333",
+        "max_rss_kib": 8333100
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneZ68CapCell013",
+        "source_sha256": "40fca6bf86e0c556182dd6e69695b2102adb5fb1f7804a70bf00a7f017a6db79",
+        "command": [
+          "taskset",
+          "-c",
+          "94,95",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneZ68CapCell013.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneZ68CapCell013.olean"
+        ],
+        "started_at": "2026-12-05T02:48:31.618725+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            94,
+            95
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388056,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:37.625425+00:00",
+        "seconds": 6.007,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneZ68CapCell013-01.log",
+        "log_sha256": "bd2f50ff8b5f08eae1ce1f592c70443a147efc820c706e9bde7ca4adf83d6dc8",
+        "minimum_available_kib": 1250610112,
+        "artifact_sha256": "0a6eb95ed0d69cb960b7b44b174ece849c134367dc22383026da0db7664c6a0c",
+        "max_rss_kib": 8334152
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneZ68CapCell014",
+        "source_sha256": "4991d4022d7ec32b5c65e1b5e39754767d208ed15a5e89bc7185bcc4284b5b89",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneZ68CapCell014.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneZ68CapCell014.olean"
+        ],
+        "started_at": "2026-12-05T02:48:31.618560+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388057,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:37.625654+00:00",
+        "seconds": 6.007,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneZ68CapCell014-01.log",
+        "log_sha256": "2b0d295d5d0b0d4ee45b41b298b73097d185dcdee02ec9aa61cfe3676e8e42ca",
+        "minimum_available_kib": 1250618304,
+        "artifact_sha256": "8ea996790c330aba7e02ae90e5ac35b0ec9a58427d6e047816a4cd7fd1458a37",
+        "max_rss_kib": 8324924
+      },
+      {
+        "phase": "main_compile",
+        "module": "Section4Integration.RunOneZ68CapCell015",
+        "source_sha256": "37c7eb23f3950f515478d1e0fb07226ea3db886c72935f25a59859847776f823",
+        "command": [
+          "taskset",
+          "-c",
+          "94,95",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "lean",
+          "-j2",
+          "-M12288",
+          "Section4Integration/RunOneZ68CapCell015.lean",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/Section4Integration/RunOneZ68CapCell015.olean"
+        ],
+        "started_at": "2026-12-05T02:48:37.631853+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            94,
+            95
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 388674,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:48:42.635570+00:00",
+        "seconds": 5.004,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_compile-Section4Integration.RunOneZ68CapCell015-01.log",
+        "log_sha256": "3f8f433e5d4fdd591e886e4f02a36d9e6acc5387e5c98be9320056880a415939",
+        "minimum_available_kib": 1252070104,
+        "artifact_sha256": "e5b62b82d55be6101ccaa65a2622c47af08a73b7e48ec6cb76e8f8071e50703b",
+        "max_rss_kib": 8775624
+      },
+      {
+        "phase": "audit_compile",
+        "module": "AuditRunOneZ68Source1115",
+        "source_sha256": "4e4ab171a7344fe9e0090d4f81332804ed2620e5ef9dbe2d748253862cfabc69",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "bash",
+          "-c",
+          "lean -j2 -M12288 AuditRunOneZ68Source1115.lean -o dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib/AuditRunOneZ68Source1115.olean && lean -j2 -M12288 InspectRunOneZ68Source1115.lean"
+        ],
+        "started_at": "2026-12-05T02:48:47.645162+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 389277,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:06.654437+00:00",
+        "seconds": 19.009,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/audit_compile-AuditRunOneZ68Source1115-01.log",
+        "log_sha256": "5a584e7b1cd6987eac1742c1291f2bf8a6f8b9efbecf1f1ccaff018b062c4e50",
+        "minimum_available_kib": 1251698404,
+        "artifact_sha256": "729b91a665333c01f4777fd1a6486672ffbf53b84f6e832dab10471da7fe47db",
+        "max_rss_kib": 8818560
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneSourceCells011015Data",
+        "source_sha256": "c4093ee0ed6c15291a24fdae812d531ebabe3ede3ed68272f5a81c92e108bb36",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneSourceCells011015Data"
+        ],
+        "started_at": "2026-12-05T02:49:06.658119+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390137,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:13.665365+00:00",
+        "seconds": 7.007,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneSourceCells011015Data-01.log",
+        "log_sha256": "4b417a9a8c4b8830dfa8720119e11801a348171afa4da9804e37f142e23ebd9f",
+        "minimum_available_kib": 1252840620,
+        "artifact_sha256": "0976446fc8f123b8aa2431e66f430193ad13b43c218f0d0eb09dfa7933617e7d",
+        "max_rss_kib": 3155364
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneSourceCells011015Ordinary",
+        "source_sha256": "27eaec8fa62468cefa6077950dc41d0f574899724fddffcaccd6ef719896dace",
+        "command": [
+          "taskset",
+          "-c",
+          "90,91",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneSourceCells011015Ordinary"
+        ],
+        "started_at": "2026-12-05T02:49:06.658385+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            90,
+            91
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390136,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:15.666268+00:00",
+        "seconds": 9.008,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneSourceCells011015Ordinary-01.log",
+        "log_sha256": "7612ec62789d6093e34f80b4c50443159f1c3a7c5329b307d3b7dc25b1774175",
+        "minimum_available_kib": 1252840116,
+        "artifact_sha256": "0b0e09b6953038b788227759603f3e6affe32c68ddc526f5bd8dbe98c3c34936",
+        "max_rss_kib": 7777592
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneZ68CapCell011",
+        "source_sha256": "b4e443dd65dad1fe1dc562e9a99248af8a18ff55b673ba35c641f2ff6d805991",
+        "command": [
+          "taskset",
+          "-c",
+          "92,93",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneZ68CapCell011"
+        ],
+        "started_at": "2026-12-05T02:49:06.658462+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            92,
+            93
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390135,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:15.666722+00:00",
+        "seconds": 9.008,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneZ68CapCell011-01.log",
+        "log_sha256": "db5ed9cb222c96c0d2e14597157052a92bec576cd45ee0ec2d9351622b277def",
+        "minimum_available_kib": 1252840116,
+        "artifact_sha256": "966d1c8de213481068cba4deaada3a7cfc832f2a08d5b0f790aa0a59c3b554ab",
+        "max_rss_kib": 7645568
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneZ68CapCell012",
+        "source_sha256": "e7171ed6fe1665224d88a2df7c1f0542ccae94700da19ad82e8f4b4a3aab2530",
+        "command": [
+          "taskset",
+          "-c",
+          "94,95",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneZ68CapCell012"
+        ],
+        "started_at": "2026-12-05T02:49:06.659069+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            94,
+            95
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390138,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:15.666560+00:00",
+        "seconds": 9.007,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneZ68CapCell012-01.log",
+        "log_sha256": "8c64f74d110b1a1c6c4d7f4a43ab7da156c1095ea636fe2655b3b5049e648559",
+        "minimum_available_kib": 1252840116,
+        "artifact_sha256": "8085ffe22e3ab4314fd12c2b1b657673ea1b089431acd202952ff972328a4333",
+        "max_rss_kib": 7652072
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneZ68CapCell013",
+        "source_sha256": "40fca6bf86e0c556182dd6e69695b2102adb5fb1f7804a70bf00a7f017a6db79",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneZ68CapCell013"
+        ],
+        "started_at": "2026-12-05T02:49:13.667859+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390736,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:22.673514+00:00",
+        "seconds": 9.006,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneZ68CapCell013-01.log",
+        "log_sha256": "c71f47c2c10c3d60f64aeaa8d7d390bb1e2296495525a38caf46cba0210b7e11",
+        "minimum_available_kib": 1253552348,
+        "artifact_sha256": "0a6eb95ed0d69cb960b7b44b174ece849c134367dc22383026da0db7664c6a0c",
+        "max_rss_kib": 8124280
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneZ68CapCell014",
+        "source_sha256": "4991d4022d7ec32b5c65e1b5e39754767d208ed15a5e89bc7185bcc4284b5b89",
+        "command": [
+          "taskset",
+          "-c",
+          "90,91",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneZ68CapCell014"
+        ],
+        "started_at": "2026-12-05T02:49:15.670876+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            90,
+            91
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390764,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:24.676774+00:00",
+        "seconds": 9.006,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneZ68CapCell014-01.log",
+        "log_sha256": "2afe90e3b10283b83a1e29baa9e64aab59ce21c67280adb4f232fde8c89e1f32",
+        "minimum_available_kib": 1252611652,
+        "artifact_sha256": "8ea996790c330aba7e02ae90e5ac35b0ec9a58427d6e047816a4cd7fd1458a37",
+        "max_rss_kib": 7589084
+      },
+      {
+        "phase": "main_replay",
+        "module": "Section4Integration.RunOneZ68CapCell015",
+        "source_sha256": "37c7eb23f3950f515478d1e0fb07226ea3db886c72935f25a59859847776f823",
+        "command": [
+          "taskset",
+          "-c",
+          "92,93",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "Section4Integration.RunOneZ68CapCell015"
+        ],
+        "started_at": "2026-12-05T02:49:15.671212+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            92,
+            93
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 390765,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:24.676931+00:00",
+        "seconds": 9.005,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/main_replay-Section4Integration.RunOneZ68CapCell015-01.log",
+        "log_sha256": "090a335e71ebfc32c126b5bd37daf8049d12dcb4666832949c4c91da321fe91a",
+        "minimum_available_kib": 1252611652,
+        "artifact_sha256": "e5b62b82d55be6101ccaa65a2622c47af08a73b7e48ec6cb76e8f8071e50703b",
+        "max_rss_kib": 7589980
+      },
+      {
+        "phase": "audit_replay",
+        "module": "AuditRunOneZ68Source1115",
+        "source_sha256": "4e4ab171a7344fe9e0090d4f81332804ed2620e5ef9dbe2d748253862cfabc69",
+        "command": [
+          "taskset",
+          "-c",
+          "88,89",
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "--kill-after=10s",
+          "900",
+          "leanchecker",
+          "--verbose",
+          "AuditRunOneZ68Source1115"
+        ],
+        "started_at": "2026-12-05T02:49:24.680383+00:00",
+        "host": "ZhangLabCQMU-3",
+        "limits": {
+          "AS_GiB": 16,
+          "heap_MiB": 12288,
+          "cpus": [
+            88,
+            89
+          ],
+          "threads": 2,
+          "timeout_seconds": 900
+        },
+        "lean_path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/lib",
+        "process_pid": 391391,
+        "exit_code": 0,
+        "completed_at": "2026-12-05T02:49:33.685369+00:00",
+        "seconds": 9.005,
+        "log": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/z68-formal01/runs/20261205T024813.902072Z/logs/audit_replay-AuditRunOneZ68Source1115-01.log",
+        "log_sha256": "9abd767a499503f545a5c7d391c2570cf235f4b7362efd52d6c0e58d6ddcdc26",
+        "minimum_available_kib": 1253318980,
+        "artifact_sha256": "729b91a665333c01f4777fd1a6486672ffbf53b84f6e832dab10471da7fe47db",
+        "max_rss_kib": 8182996
+      }
+    ],
+    "phase_exit_codes": {
+      "main_compile": 0,
+      "audit_compile": 0,
+      "main_replay": 0,
+      "audit_replay": 0
+    },
+    "owned_module_counts": {
+      "Section4Integration.RunOneSourceCells011015Data": 73,
+      "Section4Integration.RunOneSourceCells011015Ordinary": 8,
+      "Section4Integration.RunOneZ68CapCell011": 2,
+      "Section4Integration.RunOneZ68CapCell012": 2,
+      "Section4Integration.RunOneZ68CapCell013": 2,
+      "Section4Integration.RunOneZ68CapCell014": 2,
+      "Section4Integration.RunOneZ68CapCell015": 2,
+      "AuditRunOneZ68Source1115": 1
+    },
+    "new_owned_axioms": 0,
+    "strict_imported_owned_exporting": false,
+    "strict_imported_owned_modules": [
+      "Section4Integration.RunOneSourceCells011015Data",
+      "Section4Integration.RunOneSourceCells011015Ordinary",
+      "Section4Integration.RunOneZ68CapCell011",
+      "Section4Integration.RunOneZ68CapCell012",
+      "Section4Integration.RunOneZ68CapCell013",
+      "Section4Integration.RunOneZ68CapCell014",
+      "Section4Integration.RunOneZ68CapCell015",
+      "AuditRunOneZ68Source1115"
+    ],
+    "recursive_axiom_whitelist": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "source_and_dependency_postcheck": "PASS",
+    "source_sha256": {
+      "Section4Integration.RunOneSourceCells011015Data": "c4093ee0ed6c15291a24fdae812d531ebabe3ede3ed68272f5a81c92e108bb36",
+      "Section4Integration.RunOneSourceCells011015Ordinary": "27eaec8fa62468cefa6077950dc41d0f574899724fddffcaccd6ef719896dace",
+      "Section4Integration.RunOneZ68CapCell011": "b4e443dd65dad1fe1dc562e9a99248af8a18ff55b673ba35c641f2ff6d805991",
+      "Section4Integration.RunOneZ68CapCell012": "e7171ed6fe1665224d88a2df7c1f0542ccae94700da19ad82e8f4b4a3aab2530",
+      "Section4Integration.RunOneZ68CapCell013": "40fca6bf86e0c556182dd6e69695b2102adb5fb1f7804a70bf00a7f017a6db79",
+      "Section4Integration.RunOneZ68CapCell014": "4991d4022d7ec32b5c65e1b5e39754767d208ed15a5e89bc7185bcc4284b5b89",
+      "Section4Integration.RunOneZ68CapCell015": "37c7eb23f3950f515478d1e0fb07226ea3db886c72935f25a59859847776f823",
+      "AuditRunOneZ68Source1115": "4e4ab171a7344fe9e0090d4f81332804ed2620e5ef9dbe2d748253862cfabc69",
+      "InspectRunOneZ68Source1115": "9f6fa58c16ffb29950b4fc5248a944f73077a7d915b480edf07947856318468e"
+    },
+    "parents": [
+      {
+        "kind": "eighteen",
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/eighteen-formal01/runs/20261205T015815.189195Z",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/eighteen-formal01/runs/20261205T015815.189195Z/verification.json",
+        "sha256": "29d158c4e28f10db7156ca998683414f4ffb39ea88c2c57874299fac165ce326",
+        "files": 110183
+      },
+      {
+        "kind": "oldz",
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/oldz-formal01/runs/20261205T015719.780773Z",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/oldz-formal01/runs/20261205T015719.780773Z/verification.json",
+        "sha256": "1570c18353eee21d2f33357b76e4fe4778ee55cd40d023bc481354a66da27b12",
+        "files": 110185
+      },
+      {
+        "kind": "q67",
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-one-prime67-scalars/attempt01",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-ordinary-20261204/run-one-prime67-scalars/attempt01/reports/RECEIPT.json",
+        "sha256": "bcb7e4be2f75a425e922a2ec405ebb2b0b4b54342db706f6e70539956389e485",
+        "files": 110080
+      },
+      {
+        "kind": "crossing",
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/formal01",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run-one-tail1115/formal01/reports/RECEIPT.json",
+        "sha256": "06c311f6a8204233f215e80bf9a218722d5a55321aa975d254a80c3a1ad78b06",
+        "files": 109942
+      }
+    ],
+    "dependency_evidence_sha256": "9064e9953df857e45f54ff452c0c26dabbf8acedd9f5f99dc9cf09f680b557db",
+    "input_evidence_sha256": "9212312d4e8eaeb34b96a81610c76e7e0259c5813d994289b8c7e1de392f6310",
+    "tracked_dependencies": 1702908,
+    "parent_library_files": 110296,
+    "source_global_cell_indices_zero_based": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "ordinary_source_cells_added": 5,
+    "triples_source_cells_added": 0,
+    "complete_cells_certified": 0,
+    "original_z68_bounds_proved": true,
+    "free_analytic_budget_premises": false,
+    "original_source_cutoffs_changed": false,
+    "parent_recompiled": false,
+    "parent_replayed": false,
+    "external_dependency_closure_replayed": false,
+    "resource_policy": {
+      "AS_GiB": 16,
+      "heap_MiB": 12288,
+      "cpus": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "threads": 2,
+      "max_parallel": 4,
+      "start_headroom_GiB": 512,
+      "retained_GiB": 256
+    },
+    "remaining": [
+      "No triples bound or full SourceAnalyticBounds theorem is asserted."
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "53413b6a4010a5b3902feeb52c5c02b24dab52c2fca1db19f7649af6725fd200",
+  "original_bytes": 796,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/thirdcell-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "module": "Section4Integration.ThirdCellOrdinarySource",
+    "remote_root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/thirdcell-ordinary-source/attempt01",
+    "receipt_sha256": "b2629d92d3bfd8cc2647d972e2e081cab5090a83ae0108e59e1ba4a907a60a01",
+    "files_fetched": 24,
+    "bytes_fetched": 34573,
+    "sources_verified": 11,
+    "stage_logs_verified": 4,
+    "owned_module_counts": [
+      [
+        "Section4Integration.ThirdCellOrdinarySource",
+        "15"
+      ],
+      [
+        "AuditThirdCellOrdinarySource",
+        "0"
+      ]
+    ],
+    "does_not_replay_proofs": true,
+    "large_dependency_manifests_and_oleans_remain_remote": true,
+    "scope": "Local collection matches the sealed source, logs and compact manifests; not a new mathematical acceptance."
+  }
+}

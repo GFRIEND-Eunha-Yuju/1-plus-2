@@ -1,0 +1,71 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "8f7be0d13f1afea00c7efacbf781b6b75760b2d86309a987e03b495d1343fcf3",
+  "original_bytes": 2603,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/paper-endpoint/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.PaperEndpoint",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/paper-endpoint/attempt01",
+    "checked_at": "2026-12-04T20:37:24.009959+00:00",
+    "stages": [
+      {
+        "name": "compile-PaperEndpoint",
+        "exit": 0,
+        "log": "logs/compile-PaperEndpoint.log",
+        "log_sha256": "b448a488440498f33675c7a9f99a4adf6ec6e28933e945aae4341d28d41c8074"
+      },
+      {
+        "name": "audit-PaperEndpoint",
+        "exit": 0,
+        "log": "logs/audit-PaperEndpoint.log",
+        "log_sha256": "532f3c25bbf57c9841221c3fe8bf687b7c062dd36e38e87f03701dfe3e190ec5"
+      },
+      {
+        "name": "replay-PaperEndpoint",
+        "exit": 0,
+        "log": "logs/replay-PaperEndpoint.log",
+        "log_sha256": "8618e3db373a3979b755940ae5a806b697ad00e354857c798a66570c812adf09"
+      },
+      {
+        "name": "replay-audit-PaperEndpoint",
+        "exit": 0,
+        "log": "logs/replay-audit-PaperEndpoint.log",
+        "log_sha256": "bc4ac04a037666d564dfd63e6a3168fc24994ec3c159386505a21d99bddc1ad1"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.PaperEndpoint",
+        "31"
+      ],
+      [
+        "AuditPaperEndpoint",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 1183994 dependency records stable",
+    "dependency_manifest_sha256": "2420aa51c68eec1e1292ad822e4ea97375c5bac1b6c3e7f39059c30cf2400245",
+    "source_stability": "PASS",
+    "artifact_sha256": "3e802db290c51d58981fc9892623569fa25d5d7cc7df480e91a77b910a585a2b",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "source_manifest_sha256": "462cc4b3ab66e0f8e5911c7150d7f6bfb2faeedb0662542f36d373ce14657657",
+    "artifact_manifest_sha256": "77e84e72421889f2b8a75fb725fdcdd858b8ff8db1a0de51637e95815d698806",
+    "parents_manifest_sha256": "8ab4845188322d0e54c964deaaa5a5ac56c74a6cf358dfc27fd8dc664755b233",
+    "parent_file_sets_sha256": "39e893cde88042a74a5609f50b3585fffe98aabd5e242828bce1ee074594921b",
+    "stage_manifest_sha256": "8e02bed873edc09af624ac6edfe7ff9819d95dc689e951a0b5af90fdd35a5c84",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ordinary_source_cells_added": 0,
+    "proof_claim": "Uniform endpoint bound at most 1/10^9 for every original paper switch and ordinary z cutoff, using the actual normalizing Euler product. All 2019 entries are kernel checked. This pays only the endpoint term, not principal or character budgets.",
+    "endpoint_source_cells": 2019
+  }
+}

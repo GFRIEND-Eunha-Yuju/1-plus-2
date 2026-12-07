@@ -1,0 +1,12 @@
+[
+  {
+    "archive_path": "packages/linear_prime_rosser/evidence/720b0460247eed40-LOCAL-VERIFICATION.json",
+    "original_sha256": "720b0460247eed4065356f5ef844f1b2c4ad1d6164ce8f5a0de7902442a18708",
+    "original_role": "local_verification"
+  },
+  {
+    "archive_path": "packages/linear_prime_rosser/evidence/1b6d08db07e64518-FROZEN-RECEIPT.json",
+    "original_sha256": "1b6d08db07e64518c0fb02530cede5e8d1b5ef412f59d53955c55c05710ca65f",
+    "original_role": "receipt"
+  }
+]

@@ -1,0 +1,359 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "b247000103d13a27d30e4f97b3686c250328cc6882e136864fcb66fff20cfccb",
+  "original_bytes": 16714,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/sharp-envelope-agent/paper-wstar-qr-budget/accepted/FROZEN-RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "created_utc": "2026-12-05T01:02:17.932005+00:00",
+    "module": "Section4Integration.PaperWstarMeshRows",
+    "frozen_lib": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/lib",
+    "modules": [
+      "Section4Integration.PaperWstarGapMoments",
+      "Section4Integration.PaperWstarPrimeAbel",
+      "Section4Integration.PaperWstarReciprocalRows",
+      "Section4Integration.PaperWstarMeshRows"
+    ],
+    "audit_module": "AuditPaperWstarQRBudget",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "source_sha256": "50f48369b3630ff4ef4e30db5e2210abb2ee82407ea77957b299f0dc71c56c22",
+    "main_olean_sha256": "ea59a7d30c7580477bceb531d92c481ef9315a675ed2c88f686437735ebafe83",
+    "audit_olean_sha256": "53c775f328cad1c800e601b9737a205e5eac122a1bec90269abfec1e5a2f8899",
+    "owned_declarations_recursive_axiom_checked": 104,
+    "owned_module_counts": {
+      "Section4Integration.PaperWstarGapMoments": 30,
+      "Section4Integration.PaperWstarPrimeAbel": 41,
+      "Section4Integration.PaperWstarReciprocalRows": 20,
+      "Section4Integration.PaperWstarMeshRows": 13,
+      "AuditPaperWstarQRBudget": 0
+    },
+    "owned_enumeration": "(getEnv).setExporting false; owning module index, including private/aux and imported audit itself",
+    "ancestor_strict_supplement": {
+      "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/wstar-numeric-consumer-strict/STRICT-RECEIPT.json",
+      "sha256": "663f3acdee650396c77cd30fcb506a925567d3a53cbcbc0aff97badbb1e0b3d3"
+    },
+    "recursive_axiom_allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "new_axioms": 0,
+    "forbidden_proof_placeholders": 0,
+    "stages": [
+      {
+        "stage": "prepare-overlay",
+        "exit": 0,
+        "log": "logs/prepare-overlay.log",
+        "log_sha256": "841ee501127b704f79170925d7acda63ec4666c482047277aa3459f5f58931f9",
+        "resource": "reports/prepare-overlay.resource.json",
+        "resource_sha256": "581ebd5f18cb0beeb49aad9ce7296fad46d33efec30617e6322c0354e9c67675",
+        "elapsed_seconds": 44.030738,
+        "peak_rss_kb": 1202928
+      },
+      {
+        "stage": "snapshot-inputs",
+        "exit": 0,
+        "log": "logs/snapshot-inputs.log",
+        "log_sha256": "9738f8737945438e594b39d75b76d86e3770e99f0173ceb409c88207bf4a0171",
+        "resource": "reports/snapshot-inputs.resource.json",
+        "resource_sha256": "3cf0f3647ddd4d4bc87795fe5c80eb3d874cdfbebf7fe38537708d48c512d578",
+        "elapsed_seconds": 4.507625,
+        "peak_rss_kb": 88928
+      },
+      {
+        "stage": "compile-gap",
+        "exit": 0,
+        "log": "logs/compile-gap.log",
+        "log_sha256": "519e0f578a8dfd5223b2e85073b4a203d3052c0eab9e38b63c2e8115ec257324",
+        "resource": "reports/compile-gap.resource.json",
+        "resource_sha256": "67be47ac5a5be317162dd85ddb5a7d0729afb6394b1595a6533f28833328dc7a",
+        "elapsed_seconds": 6.508002,
+        "peak_rss_kb": 8612804
+      },
+      {
+        "stage": "compile-abel",
+        "exit": 0,
+        "log": "logs/compile-abel.log",
+        "log_sha256": "a36e1f3b3622dbe62a5872e2658341d4a9e0482144f1be611bda99fb0733c8b6",
+        "resource": "reports/compile-abel.resource.json",
+        "resource_sha256": "19349101a60161310faebea12e45c93cf1d16bc4e89263af6f0ca42689e85e96",
+        "elapsed_seconds": 5.008251,
+        "peak_rss_kb": 8608500
+      },
+      {
+        "stage": "compile-rows",
+        "exit": 0,
+        "log": "logs/compile-rows.log",
+        "log_sha256": "2ea9edb597942b6ebec4fcef3c5722aaf10fb534aa69855f849ab79f68d7246c",
+        "resource": "reports/compile-rows.resource.json",
+        "resource_sha256": "acdb1e04a2587a2e09214a9dd886aac6540901530c1be0ad8840940e7eacfe52",
+        "elapsed_seconds": 5.007244,
+        "peak_rss_kb": 8612904
+      },
+      {
+        "stage": "compile-mesh",
+        "exit": 0,
+        "log": "logs/compile-mesh.log",
+        "log_sha256": "b6c010fa992c881c6d554b2bd2070074463917a793d10ac15956ba4b6db74bac",
+        "resource": "reports/compile-mesh.resource.json",
+        "resource_sha256": "113231850937103b9954a23b69c6f68ae1979e20292ae4a2bc92d3e5a2178df5",
+        "elapsed_seconds": 4.507609,
+        "peak_rss_kb": 8596916
+      },
+      {
+        "stage": "compile-audit",
+        "exit": 0,
+        "log": "logs/compile-audit.log",
+        "log_sha256": "723b19c208fe60021ea1712bbbf54668dfdf790e7d6e464808fe8cb1e031ce5c",
+        "resource": "reports/compile-audit.resource.json",
+        "resource_sha256": "027e73fe9615f8240cc6351163dd97721711038bb8614a5272f5e087856e1635",
+        "elapsed_seconds": 7.009367,
+        "peak_rss_kb": 8585896
+      },
+      {
+        "stage": "snapshot-artifacts",
+        "exit": 0,
+        "log": "logs/snapshot-artifacts.log",
+        "log_sha256": "93dc0610049144c1967499c810763e15f3594b4087b2e8f0ebf28168782c6baf",
+        "resource": "reports/snapshot-artifacts.resource.json",
+        "resource_sha256": "8a71a93576c92361fdefed6e4ad598dd31f99f9c9c9b1d2d3c19da74f9d4fdf4",
+        "elapsed_seconds": 7.509138,
+        "peak_rss_kb": 585940
+      },
+      {
+        "stage": "inspect-owned",
+        "exit": 0,
+        "log": "logs/inspect-owned.log",
+        "log_sha256": "168c619130be1241b936eda7a7dbf6c27c3523b37a81548b51af1a30f6906344",
+        "resource": "reports/inspect-owned.resource.json",
+        "resource_sha256": "9c58ea07df5e5035c2ad6a359e578b0b37d7bbf181b169498a2229e9b7a8f317",
+        "elapsed_seconds": 7.509137,
+        "peak_rss_kb": 8577416
+      },
+      {
+        "stage": "replay-gap",
+        "exit": 0,
+        "log": "logs/replay-gap.log",
+        "log_sha256": "80338b2ad68791f789c647773ab42533702c9efa002e202be26c2eb4913a2894",
+        "resource": "reports/replay-gap.resource.json",
+        "resource_sha256": "7bc0797e7f165b51e6d8e12037cd37dacb23968655927e128bc5b6a83ca4de23",
+        "elapsed_seconds": 4.506566,
+        "peak_rss_kb": 8635828
+      },
+      {
+        "stage": "replay-abel",
+        "exit": 0,
+        "log": "logs/replay-abel.log",
+        "log_sha256": "b392c8d946d014bd90e1ec20db9390f733398b3649a45a954fe7b7c755a48349",
+        "resource": "reports/replay-abel.resource.json",
+        "resource_sha256": "1dfb3767926ca3f56f4f8557871290c8cb0a5f92e156415987cf0a3864795248",
+        "elapsed_seconds": 4.50762,
+        "peak_rss_kb": 8633468
+      },
+      {
+        "stage": "replay-rows",
+        "exit": 0,
+        "log": "logs/replay-rows.log",
+        "log_sha256": "073ef4050cd1bc341cc9ab82cb0d89c7820670d391946b58def699c8d70d3462",
+        "resource": "reports/replay-rows.resource.json",
+        "resource_sha256": "168d28f3d4009c862ba5137051b57b29d41da3b11f6c9fa636188be60550336d",
+        "elapsed_seconds": 4.508005,
+        "peak_rss_kb": 8636752
+      },
+      {
+        "stage": "replay-mesh",
+        "exit": 0,
+        "log": "logs/replay-mesh.log",
+        "log_sha256": "446278a054efd07b3cada78580cc545cc9fba7c2fa5769b0008c639d9de70c17",
+        "resource": "reports/replay-mesh.resource.json",
+        "resource_sha256": "5483f676e6cf5ab9686fa487836a1e6d6519cfd4629444b246015321753497a7",
+        "elapsed_seconds": 4.507246,
+        "peak_rss_kb": 8635684
+      },
+      {
+        "stage": "replay-audit",
+        "exit": 0,
+        "log": "logs/replay-audit.log",
+        "log_sha256": "be51f82274641559a8888f067f4dfbe9c3e144f36eb13650627bb263ff9a1aa4",
+        "resource": "reports/replay-audit.resource.json",
+        "resource_sha256": "3f693ea99bb84e960965bd3687d5253c73961b073c6bcaf94205bb2dc9b8a85e",
+        "elapsed_seconds": 4.007511,
+        "peak_rss_kb": 8628520
+      },
+      {
+        "stage": "verify-inputs",
+        "exit": 0,
+        "log": "logs/verify-inputs.log",
+        "log_sha256": "48c809fa3fa63da70fbd135cad9df4d11f12184aba8332dbaafb5ffd138a5041",
+        "resource": "reports/verify-inputs.resource.json",
+        "resource_sha256": "8bcf78b3371734304f4ab2787147ed11eb8d89104cebf113466e6f633990a089",
+        "elapsed_seconds": 7.009192,
+        "peak_rss_kb": 585688
+      },
+      {
+        "stage": "dependency-stability",
+        "exit": 0,
+        "log": "logs/dependency-stability.log",
+        "log_sha256": "404f242c67ae0fe1b7d5ddeb91eccbb44b773ad82ad5d32a3235581f43a93cbf",
+        "resource": "reports/dependency-stability.resource.json",
+        "resource_sha256": "9a7adf9bc5d74a8c8a2428b68865a6209ee6189320537b33a7341376cefd71d2",
+        "elapsed_seconds": 23.019447,
+        "peak_rss_kb": 719404
+      }
+    ],
+    "parents": [
+      {
+        "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-column-scalars/attempt01",
+        "receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-column-scalars/attempt01/FROZEN-RECEIPT.json",
+        "receipt_sha256": "6a96fcd5ebf728c563bd98858e9f86b704a9d6535cd9fa14218378532622d177",
+        "main_artifact": "Section4Integration/PaperWstarWeightedColumns.olean",
+        "main_sha256": "6108032355ee464e5499b4d7349a7e315b0e3e86613a56814630bd76b822e161"
+      }
+    ],
+    "dependencies": {
+      "status": "PASS",
+      "source_routes": 109747,
+      "pinned_parent_paths": 219900,
+      "unique_dependencies": 110164,
+      "equal_collisions": 0,
+      "parent_hashes_and_routes_unchanged": true,
+      "development_only": false
+    },
+    "evidence": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/inputs.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/inputs.json",
+        "sha256": "61608da4f1d9bc4112ff2a3176c7c58440caa15c9ccc316ab98d8e6cc75a0234"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/artifacts.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/artifacts.json",
+        "sha256": "2efc7970cbaa803b108ae645a6ed2d00be5c164deac54a3353fefa621662d030"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/overlay.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/overlay.json",
+        "sha256": "15256b53e9834f7c0f076d473a182ba202d2b4251317c0c24180db28dbd7f97e"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/input-artifact-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/input-artifact-stability.json",
+        "sha256": "5eae61f5642a6371f01021980b53f754a3da6ffcfbc5ca8f9492ed2348ea282a"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/dependency-stability.json",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/dependency-stability.json",
+        "sha256": "fe089675995bfa8e304bd27d4c7ae469d6198b611d8a9b2910134fdfc479a6ae"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/stages.tsv",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/stages.tsv",
+        "sha256": "6cea642ee6119976af1f1d7ca0764bbce4c83fa903b562f9664e56fb26a2d96f"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/exit.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/exit.txt",
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/PASS.txt",
+        "resolved": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/paper-wstar-qr-budget/attempt01/reports/PASS.txt",
+        "sha256": "1dff540134fcd55683164fba892f9cd77460d1654c874681a0511d23438304e1"
+      }
+    ],
+    "new_modules": [
+      {
+        "module": "Section4Integration.PaperWstarGapMoments",
+        "source_sha256": "e37efc280a84fafbc19274cf7d6792cb45a918971bba8dba706b6eea00adec0b",
+        "olean_sha256": "99f3711a1893d658536712c14ad96f6c24bae09c6288a9cd25aa9416afba7dc3",
+        "owned": 30
+      },
+      {
+        "module": "Section4Integration.PaperWstarPrimeAbel",
+        "source_sha256": "bbf9922f0bb4869ccfe211ffcc50b4ef869a4fdb0f79d94c359553d840b1e96b",
+        "olean_sha256": "a7d722ee21526fd9f5650a118f5daa61a90b38d95ad4c7c21e06a3f01fa7dcb0",
+        "owned": 41
+      },
+      {
+        "module": "Section4Integration.PaperWstarReciprocalRows",
+        "source_sha256": "ef7e1772fe09ac3b1d98ca1ce5c2ba83bd90475d453f4591c392a971d4d5c73c",
+        "olean_sha256": "00e178b17b61ab6dc7979e2bde48a18cd15bb8eb04fd4d554533ebfc1b2f15db",
+        "owned": 20
+      },
+      {
+        "module": "Section4Integration.PaperWstarMeshRows",
+        "source_sha256": "50f48369b3630ff4ef4e30db5e2210abb2ee82407ea77957b299f0dc71c56c22",
+        "olean_sha256": "ea59a7d30c7580477bceb531d92c481ef9315a675ed2c88f686437735ebafe83",
+        "owned": 13
+      }
+    ],
+    "replay": {
+      "implementation": "Unmodified Lean.replayFromImports in separate Lean processes for each new mathematical module and the joint-import audit.",
+      "targets": [
+        "Section4Integration.PaperWstarGapMoments",
+        "Section4Integration.PaperWstarPrimeAbel",
+        "Section4Integration.PaperWstarReciprocalRows",
+        "Section4Integration.PaperWstarMeshRows",
+        "AuditPaperWstarQRBudget"
+      ],
+      "scope": "Exact named target modules, not the full transitive imported closure. No frozen parent module is rebuilt or replayed."
+    },
+    "scope": {
+      "operation": "True prime moment gap bound, exact finite signed Abel summation, and actual q/r reciprocal rows on explicit meshes",
+      "joint_imports": [
+        "Section4Integration.NumericSourceBridge",
+        "Section4Integration.LinearWstarIntegralBounds",
+        "Section4Integration.PaperWstarGapMoments",
+        "Section4Integration.PaperWstarPrimeAbel",
+        "Section4Integration.PaperWstarReciprocalRows",
+        "Section4Integration.PaperWstarMeshRows"
+      ],
+      "jointly_checked_in_audit": true,
+      "namespace": "Section4Integration.PaperWstarMeshRows",
+      "finite_sum_apis": [
+        "normalized_effective_columnSum_le_mesh",
+        "reciprocal_effectiveRows_le",
+        "effective_r_sum_eq_open"
+      ],
+      "moment_apis": [
+        "first_loss_le",
+        "actual_first_bounds"
+      ],
+      "abel_apis": [
+        "abel_identity",
+        "weighted_bins_le_abel"
+      ],
+      "domain": "Moment/mesh endpoints >=8; positive mesh counts; genuine prime supports and geometric hypotheses. Source linear normalizingMass, coefficient 2, with the fixed certified paper-cell column table. No caller-supplied numeric or moment budget.",
+      "source_correction": "FirstCellPrincipalComparison.qCorrection, retaining selected-prime correction",
+      "carrier_scope": "Original finite carriers and all their N-dependent/coprimality membership filters remain on the LHS. Full asymmetric r ramp and both widths retained. Closed lower endpoint removed by exact zero-ramp equality.",
+      "signed_abel": "All finite coefficient signs retained through max(upper product,lower product), with both endpoint terms. No coefficient nonnegativity assumption.",
+      "frozen_column_parameter_coverage": 724,
+      "new_complete_original_cells": 0,
+      "finite_mesh_numerically_certified": false,
+      "prime_enumeration": false,
+      "free_analytical_budget_assumptions": false,
+      "full_paper_cell_coverage": false,
+      "carrier_embedding_proved_here": false,
+      "complete_cells_added": 0,
+      "limitations": "This is a finite real expression bound, not a rational evaluation of the meshes or final principal allowance. It neither supplies the Goodall source-family embedding nor removes longLong. Source group parameter binding, rational q/r evaluation, Euler/survival normalization and final SourceAnalyticBounds closure remain to their consumers."
+    },
+    "resources": {
+      "cpus": [
+        50,
+        51,
+        52,
+        53
+      ],
+      "lean_jobs": 2,
+      "lean_heap_mib": 16384,
+      "address_space_gib": 24,
+      "nice": 10,
+      "timeout_seconds": 600,
+      "start_mem_available_gib": 288,
+      "reserved_mem_available_gib": 256
+    }
+  }
+}

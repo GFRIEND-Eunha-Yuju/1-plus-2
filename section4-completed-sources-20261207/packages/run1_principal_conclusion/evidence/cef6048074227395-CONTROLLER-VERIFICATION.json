@@ -1,0 +1,434 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "cef6048074227395bbaf4e30fdeeb50d9db2a079e4a4566f0dbb3e9591ef6a4e",
+  "original_bytes": 17029,
+  "original_role": "local_verification",
+  "original_recorded_status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "original_path": "local://section4-workspace/work/controller/run1-principal-conclusion01/accepted/CONTROLLER-VERIFICATION.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "controller-selected-principal-conclusion-v1",
+    "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+    "recorded_at": "2026-12-05T13:43:35.694199+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/run1-principal-conclusion01/formal01",
+    "modules": [
+      "Section4Integration.Run1PrincipalConclusion"
+    ],
+    "receipt": "local://section4-workspace/work/controller/run1-principal-conclusion01/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+    "receipt_sha256": "e60d4e0d06048fe074216704ebbbc0e50545984151792b280da2562bb7436694",
+    "stages_verified": 8,
+    "owned_counts": {
+      "AuditRun1PrincipalConclusion": 9,
+      "InspectRun1PrincipalConclusion": 0,
+      "Section4Integration.Run1PrincipalConclusion": 8
+    },
+    "files_verified": {
+      "logs/acceptance-01/FROZEN-RECEIPT.json": {
+        "bytes": 39613,
+        "sha256": "e60d4e0d06048fe074216704ebbbc0e50545984151792b280da2562bb7436694"
+      },
+      "audit/AuditRun1PrincipalConclusion.lean": {
+        "bytes": 8932,
+        "sha256": "a68d459901e8a81887610aa841af57fa505e35a49ae109745e8311d4243c20ef"
+      },
+      "inspect/InspectRun1PrincipalConclusion.lean": {
+        "bytes": 5390,
+        "sha256": "18e9ef3a1c96698b804c8e61add7fbadfb8ed43a44eecc35d1ee46625478ae4e"
+      },
+      "logs/acceptance-01/01-inputs-before.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/01-inputs-before.log": {
+        "bytes": 1714,
+        "sha256": "7a4003888b1a3a093184e6cdb5108cb47596283e2361d274904c46daee0dec35"
+      },
+      "logs/acceptance-01/02-compile-Run1PrincipalConclusion.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/02-compile-Run1PrincipalConclusion.log": {
+        "bytes": 2524,
+        "sha256": "b546df6a7fc18b000bb1369708ad87b0c492ada103455cb642a1245f849665b2"
+      },
+      "logs/acceptance-01/03-all-owned-audit.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/03-all-owned-audit.log": {
+        "bytes": 5917,
+        "sha256": "e37c98987e214db9fb58abfcbc613abb2059433793c4bb483be3604ff09db99a"
+      },
+      "logs/acceptance-01/04-replay-Run1PrincipalConclusion.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/04-replay-Run1PrincipalConclusion.log": {
+        "bytes": 1566,
+        "sha256": "35d4bddc36ccc6b01aae2bfcf3b59001dcc925bd017962bc159786a6f38225f9"
+      },
+      "logs/acceptance-01/05-audit-replay.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/05-audit-replay.log": {
+        "bytes": 1521,
+        "sha256": "47aef8a70ede70a87bcbd855d37eb417c5b051e2d58a28c93bdb9357b47005c2"
+      },
+      "logs/acceptance-01/06-stored-owned-inspect.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/06-stored-owned-inspect.log": {
+        "bytes": 6173,
+        "sha256": "8b0a2d5f1ebfd1239c4253614053311c17f9433ae60098fb48c0d4f2ca5f8226"
+      },
+      "logs/acceptance-01/07-inspector-replay.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/07-inspector-replay.log": {
+        "bytes": 1527,
+        "sha256": "f7ae1e5522d845254fbdde76c323e5fe68d8e3c5a16918719d774b8d54303e66"
+      },
+      "logs/acceptance-01/08-inputs-after.exit": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "logs/acceptance-01/08-inputs-after.log": {
+        "bytes": 1712,
+        "sha256": "469c4421d370610ff23e5d5790301e4610069d2f9afa5ca3a316aa6ec4c0efb1"
+      },
+      "logs/acceptance-01/PASS.json": {
+        "bytes": 12760,
+        "sha256": "aba4ff96f756fc0c978dfe3281c91353bac8f9ea6a6f11340d3ef026bbbf1ca5"
+      },
+      "logs/acceptance-01/accepted-artifacts.json": {
+        "bytes": 3364,
+        "sha256": "580f61d25af544ce146870a6b7c77753df74de0820805694ee0cf9a7759cfa51"
+      },
+      "logs/acceptance-01/dependency-stability.json": {
+        "bytes": 765,
+        "sha256": "dc97b87942cbf48d71972ab10c03a9ce4f6d7a1b9600fd5cdc5af0ca97377038"
+      },
+      "logs/acceptance-01/input-snapshot/audit/AuditRun1PrincipalConclusion.lean": {
+        "bytes": 8932,
+        "sha256": "a68d459901e8a81887610aa841af57fa505e35a49ae109745e8311d4243c20ef"
+      },
+      "logs/acceptance-01/input-snapshot/inspect/InspectRun1PrincipalConclusion.lean": {
+        "bytes": 5390,
+        "sha256": "18e9ef3a1c96698b804c8e61add7fbadfb8ed43a44eecc35d1ee46625478ae4e"
+      },
+      "logs/acceptance-01/input-snapshot/project/Section4Integration/Run1PrincipalConclusion.lean": {
+        "bytes": 4750,
+        "sha256": "e2b6f426cb9e6ac733e634165e4042dc31c0535d7f5928e02855db211faa6714"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/anchor_selection.py": {
+        "bytes": 343,
+        "sha256": "3fc8bc1671b9fd3006cb3c3192835e4f38c8e480b0837b3a75a0cab149aa34e5"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/check_bundle.py": {
+        "bytes": 831,
+        "sha256": "4fe32c77d773618fca56fe5c18f4c22d3294ca15e3f9fabad12a1648edcb61b9"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/contract.py": {
+        "bytes": 4952,
+        "sha256": "72c8e21d7751ebf3f4cc6bedb75650c489f189e9b0d787a76e7cdeb543782d58"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/env.sh": {
+        "bytes": 701,
+        "sha256": "9ad79d744cf890afb190a1fa4de2c20c3fd1629348c291de95cd95298b0bd920"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/evidence.py": {
+        "bytes": 3196,
+        "sha256": "085867510c79aae3adedfb438dc2cd1848cc620ec6df3c71440396798ab5ac7c"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/formal_driver.sh": {
+        "bytes": 1894,
+        "sha256": "87d3874ceba728a9c13250892ec24b5e1cb89e6fa497dc613bc5bbf1dcd8b6fe"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/guard.py": {
+        "bytes": 2272,
+        "sha256": "f296620c8993dac3c5ec43fec05c56de59c7c3925e90eed2c93173c1a690f6c5"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/modules.json": {
+        "bytes": 52,
+        "sha256": "d8336dc72b4c0c437773eaf54ef1acbc59027b7a63e3065b50a113741af077ec"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/parent_evidence.py": {
+        "bytes": 5552,
+        "sha256": "9e39bd0613b550ce08aa1dcf6a76de463a269b092ec368d14f22cae46a9f0b94"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/parents.json": {
+        "bytes": 2285,
+        "sha256": "12bb77b2b401888d3b33e2ac1d83fc631149e8c737713308b8bd907463c1eea2"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/prepare.py": {
+        "bytes": 924,
+        "sha256": "c8df7855ea87ff674df2ac085f3c26975b699f9a56f8f0e6761e67c45d880f54"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/principal_contract.py": {
+        "bytes": 12076,
+        "sha256": "0e4ec9ca03a48ba49f2ea597a08432a33e67a9227862004238e66d2584c421d5"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/run.sh": {
+        "bytes": 494,
+        "sha256": "5af42b3ef8978dfb315f27fe93f5d5da9dbf6f8488fd32a7df05480732b2fe43"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/seal.py": {
+        "bytes": 3721,
+        "sha256": "062a1666bce77b1e2aa60e4781d7dd1b6a6659a7097ddd83579792694f4d67d0"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/select_exact.py": {
+        "bytes": 460,
+        "sha256": "7b91c6bc2c941369f83e4234981db676e36126fc061d79f304957200902d8c56"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/selection-anchor.json": {
+        "bytes": 747,
+        "sha256": "984188ddbd98ae64fd103f8292a05923ab22da69cbce2b749d506211a2242791"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/validate.py": {
+        "bytes": 5931,
+        "sha256": "b5c3c213266ef49a2dc06fa2a7b11e69cfba0b528449bad4cb7c82fbd169cb83"
+      },
+      "logs/acceptance-01/input-snapshot/scripts/validation_contract.py": {
+        "bytes": 3424,
+        "sha256": "69d43203a55f4738527af6cebd11440006b991fc64371e63e9adfcdba21142d2"
+      },
+      "logs/acceptance-01/key-inputs.json": {
+        "bytes": 3349,
+        "sha256": "9de9e72831ba952531a46ac62e8f6c96c076ccbbd848a5e8e2f5d6829bc0ca5a"
+      },
+      "logs/acceptance-01/owned-declarations.json": {
+        "bytes": 3089,
+        "sha256": "746258ac5af2bb5665b184c9a52f5a1a71b9fd1ed1aade57529f389a27b729b7"
+      },
+      "logs/acceptance-01/stages.json": {
+        "bytes": 2364,
+        "sha256": "701fd9afce27a37836dc76541060e2d2c3948f12ef4ca27f711d0a9e8f5170b6"
+      },
+      "logs/bundle.log": {
+        "bytes": 1198,
+        "sha256": "c80d2ea8878ba0649d5646ede26ab82a96238c03b2435eedb535faf8bbab1a07"
+      },
+      "logs/prepare.log": {
+        "bytes": 1213,
+        "sha256": "982e303b0be6dbdee5263356bb67981a563b82711e07375fac1f1e87d3ae8163"
+      },
+      "project/Section4Integration/Run1PrincipalConclusion.lean": {
+        "bytes": 4750,
+        "sha256": "e2b6f426cb9e6ac733e634165e4042dc31c0535d7f5928e02855db211faa6714"
+      },
+      "reports/canonical-controller-verification.json": {
+        "bytes": 12634,
+        "sha256": "61b197510311ab30210e23aa598baf06ee978c1bfd8d9d29f9f07ed0b82f338c"
+      },
+      "reports/canonical-receipt.json": {
+        "bytes": 338482,
+        "sha256": "8285f74c045506da191459203d53dfb55fcdb99ea8f019c6547c57a5837cccc2"
+      },
+      "reports/deployment.json": {
+        "bytes": 520,
+        "sha256": "89b3ff6aabdf3c26dec441bd081190db4d9941d115a1d810a5e505f9e7f9eeb9"
+      },
+      "reports/driver-started.txt": {
+        "bytes": 26,
+        "sha256": "3dddce96ed16d97d1b2ed9049ba06f0d6f3d5c86d308705b10c223f3f2f8da37"
+      },
+      "reports/joint-controller-verification.json": {
+        "bytes": 11455,
+        "sha256": "abc94e4a600716886eb82cf43ef4be44fe50161204359afe7d22cc5d4fb7dce6"
+      },
+      "reports/joint-receipt.json": {
+        "bytes": 27637,
+        "sha256": "d0763b18e2fcd2eda49bc4d0e5c92bebf68bd62c726d3f1de8e061260472b080"
+      },
+      "reports/preparation-plan.json": {
+        "bytes": 4543,
+        "sha256": "5f9635edfbc1feb76e49341f915dde02ff0f4a8535725621e59fb632b8156ba2"
+      },
+      "reports/prepared-inputs.json": {
+        "bytes": 4094,
+        "sha256": "f8875e06330e7af4936be6deba584b6ad0c978af33731e30bfcbed3c1efc92e8"
+      },
+      "scripts/anchor_selection.py": {
+        "bytes": 343,
+        "sha256": "3fc8bc1671b9fd3006cb3c3192835e4f38c8e480b0837b3a75a0cab149aa34e5"
+      },
+      "scripts/check_bundle.py": {
+        "bytes": 831,
+        "sha256": "4fe32c77d773618fca56fe5c18f4c22d3294ca15e3f9fabad12a1648edcb61b9"
+      },
+      "scripts/contract.py": {
+        "bytes": 4952,
+        "sha256": "72c8e21d7751ebf3f4cc6bedb75650c489f189e9b0d787a76e7cdeb543782d58"
+      },
+      "scripts/env.sh": {
+        "bytes": 701,
+        "sha256": "9ad79d744cf890afb190a1fa4de2c20c3fd1629348c291de95cd95298b0bd920"
+      },
+      "scripts/evidence.py": {
+        "bytes": 3196,
+        "sha256": "085867510c79aae3adedfb438dc2cd1848cc620ec6df3c71440396798ab5ac7c"
+      },
+      "scripts/formal_driver.sh": {
+        "bytes": 1894,
+        "sha256": "87d3874ceba728a9c13250892ec24b5e1cb89e6fa497dc613bc5bbf1dcd8b6fe"
+      },
+      "scripts/guard.py": {
+        "bytes": 2272,
+        "sha256": "f296620c8993dac3c5ec43fec05c56de59c7c3925e90eed2c93173c1a690f6c5"
+      },
+      "scripts/modules.json": {
+        "bytes": 52,
+        "sha256": "d8336dc72b4c0c437773eaf54ef1acbc59027b7a63e3065b50a113741af077ec"
+      },
+      "scripts/parent_evidence.py": {
+        "bytes": 5552,
+        "sha256": "9e39bd0613b550ce08aa1dcf6a76de463a269b092ec368d14f22cae46a9f0b94"
+      },
+      "scripts/parents.json": {
+        "bytes": 2285,
+        "sha256": "12bb77b2b401888d3b33e2ac1d83fc631149e8c737713308b8bd907463c1eea2"
+      },
+      "scripts/prepare.py": {
+        "bytes": 924,
+        "sha256": "c8df7855ea87ff674df2ac085f3c26975b699f9a56f8f0e6761e67c45d880f54"
+      },
+      "scripts/principal_contract.py": {
+        "bytes": 12076,
+        "sha256": "0e4ec9ca03a48ba49f2ea597a08432a33e67a9227862004238e66d2584c421d5"
+      },
+      "scripts/run.sh": {
+        "bytes": 494,
+        "sha256": "5af42b3ef8978dfb315f27fe93f5d5da9dbf6f8488fd32a7df05480732b2fe43"
+      },
+      "scripts/seal.py": {
+        "bytes": 3721,
+        "sha256": "062a1666bce77b1e2aa60e4781d7dd1b6a6659a7097ddd83579792694f4d67d0"
+      },
+      "scripts/select_exact.py": {
+        "bytes": 460,
+        "sha256": "7b91c6bc2c941369f83e4234981db676e36126fc061d79f304957200902d8c56"
+      },
+      "scripts/selection-anchor.json": {
+        "bytes": 747,
+        "sha256": "984188ddbd98ae64fd103f8292a05923ab22da69cbce2b749d506211a2242791"
+      },
+      "scripts/validate.py": {
+        "bytes": 5931,
+        "sha256": "b5c3c213266ef49a2dc06fa2a7b11e69cfba0b528449bad4cb7c82fbd169cb83"
+      },
+      "scripts/validation_contract.py": {
+        "bytes": 3424,
+        "sha256": "69d43203a55f4738527af6cebd11440006b991fc64371e63e9adfcdba21142d2"
+      },
+      "selection/logs/anchor.log": {
+        "bytes": 1159,
+        "sha256": "56b6e8b65c620407788daa0e95d1351e2e922dde0353b9e7ebbd2d99c251a2b2"
+      },
+      "selection/logs/canonical.log": {
+        "bytes": 2204,
+        "sha256": "e84306a9c9542f0b7b428bf41c9929db84a4059baacb1581485e6850f67a483d"
+      },
+      "selection/logs/joint.log": {
+        "bytes": 2202,
+        "sha256": "3ce361a1fa1ab16328662b238df524321e91e2eb279aa093dea01ceef506f26e"
+      },
+      "selection/logs/parents.log": {
+        "bytes": 1223,
+        "sha256": "50c24bdb88d1803f9369f34a07ef71b667178b4a744c01990df280c45593779a"
+      },
+      "selection/logs/select.log": {
+        "bytes": 1226,
+        "sha256": "6586afbc194ce8ea8a6fec286bffcebf61376ead6e8d7472e1d5770404f0107c"
+      },
+      "selection/reports/parents.json": {
+        "bytes": 441,
+        "sha256": "1c2057368f5562dbf99115f8a2e137d66ac1cf537ee7c7de17f1ef4f8053d7bf"
+      },
+      "selection/tools/InspectClosure.lean": {
+        "bytes": 1119,
+        "sha256": "fc748c8e55c03096ab7bc41bafcb26ee4f611f1435ad67cace7d900a53922f66"
+      }
+    },
+    "omitted_full_evidence": [
+      "lib/AuditRun1PrincipalConclusion.olean",
+      "lib/InspectRun1PrincipalConclusion.olean",
+      "lib/Section4Integration/Run1PrincipalConclusion.olean",
+      "logs/acceptance-01/after-dependencies.json",
+      "logs/acceptance-01/before-dependencies.json",
+      "reports/overlay.json",
+      "reports/selected-input.json",
+      "selection/reports/canonical-closure.json",
+      "selection/reports/joint-closure.json",
+      "selection/reports/selected.json"
+    ],
+    "remote_receipt_and_owned_artifacts": {
+      "status": "PASS",
+      "verified_files": 4,
+      "start_mem_available_kib": 1253087984,
+      "minimum_observed_mem_available_kib": 1253087984,
+      "cpus": [
+        80,
+        81
+      ],
+      "nice": 10
+    },
+    "newly_completed_cells": 0,
+    "principal_premise_explicit": true,
+    "principal_numerical_certificate_supplied": false,
+    "grh_reached": true,
+    "legacy_grh_reached": false,
+    "exact_type_contracts": [
+      "cell_one_eq_secondCell",
+      "original_interval",
+      "actual_ordinary_lower",
+      "printed_gap",
+      "desired_normalized_lower_of_principal",
+      "has_representation_of_principal",
+      "additive_of_principal"
+    ],
+    "runtime_helper_policy": {
+      "approved_helper": "Section4.OrdinaryLowerFold.foldCounts._unsafe_rec",
+      "partial_only": true,
+      "safe_base": "Section4.OrdinaryLowerFold.foldCounts",
+      "safe_graphs": {
+        "audit": {
+          "runtime_reached": 0,
+          "safe_graph_constants": 247181,
+          "safe_roots": 17
+        },
+        "stored": {
+          "runtime_reached": 0,
+          "safe_graph_constants": 247181,
+          "safe_roots": 17
+        }
+      },
+      "same_type_params_module": true,
+      "scope": "inherited helper checked; new owned safe graphs cannot reach any runtime/partial declaration"
+    },
+    "import_only_modules": {
+      "Section4.OrdinaryLowerFoldNumerics": {
+        "imports": [
+          "Init",
+          "Init",
+          "Section4.OrdinaryLowerFoldNumericsPart8"
+        ],
+        "owned_count": 0,
+        "source_sha256": "34f4b0529a88458e83d132c304a3fd27c04f8ceeeba574556dafc190be814501"
+      }
+    },
+    "canonical_parent_metadata_warning": {
+      "cause": "Frozen accept.py uses an unanchored BODY_TYPE_GRAPH_CONSTANTS regex, which first matches the SAFE_BODY_TYPE_GRAPH_CONSTANTS line.",
+      "exact_raw_all_owned_graph_value": 238198,
+      "exact_raw_safe_graph_value": 238197,
+      "field": "body_type_graph_constants",
+      "frozen_receipt_value": 238197,
+      "treatment": "Original receipt preserved byte-for-byte. Controller records both counts separately; complete raw safety and all-owned graph evidence remain required. This is a metadata discrepancy, not a new Lean run."
+    },
+    "verifier_sha256": "6397e81a234ae6fba27d60d227360c951bdd86d9d7d1e99c07c5e33a3fff9725",
+    "prepared_inputs_sha256": "f8875e06330e7af4936be6deba584b6ad0c978af33731e30bfcbed3c1efc92e8",
+    "scope": "Pinned small sources/logs/receipt, exact conditional theorem types, full owned audit markers and current new objects checked. No new Lean replay, no parent replay, no full inherited-tree rescan. Explicit hp remains; no principal numerical certificate or complete source cell."
+  }
+}

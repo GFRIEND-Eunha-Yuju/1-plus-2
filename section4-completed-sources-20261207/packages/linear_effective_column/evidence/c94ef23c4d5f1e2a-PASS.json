@@ -1,0 +1,295 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "c94ef23c4d5f1e2ac59371adcf448f7a9cca715b0943e9b00cf8b6b91024f822",
+  "original_bytes": 9196,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/linear-effective-column/accepted/reports/PASS.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "status": "PASS",
+    "at": "2026-12-05T00:15:24.362879+00:00",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01",
+    "modules": [
+      "TripleLinearEffectiveColumn435",
+      "AuditTripleLinearEffectiveColumn435",
+      "InspectTripleLinearEffectiveColumn435"
+    ],
+    "owned_counts": {
+      "TripleLinearEffectiveColumn435": {
+        "total": 9,
+        "private": 0
+      },
+      "AuditTripleLinearEffectiveColumn435": {
+        "total": 0,
+        "private": 0
+      }
+    },
+    "exporting": false,
+    "new_owned_axioms": 0,
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "stages": [
+      {
+        "module": "TripleLinearEffectiveColumn435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 4.308907985687256,
+        "maximumRSS_kB": 8589980,
+        "log_sha256": "32aa15375dbb2e6cd5b4ef5c6bd5160415b42908e8617f8bb6731bb97d88e73c",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12000",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/lib/TripleLinearEffectiveColumn435.olean",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/source/TripleLinearEffectiveColumn435.lean"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1252464428,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      },
+      {
+        "module": "AuditTripleLinearEffectiveColumn435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 4.640864610671997,
+        "maximumRSS_kB": 8578572,
+        "log_sha256": "4e4115d1a1cc5926ac33383081d2dae89fb17ce174e53173e2efd9508c14bccb",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12000",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/lib/AuditTripleLinearEffectiveColumn435.olean",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/source/AuditTripleLinearEffectiveColumn435.lean"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1251239144,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      },
+      {
+        "module": "InspectTripleLinearEffectiveColumn435",
+        "mode": "compile",
+        "exit": 0,
+        "seconds": 5.2598090171813965,
+        "maximumRSS_kB": 8581936,
+        "log_sha256": "16c51a4adb729d54c2e7a801811e757bc2bd597041a581a2afb49e9b9a85b434",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/lean",
+          "-j2",
+          "-M12000",
+          "-o",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/lib/InspectTripleLinearEffectiveColumn435.olean",
+          "dot3://home/section4_zenodo_24603388_20261204/work/jj-resume-triples-20261204/workers/linear-effective01/acceptance/strict01/source/InspectTripleLinearEffectiveColumn435.lean"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1250908268,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      },
+      {
+        "module": "TripleLinearEffectiveColumn435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 8.48329496383667,
+        "maximumRSS_kB": 7954944,
+        "log_sha256": "00246b43cf879611d691778c1f51143b4b22b07f3c7274275aae2fb7fb3e10ae",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "TripleLinearEffectiveColumn435"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1259978500,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      },
+      {
+        "module": "AuditTripleLinearEffectiveColumn435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 8.475439310073853,
+        "maximumRSS_kB": 7954924,
+        "log_sha256": "f1d42de294363669da522356b0c5e1451fa0c0932f7ddbd8398dddc3dbfadd8d",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "AuditTripleLinearEffectiveColumn435"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1259834756,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      },
+      {
+        "module": "InspectTripleLinearEffectiveColumn435",
+        "mode": "replay",
+        "exit": 0,
+        "seconds": 8.600422382354736,
+        "maximumRSS_kB": 7954920,
+        "log_sha256": "d9aad6904dd250021548ad80fc2e02210180a58bbd74ba59e0b5c79f4f78fb57",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "timeout",
+          "--signal=TERM",
+          "1200",
+          "taskset",
+          "-c",
+          "58,59",
+          "nice",
+          "-n",
+          "10",
+          "dot3://home/section4_zenodo_24603388_20261204/work/continuation-triple-actual-moment435/dependencies/toolchain/bin/leanchecker",
+          "--verbose",
+          "InspectTripleLinearEffectiveColumn435"
+        ],
+        "resources": {
+          "MemAvailable_kB": 1259939184,
+          "cpus": [
+            58,
+            59
+          ],
+          "AS_GiB": 16,
+          "j": 2,
+          "nice": 10,
+          "timeout_s": 1200
+        }
+      }
+    ],
+    "dependency_records": 109744,
+    "before_sha256": "7fbd06b073bf86fc38ed8b44dc71083845cc61bb7101bdba13f994428fef8128",
+    "after_sha256": "7fbd06b073bf86fc38ed8b44dc71083845cc61bb7101bdba13f994428fef8128",
+    "artifacts": {
+      "TripleLinearEffectiveColumn435": {
+        "source": "0c30fde013f3e7ac1de184a6d763fe03b620818e18c009a3101ea8616e834534",
+        "olean": "163fa77f68108876bf8413c442e7b6c444a18dd05c0944223d7512f65a2615c0"
+      },
+      "AuditTripleLinearEffectiveColumn435": {
+        "source": "b5360de25fe54ec7a5ade396d9e039c5bf3f002ce04ea0439b7577cb0abb706d",
+        "olean": "7927e5315aec715250471b6d055da4bedd0f09780954e7577d3e963bbbba34dd"
+      },
+      "InspectTripleLinearEffectiveColumn435": {
+        "source": "b8d2e16911f72ad5bbf9c8c5a0b46c6e2b1636a20362a418aff105e15096d5b8",
+        "olean": "6f8b8ff38e4078cc8db1eabe27e5438c100d47fc8b21ce2c030330e459cf2091"
+      }
+    },
+    "parents": [
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-sharp-envelope-20261205/unified-wstar/attempt01/FROZEN-RECEIPT.json",
+        "sha256": "99612256d5ed65f223dd60862b935572b3154663cb54b3ef7b1c259dc391cb80"
+      },
+      {
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/source-weight-double-ramp/attempt01/reports/RECEIPT.json",
+        "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1"
+      }
+    ],
+    "public_theorems": [
+      "TripleLinearEffectiveColumn435.effective_column_le_primeWeight",
+      "TripleLinearEffectiveColumn435.source_false_column_le_directed",
+      "TripleLinearEffectiveColumn435.false_effective_broad_le",
+      "TripleLinearEffectiveColumn435.source_false_pair_le_directed_sub_longLong"
+    ],
+    "parents_recompiled": false,
+    "parents_replayed": false,
+    "complete_new_paperCells": 0,
+    "complete_new_firstCell_subwindows": 0,
+    "claim": "Actual false source fixed-q,r column and full complementary pair bounded by directed Wstar column; genuine longLongMass remains SUBTRACTED. No free moment/integral/budget input."
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "8a7d861e46b2da13dcd0912ea4f7602dedc94afaf9a5ec7f761843c676072aef",
+  "original_bytes": 13097,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS_NEW_ONLY_ORIGINAL_CELLS100101",
+  "original_path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v33-20261205T163219779529Z/ordinary32-101/reports/verification01/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "schema": "ordinary-earlier44-v1",
+    "status": "PASS_NEW_ONLY_ORIGINAL_CELLS100101",
+    "completed_utc": "2026-12-05T16:30:32.886789+00:00",
+    "ordinary_source_indices": [
+      100,
+      101
+    ],
+    "ordinary_source_cells_added": 2,
+    "triples_source_cells_added": 0,
+    "complete_cells_added": 0,
+    "parent_receipt_sha256": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+    "frozen_parent_recompiled": false,
+    "frozen_parent_replayed": false,
+    "new_compile_count": 14,
+    "new_independent_replays": 14,
+    "owned_declarations": 443,
+    "private_declarations": 22,
+    "raw_closure": 229596,
+    "checked_grh_count": 1,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "module_summaries": [
+      [
+        "Earlier44.Core",
+        "33",
+        "21"
+      ],
+      [
+        "Earlier44.Middle",
+        "22",
+        "0"
+      ],
+      [
+        "Earlier44.Corrections",
+        "5",
+        "0"
+      ],
+      [
+        "Earlier44.Rows01",
+        "56",
+        "0"
+      ],
+      [
+        "Earlier44.Rows02",
+        "56",
+        "0"
+      ],
+      [
+        "Earlier44.Rows03",
+        "56",
+        "0"
+      ],
+      [
+        "Earlier44.Rows04",
+        "56",
+        "0"
+      ],
+      [
+        "Earlier44.Rows05",
+        "32",
+        "0"
+      ],
+      [
+        "Earlier44.Rows06",
+        "24",
+        "0"
+      ],
+      [
+        "Earlier44.Total",
+        "92",
+        "0"
+      ],
+      [
+        "Earlier44.Ordinary",
+        "1",
+        "0"
+      ],
+      [
+        "Earlier44.Slice100",
+        "9",
+        "0"
+      ],
+      [
+        "AuditEarlier44",
+        "1",
+        "1"
+      ]
+    ],
+    "new_replays": [
+      {
+        "module": "Earlier44.Core",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.011131261009723,
+        "minimum_available_kib": 1195805168,
+        "log": "logs/replay-Earlier44.Core-01.log",
+        "log_sha256": "0eb44f11c1499ee68d3678f3225471385f7b845f3d38b8c745749e840969f5c3",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Core"
+        ]
+      },
+      {
+        "module": "Earlier44.Middle",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 21.028203499969095,
+        "minimum_available_kib": 1193581748,
+        "log": "logs/replay-Earlier44.Middle-01.log",
+        "log_sha256": "e3e220925028896a3af50ee500596605d4fea6676bb584bbecfaa9fb15488164",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Middle"
+        ]
+      },
+      {
+        "module": "Earlier44.Corrections",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 19.012773756869137,
+        "minimum_available_kib": 1195441400,
+        "log": "logs/replay-Earlier44.Corrections-01.log",
+        "log_sha256": "4fa54c5fa0ee68a0d28b422cd6d1ac1e4aae655123ff5e4568ac1287dbe0503a",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Corrections"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows01",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.0130750592798,
+        "minimum_available_kib": 1196187328,
+        "log": "logs/replay-Earlier44.Rows01-01.log",
+        "log_sha256": "29c744fb4c57137f2d23c8b2181d0353e373ec5bbbd9aeaa9bc77844b97432de",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows01"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows02",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 18.013560003135353,
+        "minimum_available_kib": 1192861532,
+        "log": "logs/replay-Earlier44.Rows02-01.log",
+        "log_sha256": "fcb904861441fc1966236b24e79647486a0fbbfad2fd2206d6c76f10c6f3216f",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows02"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows03",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.012595320120454,
+        "minimum_available_kib": 1204748940,
+        "log": "logs/replay-Earlier44.Rows03-01.log",
+        "log_sha256": "f44ed191be35736653e64e49af0718531d3d080b8cde0dfc4c9a43c3ad24256e",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows03"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows04",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.013218035921454,
+        "minimum_available_kib": 1202257764,
+        "log": "logs/replay-Earlier44.Rows04-01.log",
+        "log_sha256": "d7c9e34546c9689016372c63c3236e679ee95a4beac8152ede205016eb9c0754",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows04"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows05",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.01249151211232,
+        "minimum_available_kib": 1198570644,
+        "log": "logs/replay-Earlier44.Rows05-01.log",
+        "log_sha256": "3555c3d86b7630a9dfd141eb1484b954b4c08ffa3b70bec3e2e9712ccef84522",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows05"
+        ]
+      },
+      {
+        "module": "Earlier44.Rows06",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 16.012588302604854,
+        "minimum_available_kib": 1208607576,
+        "log": "logs/replay-Earlier44.Rows06-01.log",
+        "log_sha256": "0e113ebe425183cebd77c147d8afe60aa834813a83fa37fcff0848dbea28273a",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Rows06"
+        ]
+      },
+      {
+        "module": "Earlier44.Total",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 18.011552210897207,
+        "minimum_available_kib": 1195074976,
+        "log": "logs/replay-Earlier44.Total-01.log",
+        "log_sha256": "c7dd9f32ad4856ed532a35b02a53b5e04d43fffa4d8a0efaae6a33d1fd0bea5e",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Total"
+        ]
+      },
+      {
+        "module": "Earlier44.Ordinary",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 16.01143026398495,
+        "minimum_available_kib": 1200756448,
+        "log": "logs/replay-Earlier44.Ordinary-01.log",
+        "log_sha256": "39a67db93681f9e0d1944764eeb04ef39adddef8427c4ab3050693547cf4ec8e",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Ordinary"
+        ]
+      },
+      {
+        "module": "Earlier44.Slice100",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.01217737281695,
+        "minimum_available_kib": 1203373576,
+        "log": "logs/replay-Earlier44.Slice100-01.log",
+        "log_sha256": "f092a55a671006dc510d603bf9f19484bc7ba302c30255bc0e1ece1efda3507b",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "Earlier44.Slice100"
+        ]
+      },
+      {
+        "module": "AuditEarlier44",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.01249375194311,
+        "minimum_available_kib": 1200364936,
+        "log": "logs/replay-AuditEarlier44-01.log",
+        "log_sha256": "01c524747a77a684cf56d0adfe5694f04d59de8f0539dc3ec709f82c88a45dcc",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "AuditEarlier44"
+        ]
+      },
+      {
+        "module": "InspectEarlier44",
+        "exit": 0,
+        "reason": null,
+        "elapsed_seconds": 17.014555410016328,
+        "minimum_available_kib": 1199443656,
+        "log": "logs/replay-InspectEarlier44-01.log",
+        "log_sha256": "721a627a6cfc5fd0d76ee3be59eb39e2564c3d9acbec9bd3c7999b7c0aeba394",
+        "command": [
+          "/usr/bin/time",
+          "-v",
+          "leanchecker",
+          "--verbose",
+          "InspectEarlier44"
+        ]
+      }
+    ],
+    "input_identity_postcheck": "PASS",
+    "api": "Section4.Earlier44Slice100.paper_slice_ordinary_lower",
+    "source_contract": {
+      "status": "PROPOSED_NOT_ACCEPTED",
+      "ordinary_indices": [
+        100,
+        101
+      ],
+      "source_pins": {
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/runs/20261205T003847.869174Z/source/Section4/PlainSifted44.lean": "f4c46a1044373c1648ff65c25db61cad221ee6ce88b875132c41dcc7eb923063",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainNumeric60.lean": "cd80c2c26e526353f0ef442770b2a380c367d3769d2ef6e26408eb7ee38fa264",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleSource.lean": "2d54b23b9e920b5e8d9bfcb4b0fd23e395feccc8592e706b7eb01dbff0fd6136",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleNumeric.lean": "97fd0848f9dd7bccb173fc4d3c9f175d0ab838a7af3397c6ab2e008bb60b87e1",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleWindows.lean": "8606a87206dccd443e04f6d60332722d22ec5179ab437af41de9ad38956ec3a7",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainCorrections60.lean": "e67c6475d6a4655cb54bca5008bc492f1a5cde8e68492b391770237d10128447",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows01.lean": "b91f647a8bb2c743cdff4e2518342cb7baed8dcfecd871e503cdcc17107d1166",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows02.lean": "012eb46f17ee3fc7df5add29e16d40a8c204ad0e465acf33a856af9e7e9632cd",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows03.lean": "ba9ab61cae73169269226e2ca4c3725cc8579cdb0dfb52368edb9e6bdb9e81cd",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows04.lean": "36e3bfdee01c43eab15372cba9806a2b9be2ca4b25f79f9947d26d78023ea747",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows05.lean": "3c1e92800b97c3626a0caad01a9bf26041f3230a77c020a539bc5d1c3e35b615",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddleRows06.lean": "942b50a568d4a9e01c0f43dec64a3204579cd8f61b92e0326ec2e902639fec51",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainMiddle819.lean": "63e90a9fa17f8a1a63985b2c2043f82bdb6bdf496430c8b85cf5d6b58d11d002",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainOrdinary1764.lean": "e109fdc59808442936845c17d9aeeab1ac0a68e32989ecb5e22a5154c7074057",
+        "/data1/home/zhuty/section4_zenodo_24603388_20261204/work/jj-validation-20261204/ordinary-lower-main-20261205/plain972/upper-work/runs/20261205T023222.114555Z/source/Section4/PlainOrdinarySlice102.lean": "2de7cee201571dca6becdc542b59de6a7b892497f0e86108a251c975fd77bf73"
+      },
+      "parent_receipt_sha256": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+      "generic_middle_sqrt": true,
+      "hlo": "117/2",
+      "final_minimum_log": "947/16",
+      "sqrt_floor": 7000000000000,
+      "middle_upper": "8198/10000",
+      "sifted_lower": "9993/10000",
+      "all_square_deletion": "39/10000",
+      "ordinary_lower": "439/2500",
+      "frozen_rows_reused": 46,
+      "new_modules": [
+        "Earlier44.Core",
+        "Earlier44.Middle",
+        "Earlier44.Corrections",
+        "Earlier44.Rows01",
+        "Earlier44.Rows02",
+        "Earlier44.Rows03",
+        "Earlier44.Rows04",
+        "Earlier44.Rows05",
+        "Earlier44.Rows06",
+        "Earlier44.Total",
+        "Earlier44.Ordinary",
+        "Earlier44.Slice100"
+      ],
+      "module_relocation_reason": "Avoid namespace-root shadowing in Lean module lookup; declarations unchanged."
+    }
+  }
+}

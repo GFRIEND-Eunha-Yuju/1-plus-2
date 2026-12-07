@@ -1,0 +1,74 @@
+{
+  "kind": "path-minimized historical acceptance evidence",
+  "original_sha256": "6d66937d27c0cb4b3640f051797fd64cf0b90ea7473ab1df02962dbc031fa6bf",
+  "original_bytes": 3031,
+  "original_role": "receipt",
+  "original_recorded_status": "PASS",
+  "original_path": "local://section4-workspace/work/controller/firstcell-principal-reduction/accepted/reports/RECEIPT.json",
+  "transformation": "Host-specific home paths and IP labels only; original hash refers to original bytes, not this generated JSON.",
+  "content": {
+    "module": "Section4Integration.FirstCellPrincipalWindowReduction",
+    "status": "PASS",
+    "root": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/firstcell-principal-reduction/attempt01",
+    "checked_at": "2026-12-05T00:20:40.214203+00:00",
+    "stages": [
+      {
+        "name": "compile-FirstCellPrincipalWindowReduction",
+        "exit": 0,
+        "log": "logs/compile-FirstCellPrincipalWindowReduction.log",
+        "log_sha256": "b912ba9964d73f65fca1b8fdd970cfafa23b1cafdfbc10c14e28669a31f7aee4"
+      },
+      {
+        "name": "audit-FirstCellPrincipalWindowReduction",
+        "exit": 0,
+        "log": "logs/audit-FirstCellPrincipalWindowReduction.log",
+        "log_sha256": "002384ffeb8ee019e54aa2eac84165619c2995effd5f11137cbd58ce2eff96d2"
+      },
+      {
+        "name": "replay-FirstCellPrincipalWindowReduction",
+        "exit": 0,
+        "log": "logs/replay-FirstCellPrincipalWindowReduction.log",
+        "log_sha256": "e8791380c8c547a3c34132ca503ef9c0a48a827b760cd1c6a14a1e9dcac54252"
+      },
+      {
+        "name": "replay-audit-FirstCellPrincipalWindowReduction",
+        "exit": 0,
+        "log": "logs/replay-audit-FirstCellPrincipalWindowReduction.log",
+        "log_sha256": "075ab3e2e7b5649c4f57a2b88efe18e8c104eab5a701e031023090fe1da386bd"
+      }
+    ],
+    "owned_module_counts": [
+      [
+        "Section4Integration.FirstCellPrincipalWindowReduction",
+        "5"
+      ],
+      [
+        "AuditFirstCellPrincipalWindowReduction",
+        "0"
+      ]
+    ],
+    "dependency_stability": "PASS 438450 dependency records stable",
+    "dependency_manifest_sha256": "bfed06691715224b47f34272eea068946d1a56f4a3b7844778db6d9828c95f31",
+    "source_stability": "PASS",
+    "artifact_sha256": "9d4ddc74fa7c7be530c6f9840f560e24340a04efc2e85aee003dd634fdb3752d",
+    "replay_scope": "main and audit replayFromImports; not complete upstream dependency closure",
+    "does_not_establish_complete_paper_cell": true,
+    "complete_paper_cells_added": 0,
+    "ordinary_source_cells_added": 0,
+    "triples_source_cells_added": 0,
+    "conditional_principal_windows_required": true,
+    "source_cells_zero_based": [],
+    "parent_symlinks_manifest_sha256": "4226fd20507abd83e8080e532463503728e10bd889b1ff303c8c62ae10e9cbb4",
+    "source_manifest_sha256": "4901dd53705ca31019a24f1c308cb5796d69db3f1812e81e8fc95931bf115ba3",
+    "artifact_manifest_sha256": "da9fccc6c780dc853b179afed89e6c6a417877b2724f398c76c4a96eebf35275",
+    "parents_manifest_sha256": "a0df16517a0b3910cdf5737b144643dfdb8f7c332b3753c4cfae0645bf81209a",
+    "parent_file_sets_sha256": "cbbfb2e347f41066ed2bdad7bd65c50886ceb39b3f5898b6ed2ea55d35c9b919",
+    "stage_manifest_sha256": "f129718722052950b3dc52e3552e266e23343c03969406201026630bd1473f61",
+    "recursive_axiom_whitelist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "proof_claim": "Conditional first-cell actual triples reduction. Frozen character estimates and continuous same-window coverage are applied, but all 16 sharp-principal estimates remain required as PrincipalWindows. No unconditional source-cell estimate is claimed."
+  }
+}
