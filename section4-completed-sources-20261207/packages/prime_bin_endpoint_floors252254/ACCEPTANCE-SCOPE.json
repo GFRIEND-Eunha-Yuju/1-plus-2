@@ -1,0 +1,25 @@
+{
+  "id": "prime_bin_endpoint_floors252254",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Exact exponential floors and inclusions for real prime bins 252-254 only. Distinct from the paper endpoint-error estimate; adds zero source cells."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/endpoints-formal01/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "b85298df2a02d3d749d2cdb716405de0535eb17fdd7569f692d6db7a9a35476a",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/endpoints-formal01/accepted/verification.json",
+      "sha256": "0d3c97ea209eb63cb0bb74560f9f8bdfe851c7293806b250c8989315b7179589",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

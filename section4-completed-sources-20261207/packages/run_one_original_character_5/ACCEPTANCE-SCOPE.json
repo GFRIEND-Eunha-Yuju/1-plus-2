@@ -1,0 +1,19 @@
+{
+  "id": "run_one_original_character_5",
+  "status": "PASS_ORIGINAL_CHARACTER_BUDGETS",
+  "scope": {
+    "complete_cells_added": 0,
+    "character_budget_increment": 1
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/index5/RECEIPT.json",
+      "sha256": "f46e50450d44d7260cfefb77ee0a764c67140a0a4e8bfb01c214e3132c2e9cd2",
+      "status": "PASS_ORIGINAL_CHARACTER_BUDGETS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 196,
+  "necessary_import_sources_complete": false
+}

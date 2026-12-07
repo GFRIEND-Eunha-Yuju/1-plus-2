@@ -1,0 +1,24 @@
+{
+  "id": "numeric_source_bridge",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/numeric-source-bridge/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "608ed7da6ba5f85255218c5fd1373aea8e815051ed315ecd1542f60789d49554",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/numeric-source-bridge/accepted/reports/RECEIPT.json",
+      "sha256": "c8285a5c194c76755f616e5376d7e2937e638416f8710d1eb364a889b4ab7086",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 9,
+  "necessary_import_sources_complete": false
+}

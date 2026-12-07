@@ -1,0 +1,25 @@
+{
+  "id": "run1_r_rest_review",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Pinned small sources/logs/receipts and current owned artifacts verified. No new Lean replay and no rehash of full inherited closure by this collector. No full source-cell budget proven."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-r-rest-review/accepted/CONTROLLER-VERIFICATION.json",
+      "sha256": "94845e8f3721d2a37f4d59a9141da7d5628583c86b8db1e32de160aeba875418",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-r-rest-review/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+      "sha256": "895fdc22da779846899158893816240abf6f9bc2068ca22296871d119afa6cdc",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

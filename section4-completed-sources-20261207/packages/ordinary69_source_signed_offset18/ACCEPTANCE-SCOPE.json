@@ -1,0 +1,26 @@
+{
+  "id": "ordinary69_source_signed_offset18",
+  "status": "PASS_SOURCE_SIGNED_OFFSET_COMPONENT_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "api": "Ordinary69.Offset.siftedA_upper_signed_offset",
+    "unpaid": [
+      "actual selected amplitudes",
+      "middle",
+      "squares",
+      "prime_power_deletion",
+      "ordinary_budget"
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/offset18/CONTROLLER-VERIFICATION.json",
+      "sha256": "3f9b6ee29f3eebb97e3522b3bf668bd49df92a6e3098cdadff9475a0da005580",
+      "status": "PASS_SOURCE_SIGNED_OFFSET_COMPONENT_ONLY",
+      "role": "review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

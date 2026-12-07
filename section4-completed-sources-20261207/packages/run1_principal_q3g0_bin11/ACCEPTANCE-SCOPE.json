@@ -1,0 +1,25 @@
+{
+  "id": "run1_principal_q3g0_bin11",
+  "status": "PASS_PRINCIPAL_COLUMN_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "One original signed/support-masked Abel column and actual retained contribution, with the two divisor cases separate. No full slice, total principal budget, or complete cell follows."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v28-20261205T150203708452Z/run1-socrates-bin011-review/packet/bin011/PASS.json",
+      "sha256": "d363da76932379aa946ff265ed1f88ae28c178b6c5a11d61e4250eeec85adbc8",
+      "status": "PASS",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v28-20261205T150203708452Z/run1-socrates-bin011-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "3b288b581628fbaaf6cd3c6dc0d0a91949e8af12fbcbd7cb887bf1bb00a8d1b5",
+      "status": "PASS_PRINCIPAL_COLUMN_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

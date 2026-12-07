@@ -1,0 +1,50 @@
+{
+  "id": "archimedes_original_ordinary_041_043",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS041_043",
+  "scope": {
+    "ordinary_source_indices": [
+      41,
+      42,
+      43
+    ],
+    "complete_cells_added": 0,
+    "historical_caveats_unchanged": [
+      "Current static tests, historical STATIC-TESTS, DELIVERY and manifest agree on2744bytes/SHA11752d3b1502d93c6d883d492d935534b1728c4b62dbe4b1e3ba98cd0a110464; alleged discrepancy resolved.",
+      "This review independently ran the pinned10 static tests (27 parser negatives); no unspecified external rerun is assumed.",
+      "All38050 owned declarations have allowed collectAxioms checks.38049 safe roots have one union raw closure and3 source APIs have independent canonical-GRH closures. The requested pure-helper per-root zero-GRH classification/evidence is absent.",
+      "One generated counts._unsafe_rec alias is checked for same type/levels and same owning module as a safe base; enumerated in owned axioms but excluded from safe raw roots.",
+      "51 historical development failures retained.3 enclosing failed runs include selected same-byte successful modules. No failed record was relabeled.",
+      "Historical688+batch+16GiB policy remains historical; current review uses627GiB inclusive ledger,1GiB AS/DATA,CPU34-35,nice10.",
+      "Two copied parent metadata files checked for presence only; not opened/rehashed. No inherited tree/manifest audit, no proof reruns, no object download.",
+      "No registration or coverage increase: v56 remains841/2019. Triples, complete cells, Section4/global gap and final/Drive status unchanged."
+    ],
+    "caveats": [
+      "Current static tests, historical STATIC-TESTS, DELIVERY and manifest agree on2744bytes/SHA11752d3b1502d93c6d883d492d935534b1728c4b62dbe4b1e3ba98cd0a110464; alleged discrepancy resolved.",
+      "This review independently ran the pinned10 static tests (27 parser negatives); no unspecified external rerun is assumed.",
+      "All38050 owned declarations have allowed collectAxioms checks.38049 safe roots have one union raw closure and3 source APIs have independent canonical-GRH closures. The requested pure-helper per-root zero-GRH classification/evidence is absent.",
+      "One generated counts._unsafe_rec alias is checked for same type/levels and same owning module as a safe base; enumerated in owned axioms but excluded from safe raw roots.",
+      "51 historical development failures retained.3 enclosing failed runs include selected same-byte successful modules. No failed record was relabeled.",
+      "Historical688+batch+16GiB policy remains historical; current review uses627GiB inclusive ledger,1GiB AS/DATA,CPU34-35,nice10.",
+      "Two copied parent metadata files checked for presence only; not opened/rehashed. No inherited tree/manifest audit, no proof reruns, no object download.",
+      "No registration or coverage increase: v56 remains841/2019. Triples, complete cells, Section4/global gap and final/Drive status unchanged.",
+      "The attempt01 per-helper absence is historical only: fresh no-output inspection attempt03 plus per-root graph verification attempt04 now closes it. No184 parent recompiles/replays were performed.",
+      "Attempt02 inspection failed on MessageData inference; attempt03 first graph policy failed on three fee_le roots. Original failures retained. Only these three demonstrably analytic groupedFee bounds were reclassified; all other policies unchanged.",
+      "37,736 pure roots (37,733 strict pure plus3 compiler-extracted pure auxiliaries) are zero-GRH.313 analytic roots reach canonical CheckedGRH and its7 transitive theorem helpers. These are not new axioms.",
+      "The one counts._unsafe_rec runtime alias is inventory-only, not reachable from any safe proof root. Do not report all38050 owned as safe proof roots.",
+      "Fresh graph verification is log-graph validation, not a new kernel replay. The current704GiB budget is inclusive; no historical resource record upgraded.",
+      "Historical review statements about v56=841/no registration are retained as history; this new v57 registration adds only41-43. No historical record is rewritten.",
+      "Accepted no-output inspection/graph verification closes per-helper evidence, not a repeat of184 mathematical compiles or186 historical replays."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v57-20261206T115933314933Z/ordinary041-043/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "2e13de5948e427101a5b81b791dc63ff1e9f984357ce3963912494ea69594ea1",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS041_043",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 4,
+  "necessary_import_sources_complete": false
+}

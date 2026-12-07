@@ -1,0 +1,56 @@
+{
+  "id": "run_one_original_character_8",
+  "status": "PASS_NEW_ONLY_ORIGINAL_INDEX8_CHARACTER",
+  "scope": {
+    "history": {
+      "schema": "run8-original-exits-v1",
+      "classification": "ORIGINAL_CONTROLLER_INCOMPLETE_WHILE_EXTRA_IN_FLIGHT;ORIGINAL_FINAL05_FAIL_CLOSED_UNCHANGED",
+      "extra_claim_count": 647,
+      "files": {
+        "controller_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-parallel04/controller.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "controller_log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-parallel04/controller.log",
+          "sha256": "1790c83152d40eb29ca30dd85522a852d8c13383b17fa3c639715cc50fe11a70"
+        },
+        "finish_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/finish.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        },
+        "finish_log": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/finish.log",
+          "sha256": "27fe4c69173c64b745f917ca8b421d60a64c313d6b7b63ccc4ccc6bf6b7564ca"
+        },
+        "pipeline_exit": {
+          "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run2-character-total-20261205/run5plus-character-8-full-20261206/logs/conductor-final05/pipeline.exit",
+          "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+        }
+      },
+      "original_statuses_rewritten": false,
+      "controller_acceptance_is_final_acceptance": false
+    },
+    "scope": "New owned modules and named direct parameter parents only; frozen inherited validation levels not upgraded; no transitive closed-view claim.",
+    "historical_caveats": [
+      "Two exact compiler recursion companions excluded only after recorded safe-original/same-signature/module/unreachability checks; not counted as safe logical declarations.",
+      "Historical resource authorization and failed/incomplete phases retained, including successor31 post-audit MemoryError; no retroactive 1200-second assertion.",
+      "Frozen index5/6/7/Run34/Numeric inherited evidence not upgraded."
+    ],
+    "character_indices": [
+      8
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v60-20261207T034710764135Z/character8/reports/ACCEPTED.json",
+      "sha256": "337bcb29ac90f24d0aab079c0d35698bb70756e364f77490327b859263d392a1",
+      "status": "PASS_NEW_ONLY_ORIGINAL_INDEX8_CHARACTER",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 1,
+  "necessary_import_sources_complete": false
+}

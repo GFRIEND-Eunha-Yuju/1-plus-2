@@ -1,0 +1,22 @@
+{
+  "id": "highrange10_original_ordinary_1968_1974",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1968_1974",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      1968,
+      1974
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v51-20261206T041852935376Z/highrange10/CONTROLLER-VERIFICATION.json",
+      "sha256": "246e798376dc6c93c3f8d5b1997b461a8745edcac38cc5d4faa15915171a57c8",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1968_1974",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 20,
+  "necessary_import_sources_complete": false
+}

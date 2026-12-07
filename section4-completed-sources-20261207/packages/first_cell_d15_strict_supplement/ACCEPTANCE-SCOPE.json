@@ -1,0 +1,25 @@
+{
+  "id": "first_cell_d15_strict_supplement",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Strict imported-owned audit of original d15 source joint bound and audit module; the other fifteen principal windows are not supplied."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/d15-joint-reconciled/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "73b401c609bf6ed36c904b828ce5b6a326a4152ac99bd2fef76c3c8da63eb297",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/d15-joint-reconciled/accepted/reports/SUPPLEMENT.json",
+      "sha256": "77b04c481d9ba5648b3b606859d36ea837c11c2becba3c81787f5268f3f63b0e",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

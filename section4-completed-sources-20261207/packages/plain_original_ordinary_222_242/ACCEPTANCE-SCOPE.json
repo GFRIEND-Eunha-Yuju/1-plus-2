@@ -1,0 +1,47 @@
+{
+  "id": "plain_original_ordinary_222_242",
+  "status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242
+    ],
+    "proof_boundary": "Exact original paperCells 222..242 ordinary side only, with actual48 middle windows and new60..61 logN domain correction costs. Thirty-two formal main/audit compile/replay stages and all 481 main-owned declarations verified from pinned evidence; current remote sources, own olean artifacts, logs, receipt and dependency-manifest bytes rehashed. CheckedGRH dependency reached. No new Lean replay and no independent replay or full rehash of the external closure. Complete cells added: zero."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/plain-ordinary222-242-transport01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "1e49b5e795067dbb4ce38d2b6945dd2158512890320ec17f6082fb68b793b5a0",
+      "status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-upper61-222-242/packet/verification.json",
+      "sha256": "a22e4ea4baefafb1d16667534cef551b8b10155524476c33a3b67036605f3e19",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 16,
+  "necessary_import_sources_complete": false
+}

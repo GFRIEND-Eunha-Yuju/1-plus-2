@@ -1,0 +1,86 @@
+import Section4Integration.LinearProductionRows005
+import Section4Integration.LinearProductionRows006
+
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxRecDepth 65536
+set_option maxHeartbeats 32000000
+namespace Section4Integration.LinearProductionGap
+open Section4.RosserMultiBin Section4.RosserLogBins Section4.RosserDensityGap
+open Section4Integration.LinearFiniteTable Section4Integration.LinearFiniteCells
+open Section4Integration.LinearProdGapCertificate Section4Integration.LinearProdGapFast
+noncomputable section
+
+theorem check_6_true_0 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 0 128 = true := by
+  decide +kernel
+
+theorem check_6_true_1 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 128 128 = true := by
+  decide +kernel
+
+theorem check_6_true_2 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 256 128 = true := by
+  decide +kernel
+
+theorem check_6_true_3 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 384 128 = true := by
+  decide +kernel
+
+theorem check_6_true_4 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 512 128 = true := by
+  decide +kernel
+
+theorem check_6_true_5 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 640 128 = true := by
+  decide +kernel
+
+theorem check_6_true_6 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 768 128 = true := by
+  decide +kernel
+
+theorem check_6_true_7 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 896 128 = true := by
+  decide +kernel
+
+theorem check_6_true_8 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1024 128 = true := by
+  decide +kernel
+
+theorem check_6_true_9 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1152 128 = true := by
+  decide +kernel
+
+theorem check_6_true_10 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1280 128 = true := by
+  decide +kernel
+
+theorem check_6_true_11 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1408 128 = true := by
+  decide +kernel
+
+theorem check_6_true_12 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1536 128 = true := by
+  decide +kernel
+
+theorem check_6_true_13 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1664 128 = true := by
+  decide +kernel
+
+theorem check_6_true_14 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1792 128 = true := by
+  decide +kernel
+
+theorem check_6_true_15 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 1920 128 = true := by
+  decide +kernel
+
+theorem check_6_true_16 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 2048 128 = true := by
+  decide +kernel
+
+theorem check_6_true_17 :
+    compactCheckRange capacity scale 6 (binData 416 6) upper_5 lower_5 upper_6 lower_6 8 8 true 2176 128 = true := by
+  decide +kernel
+end
+end Section4Integration.LinearProductionGap

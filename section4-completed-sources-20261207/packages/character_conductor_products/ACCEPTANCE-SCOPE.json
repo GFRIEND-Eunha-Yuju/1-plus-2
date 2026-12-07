@@ -1,0 +1,24 @@
+{
+  "id": "character_conductor_products",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/character-conductor-products/received/LOCAL-VERIFICATION.json",
+      "sha256": "9867282b20e85303c2740c4ba5db9ec63e8e7f717487f759e966642d51502a89",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/character-conductor-products/received/FROZEN-RECEIPT.json",
+      "sha256": "579a51d244f5d63275a39ae7a29a4297ec2a9d354680093c58c1724bf6bb89de",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

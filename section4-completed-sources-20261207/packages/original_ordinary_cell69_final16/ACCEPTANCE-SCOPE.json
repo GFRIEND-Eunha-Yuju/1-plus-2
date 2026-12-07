@@ -1,0 +1,55 @@
+{
+  "id": "original_ordinary_cell69_final16",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELL69_ORDINARY",
+  "scope": {
+    "contract": {
+      "original_indices": [
+        69
+      ],
+      "six_fields": [
+        14912,
+        14976,
+        202884263,
+        172809452,
+        11087088,
+        1
+      ],
+      "interval": [
+        "233/4",
+        "117/2"
+      ],
+      "cutoffs": [
+        "exp(11/2)",
+        "exp(81/4)"
+      ],
+      "budget": "202884263/1000000000",
+      "final_theorem": "Ordinary69.Cell69SourceClosure02.original_index_source_ordinary_lower",
+      "theorem_signature": "theorem original_index_source_ordinary_lower (c : Cell)\n    (hc : paperCells[69]? = some c) (N : ℕ) (he : Even N)\n    (hcell : InCell c N) :\n    (c.ordinary:ℝ)/valueScale ≤\n      ordinaryPrimeSum (quadraticCell c) N (paperZ c) (paperY c) /\n        normalizingMass (quadraticCell c) N (paperZ c)",
+      "extra_numerical_premises": false
+    },
+    "limitations": [
+      "No new parent dependency-tree traversal or parent replay; named previously accepted direct parents reused.",
+      "Producer64GiB AS/DATA48GiB heap; reviewer1GiB. Not16GiB historical execution.",
+      "Sampled native runtime only; continuous_native_closure_verified=false. Terminal /proc/io PermissionError and sampling gaps preserved, wait4 exit0 authenticated.",
+      "Final verifier is a no-output meta inspection with explicit runtime/input-identity trust boundary, not a ninth kernel replay.",
+      "SOURCE_ONLY comments/contracts are historical; later fixed source pins and actual stage receipts determine execution status.",
+      "Earlier failed stage09 and snapshot01–05 remain unmodified."
+    ],
+    "global_gap": "OPEN",
+    "ordinary_source_indices": [
+      69
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v64-20261207T064109208732Z/ordinary69/reports/ACCEPTED.json",
+      "sha256": "a3108a317b4d95af57ad343bda639fb8169a3309bc4a91c981b6a12ca8ae220e",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELL69_ORDINARY",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 7,
+  "necessary_import_sources_complete": false
+}

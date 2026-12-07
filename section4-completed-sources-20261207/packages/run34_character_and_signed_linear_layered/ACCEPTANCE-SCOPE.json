@@ -1,0 +1,20 @@
+{
+  "id": "run34_character_and_signed_linear_layered",
+  "status": "PASS_LAYERED_NEW_ONLY_WITH_DISCLOSED_INHERITED_PARENT_HISTORY",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "complete_cells_added": 0,
+    "scope": "Review the two supplied small manifests, fixed receipts, original source/compile/replay/audit evidence and 2202 exact current paths before/after. Do not run Lean or recursively enumerate/hash/replay any frozen parent tree."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/run34-character-receive01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "4a97e59933135bde02a3d1cc1ae842972c9f30c3d585be5f08be9c1c72fdbafd",
+      "status": "PASS_LAYERED_NEW_ONLY_WITH_DISCLOSED_INHERITED_PARENT_HISTORY",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

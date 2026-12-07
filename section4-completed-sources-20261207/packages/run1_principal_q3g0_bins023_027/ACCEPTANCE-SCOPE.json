@@ -1,0 +1,19 @@
+{
+  "id": "run1_principal_q3g0_bins023_027",
+  "status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "Four exact numerical columns retaining the genuine hd and hb hypotheses. No full quarter or analytic bound is claimed."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v30-20261205T155214080143Z/run1-socrates-bins023-027-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "bbb56d53fd1b6d3d5d0053ac2b1c8f28c74acaac8f5d8fe1a14ed7bcc3663714",
+      "status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

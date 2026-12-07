@@ -1,0 +1,104 @@
+{
+  "id": "run2_actual_principal_groups2_3",
+  "status": "PASS_ACTUAL_G2_G3_CONTROLLER_REVIEW",
+  "scope": {
+    "complete_cells_added": 0,
+    "actual_unpaid_terms": "normalizedGroup N 0 + normalizedGroup N 1",
+    "numerical_scope": {
+      "source_index": 2,
+      "new_groups": [
+        2,
+        3
+      ],
+      "old_group_reused": 4,
+      "modules": [
+        "PrincipalCell2G3ColumnData",
+        "PrincipalCell2G3ColumnBlock0000",
+        "PrincipalCell2G3ColumnBlock0032",
+        "PrincipalCell2G3ColumnBlock0064",
+        "PrincipalCell2G3ColumnBlock0096",
+        "PrincipalCell2G3ColumnBlock0128",
+        "PrincipalCell2G3Column",
+        "PrincipalCell2G3Actual",
+        "PrincipalCell2G2ColumnData",
+        "PrincipalCell2G2ColumnBlock0000",
+        "PrincipalCell2G2ColumnBlock0032",
+        "PrincipalCell2G2ColumnBlock0064",
+        "PrincipalCell2G2ColumnBlock0096",
+        "PrincipalCell2G2ColumnBlock0128",
+        "PrincipalCell2G2Column",
+        "PrincipalCell2G2Actual",
+        "PrincipalCell2Continuation",
+        "AuditPrincipalCell2G23",
+        "InspectPrincipalCell2G23"
+      ],
+      "new_caps": {
+        "2": "126344015172261945725106271370339197918893/4000000000000000000000000000000000000000000",
+        "3": "5711236922812015223907978476295406927413/800000000000000000000000000000000000000000"
+      },
+      "paid_total_g234": "322052212450916619338183760258384228569661/8000000000000000000000000000000000000000000",
+      "remaining_allowance_for_g01": "1059373787549083380661816239741615771430339/8000000000000000000000000000000000000000000",
+      "remainingActual": "normalizedGroup N 0 + normalizedGroup N 1",
+      "new_complete_cells": 0,
+      "original_principal_paid": false,
+      "schema": "principal-cell2-g23-numerical-claims-v1",
+      "final_verifier": "VerifyPrincipalCell2G23",
+      "api": [
+        "PrincipalCell2G2Column.boundary_checked",
+        "PrincipalCell2G2Column.column_upper",
+        "PrincipalCell2G3Column.boundary_checked",
+        "PrincipalCell2G3Column.column_upper",
+        "PrincipalCell2G2Actual.actual_column_le",
+        "PrincipalCell2G2Actual.groupPrincipal_div_le",
+        "PrincipalCell2G2Actual.normalized_group_le_case",
+        "PrincipalCell2G2Actual.normalized_group_le",
+        "PrincipalCell2G2Actual.fullCellCap_exact",
+        "PrincipalCell2G3Actual.actual_column_le",
+        "PrincipalCell2G3Actual.groupPrincipal_div_le",
+        "PrincipalCell2G3Actual.normalized_group_le_case",
+        "PrincipalCell2G3Actual.normalized_group_le",
+        "PrincipalCell2G3Actual.fullCellCap_exact",
+        "PrincipalCell2Continuation.principal_split",
+        "PrincipalCell2Continuation.normalized_principal_le_unpaid_plus_paid",
+        "PrincipalCell2Continuation.paidCap_exact",
+        "PrincipalCell2Continuation.remainingAllowance_exact",
+        "PrincipalCell2Continuation.remainingAllowance_pos"
+      ],
+      "field_values": [
+        11072,
+        11104,
+        189490493,
+        172678250,
+        7968326,
+        1
+      ],
+      "logN_bounds": [
+        "173/4",
+        "347/8"
+      ],
+      "logY": "245/16",
+      "originalBudget": "690713/4000000",
+      "source_bridge_accepted": false,
+      "source_bridge_excluded": "PrincipalCell2SourceLink",
+      "exclusion_reason": "Original SourceLink compilation failed at import resolution; no source bridge is certified here.",
+      "full_signed_production_identity_proved": false,
+      "remaining_groups": [
+        0,
+        1
+      ],
+      "budget_changed": false
+    },
+    "metadata_caveat": "Final verifier resource hash was pinned after execution; other 38 stage resource hashes were recorded at execution."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/g23/CONTROLLER-VERIFICATION.json",
+      "sha256": "908571bec7bfd1d38e1bc6be0c4d62bed9b4da69a3fefaecb65ec0d9bfc17216",
+      "status": "PASS_ACTUAL_G2_G3_CONTROLLER_REVIEW",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

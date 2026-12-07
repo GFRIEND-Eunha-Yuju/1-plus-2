@@ -1,0 +1,25 @@
+{
+  "id": "run1_fee_rational01",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Pinned small sources/logs/receipts and current owned artifacts verified. No new Lean replay and no rehash of full inherited closure by this collector. No full source-cell budget proven."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-fee-rational01/accepted/CONTROLLER-VERIFICATION.json",
+      "sha256": "78e62ca006a9dacd91311274208c4008a49f0fe0fe32c34f7d36905b3a92dceb",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-fee-rational01/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+      "sha256": "0f8a181fcc2d18e5087e4b9bcd042ddf88c9e6f8f0c2a6992504941f2cddc9b7",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

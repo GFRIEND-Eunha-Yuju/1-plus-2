@@ -1,0 +1,23 @@
+{
+  "id": "ordinary_original_cells100_101",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS100101",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      100,
+      101
+    ],
+    "complete_cells_added": 0,
+    "api": "Section4.Earlier44Slice100.paper_slice_ordinary_lower"
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v33-20261205T163219779529Z/ordinary32-101/reports/verification01/RECEIPT.json",
+      "sha256": "8a7d861e46b2da13dcd0912ea4f7602dedc94afaf9a5ec7f761843c676072aef",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS100101",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

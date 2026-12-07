@@ -1,0 +1,167 @@
+{
+  "id": "run_two_original_ordinary_24_31",
+  "status": "PASS_ORIGINAL_ORDINARY_24_31_NEW_ONLY",
+  "scope": {
+    "contract": {
+      "source_indices": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "ordinary_only": true,
+      "original_api_contracts": {
+        "p24": [
+          {
+            "api": "Section4Integration.RunTwoSourceCell024.cell024_source_ordinary_lower",
+            "index": 24,
+            "original_six_fields": [
+              12032,
+              12096,
+              188877140,
+              167991653,
+              14530439,
+              1
+            ],
+            "signature": "theorem cell024_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell024 N) : (cell024.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell024) N (paperZ cell024) (paperY cell024) / normalizingMass (quadraticCell cell024) N (paperZ cell024)",
+            "source_sha256": "f4ccf9368be94ff8e1f5bee4d2649413d68a766ceecf625dab4471bb29188438"
+          },
+          {
+            "api": "Section4Integration.RunTwoSourceCell025.cell025_source_ordinary_lower",
+            "index": 25,
+            "original_six_fields": [
+              12096,
+              12160,
+              186412457,
+              167656621,
+              13138812,
+              1
+            ],
+            "signature": "theorem cell025_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell025 N) : (cell025.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell025) N (paperZ cell025) (paperY cell025) / normalizingMass (quadraticCell cell025) N (paperZ cell025)",
+            "source_sha256": "4e8742982fb17051f891595d4f2eec3abb4d7bdeb07416fbf8cd41f8d4ff5165"
+          },
+          {
+            "api": "Section4Integration.RunTwoSourceCell026.cell026_source_ordinary_lower",
+            "index": 26,
+            "original_six_fields": [
+              12160,
+              12224,
+              188419861,
+              169803591,
+              13211117,
+              1
+            ],
+            "signature": "theorem cell026_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell026 N) : (cell026.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell026) N (paperZ cell026) (paperY cell026) / normalizingMass (quadraticCell cell026) N (paperZ cell026)",
+            "source_sha256": "09e1e60eace5967ec182ee396653e18b7e409fc3bedbf3c088be6b71aeb05d37"
+          },
+          {
+            "api": "Section4Integration.RunTwoSourceCell027.cell027_source_ordinary_lower",
+            "index": 27,
+            "original_six_fields": [
+              12224,
+              12288,
+              185944659,
+              168363549,
+              11896449,
+              1
+            ],
+            "signature": "theorem cell027_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell027 N) : (cell027.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell027) N (paperZ cell027) (paperY cell027) / normalizingMass (quadraticCell cell027) N (paperZ cell027)",
+            "source_sha256": "ca75965dcd863b90be72cae89ff8b965efda1b6216062f21c74850c78c93ec0c"
+          }
+        ],
+        "p28": [
+          {
+            "api": "Section4Integration.RunTwoSourceCell028.cell028_source_ordinary_lower",
+            "index": 28,
+            "original_six_fields": [
+              12288,
+              12352,
+              187846556,
+              170760488,
+              11692109,
+              1
+            ],
+            "signature": "theorem cell028_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell028 N) : (cell028.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell028) N (paperZ cell028) (paperY cell028) / normalizingMass (quadraticCell cell028) N (paperZ cell028)",
+            "source_sha256": "32ec043d78e444878afed2cd22458213f88431d39b96bb2ee9fb0160e8f7c010"
+          },
+          {
+            "api": "Section4Integration.RunTwoSourceCell029.cell029_source_ordinary_lower",
+            "index": 29,
+            "original_six_fields": [
+              12352,
+              12416,
+              184306103,
+              166753841,
+              10930765,
+              1
+            ],
+            "signature": "theorem cell029_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell029 N) : (cell029.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell029) N (paperZ cell029) (paperY cell029) / normalizingMass (quadraticCell cell029) N (paperZ cell029)",
+            "source_sha256": "baeb85d22832fc7513178fde08fac7efd6fff6e9a5cb9cba31a1570d8c411bfd"
+          }
+        ],
+        "p30": [
+          {
+            "api": "Section4Integration.RunTwoSourceCell030.cell030_source_ordinary_lower",
+            "index": 30,
+            "original_six_fields": [
+              12416,
+              12480,
+              186246712,
+              168792748,
+              11060604,
+              1
+            ],
+            "signature": "theorem cell030_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell030 N) : (cell030.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell030) N (paperZ cell030) (paperY cell030) / normalizingMass (quadraticCell cell030) N (paperZ cell030)",
+            "source_sha256": "062e2c33e1ec4cf84c942a1503f321a56e4848d9a8c0bb88e1f3a777e4d523b6"
+          },
+          {
+            "api": "Section4Integration.RunTwoSourceCell031.cell031_source_ordinary_lower",
+            "index": 31,
+            "original_six_fields": [
+              12480,
+              12544,
+              188128629,
+              171879428,
+              10545691,
+              1
+            ],
+            "signature": "theorem cell031_source_ordinary_lower (N : ℕ) (he : Even N) (hc : InCell cell031 N) : (cell031.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell cell031) N (paperZ cell031) (paperY cell031) / normalizingMass (quadraticCell cell031) N (paperZ cell031)",
+            "source_sha256": "209f9546b3497e3d2aa9680037c1c5b50b00bf21cd62d4d68284c3a8e2b6e3b0"
+          }
+        ]
+      },
+      "failures_preserved": [
+        "tests01: exact timeout-prefixed stage command parser corrected before tests02; original evidence unchanged",
+        "companion-history01: an overly strict count expected two aliases per manifest; corrected to validate all selected aliases by resolved identity and SHA; historical records unchanged"
+      ],
+      "limitations": [
+        "Existing stage reserve evidence retained. Historical DEV traces are not retroactively promoted to continuous global-80-percent certification.",
+        "Only explicit own/direct-input companion files checked. Original inherited evidence and historical resource limitations remain unchanged.",
+        "Supplemental companion verification re-streamed only new package manifests: one failed p24 attempt and then three successful streams; no parent manifests or trees.",
+        "Only original ordinary source inequalities24-31; no principal/triples/whole-cell or global completion."
+      ]
+    },
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v40-20261205T174409594681Z/ordinary/reports/SEALED-CONTROLLER.json",
+      "sha256": "32a462ce9640190b5c0a737f624df199e4380a17281880f56a300bb45d61f35f",
+      "status": "PASS_ORIGINAL_ORDINARY_24_31_NEW_ONLY",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v40-20261205T174409594681Z/ordinary/reports/verify01.json",
+      "sha256": "48fb3bf0c6e5c0fa1e7653c0cf93a1438e73909269dbc8873c52966f73a69112",
+      "status": "PASS_NARROW_CONTROLLER_VERIFICATION",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 138,
+  "necessary_import_sources_complete": false
+}

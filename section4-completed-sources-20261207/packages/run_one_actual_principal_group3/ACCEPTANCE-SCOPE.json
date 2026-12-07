@@ -1,0 +1,24 @@
+{
+  "id": "run_one_actual_principal_group3",
+  "status": "PASS_RECORDED_ACTUAL_G3_EVIDENCE_ONLY",
+  "scope": {
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/coarse-g3-actual24-small01/reports/PASS.json",
+      "sha256": "18f06e332ab7e893a244e9a8b5d7ce27370768c8f60513c9702a68927e5056b1",
+      "status": "PASS",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v45-20261206T011716150691Z/g3-actual/controller/CONTROLLER-VERIFICATION.json",
+      "sha256": "11a05a88b393d38bf963ce73c29004ae44258fbe99b451e67a1d97265dc0b276",
+      "status": "PASS_RECORDED_ACTUAL_G3_EVIDENCE_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 5,
+  "necessary_import_sources_complete": false
+}

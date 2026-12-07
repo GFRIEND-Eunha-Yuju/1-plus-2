@@ -1,0 +1,24 @@
+{
+  "id": "linear_prime_rosser",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/linear-prime-rosser/received/LOCAL-VERIFICATION.json",
+      "sha256": "720b0460247eed4065356f5ef844f1b2c4ad1d6164ce8f5a0de7902442a18708",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/linear-prime-rosser/received/FROZEN-RECEIPT.json",
+      "sha256": "1b6d08db07e64518c0fb02530cede5e8d1b5ef412f59d53955c55c05710ca65f",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

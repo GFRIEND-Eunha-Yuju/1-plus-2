@@ -1,0 +1,29 @@
+{
+  "id": "run1_coupled_base_q67",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "source_run1_indices": [
+      1
+    ],
+    "proof_boundary": "Exact coupled principal-cap base and two q67 mass certificates only. Neither masked numerical principal bounds nor the total principal allowance is established. Current owned/source/log hashes and parent receipts verified; the full inherited closure was not rehashed by this collector and no Lean replay was repeated. Historical resource guard setting is reported separately from observed memory headroom."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-coupled-base-review/accepted/CONTROLLER-VERIFICATION.json",
+      "sha256": "260431d2b6c5ef3ef1d8775ca1cb0a1f7085c5b3711e0d6ae40dcf4c214dbaca",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-coupled-base-review/accepted/reports/PASS.json",
+      "sha256": "6666dd40dfd1a9914a3d14abaaa7b02ee714c4946efe980d076c1a852d3aede1",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

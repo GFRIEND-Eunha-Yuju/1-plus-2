@@ -1,0 +1,19 @@
+{
+  "id": "run1_principal_q3g0_bins020_022",
+  "status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "Principal retained-mass columns only; no complete original cell."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/run1-socrates-bins020-022-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "4dab70638411e53c25a6d6f88d95c78d6a2323361a2d71ba9b1507e5ef03dac6",
+      "status": "PASS_PRINCIPAL_COLUMNS_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

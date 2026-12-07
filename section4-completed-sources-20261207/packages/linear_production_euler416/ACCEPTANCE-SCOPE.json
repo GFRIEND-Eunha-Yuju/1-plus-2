@@ -1,0 +1,26 @@
+{
+  "id": "linear_production_euler416",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "proof_boundary": "Fixed top416 Euler and true source-mass lower bounds, rational scale enclosure, and actual normalized all-N main lowerFee <=184550 times the genuine mainScaledCount2173 on logN in [4350,4400]. The scaled-count integer bound and all middle/square/additive budget obligations remain. Four formal phases, 14 stages, 45 owned declarations audited and six targets independently replayed; the controller only verifies existing bytes/logs and current remote hashes, not another Lean run or full dependency-closure rescan."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/production-euler416-review/LOCAL-VERIFICATION.json",
+      "sha256": "40f862569263e05fabf7bf3fe308d73dbdaebbd71a92e56f3214c100ca18f282",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/production-euler416-collection/euler416-acceptance01-small/reports/RECEIPT.json",
+      "sha256": "646780f842df61e24f4773fd2a629bd7e41704e03438c21117d3d8f6123bd48f",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

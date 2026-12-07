@@ -1,0 +1,129 @@
+{
+  "id": "run1_principal_actual_column_low012_g1_bin1",
+  "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "scope": {
+    "contract": {
+      "actual_column_api": "TripleRun1Low012G1K001Contribution435.actual_column_le",
+      "actual_column_case_scope": "The actual-column inequality is independent of d; the retained-mass case API requires the shared d/hd.",
+      "actual_hypotheses": [
+        "0 < N",
+        "345/8 ≤ log N",
+        "log N ≤ 1383/32",
+        "q ∈ qBin N 1 1 112 1"
+      ],
+      "case_api": "TripleRun1Low012G1K001Contribution435.case_normalized_retainedContribution_le",
+      "case_caps_true_false": [
+        "1944675435776125142080805201609370598359/2000000000000000000000000000000000000000000",
+        "771779019959992806155062804665370332531/800000000000000000000000000000000000000000"
+      ],
+      "column_upper": "183193606644300771077/62500000000000000000000",
+      "complete_new_cells": 0,
+      "grid": [
+        112,
+        512
+      ],
+      "group": 1,
+      "hb": "log (N:ℝ) ≤ 1383/32",
+      "hd": "d = true ↔ 67 ∣ N",
+      "historical_raw_checked_grh": [
+        "Section4Integration.CheckedGRH.manuscript_grh"
+      ],
+      "kind": "low012_column_with_actual_binding",
+      "log_window": [
+        "345/8",
+        "1383/32"
+      ],
+      "mass_evidence": {
+        "allmass_parent_controller": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/herschel-new-components-review/reports/CONTROLLER-VERIFICATION.json",
+        "allmass_parent_controller_sha256": "0725a7840fc25526da2c82698d97571a32dfc7bbac0e9f8851f919d7937187f6",
+        "group": 1,
+        "inheritance": "Accepted AllMass -> SieveMassGroup1 -> its same-receipt mass data. Only fixed sources read; only actual AllMass direct import rehashed. No g0 mass substitution, transitive object scan or parent proof run.",
+        "olean_sha256": "30e448044cc88c61688eafd15d1a22b7989f5b80b6e7fe9fddced04249adbf3d",
+        "owner_receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/reports/PASS.json",
+        "owner_receipt_sha256": "aba3de4714f20f401c28bae25ef41379a3a76c4ae1f6ff5f8347c3076da22655",
+        "qbin": 1,
+        "source": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/source/TripleRun1SieveMassGroup1435Data.lean",
+        "source_object_pins": {
+          "TripleRun1AllMassTable435": [
+            "2ebe44769fe84086f8e78c6f3e319fffd3ad8b700308553e5dffdf4b569dce9f",
+            "a260948219aca62a3a8690fca81f78f69330f985d992f1cbeaf29f0294bb2518"
+          ],
+          "TripleRun1SieveMassGroup1435": [
+            "622f760757003ea7991b592a511d3d80ebdf96d9c15573140b995dad5fce80d2",
+            "9c47fd92b7a6ddde90862054f792b73e82ac06150c84596b33b75169a6029d53"
+          ],
+          "TripleRun1SieveMassGroup1435Data": [
+            "27cae7a9cef37e4c0726b3f1fb67652b47e382206d0a51be3f7792f95f48f5ab",
+            "30e448044cc88c61688eafd15d1a22b7989f5b80b6e7fe9fddced04249adbf3d"
+          ]
+        },
+        "source_routes": {
+          "TripleRun1AllMassTable435": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/source/TripleRun1AllMassTable435.lean",
+          "TripleRun1SieveMassGroup1435": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/source/TripleRun1SieveMassGroup1435.lean",
+          "TripleRun1SieveMassGroup1435Data": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/acceptance/principal-ledger01/source/TripleRun1SieveMassGroup1435Data.lean"
+        },
+        "source_sha256": "27cae7a9cef37e4c0726b3f1fb67652b47e382206d0a51be3f7792f95f48f5ab"
+      },
+      "mass_true_false": [
+        "2558546890178783/500000000000000000",
+        "1015404820309147/200000000000000000"
+      ],
+      "negative_upper_rows": 1,
+      "new_lean_invocations": 0,
+      "normalizing_factor": "4149/64",
+      "original_resource_evidence": {
+        "AS_DATA_GiB": 16,
+        "admission_serialized_recorded": false,
+        "guard_sha256": "b98065186643d0b18ed8b0c3fada3a081d6bdfbbf094e7a80c00c4101733dd6a",
+        "limitation": "No separate /proc spawn observation or cross-lane admission record exists in this older receipt; not invented. Per-lane lock and preexec limits are source-bound.",
+        "model": "fixed_historical_guard_code_plus_recorded_limits_and_commands",
+        "observed_spawn_recorded": false,
+        "runtime_GiB": 256,
+        "startup_GiB": 512
+      },
+      "principal_budget_discharged": false,
+      "q_interval": [
+        "429/64",
+        "24093/3584"
+      ],
+      "qbin": 1,
+      "quarters": [
+        0,
+        1,
+        2
+      ],
+      "retained_object": "fixedWeight * retainedQMass / eulerProduct",
+      "same_d": true,
+      "signed_sum_upper_integer": "2931097706308812337232",
+      "source_index": 1,
+      "table_rows": 513,
+      "thin_kernel_calls": 17,
+      "zero_rows": 2
+    },
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "The low012/g1 actual-column API retains the genuine inherited CheckedGRH path.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "low012/g1 uses a fixed older 512/256 GiB guard without separate observed-spawn/cross-lane-admission records. All declare 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/low012g1/reports/low012g1/CONTROLLER-VERIFICATION.json",
+      "sha256": "b84a5a00e284b38ceb2a7986065853b5b196d5ba5c773df5d6171cb786b7ac4d",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/low012g1/reports/low012g1/CONTROLLER-VERIFICATION.json",
+      "sha256": "b84a5a00e284b38ceb2a7986065853b5b196d5ba5c773df5d6171cb786b7ac4d",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 1,
+  "necessary_import_sources_complete": false
+}

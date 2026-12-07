@@ -1,0 +1,29 @@
+{
+  "id": "run1_thin_column006",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "proof_boundary": "One complete original-index-1 group0 qbin6 column on the final log-quarter: all 513 signed, support-masked Abel boundaries, fixedWeight upper bound and actual retained-mass contribution; both 67-divisor cases. Inherits the certified q-mass table without rebuilding it. No whole group, quarter, principal budget or cell completion.",
+    "source_run1_indices": [
+      1
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-thin-column006-review/CONTROLLER-VERIFICATION.json",
+      "sha256": "e2d1f57067abe26e6368ea409d8684ac5f425172494784000ab0b601019cb145",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/triples-agent/run1-principal-recovery01/numeric-forward/reports/thin01-small01/reports/PASS.json",
+      "sha256": "78270f98056dde087a8cb9c22aec707aab77cdacdbd62ba09a8ef09deafd1c37",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

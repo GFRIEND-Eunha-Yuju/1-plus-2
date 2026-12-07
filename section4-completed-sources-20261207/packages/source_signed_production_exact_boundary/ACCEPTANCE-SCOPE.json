@@ -1,0 +1,29 @@
+{
+  "id": "source_signed_production_exact_boundary",
+  "status": "PASS_EXACT_BOUNDARY_AND_SAME_DIVISOR_BRIDGE_ONLY",
+  "scope": {
+    "scope": "Exact compact boundary-tent identity and same-signed-divisor progression formula bound the original normalized paper sum. No numerical budget discharged; not a complete source cell.",
+    "ordinary_source_cell_indices": [],
+    "complete_cells_added": 0,
+    "principal_budget_increment": 0,
+    "nonprincipal_budget_increment": 0,
+    "tent_budget_increment": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/boundary/reports/RECEIPT.json",
+      "sha256": "0e583d4de3ee4d3e136ca61c42693ae54778ce0ee515bff2ad5e13c8b2445819",
+      "status": "PASS_EXACT_BOUNDARY_AND_SAME_DIVISOR_BRIDGE_ONLY",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v43-20261206T004425375912Z/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "d9fd1754b0c70b926c0d17aeecef1512d6657bc4d1ee6b25b6ed5b43096cd4f1",
+      "status": "PASS_BOUNDARY_ONLY_REGISTRATION",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 5,
+  "necessary_import_sources_complete": false
+}

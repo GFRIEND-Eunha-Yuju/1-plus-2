@@ -1,0 +1,19 @@
+{
+  "id": "source_signed_production_complete_characters",
+  "status": "PASS_ACTUAL_SOURCE_TO_COMPLETE_CHARACTERS_BRIDGE_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "character_budget_increment": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-characters01/reports/RECEIPT.json",
+      "sha256": "2bb07d69e623b36ffef1f3a901e29d259973a918f487063a94b74083e85dd842",
+      "status": "PASS_ACTUAL_SOURCE_TO_COMPLETE_CHARACTERS_BRIDGE_ONLY",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 5,
+  "necessary_import_sources_complete": false
+}

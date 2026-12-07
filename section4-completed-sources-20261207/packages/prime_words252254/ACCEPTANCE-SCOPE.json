@@ -1,0 +1,25 @@
+{
+  "id": "prime_words252254",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "New literal prime intervals and exact reciprocal/count moments only. No endpoint-floor binding, source interval, or original-cell numeric budget; adds zero cells."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/words-formal01/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "935be5868f5903e50a57296085c553bec727a5264ce8f5fa3f2953268e9e85ae",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/words-formal01/accepted/verification.json",
+      "sha256": "eff7ecfaf1eb6fd076c2cd5287199cba9fe46748c4b2b2bb69ad153430a65824",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

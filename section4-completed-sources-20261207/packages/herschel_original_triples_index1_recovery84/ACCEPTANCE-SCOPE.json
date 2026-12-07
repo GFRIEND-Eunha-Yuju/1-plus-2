@@ -1,0 +1,86 @@
+{
+  "id": "herschel_original_triples_index1_recovery84",
+  "status": "ACCEPT_WITH_HISTORICAL_EXCEPTIONS",
+  "scope": {
+    "scope": "Original source triples index1 only; direct principal producer independently accepted here; previously accepted actual joint parent reused.",
+    "historical_exceptions": [
+      {
+        "code": "HISTORICAL_128_GIB_NOT_16_GIB",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery78/runs/compile-main01/compile.resource.json",
+        "fields": [
+          "limits",
+          "maximumRSS_kB"
+        ],
+        "statement": "Producer main/audit/inspect and replay used128GiB AS/DATA and98304MiB heap. RSS exceeds16GiB. Accepted as historical mathematical evidence; no claim of current16GiB resource compliance."
+      },
+      {
+        "code": "HISTORICAL_RSS_CREDIT_POLICY",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery78/runs/compile-main01/compile.resource.json",
+        "fields": [
+          "gate"
+        ],
+        "statement": "Earlier producer admission used observed allocations/RSS credit. It does not establish current full704GiB/no-RSS admission compliance; no historical upgrade."
+      },
+      {
+        "code": "DELAYED_AUDIT_INPUT_OBSERVATION",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery81/runs/carry-audit01/RESULT.json",
+        "fields": [
+          "delayed_observation_utc",
+          "original_inputs_before_sha256",
+          "delayed_parent_snapshot_sha256"
+        ],
+        "statement": "Original compile exited0; postflight admission failed before the after-check child. Recovery81 later matched input identities. This is delayed, not contemporaneous stability. Independent replay and final per-root inspection are later evidence."
+      },
+      {
+        "code": "INSPECTOR79_FAILED_THEN83_REPAIRED",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery79/source/VerifyTripleRun1PositiveSourceBridge43579.lean",
+        "fields": [
+          "syntax",
+          "typeSyntax"
+        ],
+        "statement": "Failed79 retained.83 changes only the two local reserved-variable tokens; no proof source or audit policy changed."
+      },
+      {
+        "code": "ABSENT_INHERITED_SIDECARS",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery83/runs/final01/before.json",
+        "fields": [
+          "absent_sidecars"
+        ],
+        "statement": "Inherited absent-sidecar inventory is not recertified. Acceptance binds named oleans and actual replay route; no new imported sidecar guarantee."
+      },
+      {
+        "code": "AUDIT_SCOPE_EXACT_CANONICAL_AND_LEGACY",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery83/source/VerifyTripleRun1PositiveSourceBridge43579.lean",
+        "fields": [
+          "raw traversal"
+        ],
+        "statement": "Audit checks exact canonical theorem/body/owner, exact ChenSections.manuscript_grh exclusion, allowed raw axioms, and per-root canonical policy. It is not a newly executed exhaustive scan of all GRH-like names or every ConstantInfo unsafe flag. The7 exported mathematics roots are theorems and were kernel-replayed."
+      },
+      {
+        "code": "OLD_PRINCIPAL_FAILURES_RETAINED",
+        "path": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/recovery01/recovery74/reports/RECEIPT74.json",
+        "fields": [
+          "failed73_preserved",
+          "old7200s_timeout_preserved"
+        ],
+        "statement": "Old principal timeout and failed73 stay historical failures. Only actual later72 replay and74 inspector evidence is used."
+      }
+    ],
+    "triples_source_indices": [
+      1
+    ],
+    "complete_cells_added": 0,
+    "control_telemetry_note": "Review launcher applied nice(10) before main applied another nice(10); nominal nice10 in the review means minimum10, not a sampled exact niceness. Final niceness/PID were not sampled by that launcher. AS/DATA1GiB and no Lean apply to this review."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v58-20261206T150442277952Z/triples-index1/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "51c971883ebcbf16e288ceb4b6df88a829a1ded693f88a9abeeb11c8b6693235",
+      "status": "ACCEPT_WITH_HISTORICAL_EXCEPTIONS",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

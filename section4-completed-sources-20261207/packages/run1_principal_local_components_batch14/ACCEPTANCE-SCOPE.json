@@ -1,0 +1,25 @@
+{
+  "id": "run1_principal_local_components_batch14",
+  "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "scope": {
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "Five q3 numerical leaves have no reachable CheckedGRH; low012 actual-column API retains the genuine inherited CheckedGRH path.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "q3 original guards evidence 320/256 GiB with observed spawn; low012 uses a fixed older 512/256 GiB guard without separate observed-spawn/cross-lane-admission records. All declare 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v36-20261205T170452246616Z/batch14/reports/batch14/CONTROLLER-VERIFICATION.json",
+      "sha256": "3349c41fb9260f7828403bd02cbf763ffd4c7bc5a803bece6268ea8ae70a5a6d",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,66 @@
+{
+  "id": "rawls_original_ordinary_785_822",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS785_822",
+  "scope": {
+    "ordinary_source_indices": [
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791,
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798,
+      799,
+      800,
+      801,
+      802,
+      803,
+      804,
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811,
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819,
+      820,
+      821,
+      822
+    ],
+    "complete_cells_added": 0,
+    "caveats": [
+      "Bridge compile child PID and minimum-memory sample were not persisted; original exit0/log/guard evidence retained; independent replay PASS.",
+      "Three failed attempts and the failed Source60 source are preserved; no historical failures promoted to PASS.",
+      "Producer legacy-GRH equality fallback was not exercised: actual all-owned log says old GRH false.",
+      "Recorded raw traversal is bound to current replayed audit object; no new traversal or replay performed.",
+      "Only source ordinary bounds; no complete cell, triples, Section4 or finite-gap completion.",
+      "Original source contract preparation status retained; final acceptance relies on pinned successful stages."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v56-20261206T083503806015Z/ordinary785-822/CONTROLLER-VERIFICATION.json",
+      "sha256": "4045ccba2d3b7d8e0780fd822569e272eb96b4f9ecb567722e980024c467e29c",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS785_822",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

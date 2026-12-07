@@ -1,0 +1,18 @@
+{
+  "id": "run1_principal_ledger_thin039_actual_g4",
+  "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "scope": {
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v32-20261205T161414517349Z/herschel-new-components-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "0725a7840fc25526da2c82698d97571a32dfc7bbac0e9f8851f919d7937187f6",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

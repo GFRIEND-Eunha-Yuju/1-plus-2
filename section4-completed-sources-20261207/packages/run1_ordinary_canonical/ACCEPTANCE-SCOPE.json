@@ -1,0 +1,29 @@
+{
+  "id": "run1_ordinary_canonical",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "proof_boundary": "All original evidence-file bytes and complete inventories validated remotely. 84 current owned artifacts and two current parent receipts rehashed. Full inherited dependency-file bytes were NOT rehashed; recorded parent equality only. Large inventory bytes are not transferred. No Lean compilation or replay. Local verification independently checks retained source/control, audit/inspector declaration coverage and safety graphs, exact import-only contract, 86 complete stage logs, all 87 stage records, and receipt-bound remote inventory projections. No complete Section4.SourceAnalyticBounds or new cell is established.",
+    "source_run1_indices": [
+      1
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-ordinary-canonical01/slim-review/CONTROLLER-VERIFICATION.json",
+      "sha256": "61b197510311ab30210e23aa598baf06ee978c1bfd8d9d29f9f07ed0b82f338c",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-ordinary-canonical01/slim-review/packet/reports/RECEIPT.json",
+      "sha256": "8285f74c045506da191459203d53dfb55fcdb99ea8f019c6547c57a5837cccc2",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

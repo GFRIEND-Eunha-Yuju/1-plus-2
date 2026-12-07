@@ -1,0 +1,20 @@
+{
+  "id": "run1_principal_q3g0_eight_columns",
+  "status": "PASS_NEW_ONLY_PRINCIPAL_COLUMNS_NOT_PRINCIPAL_BUDGET",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "complete_cells_added": 0,
+    "scope": "Eight new columns only: exact API, original full-owned/raw-closure audit, original commands/compile/replay/resource logs, current new objects and direct imports. Shared frozen parent receipt; before/after manifest bytes and recorded counts checked remotely without reading the inherited target tree. Rational metadata checked against the frozen direct mass source; no numerical enclosure regeneration."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v33-20261205T163219779529Z/herschel-new-components-review/q3g0-eight01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "955d189d31633daec17511fb34ee3138a44c712254b27a555855169fb1af09bf",
+      "status": "PASS_NEW_ONLY_PRINCIPAL_COLUMNS_NOT_PRINCIPAL_BUDGET",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

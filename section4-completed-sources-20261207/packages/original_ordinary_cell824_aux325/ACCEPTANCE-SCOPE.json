@@ -1,0 +1,52 @@
+{
+  "id": "original_ordinary_cell824_aux325",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELL824",
+  "scope": {
+    "accepted": true,
+    "eligible_original_indices": [
+      824
+    ],
+    "coverage_increment": 0,
+    "contract": {
+      "original_index": 824,
+      "original_cell": [
+        20976,
+        20984,
+        192044722,
+        181936277,
+        2081864,
+        1
+      ],
+      "original_selector": 320,
+      "original_capacity": 353,
+      "internal_sifted_witness": 325,
+      "z": 61,
+      "y": 224,
+      "final_theorem": "Section4.Ordinary824Aux325Source.paper_slice_ordinary_lower",
+      "theorem_type": "∀ (c : Cell), c ∈ (paperCells.drop 824).take 1 → ∀ (N : ℕ), Even N → InCell c N → (c.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell c) N (paperZ c) (paperY c) / normalizingMass (quadraticCell c) N (paperZ c)"
+    },
+    "limitations": [
+      "Historical Next785Bridge donor compile receipt lacks PID/minimum-memory sample; accepted independent replay evidence and unchanged source/object pins are retained.",
+      "Historical producer stages used64GiB AS/DATA,48GiB heap per worker, not16GiB.",
+      "Producer retirement reports739 memory samples; review authenticates receipts/runner/admission/peaks, does not independently reread a raw sampler file.",
+      "Pinned direct donor scope; no new inherited transitive tree audit."
+    ],
+    "history_failures_preserved": true,
+    "scope": "Exactly original ordinary824; internal325 and105 helper modules do not count as cells; no triples/full cell or global finite coverage.",
+    "ordinary_source_indices": [
+      824
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v61-20261207T044051271742Z/ordinary824/reports/ACCEPTED.json",
+      "sha256": "b2c0198e4bec4f9764750225871f15de714d3367807cdfb4459be363411f044f",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELL824",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 7,
+  "necessary_import_sources_complete": false
+}

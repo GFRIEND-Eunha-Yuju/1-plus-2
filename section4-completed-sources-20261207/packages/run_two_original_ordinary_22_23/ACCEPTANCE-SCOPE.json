@@ -1,0 +1,30 @@
+{
+  "id": "run_two_original_ordinary_22_23",
+  "status": "PASS",
+  "scope": {
+    "source_ordinary_cell_indices": [
+      22,
+      23
+    ],
+    "complete_cells_added": 0,
+    "scope": "Exact original cells22+23 ordinary lower only; 50 mathematics and both audit/inspector targets. Current owned source, artifact, compile provenance and all 104 stage logs checked. Frozen parent receipt and dependency manifest identity checked, without full dependency rescan. No new Lean compilation or replay; no triples or complete cell added.",
+    "note": "No new GRH hypothesis or assertion added here; previously accepted CheckedGRH contract unchanged."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-22-23-20261205T142113731783Z/packet/reports/RECEIPT.json",
+      "sha256": "a66031381c6a58e630db3a1dd212144cdf66b6c6c301ee721450eaf9f56187f6",
+      "status": "PASS",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-22-23-20261205T142113731783Z/CONTROLLER-VERIFICATION.json",
+      "sha256": "d277da232bac892ade8e35898ebf9a9ab967050ea44335242c072443e9d47e34",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

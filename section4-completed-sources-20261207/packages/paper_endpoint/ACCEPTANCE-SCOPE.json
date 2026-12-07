@@ -1,0 +1,24 @@
+{
+  "id": "paper_endpoint",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/paper-endpoint/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "ce105f237536859fac28e52dd2829dc24110e1f437a3c621a9ac82ac640380e0",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/paper-endpoint/accepted/reports/RECEIPT.json",
+      "sha256": "8f7be0d13f1afea00c7efacbf781b6b75760b2d86309a987e03b495d1343fcf3",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

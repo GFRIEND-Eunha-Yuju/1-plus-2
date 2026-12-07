@@ -1,0 +1,25 @@
+{
+  "id": "run_two_original_ordinary_032_035",
+  "status": "PASS_ORIGINAL_ORDINARY_032_035",
+  "scope": {
+    "original_indices": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "complete_cells_added": 0,
+    "resource_caveat": "Historical producer startup used raw available >=320GiB, not an explicit all-reservations subtraction; observed minima are recorded, not retroactively upgraded. All current raw audit stages use 640GiB other reservations plus 16GiB own before the 320GiB startup floor."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v50-20261206T033656881112Z/ordinary32-35/CONTROLLER-VERIFICATION.json",
+      "sha256": "d3fe915ac5a39254e28027dcdd220ef6b318469f961817b42c77bf6857686bd5",
+      "status": "PASS_ORIGINAL_ORDINARY_032_035",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 8,
+  "necessary_import_sources_complete": false
+}

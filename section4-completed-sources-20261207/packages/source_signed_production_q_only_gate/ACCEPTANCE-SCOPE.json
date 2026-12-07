@@ -1,0 +1,19 @@
+{
+  "id": "source_signed_production_q_only_gate",
+  "status": "PASS_PROVED_PRIME_SUPPORT_AND_Q_ONLY_GATE_BRIDGE_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "character_budget_increment": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v44-20261206T010258064096Z/signed-production-prime-gate01/reports/RECEIPT.json",
+      "sha256": "15d5ac155d14ddc4b1573459dae6af1d7a1d51363e65d4be5314583cf00e6e7e",
+      "status": "PASS_PROVED_PRIME_SUPPORT_AND_Q_ONLY_GATE_BRIDGE_ONLY",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 6,
+  "necessary_import_sources_complete": false
+}

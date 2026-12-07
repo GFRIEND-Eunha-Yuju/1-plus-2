@@ -1,0 +1,29 @@
+{
+  "id": "run1_shifted_rest_average",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "proof_boundary": "Source/control packet integrity, owned recursive audit, exact replay targets and current remote owned/log hashes. Frozen parent receipts checked; complete dependency closure not rehashed here. No new proof replay; zero complete cells added.",
+    "source_run1_indices": [
+      1
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-shifted-rest-envelope-review/CONTROLLER-VERIFICATION.json",
+      "sha256": "cc2b2df0b543dd0764a582df1da732613aa6933562281dfdac14dac989189116",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-shifted-rest-envelope-review/accepted/FROZEN-RECEIPT.json",
+      "sha256": "178e4bdd71272b201bf054fd1cd6d68b3790436adbab8eccdeb52b3511de1884",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

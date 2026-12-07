@@ -1,0 +1,27 @@
+{
+  "id": "first_source",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      0
+    ],
+    "note": "Original main/audit replay plus new complete imported-owned audit supplement; no replay of the complete upstream closure."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/firstcell-ordinary-source-reconciled/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "dd99acd30002f8bfbbd44eb2517a88241f7be29ea270c9fdd848163f3e93c91f",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/firstcell-ordinary-source-reconciled/accepted/legacy/reports/RECEIPT.json",
+      "sha256": "e245816ad982bbb697578f3b58d04510bc188c782a71ffd70382356ac84c62f0",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 2,
+  "necessary_import_sources_complete": false
+}

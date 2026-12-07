@@ -1,0 +1,24 @@
+{
+  "id": "ordinary69_source_tail21",
+  "status": "PASS_SOURCE_TAIL_COMPONENT_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "api": "Ordinary69.Tail.normalized_tail_deletion_lt",
+    "unpaid": [
+      "middle",
+      "square_head",
+      "ordinary_budget"
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v49-20261206T030527435448Z/tail21/CONTROLLER-VERIFICATION.json",
+      "sha256": "6ad143e5e4c0e4d4a5968d69f0faf9c487375afdbfa3eefaa54a57b4c391cd2a",
+      "status": "PASS_SOURCE_TAIL_COMPONENT_ONLY",
+      "role": "review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

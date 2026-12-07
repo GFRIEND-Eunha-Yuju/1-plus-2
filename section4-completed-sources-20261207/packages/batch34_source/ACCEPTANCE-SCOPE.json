@@ -1,0 +1,27 @@
+{
+  "id": "batch34_source",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      3,
+      4
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/batch34-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "23c7ad7b247d8375b2ea487cc637b0862e1a910e220ddb8fb594cce6c9e41bb7",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/batch34-ordinary-source/accepted/reports/RECEIPT.json",
+      "sha256": "5ab072c42e63512426b814dddef519f0a50abd5fe00ec8d329cf30a22de399fb",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,7 @@
+{
+  "checks": 240,
+  "all_match": true,
+  "kind": "existing local acceptance evidence SHA256 verification",
+  "new_proof_execution": false,
+  "scope": "Hash verification is transport/provenance checking, not a Lean proof run."
+}

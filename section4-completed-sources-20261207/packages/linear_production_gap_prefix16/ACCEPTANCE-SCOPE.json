@@ -1,0 +1,25 @@
+{
+  "id": "linear_production_gap_prefix16",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Pinned small payload, all current owned artifact/source records, stage logs, and two parent receipts rehashed. Owned recursive type/body audit and exact replay module targets checked. No parent closure rescan and no repeated Lean replay. Gap prefix16 is not full top416 or a completed source cell."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/production-gap16-review/LOCAL-VERIFICATION.json",
+      "sha256": "c952db74122d4d6123708e023ec420f2811f8b9782e2c12e04b52d2b43f5540b",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/production-gap02-acceptance01-small/RECEIPT.json",
+      "sha256": "88623358aadbf588c34b2321b492e0b794bcc33e3f9e8c0d99156f74f6a5dfb5",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 64,
+  "necessary_import_sources_complete": false
+}

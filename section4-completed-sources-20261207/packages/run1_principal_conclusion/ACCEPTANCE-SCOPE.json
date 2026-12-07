@@ -1,0 +1,29 @@
+{
+  "id": "run1_principal_conclusion",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "source_run1_indices": [
+      1
+    ],
+    "proof_boundary": "Pinned small sources/logs/receipt, exact conditional theorem types, full owned audit markers and current new objects checked. No new Lean replay, no parent replay, no full inherited-tree rescan. Explicit hp remains; no principal numerical certificate or complete source cell."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-principal-conclusion01/accepted/CONTROLLER-VERIFICATION.json",
+      "sha256": "cef6048074227395bbaf4e30fdeeb50d9db2a079e4a4566f0dbb3e9591ef6a4e",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-principal-conclusion01/accepted/logs/acceptance-01/FROZEN-RECEIPT.json",
+      "sha256": "e60d4e0d06048fe074216704ebbbc0e50545984151792b280da2562bb7436694",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

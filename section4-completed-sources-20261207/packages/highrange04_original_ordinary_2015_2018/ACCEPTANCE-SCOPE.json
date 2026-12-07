@@ -1,0 +1,36 @@
+{
+  "id": "highrange04_original_ordinary_2015_2018",
+  "status": "PASS_ORIGINAL_ORDINARY_LASTFOUR2015_2018",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      2015,
+      2016,
+      2017,
+      2018
+    ],
+    "complete_cells_added": 0,
+    "history": [
+      "ExplicitBoxing PANIC text remains in HighRange04CountBand001To008 compile log (exit 0); independent kernel replay and all-owned audit passed. Not all compilation logs are clean.",
+      "Initial GapFinal missing fullDensity namespace failed; only the unpassed module was repaired. Failed source/log and lock-refusal history are retained.",
+      "Diagnostic bin9 degree241 was superseded by degree252 for capacity2273. Rational diagnostics are not Lean proof.",
+      "Inherited top416/gap projections and parent acceptances are reused at their existing evidence level; no historical parent evidence is upgraded."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v42-20261205T180230373256Z/highrange04/RECEIPT.json",
+      "sha256": "5729fb0bb897564bece2126b5ace951af29f667694ad605cc04fe217aa868cbd",
+      "status": "PASS_ORIGINAL_ORDINARY_LASTFOUR2015_2018",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v42-20261205T180230373256Z/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "10436787a0a9ab9ad30a5abb468ed87e174bc0a8ad26b0debd7b2da569ccbaa2",
+      "status": "PASS_ORIGINAL_ORDINARY_2015_2018_REGISTRATION_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 145,
+  "necessary_import_sources_complete": false
+}

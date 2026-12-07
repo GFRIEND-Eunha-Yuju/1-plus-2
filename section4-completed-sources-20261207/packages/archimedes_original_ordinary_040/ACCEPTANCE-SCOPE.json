@@ -1,0 +1,29 @@
+{
+  "id": "archimedes_original_ordinary_040",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELL040",
+  "scope": {
+    "ordinary_source_indices": [
+      40
+    ],
+    "complete_cells_added": 0,
+    "caveats": [
+      "Historical producer resources retain recorded 688GiB shared, concurrent batch reservations and16GiB own; all20 admissions and13 recorded runtime minima checked.",
+      "Two generated _unsafe_rec runtime aliases have equal type/level safe bases in the same module; both aliases enumerated and axioms checked, excluded from safe raw proof roots. No unsafe/partial declaration reached by safe raw closure.",
+      "All 77 selected new mathematical compiles have same-byte source/object pins. The enclosing scalar040v1 run failed later; that failure remains preserved, not relabeled PASS.",
+      "Copied historical parent receipt and manifest are present in exact packet file set but not opened/rehashed; no parent manifest read or inherited tree scan.",
+      "Current identities plus existing compile/replay logs are reviewed; no Lean or kernel replays executed by this review.",
+      "Ordinary only: triples, complete cells, Section4 and global finite gap are not closed."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v55-20261206T081723466136Z/ordinary040/CONTROLLER-VERIFICATION.json",
+      "sha256": "dc61e335953b2ea1d125792c93eac231e95862d0fd18e08f8ed88a315905bdb0",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELL040",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

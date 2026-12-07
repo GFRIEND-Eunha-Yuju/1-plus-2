@@ -1,0 +1,29 @@
+{
+  "id": "run1_shifted_actual_group0",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "source_run1_indices": [
+      1
+    ],
+    "proof_boundary": "Actual shifted group0 averagedA/B bounds, 80 narrow windows. All 181 formal stages and 686 owned declarations validated; current remote hashes checked. Not the four rest groups, principal allowance, or a complete source cell."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-shifted-envelope-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "465fae390f5ac5741a1eb7cdcbd120975206128be19a3619bb08e9aac2f7ec2a",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/sharp-envelope-agent/run1-shifted-envelope/accepted/delivery01/FROZEN-RECEIPT.json",
+      "sha256": "54655e3716137c606c4d54085d905cb57d92575c85ca1ba33039cf1fa3937ffa",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

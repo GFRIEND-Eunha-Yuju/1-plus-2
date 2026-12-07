@@ -1,0 +1,49 @@
+{
+  "id": "original_ordinary_cell1969_original_range",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELL1969",
+  "scope": {
+    "accepted": true,
+    "eligible_original_indices": [
+      1969
+    ],
+    "coverage_increment": 0,
+    "contract": {
+      "import": "Section4Integration.Ordinary1969OriginalRange",
+      "root": "Section4Integration.Ordinary1969.original_cell1969_indexed_ordinary",
+      "source": "dot3://home/section4_zenodo_24603388_20261204/work/jj-controller-20261204/ordinary1969-1971-source01/attempt01/source05/Section4Integration/Ordinary1969OriginalRange.lean",
+      "source_line": 7,
+      "exact_type": "theorem original_cell1969_indexed_ordinary (c : Cell) (hc : paperCells[1969]? = some c)\n    {N : ℕ} (he : Even N) (hN : InCell c N) :\n    (c.ordinary:ℝ)/valueScale ≤ ordinaryPrimeSum (quadraticCell c) N (paperZ c) (paperY c) /\n      normalizingMass (quadraticCell c) N (paperZ c)",
+      "original_six_fields": [
+        633600,
+        642560,
+        236583118,
+        222566420,
+        1,
+        1
+      ],
+      "exact_margin": "14316369063716627/200000000000000000000000"
+    },
+    "history_failures_preserved": true,
+    "limitations": [
+      "Direct accepted donor scope only: inherited60925864-byte imports manifest and parent dependency trees were not reread or reaudited.",
+      "Reused four run03/source04 modules match source05 and current run04 view; no producer PASS rerun.",
+      "Historical sampler minima are receipt-authenticated; memory.jsonl was not independently scanned.",
+      "1970 and1971 remain SOURCE_ONLY_UNCOMPILED_NOT_CLOSED; their negative margins are not coverage."
+    ],
+    "ordinary_source_indices": [
+      1969
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v62-20261207T052531311204Z/ordinary1969/reports/ACCEPTED.json",
+      "sha256": "56affb18b7beb8a10b70572b490d54beb356c838450537e1b901e1d30f999211",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELL1969",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 1,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,49 @@
+{
+  "id": "finite_high4096",
+  "status": "PASS_NEW_ONLY_FINITE_HIGH4096",
+  "scope": {
+    "accepted": true,
+    "contract": {
+      "roots": [
+        "HighWindow01.covered",
+        "HighWindow01.interval"
+      ],
+      "expanded_type": "forall j:Nat, j < 4096 -> Section4.HasRepresentation (3988711817860847632 + 2*j)",
+      "interval_type": "forall N:Nat, Even N -> 3988711817860847632 <= N -> N < 3988711817860855824 -> Section4.HasRepresentation N",
+      "free_hypotheses": [],
+      "half_open_even_interval": [
+        "3988711817860847632",
+        "3988711817860855824"
+      ],
+      "even_slots": 4096
+    },
+    "history": [
+      {
+        "attempt": "run01",
+        "first_error": "Literal raw theorem type mismatch caused by unsynthesized OfNat metavariables",
+        "stage": "raw"
+      },
+      {
+        "attempt": "run02",
+        "first_error": "Unsafe or partial compiler-generated poolEntries._unsafe_rec",
+        "stage": "raw"
+      }
+    ],
+    "reviewer_history": "review.py rejected three generated public proof declarations by an over-restrictive namespace test; review02 pins the complete authenticated 32-name inventory; original failed script/report retained",
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "global_gap": "OPEN",
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-high4096-review01/reports/ACCEPTED.json",
+      "sha256": "a8788915c20de203425a475f59f07a13014380147f6a1a04b2073ea064900273",
+      "status": "PASS_NEW_ONLY_FINITE_HIGH4096",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

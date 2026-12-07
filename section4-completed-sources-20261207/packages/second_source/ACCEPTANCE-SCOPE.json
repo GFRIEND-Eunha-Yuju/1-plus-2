@@ -1,0 +1,26 @@
+{
+  "id": "second_source",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      1
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/secondcell-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "f3d2f39ac8ba259022ec337972f577a32a7a2e260b7f493941100cba160d064e",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/secondcell-ordinary-source/accepted/reports/RECEIPT.json",
+      "sha256": "45139109a504333319bc9fe1280d1b44cd9a955f7e528b8a95a8b623a6cb5977",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

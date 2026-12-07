@@ -1,0 +1,51 @@
+{
+  "id": "ordinary_original_cells70_99",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS70_99",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "complete_cells_added": 0,
+    "api": "Section4.Tail44.paper_slice_ordinary_lower"
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v34-20261205T164946432380Z/ordinary70-99/reports/verification01/RECEIPT.json",
+      "sha256": "7d382810e2cec0422d92500e0d6758d49d46ecba3175da3691c2ffee5c7dcfe7",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS70_99",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,22 @@
+{
+  "id": "actual_original_ordinary_2014",
+  "status": "PASS_ORIGINAL_CELL2014_ORDINARY_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "New actual original-cell2014 ordinary proof plus its eight interface modules; no complete-cell claim; no repeated Lean, kernel replay, or recursive parent scan.",
+    "ordinary_source_cell_indices": [
+      2014
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v31-20261205T160322968018Z/actual416-original-cell-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "a5d5dec988e519b20a29a67d8f745a88938eab6d2b915cfc2db14d17b16e959c",
+      "status": "PASS_ORIGINAL_CELL2014_ORDINARY_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

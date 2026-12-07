@@ -1,0 +1,24 @@
+{
+  "id": "first_cell_unified_additive_conclusion",
+  "status": "PASS",
+  "scope": {
+    "proof_boundary": "First original cell only. Main, audit and two source-bridge root modules replayed in selected environment; not full upstream closure replay. Explicit LowerCounting proof-body substitution with unchanged theorem types/non-theorems and absent external references to omitted helpers."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/firstcell-conclusion01/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "92ee0670e2aceac497c384833d66d5e50af12b8dc99a5e9fd5a7bebf3a9cb47a",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/firstcell-conclusion01/accepted/reports/RECEIPT.json",
+      "sha256": "98598fca2aebfabae2c04692c52f3ad07902875a075dfeaac9808252e85e8a3a",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

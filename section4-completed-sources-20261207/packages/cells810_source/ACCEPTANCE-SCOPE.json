@@ -1,0 +1,29 @@
+{
+  "id": "cells810_source",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      8,
+      9,
+      10
+    ],
+    "proof_boundary": "Exact original ordinary source ratios for cells8-10, with the original printed budgets and no free budget hypothesis. Does not certify triples."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/cells810-ordinary-source/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "52816bc0ee550f6e9cb1030710758bdf79112d1737a3205b2ec81488f19a93c3",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/cells810-ordinary-source/accepted/reports/RECEIPT.json",
+      "sha256": "70fcf247c7463632943fac226e04c59cd7b7c885472ae3faa40df4d927cc717d",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

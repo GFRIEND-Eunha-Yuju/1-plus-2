@@ -1,0 +1,34 @@
+{
+  "id": "highrange07_original_ordinary_1979_1985",
+  "status": "PASS_ORIGINAL_ORDINARY_DOWNRANGE1979_1985",
+  "scope": {
+    "complete_cells_added": 0,
+    "source_ordinary_indices": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985
+    ],
+    "api": "Section4Integration.HighRange07.original_cells1979_1985_ordinary"
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/highrange07/RECEIPT.json",
+      "sha256": "bca7a5ea33d4c1cc59fba782a201a07298a147bbf724483dae5901f862b5d2e6",
+      "status": "PASS_ORIGINAL_ORDINARY_DOWNRANGE1979_1985",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/highrange07/CONTROLLER-VERIFICATION.json",
+      "sha256": "adb639330d13c2d3d2364652346f8bab1fca94e46b1073bed255bd58a90072d4",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1979_1985",
+      "role": "review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

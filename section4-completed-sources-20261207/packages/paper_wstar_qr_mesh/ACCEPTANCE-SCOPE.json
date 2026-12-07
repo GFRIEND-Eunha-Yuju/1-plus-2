@@ -1,0 +1,25 @@
+{
+  "id": "paper_wstar_qr_mesh",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Actual prime moment, signed Abel and q/r mesh expression bounds. Exact rational evaluation and original principal budgets remain unproved; 724 inherited column parameter sets are not 724 complete source cells."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/sharp-envelope-agent/paper-wstar-qr-budget/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "e39064b7e9b2a50ecbcd6a690914a3b49cdb6e3ae4d402ee57b80bc20433bdc4",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/sharp-envelope-agent/paper-wstar-qr-budget/accepted/FROZEN-RECEIPT.json",
+      "sha256": "b247000103d13a27d30e4f97b3686c250328cc6882e136864fcb66fff20cfccb",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

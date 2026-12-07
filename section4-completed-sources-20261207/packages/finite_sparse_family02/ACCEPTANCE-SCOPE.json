@@ -1,0 +1,184 @@
+{
+  "id": "finite_sparse_family02",
+  "status": "PASS_NEW_ONLY_SPARSE_FAMILY02_NO_CONTINUOUS_INCREMENT",
+  "scope": {
+    "contract": {
+      "status": "STATIC_FIXED_SOURCE_REVIEW_NOT_EXECUTION_ACCEPTANCE",
+      "source": {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/family02/source/attempt06/CompressionFamily02/Kronecker.lean",
+        "bytes": 4714,
+        "sha256": "d47a732a348645ae0b79a6e1cbd512cb7b30cfd97632fcb8770d7be68dc46056"
+      },
+      "exact_roots": [
+        {
+          "name": "CompressionFamily02.represented",
+          "lines": [
+            24,
+            30
+          ],
+          "expected": "∀ s : CompressionFamily02.Seed × CompressionFamily02.Seed, Section4.HasRepresentation (CompressionFamily02.target s)"
+        },
+        {
+          "name": "CompressionFamily02.in_original_gap",
+          "lines": [
+            34,
+            37
+          ],
+          "expected": "∀ s : CompressionFamily02.Seed × CompressionFamily02.Seed, Even (CompressionFamily02.target s) ∧ 564386325504 < CompressionFamily02.target s ∧ CompressionFamily02.target s ≤ 3988711817860855822"
+        },
+        {
+          "name": "CompressionFamily02.target_injective",
+          "lines": [
+            41,
+            44
+          ],
+          "expected": "Function.Injective CompressionFamily02.target"
+        },
+        {
+          "name": "CompressionFamily02.selected_sound",
+          "lines": [
+            64,
+            72
+          ],
+          "expected": "∀ {N : Nat}, CompressionFamily02.selected N = true → Section4.HasRepresentation N"
+        },
+        {
+          "name": "CompressionFamily02.selected_complete",
+          "lines": [
+            75,
+            83
+          ],
+          "expected": "∀ s : CompressionFamily02.Seed × CompressionFamily02.Seed, CompressionFamily02.selected (CompressionFamily02.target s) = true"
+        },
+        {
+          "name": "CompressionFamily02.not_full_gap",
+          "lines": [
+            87,
+            87
+          ],
+          "expected": "CompressionFamily02.selected 3988711817860855822 = false"
+        },
+        {
+          "name": "CompressionFamily02.original_tile_scale",
+          "lines": [
+            90,
+            93
+          ],
+          "expected": "(1994355626737265159 : Nat) = 475491434749 * 4194304 + 3795463 ∧ 0 < (3795463 : Nat) ∧ 3795463 < 4194304"
+        }
+      ],
+      "definitions": {
+        "Section4.HasRepresentation": "fun (N : Nat) => ∃ p : Nat, p.Prime ∧ p < N ∧ Section4.GoodComplement (N-p)",
+        "Section4.GoodComplement": "fun (m : Nat) => m.Prime ∨ ∃ q r : Nat, q.Prime ∧ r.Prime ∧ q ≠ r ∧ m = q*r",
+        "CompressionFamily02.Seed": "{i : Nat // i < 4197491 ∧ SmallGoldbach.WideSource22.bits.testBit i = true}",
+        "CompressionFamily02.target": "fun s : CompressionFamily02.Seed × CompressionFamily02.Seed => (3 + 2*s.1.val) + 418737644993*(3 + 2*s.2.val)",
+        "CompressionFamily02.axis": "fun p : Nat => decide (3 ≤ p ∧ p ≤ 8394983 ∧ p % 2 = 1) && SmallGoldbach.WideSource22.bits.testBit ((p-3)/2)",
+        "CompressionFamily02.selected": "fun N : Nat => CompressionFamily02.axis (N % 418737644993) && CompressionFamily02.axis (N / 418737644993)"
+      },
+      "actual_source_chain": [
+        {
+          "lines": [
+            14,
+            17
+          ],
+          "fact": "Domain carries actual certified prime bitmap membership; target is literal p+Q*r."
+        },
+        {
+          "lines": [
+            19,
+            30
+          ],
+          "fact": "Multiplier primality from accepted High4194304.pool_primes; both seed primes from WideSource22.certifiedSource; distinctness from Arithmetic.distinct; ChenWitness.semiprime.Valid.representation proves original HasRepresentation."
+        },
+        {
+          "lines": [
+            34,
+            44
+          ],
+          "fact": "Exact integer range and injective target; no new exponential endpoint conversion or numeric cardinality theorem."
+        },
+        {
+          "lines": [
+            48,
+            87
+          ],
+          "fact": "Concrete selector, soundness and completeness on the actual seed domain; literal upper target is not selected."
+        }
+      ],
+      "raw_audit": {
+        "path": "dot1://home/results/finite-prefix-next01/compression01/family02/source/attempt06/CompressionFamily02/KroneckerRaw.lean",
+        "bytes": 7318,
+        "sha256": "a25fee0f5735c70c1c0db14780ee90d73f18484d7bdbb8e9b43d35edab81de69",
+        "ownership_lines": [
+          10,
+          18
+        ],
+        "exact_theorem_lines": [
+          19,
+          51
+        ],
+        "exact_definition_lines": [
+          52,
+          79
+        ],
+        "raw_visible_and_safety_lines": [
+          80,
+          91
+        ],
+        "raw_union_closure_lines": [
+          92,
+          132
+        ],
+        "method": "All owned constants from both module IDs, including private/auxiliary declarations; raw type/value plus constructor and recursor edges. Zero-GRH union implies zero-GRH for every owned root. Only the three standard axioms. This is one no-output inspection, not a second frozen Lean replay."
+      },
+      "cardinality": {
+        "external_seed_popcount": 564568,
+        "external_square": 318737026624,
+        "numeric_cardinality_Lean_proved": false
+      },
+      "counterexample": {
+        "N": "3988711817860855822",
+        "quotient": 9525563,
+        "remainder": 8399763,
+        "max_axis": 8394983
+      },
+      "accepted_scope_if_runtime_checks_pass": "Sparse family P + 418737644993*P on the certified bitmap seed domain; not a contiguous cover.",
+      "exclusions": [
+        "No continuous prefix or island-window expansion",
+        "No whole-gap closure",
+        "No Real.exp endpoint proof",
+        "No compiled RigidObstruction",
+        "No numeric cardinality credit"
+      ],
+      "coverage_increment": {
+        "ordinary": 0,
+        "triples": 0,
+        "continuous_prefix": 0
+      },
+      "checkpoint_modified": false
+    },
+    "exclusions": [
+      "RigidObstruction.lean uncompiled draft",
+      "External bitmap popcount and |P| squared numeral are not Lean cardinality results",
+      "No Real.exp endpoint conversion",
+      "No universal selector/full-gap cover",
+      "No new continuous window"
+    ],
+    "continuous_prefix_increment": 0,
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "global_gap": "OPEN",
+    "cardinality_numeral_accepted": false
+  },
+  "archive_caveat": "Sparse represented family only; no continuous coverage and no external |P|² claim.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/finite-family02-review01/reports/ACCEPTED.json",
+      "sha256": "9ab58dd1a188e3246b19767c9e6dace2b8066d5787a831e3d62b59a7883f0587",
+      "status": null,
+      "role": "independent_review"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

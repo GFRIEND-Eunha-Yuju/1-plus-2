@@ -1,0 +1,24 @@
+{
+  "id": "paper_triple_cutoffs",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/paper-triple-cutoffs/received/LOCAL-VERIFICATION.json",
+      "sha256": "dc0f85ed79ac06b8c10ee034068ae7fda7484a59476bb3bbbc7b1635a397644d",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/paper-triple-cutoffs/received/FROZEN-RECEIPT.json",
+      "sha256": "c6bfd78dc1cae0e2c77cee5ffbd87fd6eac5d19ea9a6cee5fe9b14fc679f6350",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,31 @@
+{
+  "id": "z68_original_ordinary_11_15",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "proof_boundary": "Original eighteen-prime cutoff and full prime67 slice; all divisor branches and corrections retained. No free numerical premise. Not a triples certificate."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/z68-transport01/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "594eea5f722bf1bac5fd82ca4b7b1a7d2809e1db6deb97aedb5b48bbbd706702",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run-one-tail1115/z68-transport01/accepted/verification.json",
+      "sha256": "7ec96db4608ea6276bdfe8d70af994574fea68a8361a91812fe0d7f690193fac",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

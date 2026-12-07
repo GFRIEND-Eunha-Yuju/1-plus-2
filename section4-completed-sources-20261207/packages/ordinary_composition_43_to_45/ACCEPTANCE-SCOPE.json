@@ -1,0 +1,24 @@
+{
+  "id": "ordinary_composition_43_to_45",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run-one-ordinary-composition45/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "d376a8d6e2190a5a96596c32db82f6335262f247114066c9ca5482ab5cb12fd3",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run-one-ordinary-composition45/accepted/reports/RECEIPT.json",
+      "sha256": "9a42402fde1e588ef251e981593fb1f46faf8b156c5c331e87832d42f5004aa8",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

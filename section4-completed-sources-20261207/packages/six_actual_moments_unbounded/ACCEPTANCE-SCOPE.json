@@ -1,0 +1,24 @@
+{
+  "id": "six_actual_moments_unbounded",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/six-moment-unbounded/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "7e93b6f0681923f908e8642e38d1a1dbcf8602e959b937aea421310479b51281",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/six-moment-unbounded/accepted/reports/RECEIPT.json",
+      "sha256": "59ce7cbc11fa57f4b4f33233544793e7c5bc98f87c879cfdb6a62b2ecc5cfa90",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

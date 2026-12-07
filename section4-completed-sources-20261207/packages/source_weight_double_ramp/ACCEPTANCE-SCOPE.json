@@ -1,0 +1,24 @@
+{
+  "id": "source_weight_double_ramp",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": []
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/source-weight-double-ramp/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "e51b7ddbcff88ae93d70c6d77948caa1c79a1077329a387179e6eca407bf31f9",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/source-weight-double-ramp/accepted/reports/RECEIPT.json",
+      "sha256": "64b6d9dad1bd1c11b54008a46dbebbe860bf850f13ef52f615f1d887d22d50b1",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 3,
+  "necessary_import_sources_complete": false
+}

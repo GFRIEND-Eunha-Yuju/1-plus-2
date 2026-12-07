@@ -1,0 +1,24 @@
+{
+  "id": "ordinary_original_cells2011_2013",
+  "status": "PASS_ORIGINAL_CELLS2011_2013_ORDINARY_ONLY",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      2011,
+      2012,
+      2013
+    ],
+    "complete_cells_added": 0,
+    "real_scope": "Fixed archive and exact small manifest; source plus compiled API types; existing compile/replay/audit evidence; current new objects, direct imports, six narrow anchors and exact logs/resources before/after. Parent proof metadata reused, not rerun."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v33-20261205T163219779529Z/herschel-new-components-review/highrange-extension01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "a55076d14658e7d3dc854f00989b897d0d7b00c45ef3c269376a15187ed4dc1b",
+      "status": "PASS_ORIGINAL_CELLS2011_2013_ORDINARY_ONLY",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

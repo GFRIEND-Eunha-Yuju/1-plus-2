@@ -1,0 +1,66 @@
+{
+  "id": "plain_original_ordinary_321_360",
+  "status": "PASS_ORDINARY_SOURCE_CELLS",
+  "scope": {
+    "complete_cells_added": 0,
+    "source_ordinary_indices": [
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333,
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/ordinary321-360-review/packet/verification.json",
+      "sha256": "214fc686c57ddcb63a0dfc4198dcd1101091428bf1fb172618fa95831f798a6f",
+      "status": "PASS",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v29-20261205T154227655693Z/ordinary321-360-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "dad177c8ca5a1b4766e46d7ecf64ba72942f59ab42d48def97abd744f4a6a3a1",
+      "status": "PASS_ORDINARY_SOURCE_CELLS",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 20,
+  "necessary_import_sources_complete": false
+}

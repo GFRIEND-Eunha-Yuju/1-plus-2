@@ -1,0 +1,32 @@
+{
+  "id": "archimedes_original_ordinary_036_039",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS036_039",
+  "scope": {
+    "ordinary_source_indices": [
+      36,
+      37,
+      38,
+      39
+    ],
+    "complete_cells_added": 0,
+    "caveats": [
+      "Historical producer resource records use640GiB other reservation plus recorded concurrent batch reservations plus16GiB own; not relabeled as the present688GiB all-work policy.",
+      "Two generated _unsafe_rec runtime aliases have equal type/level safe bases in the same module; both aliases enumerated and axioms checked, excluded from safe raw proof roots. No unsafe/partial declaration reached by safe raw closure.",
+      "Direct-guarded historical compiles, if listed, pin current source with source<=object mtime, not a retroactive pre-compilation source hash.",
+      "Copied historical parent receipt is present in exact packet file set but not opened/rehashed; no parent manifest read or inherited tree scan.",
+      "Current identities plus existing compile/replay logs are reviewed; no Lean or kernel replays executed by this review.",
+      "Ordinary only: triples, complete cells, Section4 and global finite gap are not closed."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v54-20261206T062800102839Z/ordinary036-039/CONTROLLER-VERIFICATION.json",
+      "sha256": "9a7574954c05c7caadb486ce9f6b0bf36fe36fbd64b94ea6a9929c4567dbfab7",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS036_039",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

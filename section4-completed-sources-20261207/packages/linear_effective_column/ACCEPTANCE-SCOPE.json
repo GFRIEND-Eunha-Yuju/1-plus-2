@@ -1,0 +1,25 @@
+{
+  "id": "linear_effective_column",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Actual false/Wstar third-prime column to directed integral; the full longLongMass remains subtracted. No complete cell added."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/linear-effective-column/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "c3ecb0a7f60a3d8a01708670d6ddb45ad17a63c4d812962135d0d5d641a3e781",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/linear-effective-column/accepted/reports/PASS.json",
+      "sha256": "c94ef23c4d5f1e2ac59371adcf448f7a9cca715b0943e9b00cf8b6b91024f822",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

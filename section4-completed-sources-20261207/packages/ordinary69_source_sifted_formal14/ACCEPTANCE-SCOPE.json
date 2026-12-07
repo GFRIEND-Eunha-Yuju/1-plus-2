@@ -1,0 +1,25 @@
+{
+  "id": "ordinary69_source_sifted_formal14",
+  "status": "PASS_SOURCE_SIFTED_COMPONENT_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "api": "Ordinary69.Sifted.normalized_sifted_lower_99927",
+    "unpaid": [
+      "middle",
+      "squares",
+      "prime_power_deletion",
+      "ordinary_budget"
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v48-20261206T024534069775Z/formal14/CONTROLLER-VERIFICATION.json",
+      "sha256": "fc0c3471a81e6e44b5b362e63cfb1c5224ff9badb71a11370acd646220f8a859",
+      "status": "PASS_SOURCE_SIFTED_COMPONENT_ONLY",
+      "role": "review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,28 @@
+{
+  "id": "plain_original_ordinary_130_131",
+  "status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      130,
+      131
+    ],
+    "proof_boundary": "Exact original paperCells 130..131 ordinary side only. Four formal main/audit compile/replay stages and all 14 main-owned declarations verified from pinned evidence; current remote sources, own olean artifacts, logs, receipt and dependency-manifest bytes rehashed. CheckedGRH dependency reached. No new Lean replay and no independent replay or full rehash of the external closure. Complete cells added: zero."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/plain-ordinary130-131-transport01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "3a8d8cc68b892e2bd2f98566e8fadb296fb322c313c3c8c1f8dbe3837b01f8e5",
+      "status": "PASS_CONTROLLER_SMALL_EVIDENCE",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/ordinary-domain1764-130-131/packet/verification.json",
+      "sha256": "c5e6135540ffdcaa54dc19de7078f0daf7859cc327c64269efa3cbd777223b8f",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 2,
+  "necessary_import_sources_complete": false
+}

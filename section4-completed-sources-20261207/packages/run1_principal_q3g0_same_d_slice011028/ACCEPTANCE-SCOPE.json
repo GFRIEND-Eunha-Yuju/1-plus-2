@@ -1,0 +1,19 @@
+{
+  "id": "run1_principal_q3g0_same_d_slice011028",
+  "status": "PASS_SAME_D_PRINCIPAL_SLICE_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "Original retained contribution over qbins11..28 with one common divisor case. Outside bins and full principal allowance remain unproved here."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v30-20261205T155214080143Z/run1-socrates-slice011028-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "d2204a3b238a2ea018392aeb7668ad9a69c126c730ed4479d624ece3c5d0e600",
+      "status": "PASS_SAME_D_PRINCIPAL_SLICE_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

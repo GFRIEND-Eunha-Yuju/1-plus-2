@@ -1,0 +1,24 @@
+{
+  "id": "run2_conditional_principal_consumer",
+  "status": "PASS_CONDITIONAL_INDEX2_CONSUMER",
+  "scope": {
+    "complete_cells_added": 0,
+    "limitations": [
+      "Conditional consumer only: four public conclusions still require the exact principal inequality hp.",
+      "Zero new source-cell coverage; ordinary index2 already accepted.",
+      "Attempt07 main replay failed during target discovery; attempt08 reuses all three exact compiled objects as regular files and performs only the missing independent replays.",
+      "No full inherited upstream kernel replay is claimed."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v47-20261206T015019474434Z/consumer/PASS.json",
+      "sha256": "3b6f1452afda1d9c9e5b1f3d34494108c214f1d654d7095492bcbfc7cf81f3c0",
+      "status": "PASS_CONDITIONAL_INDEX2_CONSUMER",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

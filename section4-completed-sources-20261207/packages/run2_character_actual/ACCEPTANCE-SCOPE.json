@@ -1,0 +1,25 @@
+{
+  "id": "run2_character_actual",
+  "status": "PASS_CHARACTER_SIDE_EVIDENCE_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "Index2 actual character allowance only. No principal, triples, or full SourceAnalyticBounds instance."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v28-20261205T150203708452Z/run2-character-total-review/packet-v4/logs/acceptance-reuse-03/FROZEN-RECEIPT.json",
+      "sha256": "fe7b0ca89168c83fb7e6d046cb6588d901d57a3226668eb27aa72dccf4c8466e",
+      "status": "PASS",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v28-20261205T150203708452Z/run2-character-total-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "7b0744e6089bf20535f2402644bd04d9dd7eee0b5f6eca1add227c71162a8739",
+      "status": "PASS_CHARACTER_SIDE_EVIDENCE_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

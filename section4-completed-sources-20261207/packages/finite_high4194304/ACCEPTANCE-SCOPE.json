@@ -1,0 +1,143 @@
+{
+  "id": "finite_high4194304",
+  "status": "PASS_NEW_ONLY_FINITE_HIGH4194304",
+  "scope": {
+    "accepted": true,
+    "contract": {
+      "root": "Compression01.High4194304.covered",
+      "expanded_type": "∀ j : Nat, j < 4194304 → Section4.HasRepresentation (3988711817852459024 + 2*j)",
+      "half_open_even_interval": [
+        "3988711817852459024",
+        "3988711817860847632"
+      ],
+      "even_slots": 4194304,
+      "free_hypotheses": []
+    },
+    "history": {
+      "gen01": {
+        "additional_GiB": 0,
+        "aggregate_GiB": 309,
+        "at": "2026-12-07T14:34:37.870408+08:00",
+        "controller_pgid": 3618144,
+        "controller_pid": 3618235,
+        "controller_sid": 3618144,
+        "coverage_written": false,
+        "drain": {
+          "at": "2026-12-07T14:34:41.973886+08:00",
+          "ids": [
+            3270143,
+            3270280,
+            3312140,
+            3316338,
+            3316487,
+            3316668,
+            3317382,
+            3481899,
+            3482177,
+            3483873,
+            3484634,
+            3492357,
+            3492616,
+            3499496,
+            3499699,
+            3500797,
+            3501704,
+            3529327,
+            3529806,
+            3530236,
+            3530834,
+            3618315
+          ],
+          "matches": [],
+          "permission_gaps": []
+        },
+        "end": "2026-12-07T14:34:41.973950+08:00",
+        "error": "RuntimeError: Stage 1 generate failed: Child cap changed",
+        "inputs_unchanged": true,
+        "lock": {
+          "device": 2064,
+          "inode": 1237001190,
+          "path": "dot1://home/section4_zenodo_24603388_20261204/continuation-finite-global-bridge/reports/cpu48-51.lock"
+        },
+        "lock_released": true,
+        "outputs": [],
+        "phase": "generate",
+        "seconds": 4.103558,
+        "stages": [
+          {
+            "command": [
+              "/usr/bin/python3.8",
+              "-B",
+              "dot1://home/results/finite-prefix-next01/compression01/scripts/generate01.py"
+            ],
+            "cwd": "dot1://home/results/finite-prefix-next01/compression01/source",
+            "end": "2026-12-07T14:34:41.684275+08:00",
+            "exit_code": -9,
+            "failure": "Child cap changed",
+            "group_drain": {
+              "at": "2026-12-07T14:34:41.789601+08:00",
+              "ids": [
+                3618315
+              ],
+              "matches": [],
+              "permission_gaps": []
+            },
+            "guard_failure": "Child cap changed",
+            "log": "dot1://home/results/finite-prefix-next01/compression01/reports/gen01/logs/01-generate.log",
+            "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "max_rss_kB": 10660,
+            "max_sample_gap_seconds": 2.7460046112537384e-05,
+            "memory_admission": {
+              "at": "2026-12-07T14:34:41.677937+08:00",
+              "available_bytes": 950538420224,
+              "floor_denominator": 5,
+              "floor_numerator": 1622821642240,
+              "pass_guard": true,
+              "reservation_bytes": 331786223616,
+              "residual_bytes": 618752196608,
+              "total_bytes": 1622821642240
+            },
+            "minimum_MemAvailable_bytes": 950536871936,
+            "name": "generate",
+            "pgid": 3618315,
+            "pid": 3618315,
+            "sampled_peaks_bytes": {
+              "VmData": 569344,
+              "VmHWM": 774144,
+              "VmRSS": 774144,
+              "VmSize": 10018816
+            },
+            "seconds": 0.005447,
+            "sid": 3618315,
+            "stage": 1,
+            "start": "2026-12-07T14:34:41.678841+08:00",
+            "status": "FAILED",
+            "system_seconds": 0.004680999999999999,
+            "user_seconds": 0
+          }
+        ],
+        "status": "FAILED"
+      },
+      "no_parent_replay": true,
+      "consumer_corrections": [
+        "review01: AFTER absent evidence is represented by unchanged=true and source run02 checks, plus current absence",
+        "review02: accepted run04 donor pins and exact resolved paths bind WideSource22; no inherited rescan"
+      ]
+    },
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "global_gap": "OPEN",
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-high4194304-review01/reports/ACCEPTED.json",
+      "sha256": "484dc1d09051f5f17f4ee3371f8e747e5f6a169929b3bdd516b435bc5217d90c",
+      "status": "PASS_NEW_ONLY_FINITE_HIGH4194304",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

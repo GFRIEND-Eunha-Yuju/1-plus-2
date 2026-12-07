@@ -1,0 +1,25 @@
+{
+  "id": "unified_wstar",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Actual Wstar and linear column bounds on the unchanged domain; no paper-cell budget paid."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/sharp-envelope-agent/unified-wstar/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "41fe3af10ed812fea9067bb1f12738ca60d9f6ea4aeb3954ca7dcb14643728f7",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/sharp-envelope-agent/unified-wstar/accepted/FROZEN-RECEIPT.json",
+      "sha256": "99612256d5ed65f223dd60862b935572b3154663cb54b3ef7b1c259dc391cb80",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

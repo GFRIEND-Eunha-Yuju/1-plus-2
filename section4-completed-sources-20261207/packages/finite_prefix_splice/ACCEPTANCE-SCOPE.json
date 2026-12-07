@@ -1,0 +1,40 @@
+{
+  "id": "finite_prefix_splice",
+  "status": "PASS_NEW_ONLY_FINITE_PREFIX_SPLICE",
+  "scope": {
+    "accepted": true,
+    "contract": {
+      "roots": [
+        "SmallGoldbach.ProductPrefix564394714112.binaryGoldbachUpTo",
+        "Section4.FiniteImport.binaryGoldbachThrough_564394714112",
+        "Section4.FiniteImport.finiteChenThrough_564394714112"
+      ],
+      "expanded_type": "forall N:Nat, Even N -> 4 <= N -> N <= 564394714112 -> Section4.HasRepresentation N",
+      "free_hypotheses": [],
+      "closed_prefix": 564394714112,
+      "previous_closed_prefix": 564386325504,
+      "new_even_count": 4194304
+    },
+    "history": [
+      "Old prefix and low pilot proofs reused read-only, no replay",
+      "Actual producer CPU48-51/j4/nice19/heap24GiB/AS-DATA32GiB/33GiB reservation retained",
+      "Previous run04 had only arithmetic/logical splice; this artifact supplies actual unconditional composed prefix theorem",
+      "Existing older donor historical caveats inherited, not upgraded"
+    ],
+    "ordinary_increment": 0,
+    "triples_increment": 0,
+    "global_gap": "OPEN",
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v65-20261207T070902786685Z/reviews/finite-prefix-splice-review01/reports/ACCEPTED.json",
+      "sha256": "308c85022289937731734f09eb76704da60d9611fe209c1f06e1764339e74154",
+      "status": "PASS_NEW_ONLY_FINITE_PREFIX_SPLICE",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

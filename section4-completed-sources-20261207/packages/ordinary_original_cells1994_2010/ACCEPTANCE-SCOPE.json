@@ -1,0 +1,37 @@
+{
+  "id": "ordinary_original_cells1994_2010",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1994_2010",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v35-20261205T165548086961Z/highrange03-receive01/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "16433ba7a6fbc82cf68ca2123b116eb827c11eceb0177526eeba840f6761103a",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1994_2010",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 76,
+  "necessary_import_sources_complete": false
+}

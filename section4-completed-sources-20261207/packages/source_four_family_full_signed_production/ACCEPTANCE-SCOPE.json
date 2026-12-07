@@ -1,0 +1,19 @@
+{
+  "id": "source_four_family_full_signed_production",
+  "status": "PASS_SOURCE_SIGNED_PRODUCTION_BRIDGE_ONLY",
+  "scope": {
+    "scope": "Exact source to full signed-kernel production identity and upper bound. Not an identification with q-only principal numeric expressions and not a complete source cell.",
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v41-20261205T175721004928Z/signed-production/reports/RECEIPT.json",
+      "sha256": "3d295b69af4e5622e2ddacacf39351b2fd96b2e8c806f07eead5677842598182",
+      "status": "PASS_SOURCE_SIGNED_PRODUCTION_BRIDGE_ONLY",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 5,
+  "necessary_import_sources_complete": false
+}

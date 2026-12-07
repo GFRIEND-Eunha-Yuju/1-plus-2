@@ -1,0 +1,25 @@
+{
+  "id": "linear_actual_inputs80",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "proof_boundary": "Pinned local small evidence and all 201 current owned artifact/source records plus 196 stage logs rehashed. Full 47057-record inherited dependency manifest NOT rescanned; no new Lean replay; no complete original source-cell budget."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/actual-input80-review/LOCAL-VERIFICATION.json",
+      "sha256": "d778b7479ff2e2fbc8ed1ea81004e2d68a98b5202163ff3a95ff9c842f4a64e8",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/finite-agent/ordinary-linear-bridge/finite-cell80/reports/actual-input80-acceptance03-small/RECEIPT.json",
+      "sha256": "e2478a2d4f0890f3f2c9a56a3a4a2385138cc7acf8a49863d1ee71a9380f888f",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,66 @@
+import Section4.Next318Numeric
+set_option autoImplicit false
+set_option Elab.async false
+set_option maxHeartbeats 16000000
+set_option maxRecDepth 65536
+namespace Section4.Next321Numeric
+open scoped BigOperators Classical
+open RosserLogBins RosserArithmetic OrdinaryLowerParametric OrdinaryLowerNumerical
+open PlainActualAmplitude44 PlainFold44 RemovedPrimePowers PlainNumeric60
+open Section4Integration.OrdinaryProgressions Section4Integration.OrdinaryCorrections
+noncomputable section
+open PlainNumeric45
+lemma omega_N_le_92 (N : ℕ) (hlo : 237/4 ≤ Real.log (N:ℝ))
+    (hhi : Real.log (N:ℝ) ≤ 63) : (omega N : ℝ) ≤ 92 := by
+  have hn := positive_N N (by linarith)
+  have h := omega_mul_log_two_le hn
+  have h2 : (69/100:ℝ) < Real.log 2 := by linarith [Real.log_two_gt_d9]
+  have hw : (0:ℝ) ≤ omega N := by positivity
+  nlinarith
+
+lemma input_loss_le_2473 (N r : ℕ) (hlo : 237/4 ≤ Real.log (N:ℝ))
+    (hhi : Real.log (N:ℝ) ≤ 63) (hr : r.Prime) :
+    PlainSignedSource.inputLoss N (r*(completePrimes N (1/8) 46).prod) ≤ 2473 := by
+  have hn := positive_N N (by linarith)
+  have hp : 0 < (completePrimes N (1/8) 46).prod :=
+    List.prod_pos (fun p h => (complete_prime N (1/8) 46 p h).pos)
+  have hm := omega_mul_le hn (Nat.mul_pos hr.pos hp)
+  have ho := Next318Numeric.omega_outer_prod_le N r hr
+  have hn87 := omega_N_le_92 N hlo hhi
+  have hm' : (omega (N*(r*(completePrimes N (1/8) 46).prod)) : ℝ) ≤ 157 := by
+    have hmR : (omega (N*(r*(completePrimes N (1/8) 46).prod)):ℝ) ≤
+        (omega N:ℝ) + omega (r*(completePrimes N (1/8) 46).prod) := by exact_mod_cast hm
+    have hoR : (omega (r*(completePrimes N (1/8) 46).prod):ℝ) ≤ 65 := by exact_mod_cast ho
+    linarith
+  have hx := mul_le_mul hhi hm' (by positivity) (by norm_num : (0:ℝ) ≤ 63)
+  norm_num [PlainSignedSource.inputLoss, shapeCap]
+  linarith
+
+lemma external_deletion_le_1024 (N r : ℕ) (hlo : 237/4 ≤ Real.log (N:ℝ))
+    (hhi : Real.log (N:ℝ) ≤ 63) (hr : r.Prime) :
+    shapeCap true * (Real.log N * (omega (r*(completePrimes N (1/8) 46).prod):ℝ)) ≤ 1024 := by
+  have ho : (omega (r*(completePrimes N (1/8) 46).prod):ℝ) ≤ 65 := by
+    exact_mod_cast Next318Numeric.omega_outer_prod_le N r hr
+  have h := mul_le_mul hhi ho (by positivity) (by norm_num : (0:ℝ) ≤ 63)
+  norm_num [shapeCap]
+  linarith
+
+
+lemma restriction_le (N : ℕ) (hlo : 237/4 ≤ Real.log (N:ℝ))
+    (hhi : Real.log (N:ℝ) ≤ 63) :
+    restrictionLoss N (completePrimes N (1/8) 46) ≤ 2473 := by
+  have hn := positive_N N (by linarith)
+  have hp := List.prod_pos (fun p hp => (complete_prime N (1/8) 46 p hp).pos)
+  have hm := omega_mul_le hn hp
+  have ho := omega_prime_prod_le_length _ (complete_prime N (1/8) 46)
+  have hl := Next318PrimeTable.complete_length N
+  have hnat : omega (N*(completePrimes N (1/8) 46).prod) ≤ omega N + 64 := by omega
+  have hw : (omega (N*(completePrimes N (1/8) 46).prod):ℝ) ≤ 156 := by
+    have hh : (omega (N*(completePrimes N (1/8) 46).prod):ℝ) ≤ (omega N:ℝ)+64 := by exact_mod_cast hnat
+    linarith [omega_N_le_92 N hlo hhi]
+  have hm := mul_le_mul hhi hw (Nat.cast_nonneg _) (by norm_num : (0:ℝ) ≤ 63)
+  norm_num [restrictionLoss,shapeCap]
+  linarith
+
+end
+end Section4.Next321Numeric

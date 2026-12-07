@@ -1,0 +1,54 @@
+{
+  "id": "plain_original_ordinary_102_129",
+  "status": "PASS",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129
+    ],
+    "proof_boundary": "Exact original paperCells 102..129 ordinary side only, original source cutoffs and printed budget. All 92 new main/audit modules compiled and exactly replayed; 91 mathematics modules recursively audited. Frozen external dependency closure not independently replayed. The 68MiB dependency metadata remains remote and was hash-checked at collection. Historical parent AS48GiB; current formal run AS16GiB."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/plain-ordinary102-transport01/accepted/LOCAL-VERIFICATION.json",
+      "sha256": "5ec3d1eda8d06bd0ccbac680a68e82c3cf06f9a69bce7a87dc98061cfb09e58a",
+      "status": "PASS",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/plain-ordinary102-transport01/accepted/verification.json",
+      "sha256": "f0e69a1a5f0008b1c360b0f16a1ade00893f52d049c6c25da9abc0f902fe2230",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

@@ -1,0 +1,27 @@
+{
+  "id": "run_two_original_ordinary_20",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [
+      20
+    ],
+    "proof_boundary": "Exact original paper cell20 ordinary lower bound only. Eight local payloads checked; current 29 source/control files, 28 owned objects, 56 stage logs, two pinned parent receipts and 4912 recursive owned axiom records independently rechecked. Each of the 26 mathematical and both audit/inspector replay target names checked. No new Lean replay or full transitive dependency-closure rescan. No triples or complete cell added."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/cell20-review/LOCAL-VERIFICATION.json",
+      "sha256": "8f2213ec33209ee56e495b928724d73212ee6a23fe04690e98b42cfd38fc04fe",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/ordinary-agent/run-two-cells17-31/accepted020/reports/RECEIPT.json",
+      "sha256": "8bbff60739b4bc5200d7f4a6c78ab76336dffef8904d4d59bdc0089df71afe02",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

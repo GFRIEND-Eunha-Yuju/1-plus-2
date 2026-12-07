@@ -1,0 +1,86 @@
+{
+  "id": "run1_principal_numerical_q3_g0_bin66_wrapper08",
+  "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+  "scope": {
+    "contract": {
+      "case_api": "TripleRun1ThinBin066Contribution435.case_normalized_retainedContribution_le",
+      "case_caps_true_false": [
+        "4338028175244365818766742333746089931/2655635355706323307228088378906250000000",
+        "47344649128351990358344865286354697381/29211988912769556379508972167968750000000"
+      ],
+      "column_upper": "1664114543895619185359/500000000000000000000000",
+      "complete_new_cells": 0,
+      "grid": [
+        112,
+        512
+      ],
+      "group": 0,
+      "hb": "log (N:ℝ) ≤ 173/4",
+      "hd": "d = true ↔ 67 ∣ N",
+      "log_window": [
+        "1383/32",
+        "173/4"
+      ],
+      "mass_evidence": {
+        "inheritance": "Previously accepted CV + source-owner hash; direct mass object matches current exact import.",
+        "olean_sha256": "5de1b0cacb0c6b02b4a6cef72b518441cbc28f7dd9da41c51b7d9e78f9adeea4",
+        "owner_receipt": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/checked01/reports/PASS.json",
+        "owner_receipt_sha256": "9507b0c656b9a3e73050f8213bcc57c0c9a417c5d519cc887404daa4be6e564b",
+        "scope": "Only this direct import source/owner receipt, no recursive owner scan",
+        "source": "dot3://home/section4_zenodo_24603388_20261204/work/jj-run1-principal-recovery01/numeric-forward/acceptance/checked01/source/TripleRun1QMassGroup0435.lean",
+        "source_sha256": "424e951c67d5f822fd9bd336c71233b707a31e0432273b1e4b553a518f55507f"
+      },
+      "mass_true_false": [
+        "86901175638851846144/11486621432323593881325",
+        "948427604260769234944/126352835755559532694575"
+      ],
+      "negative_upper_rows": 1,
+      "new_lean_invocations": 0,
+      "original_resource_evidence": {
+        "model": "observed_spawn_and_serialized_admission",
+        "observed_spawn_recorded": true
+      },
+      "principal_budget_discharged": false,
+      "q_interval": [
+        "40293/7168",
+        "20229/3584"
+      ],
+      "qbin": 66,
+      "quarter": 3,
+      "retained_object": "fixedWeight * retainedQMass / eulerProduct",
+      "same_d": true,
+      "signed_sum_upper_integer": "3328229087791238370718",
+      "source_index": 1,
+      "table_rows": 513,
+      "thin_kernel_calls": 17,
+      "zero_rows": 88
+    },
+    "limitations": [
+      "Raw closure numbers are historical per-component counts, not new scans or disjoint counts.",
+      "Replay LEAN_PATH root/order is inherited from hash-bound producer driver/guard, not a separately observed historical process environment.",
+      "Prior FAILED transaction remains FAILED; only its explicitly pinned 19 successful compile stages are reused. Its own small before.json is hashed without traversing its targets.",
+      "CollectAxioms and its three companion identities, plus the three IntervalCases companions for numerical columns, are inherited from the fixed earlier controller direct-input evidence. They were not listed in these producers own small input snapshots. The IntervalCases main object remains bound to each original new receipt snapshot.",
+      "Only q3/g0/bin66 is reviewed. It has no reachable CheckedGRH and is a pure numerical leaf. No principal total, low012/g1 or other batch is accepted here.",
+      "Same d/hd and real hb must be preserved when composing case leaves.",
+      "All remaining groups/windows and unchanged allowance comparison must still be supplied; full principal and full-cell coverage remain zero.",
+      "Original bin66 guards (including 19 resumed compile stages from CPU160-161) evidence 320/256 GiB with observed spawn and 16 GiB AS/DATA. Global 80% is enforced and measured for this controller, not retroactively invented for old jobs."
+    ]
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/bin066/reports/bin066/RECEIPT.json",
+      "sha256": "b3db610e2752359a4dab498e971e81403c296866e2d0cf9cbc8716e2db797bb1",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v39-20261205T173048835302Z/bin066/reports/bin066/CONTROLLER-VERIFICATION.json",
+      "sha256": "68eb31080a548a18f8600862aceeb83cc1afabd9ec47b4eff31e0e49ecbf59ff",
+      "status": "PASS_NEW_ONLY_COMPONENTS_NOT_PRINCIPAL_BUDGET",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 1,
+  "necessary_import_sources_complete": false
+}

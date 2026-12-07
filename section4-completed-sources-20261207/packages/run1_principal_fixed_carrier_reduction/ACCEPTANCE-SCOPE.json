@@ -1,0 +1,29 @@
+{
+  "id": "run1_principal_fixed_carrier_reduction",
+  "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+  "scope": {
+    "ordinary_source_cell_indices": [],
+    "triples_source_cell_indices": [],
+    "source_run1_indices": [
+      1
+    ],
+    "proof_boundary": "Exact retained-mass and fixed-carrier reduction component only. Four finite numerical principal inequalities are still unproved. Current owned/source/log hashes and parent receipts verified; the full inherited closure was not rehashed by this collector and no Lean replay was repeated. Historical resource guard setting is reported separately from observed memory headroom."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/work/controller/run1-principal-mass-review/accepted/CONTROLLER-VERIFICATION.json",
+      "sha256": "ace9f5b03d6e9287f972ce4a4268040a60c801837be119ed2da2941b0c2468bb",
+      "status": "PASS_SMALL_EVIDENCE_VERIFIED",
+      "role": "local_verification"
+    },
+    {
+      "path": "local://section4-workspace/work/controller/run1-principal-mass-review/accepted/reports/PASS.json",
+      "sha256": "fcfc54f35e6b13a0baebf5dd7dc196b44330d73cc13c160896a27944991e7f4a",
+      "status": "PASS",
+      "role": "receipt"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

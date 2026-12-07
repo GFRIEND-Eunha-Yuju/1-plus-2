@@ -1,0 +1,18 @@
+{
+  "id": "run1_actual_columns_delivery43",
+  "status": "PASS_NEW_ONLY_DELIVERY43_ACTUAL_COLUMNS",
+  "scope": {
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v49-20261206T030527435448Z/delivery43/CONTROLLER-VERIFICATION.json",
+      "sha256": "f3e4fa3c519cf406bc2d0ca1a3d847bd9e28711d3929872903cad6a2d2181e32",
+      "status": "PASS_NEW_ONLY_DELIVERY43_ACTUAL_COLUMNS",
+      "role": "review"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

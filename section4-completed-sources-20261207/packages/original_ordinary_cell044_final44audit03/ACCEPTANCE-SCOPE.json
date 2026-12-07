@@ -1,0 +1,49 @@
+{
+  "id": "original_ordinary_cell044_final44audit03",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELL044",
+  "scope": {
+    "contract": {
+      "index": 44,
+      "cell": [
+        13312,
+        13376,
+        212006537,
+        188870881,
+        16615060,
+        1
+      ],
+      "log_N": [
+        "52",
+        "209/4"
+      ],
+      "ordinary_budget": "212006537/1000000000",
+      "paperZ": "Real.exp (39/8)",
+      "paperY": "Real.exp (144/8)",
+      "quadratic": true,
+      "root": "Section4Integration.Ordinary4468.cell044_source_ordinary_lower",
+      "premises": [
+        "N : Nat",
+        "Even N",
+        "InCell cell044 N"
+      ],
+      "conclusion": "(cell044.ordinary:Real)/valueScale <= ordinaryPrimeSum (quadraticCell cell044) N (paperZ cell044) (paperY cell044) / normalizingMass (quadraticCell cell044) N (paperZ cell044)"
+    },
+    "history_failures_preserved": true,
+    "scope": "New-only evidence acceptance, not Lean rerun; inherited proofs are reused, not rescanned. Checkpoint update is separate.",
+    "ordinary_source_indices": [
+      44
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v59-20261207T015953565180Z/ordinary44/reports/CONSUMER-CHECK01.json",
+      "sha256": "c8a5fdd65a824c4240ce99e71e567485aee5352a053bf3edb35fc748551e68e9",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELL044",
+      "role": "accepted_review"
+    }
+  ],
+  "archived_unique_sources": 1,
+  "necessary_import_sources_complete": false
+}

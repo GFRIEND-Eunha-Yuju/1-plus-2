@@ -1,0 +1,19 @@
+{
+  "id": "run1_principal_q3g0_outside_zero_decomposition",
+  "status": "PASS_OUTSIDE_ZERO_AND_CONDITIONAL_DECOMPOSITION_ONLY",
+  "scope": {
+    "complete_cells_added": 0,
+    "scope": "Original cell1, quarter3/group0: 23 outside columns vanish, and 112 terms split into 18 in-slice, 71 outside nonzero and 23 zero terms. The same divisor case is retained. A numerical bound for the 71 outside nonzero terms is still a premise. No complete cell is added."
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v31-20261205T160322968018Z/run1-socrates-outside-zero-review/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "255eb3b320af2e2a28a136d2dcbd228cc5d3cf431594f884817a161fa3336cfc",
+      "status": "PASS_OUTSIDE_ZERO_AND_CONDITIONAL_DECOMPOSITION_ONLY",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 0,
+  "necessary_import_sources_complete": false
+}

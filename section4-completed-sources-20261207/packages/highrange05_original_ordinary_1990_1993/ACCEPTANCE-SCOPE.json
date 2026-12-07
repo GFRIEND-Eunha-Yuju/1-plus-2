@@ -1,0 +1,30 @@
+{
+  "id": "highrange05_original_ordinary_1990_1993",
+  "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1990_1993",
+  "scope": {
+    "source_ordinary_indices": [
+      1990,
+      1991,
+      1992,
+      1993
+    ],
+    "complete_cells_added": 0
+  },
+  "archive_caveat": "This is accepted partial work at the recorded scope. Does not assert a complete cell, complete Section4, or standalone build closure beyond its acceptance evidence.",
+  "evidence": [
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v46-20261206T012932737948Z/highrange05/RECEIPT.json",
+      "sha256": "ac3343258b4d9780d7e41a02f8bcac4ec829e13e6939487f5b31d319c193c01c",
+      "status": "PASS_ORIGINAL_ORDINARY_DOWNRANGE1990_1993",
+      "role": "receipt"
+    },
+    {
+      "path": "local://section4-workspace/outputs/validation-checkpoints/source-bridges-v46-20261206T012932737948Z/highrange05/controller/reports/CONTROLLER-VERIFICATION.json",
+      "sha256": "c417838615b3f7725ad599750550d7d54657ef027f896a476a19795fb81e9e5d",
+      "status": "PASS_NEW_ONLY_ORIGINAL_CELLS1990_1993",
+      "role": "controller_verification"
+    }
+  ],
+  "archived_unique_sources": 20,
+  "necessary_import_sources_complete": false
+}
